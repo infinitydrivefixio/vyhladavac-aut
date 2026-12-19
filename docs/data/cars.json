@@ -1,6 +1,228 @@
 {
- "aktualizovane": "2026-12-19T06:51:03+00:00",
+ "aktualizovane": "2026-12-19T07:29:04+00:00",
  "auta": [
+  {
+   "id": "autobazarsk-24329885",
+   "zdroj": "Autobazar.sk",
+   "url": "https://www.autobazar.sk/24329885/opel-corsa-1-2-16v-cosmo-2014-benzin-lpg-101-000-km-63-kw-m-5-st-poskodeny-motor/",
+   "nazov": "Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 000 km, 63 kW, M 5-st., POŠKODENÝ MOTOR",
+   "cena": 1290,
+   "miesto": "KE kraj",
+   "psc": null,
+   "popis_kratky": "12 Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 0... r. 2014 Manuál 5-st. 101 000 km KE kraj 1 290 € elektrické zrkadlá, airbag 4x, deaktivácia airbagov, hmlovky, palubný počítač, multifunkčný volant, klimatizácia, elektrické okná, diaľkové ovládanie zamykania, ASR, ABS, airbagy, centrálne zamykanie, ESP, imob... 19.11.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/vq08RJevN_fss?st=v8K9dGwdvYZ6f3c7tvCsW5aDt7wvW-VyU9bVlK-19eM&ts=1669829768&e=0"
+   ],
+   "rok": 2014,
+   "km": 101000,
+   "typ_predajcu": null,
+   "karoseria": null,
+   "popis": "Technické údaje: 10, 2014, 101000, LPG + benzín, 1229, 63, 5-st. manuálna, Manuálna, Predný, Hatchback, Havarované, 195/55 R16, 1944, 1488, 3999, 172, Opravovacia sada, Opravovacia sada, 13.6, 45, 285, 124. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, ESP, Imobilizér, Deaktivácia airbagov, Airbag 4x, Airbag 12x, Airbag 12x, Airbag 12x. Ďalšia výbava: Hmlovky. Doplňujúce údaje: Červená tm., 5, 5, Euro 5.",
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:50+00:00",
+   "aj_na": [
+    "Autobazar.eu"
+   ],
+   "motor": "1.2, 63 kW",
+   "prevodovka": "manuál 5-st.",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "problém s motorom",
+    "havarované / po nehode"
+   ],
+   "pohlavie": "firma",
+   "model_kluc": "opel corsa",
+   "lat": 48.4794512,
+   "lon": 20.4018726,
+   "km_od_ba": 315,
+   "farba": "oranzova",
+   "model": {
+    "model": "Opel Corsa C / D",
+    "vyhody": [
+     "Veľa áut na trhu, lacné diely",
+     "Nízka spotreba, LPG častá úprava"
+    ],
+    "nevyhody": [
+     "1.2/1.4 Twinport: EGR ventil a rozvodová reťaz",
+     "Easytronic (polo-automat) robí problémy"
+    ],
+    "diely": "Corsa D zdieľa platformu s Fiat Grande Punto / Punto Evo; Corsa C s Opel Meriva A a Combo C.",
+    "fora": "Na fórach sa veľa rieši rozvodová reťaz a hrkot pri štarte (Z12XEP/Z14XEP); vyhnúť sa Easytronicu.",
+    "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok."
+   },
+   "vyhody_inzerat": [
+    "Na svoj vek menej km (101 000 km)"
+   ],
+   "nevyhody_inzerat": [
+    "Problém s motorom",
+    "Havarované / po nehode"
+   ],
+   "prvy_krat": "2026-12-19T07:29:04+00:00",
+   "nove": true
+  },
+  {
+   "id": "autobazarsk-28563030",
+   "zdroj": "Autobazar.sk",
+   "url": "https://www.autobazar.sk/28563030/chevrolet-aveo-lpg/",
+   "nazov": "Chevrolet Aveo LPG",
+   "cena": 1400,
+   "miesto": "KE kraj",
+   "psc": null,
+   "popis_kratky": "Chevrolet Aveo LPG r. 2009 Manuál 5-st. 203 283 km KE kraj 1 400 € ABS, android Auto, apple CarPlay, airbag 4x, deaktivácia airbagov, dotykový displej, bluetooth handsfree, parkovacia kamera, ...",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/vkv9Zz67P_fss?st=oBZp1CnYVF8PvdKDcOTzo5IxWFAcCKkqZknlBrVBj5c&ts=1796381329&e=0"
+   ],
+   "rok": 2009,
+   "km": 203283,
+   "typ_predajcu": null,
+   "karoseria": null,
+   "popis": "Technické údaje: 1, 2009, 203283, LPG + benzín, 1399, 69, 5-st. manuálna, Manuálna, Predný, Sedan, 1710, 1505, 4310, 176, 1100, 500, 6.7. Bezpečnosť: ABS, Alarm, Imobilizér, Isofix, Parkovacia kamera, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 4x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Čierna, 1, KL1SF697J8W030951, 4, 5.",
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:52+00:00",
+   "motor": null,
+   "prevodovka": "manuál 5-st.",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "chevrolet aveo",
+   "lat": 48.4794512,
+   "lon": 20.4018726,
+   "km_od_ba": 315,
+   "farba": "oranzova",
+   "model": {
+    "model": "Chevrolet Aveo / Daewoo Kalos",
+    "vyhody": [
+     "Veľmi lacné diely",
+     "Často už s LPG z výroby/od predajcu"
+    ],
+    "nevyhody": [
+     "Slabšia kvalita materiálov",
+     "1.4 16V: rozvody a tesnenie hlavy",
+     "Korózia"
+    ],
+    "diely": "Chevrolet Aveo T200/T250 = Daewoo Kalos; motory podobné ako Lacetti.",
+    "fora": "Lacné na prevádzku, ale rozvodový remeň meniť načas (pri pretrhnutí ničí motor).",
+    "lpg": "Bežné, ide dobre."
+   },
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T07:29:04+00:00",
+   "nove": true
+  },
+  {
+   "id": "autobazarsk-25976936",
+   "zdroj": "Autobazar.sk",
+   "url": "https://www.autobazar.sk/25976936/skoda-roomster-pojazdne-1-4-16v-2009-lpg-benzin-212-tkm-63-kw-m5-diely-v-cene/",
+   "nazov": "Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 63 kW, M5, DIELY V CENE",
+   "cena": 1490,
+   "miesto": "KE kraj",
+   "psc": null,
+   "popis_kratky": "13 Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, ... r. 2009 Manuál 5-st. 212 000 km KE kraj 1 490 € klimatizácia, airbag 12x, hliníkové disky, kožený interiér, elektrické zrkadlá, elektrické okná, autorádio, isofix, imobilizér, centrálne zamykanie, ASR, airbagy, ABS, klimatizácia automatická, 1.majiteľ, garáž... 20.11.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/o4MVqXovi_fss?st=7UaJVu4fUk3Kga4s_KSxGzPUJIBq8U96jzadx99du_4&ts=1712555166&e=0"
+   ],
+   "rok": 2009,
+   "km": 212000,
+   "typ_predajcu": null,
+   "karoseria": null,
+   "popis": "Technické údaje: 12, 2009, 212000, LPG + benzín, 1390, 63, 5-st. manuálna, Manuálna, Predný, Combi, Havarované, 205/45 R16, 1684, 1607, 4205, 171, 13, 171. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, Imobilizér, Isofix, Airbag 12x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Červená tm., 5, 5, Euro 4.",
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:54+00:00",
+   "aj_na": [
+    "Autobazar.eu"
+   ],
+   "motor": "1.4, 63 kW",
+   "prevodovka": "manuál 5-st.",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "havarované / po nehode"
+   ],
+   "pohlavie": "firma",
+   "model_kluc": "skoda roomster",
+   "lat": 48.4794512,
+   "lon": 20.4018726,
+   "km_od_ba": 315,
+   "farba": "oranzova",
+   "model": {
+    "model": "Škoda Roomster",
+    "vyhody": [
+     "Priestranná, ale malá",
+     "Diely spoločné s Fabiou II"
+    ],
+    "nevyhody": [
+     "1.2 HTP slabý s reťazou",
+     "Väčšia spotreba ako Fabia"
+    ],
+    "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
+    "fora": "Majitelia chvália priestor; najlepšia voľba je 1.4 16V alebo 1.6 16V.",
+    "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily."
+   },
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [
+    "Havarované / po nehode"
+   ],
+   "prvy_krat": "2026-12-19T07:29:04+00:00",
+   "nove": true
+  },
+  {
+   "id": "autobazarsk-28539201",
+   "zdroj": "Autobazar.sk",
+   "url": "https://www.autobazar.sk/28539201/hyundai-ix20-lpg/",
+   "nazov": "Hyundai ix20 +LPG",
+   "cena": 1950,
+   "miesto": "KE kraj",
+   "psc": null,
+   "popis_kratky": "2 Hyundai ix20 +LPG r. 2013 Manuál 5-st. 147 991 km KE kraj 1 950 € multifunkčný volant, welcome light, airbag 12x, asistent rozjazdu do kopca, parkovacie senzory, deaktivácia airbagov, klimatizovaná priehradka, hmlovky, vyhrievané zrkadlá, posilňovač riadenia, lakťová opierka,... 06.12.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/AiNc8OdOk_fss?st=6zyQDjcCmj_2WVxKU88Ko_m7IRH4KwrqcgO81l6LtiQ&ts=1795604158&e=0"
+   ],
+   "rok": 2013,
+   "km": 147991,
+   "typ_predajcu": null,
+   "karoseria": null,
+   "popis": "Technické údaje: 4, 2013, 147991, LPG + benzín, 1396, 66, 5-st. manuálna, Manuálna, Predný, MPV, 1765, 1600, 4100, 167, Žiadne, Žiadne, 52, 440, 1300, 550, 6. Bezpečnosť: ABS, Alarm, Centrálne zamykanie, ESP, Imobilizér, Isofix, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 12x. Ďalšia výbava: Hmlovky, Asistent rozjazdu do kopca. Doplňujúce údaje: Červená tm., 5, 5.",
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:59+00:00",
+   "motor": null,
+   "prevodovka": "manuál 5-st.",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "hyundai ix20",
+   "lat": 48.4794512,
+   "lon": 20.4018726,
+   "km_od_ba": 315,
+   "farba": "oranzova",
+   "model": {
+    "model": "Hyundai ix20 / Kia Venga",
+    "vyhody": [
+     "Spoľahlivé, priestranné na malé auto",
+     "1.4 benzín s LPG funguje dobre",
+     "Kia/Hyundai majú dobrú povesť"
+    ],
+    "nevyhody": [
+     "Hlučnejšie na diaľnici",
+     "Pri tejto cene vyššie km"
+    ],
+    "diely": "Hyundai ix20 a Kia Venga sú dvojčatá – diely sú rovnaké; motor 1.4 Gamma je aj v Hyundai i20 a Kia Rio.",
+    "fora": "Na fórach chvália spoľahlivosť; spomína sa hlučná reťaz pri vysokých km.",
+    "lpg": "1.4 Gamma s LPG OK, odporúča sa nastavenie ventilov."
+   },
+   "vyhody_inzerat": [
+    "Na svoj vek menej km (147 991 km)"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T07:29:04+00:00",
+   "nove": true
+  },
   {
    "id": "bazos-198354386",
    "zdroj": "Bazoš.sk",
@@ -41,6 +263,9 @@
    "videlo": 1310,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
    "stiahnute": "2026-12-19T06:49:00+00:00",
+   "aj_na": [
+    "Autobazar.sk"
+   ],
    "rok": 2005,
    "km": 207490,
    "motor": "1.4, 66 kW",
@@ -364,66 +589,6 @@
    "model": null,
    "vyhody_inzerat": [
     "Platná STK (05/2027)"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
-  },
-  {
-   "id": "bazos-198566925",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198566925/skoda-felicia-13-mpi-lpg.php",
-   "nazov": "Škoda Felicia 1.3 MPI LPG",
-   "cena": 999,
-   "miesto": "Bratislava",
-   "psc": "841 04",
-   "popis_kratky": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s lpg .\r\nEK TK 9/2027\n\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
-   "fotky": [
-    "https://www.bazos.sk/img/1/925/198566925.jpg",
-    "https://www.bazos.sk/img/2/925/198566925.jpg",
-    "https://www.bazos.sk/img/3/925/198566925.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s LPG.\nEK TK 9/2027\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
-   "predajca": "Janat",
-   "lat": 48.153444,
-   "lon": 17.060448,
-   "videlo": 268,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:13+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.3",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "09/2027",
-   "ek": "09/2027",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "skoda felicia",
-   "km_od_ba": 5,
-   "farba": "zelena",
-   "model": {
-    "model": "Škoda Felicia",
-    "vyhody": [
-     "Veľmi lacná na údržbu",
-     "Jednoduchá technika, opraví sa aj doma",
-     "1.3 MPI s LPG bežne jazdí"
-    ],
-    "nevyhody": [
-     "Starý dizajn a slabá bezpečnosť",
-     "Korózia je takmer istá",
-     "Slabý motor"
-    ],
-    "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
-    "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
-    "lpg": "Bežne s LPG, bez problémov."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (09/2027)",
-    "Blízko Bratislavy"
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
@@ -923,48 +1088,6 @@
    "nove": true
   },
   {
-   "id": "bazos-197521659",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197521659/toyota-raw-4.php",
-   "nazov": "Toyota raw 4",
-   "cena": 2000,
-   "miesto": "Prešov",
-   "psc": "080 01",
-   "popis_kratky": "Predám toyotu raw 4 2001 2.0 110kw benzín + plyn Nové komplet zadné brzdy nové všetky 4 tlmiče ložiska na kolesách",
-   "fotky": [
-    "https://www.bazos.sk/img/1/659/197521659.jpg?t=1794687601"
-   ],
-   "datum": "27.11.2026",
-   "top": true,
-   "kategoria": "toyota",
-   "popis": "Predám toyotu raw 4 2001 2.0 110kw benzín + plyn\nNové komplet zadné brzdy nové všetky 4 tlmiče ložiska na kolesách",
-   "predajca": "PATRIK",
-   "lat": 48.991201,
-   "lon": 21.245413,
-   "videlo": 2838,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:34+00:00",
-   "rok": 2001,
-   "km": null,
-   "motor": "2.0, 110 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "firma",
-   "model_kluc": "toyota raw",
-   "km_od_ba": 410,
-   "farba": "oranzova",
-   "model": null,
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Ďaleko – cca 410 km cesta"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
-  },
-  {
    "id": "bazos-197890894",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/197890894/fiat-punto.php",
@@ -1195,118 +1318,6 @@
    "nevyhody_inzerat": [
     "Svieti kontrolka"
    ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
-  },
-  {
-   "id": "bazos-197534262",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197534262/lincoln-navigator-54.php",
-   "nazov": "Lincoln navigator 5.4",
-   "cena": 1200,
-   "miesto": "Martin",
-   "psc": "038 54",
-   "popis_kratky": "Rok výroby 1999\r\n8 valec , objedm 5.4 L\r\nAuto je na plyn , 220 Litrove nadrze v kufri\r\n\r\nAuto je miestami hrdzave\r\n\r\nUSA auto\r\n\r\nTel: 0918566807\r\n\r\n\r\nMomentálne bez stk",
-   "fotky": [
-    "https://www.bazos.sk/img/1/262/197534262.jpg",
-    "https://www.bazos.sk/img/2/262/197534262.jpg",
-    "https://www.bazos.sk/img/3/262/197534262.jpg",
-    "https://www.bazos.sk/img/4/262/197534262.jpg",
-    "https://www.bazos.sk/img/5/262/197534262.jpg",
-    "https://www.bazos.sk/img/6/262/197534262.jpg",
-    "https://www.bazos.sk/img/7/262/197534262.jpg",
-    "https://www.bazos.sk/img/8/262/197534262.jpg",
-    "https://www.bazos.sk/img/9/262/197534262.jpg",
-    "https://www.bazos.sk/img/10/262/197534262.jpg",
-    "https://www.bazos.sk/img/11/262/197534262.jpg",
-    "https://www.bazos.sk/img/12/262/197534262.jpg",
-    "https://www.bazos.sk/img/13/262/197534262.jpg",
-    "https://www.bazos.sk/img/14/262/197534262.jpg"
-   ],
-   "datum": "15.11.2026",
-   "top": false,
-   "kategoria": "ostatni",
-   "popis": "Rok výroby 1999\n8 valec , objedm 5.4 L\nAuto je na plyn, 220 Litrove nadrze v kufri\nAuto je miestami hrdzave\nUSA auto\nTel: 0918566807\nMomentálne bez stk",
-   "predajca": "Tibor",
-   "lat": 49.125579,
-   "lon": 19.087612,
-   "videlo": 875,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:45+00:00",
-   "rok": 1999,
-   "km": null,
-   "motor": null,
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "hrdza / korózia"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "lincoln navigator",
-   "km_od_ba": 230,
-   "farba": "zlta",
-   "model": null,
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Hrdza / korózia"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
-  },
-  {
-   "id": "bazos-197500839",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
-   "nazov": "Astra gtc 1.4 benzín plyn",
-   "cena": 400,
-   "miesto": "Topoľčany",
-   "psc": "955 01",
-   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "fotky": [
-    "https://www.bazos.sk/img/1/839/197500839.jpg"
-   ],
-   "datum": "14.11.2026",
-   "top": false,
-   "kategoria": "opel",
-   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "predajca": "Jan",
-   "lat": 48.558444,
-   "lon": 18.171697,
-   "videlo": 461,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:47+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "astra gtc",
-   "km_od_ba": 115,
-   "farba": "zelena",
-   "model": {
-    "model": "Opel Astra G / H (okrem 1.6)",
-    "vyhody": [
-     "Lacné diely",
-     "1.4 a 1.8 s LPG bežné"
-    ],
-    "nevyhody": [
-     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
-     "Korózia pri Astra G"
-    ],
-    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
-    "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
-    "lpg": "1.4/1.8 OK."
-   },
-   "vyhody_inzerat": [
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true
   },
@@ -2160,99 +2171,59 @@
    "nove": true
   },
   {
-   "id": "bazos-198616986",
+   "id": "bazos-198566925",
    "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198616986/turbo-johndeere-s200-hybrid.php",
-   "nazov": "Turbo johndeere s200 hybrid",
-   "cena": 450,
-   "miesto": "Krupina",
-   "psc": "963 01",
-   "popis_kratky": "Predám hybrid ne turbo johndeere s200 hybrid bol vyrobený v Maďarsku cena nového turba bola 850€ turbo ma ojazdené 3  preteky, je navarené na 1.6td zvodoch bolo jazdené v 1.9tdi dôvod predaja rozpredanie projektu. Cena 450€ hybrid gtb gtd gt firad swiatek wuzetem vklr",
+   "url": "https://auto.bazos.sk/inzerat/198566925/skoda-felicia-13-mpi-lpg.php",
+   "nazov": "Škoda Felicia 1.3 MPI LPG",
+   "cena": 999,
+   "miesto": "Bratislava",
+   "psc": "841 04",
+   "popis_kratky": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s lpg .\r\nEK TK 9/2027\n\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
    "fotky": [
-    "https://www.bazos.sk/img/1/986/198616986.jpg",
-    "https://www.bazos.sk/img/2/986/198616986.jpg",
-    "https://www.bazos.sk/img/3/986/198616986.jpg"
+    "https://www.bazos.sk/img/1/925/198566925.jpg",
+    "https://www.bazos.sk/img/2/925/198566925.jpg",
+    "https://www.bazos.sk/img/3/925/198566925.jpg"
    ],
-   "datum": "17.12.2026",
+   "datum": "16.12.2026",
    "top": false,
-   "kategoria": "volkswagen",
-   "popis": "Predám hybridne turbo johndeere s200 hybrid bol vyrobený v Maďarsku cena nového turba bola 850€ turbo ma ojazdené 3  preteky, je navarené na 1.6td zvodoch bolo jazdené v 1.9tdi dôvod predaja rozpredanie projektu. Cena 450€\nHybrid gtb gtd gt firad swiatek wuzetem vklr",
-   "predajca": ".",
-   "lat": 48.354287,
-   "lon": 19.066876,
-   "videlo": 100,
+   "kategoria": "skoda",
+   "popis": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s LPG.\nEK TK 9/2027\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
+   "predajca": "Janat",
+   "lat": 48.153444,
+   "lon": 17.060448,
+   "videlo": 268,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:18+00:00",
+   "stiahnute": "2026-12-19T06:49:13+00:00",
    "rok": null,
    "km": null,
-   "motor": null,
+   "motor": "1.3",
    "prevodovka": null,
-   "pohon": "hybrid",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": null,
-   "model_kluc": "turbo johndeere",
-   "km_od_ba": 190,
-   "farba": "zlta",
-   "model": null,
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
-  },
-  {
-   "id": "bazos-198433200",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198433200/klima-kompresor-hybrid-2020.php",
-   "nazov": "Klíma kompresor hybrid 2020",
-   "cena": 499,
-   "miesto": "Trnava",
-   "psc": "917 01",
-   "popis_kratky": "Na predaj – elektrický klimatizačný kompresor Mercedes-Benz\r\n\r\nPredám originálny elektrický klimatizačný kompresor SANDEN pre Mercedes-Benz Plug-in hybrid .\r\n\r\n* Mercedes-Benz OEM číslo: A0008302201\r\n* SANDEN číslo: SHS-33H4-20\r\n* Typ: elektrický klimatizačný kompresor pre hybrid /PHEV\r\n* Chladivo: R1 ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/200/198433200.jpg",
-    "https://www.bazos.sk/img/2/200/198433200.jpg"
-   ],
-   "datum": "12.12.2026",
-   "top": false,
-   "kategoria": "mercedes",
-   "popis": "Na predaj – elektrický klimatizačný kompresor Mercedes-Benz\nPredám originálny elektrický klimatizačný kompresor SANDEN pre Mercedes-Benz Plug-in Hybrid.\n* Mercedes-Benz OEM číslo: A0008302201\n* SANDEN číslo: SHS-33H4-20\n* Typ: elektrický klimatizačný kompresor pre hybrid/PHEV\n* Chladivo: R1234yf\n* Olej: SP-A2\n* Výrobca: SANDEN\n* Vyhotovenie: originálny diel Mercedes-Benz\n* Pôvod: Mercedes-Benz A 250 e Plug-in Hybrid, r. 2020\n* Nájazd vozidla: 47 000 km\n* Stav: plne funkčný, demontovaný z funkčného vozidla\n* Vhodný aj pre ďalšie Mercedes-Benz Plug-in Hybrid modely podľa OEM čísla.\nCena: 499€\nPri serióznom jednaní možná dohoda.",
-   "predajca": "Maroš",
-   "lat": 48.378038,
-   "lon": 17.586816,
-   "videlo": 118,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:31+00:00",
-   "rok": 2020,
-   "km": 47000,
-   "motor": null,
-   "prevodovka": null,
-   "pohon": "plug-in hybrid",
-   "stk": null,
-   "ek": null,
+   "pohon": "benzín + LPG",
+   "stk": "09/2027",
+   "ek": "09/2027",
    "zavady": [],
    "pohlavie": "muž",
-   "model_kluc": "klima kompresor",
-   "km_od_ba": 55,
+   "model_kluc": "skoda felicia",
+   "km_od_ba": 5,
    "farba": "zelena",
    "model": {
-    "model": "Chevrolet Spark / Daewoo Matiz",
+    "model": "Škoda Felicia",
     "vyhody": [
-     "Najlacnejšie na prevádzku",
-     "Jednoduché"
+     "Veľmi lacná na údržbu",
+     "Jednoduchá technika, opraví sa aj doma",
+     "1.3 MPI s LPG bežne jazdí"
     ],
     "nevyhody": [
-     "Malé, slabé, nízka bezpečnosť",
-     "Korózia"
+     "Starý dizajn a slabá bezpečnosť",
+     "Korózia je takmer istá",
+     "Slabý motor"
     ],
-    "diely": "Spark (M200) je nástupca Matizu – veľa dielov zhodných.",
-    "fora": "Do mesta OK, na diaľnicu nie.",
-    "lpg": "S LPG funguje."
+    "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
+    "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
+    "lpg": "Bežne s LPG, bez problémov."
    },
    "vyhody_inzerat": [
-    "Na svoj vek menej km (47 000 km)",
-    "Klimatizácia",
+    "Platná STK (09/2027)",
     "Blízko Bratislavy"
    ],
    "nevyhody_inzerat": [],
@@ -2260,47 +2231,53 @@
    "nove": true
   },
   {
-   "id": "bazos-198339453",
+   "id": "bazos-197500839",
    "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198339453/kia-niro-egr-ventil-2016.php",
-   "nazov": "Kia Niro 2016 EGR Ventil",
-   "cena": 700,
-   "miesto": "Bratislava",
-   "psc": "841 02",
-   "popis_kratky": "Kia Niro EGR Ventil 2016 hybrid Uplne nove nepouzite a originalny diel\r\n\r\nTiez pasuje aj na hyundai ioniq myslim.\r\n\r\nKupil som lebo som myslel ze bude treba ale nakoniec nebolo.",
+   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
+   "nazov": "Astra gtc 1.4 benzín plyn",
+   "cena": 400,
+   "miesto": "Topoľčany",
+   "psc": "955 01",
+   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
    "fotky": [
-    "https://www.bazos.sk/img/1/453/198339453.jpg",
-    "https://www.bazos.sk/img/2/453/198339453.jpg",
-    "https://www.bazos.sk/img/3/453/198339453.jpg",
-    "https://www.bazos.sk/img/4/453/198339453.jpg",
-    "https://www.bazos.sk/img/5/453/198339453.jpg",
-    "https://www.bazos.sk/img/6/453/198339453.jpg",
-    "https://www.bazos.sk/img/7/453/198339453.jpg",
-    "https://www.bazos.sk/img/8/453/198339453.jpg"
+    "https://www.bazos.sk/img/1/839/197500839.jpg"
    ],
-   "datum": "9.12.2026",
+   "datum": "14.11.2026",
    "top": false,
-   "kategoria": "kia",
-   "popis": "Kia Niro EGR Ventil 2016 hybrid\nUplne nove nepouzite a originalny diel\nTiez pasuje aj na hyundai ioniq myslim.\nKupil som lebo som myslel ze bude treba ale nakoniec nebolo.",
-   "predajca": "Filip Hrmo",
-   "lat": 48.191896,
-   "lon": 17.034519,
-   "videlo": 165,
+   "kategoria": "opel",
+   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
+   "predajca": "Jan",
+   "lat": 48.558444,
+   "lon": 18.171697,
+   "videlo": 461,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:35+00:00",
-   "rok": 2016,
+   "stiahnute": "2026-12-19T06:49:47+00:00",
+   "rok": null,
    "km": null,
-   "motor": null,
+   "motor": "1.4",
    "prevodovka": null,
-   "pohon": "hybrid",
+   "pohon": "benzín + LPG",
    "stk": null,
    "ek": null,
    "zavady": [],
    "pohlavie": "muž",
-   "model_kluc": "kia niro",
-   "km_od_ba": 10,
+   "model_kluc": "astra gtc",
+   "km_od_ba": 115,
    "farba": "zelena",
-   "model": null,
+   "model": {
+    "model": "Opel Astra G / H (okrem 1.6)",
+    "vyhody": [
+     "Lacné diely",
+     "1.4 a 1.8 s LPG bežné"
+    ],
+    "nevyhody": [
+     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
+     "Korózia pri Astra G"
+    ],
+    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
+    "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
+    "lpg": "1.4/1.8 OK."
+   },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
    ],
@@ -2310,23 +2287,23 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 247,
-  "stiahnute_stranky": 136,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 67,
+  "stiahnute_stranky": 34,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 183,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
-    "najdene": 39
+    "inzeraty": 182,
+    "poznamka": "6 hľadaných výrazov, 14 strán",
+    "najdene": 34
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
     "inzeraty": 17,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
-    "najdene": 0
+    "najdene": 4
    },
    {
     "nazov": "Autobazar.eu",
@@ -2339,28 +2316,29 @@
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 35,
    "mimo Slovenska": 33,
-   "nie je auto (kategória pneumatiky)": 16,
+   "nie je auto (diely/dopyt)": 23,
+   "nie je auto (kategória pneumatiky)": 17,
    "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
    "nechcený model (octavia)": 7,
-   "nie je auto (kategória prislusenstvo)": 6,
-   "nie je auto (diely/dopyt)": 6,
+   "nie je auto (kategória prislusenstvo)": 7,
+   "nie je auto (kategória tuning)": 4,
    "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
-   "nie je auto (kategória tuning)": 3,
+   "nechcený model (focus 1.6)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
    "nechcený model (astra 1.6)": 1,
-   "nechcený model (focus 1.6)": 1
+   "nie je LPG / hybrid / elektro": 1
   },
   "chyby": [],
-  "nove_teraz": 39
+  "nove_teraz": 4
  }
 }

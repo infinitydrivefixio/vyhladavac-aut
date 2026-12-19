@@ -38,7 +38,11 @@
   "bazos-197347969": "2026-12-19T06:51:03+00:00",
   "bazos-198616986": "2026-12-19T06:51:03+00:00",
   "bazos-198433200": "2026-12-19T06:51:03+00:00",
-  "bazos-198339453": "2026-12-19T06:51:03+00:00"
+  "bazos-198339453": "2026-12-19T06:51:03+00:00",
+  "autobazarsk-24329885": "2026-12-19T07:29:04+00:00",
+  "autobazarsk-28563030": "2026-12-19T07:29:04+00:00",
+  "autobazarsk-25976936": "2026-12-19T07:29:04+00:00",
+  "autobazarsk-28539201": "2026-12-19T07:29:04+00:00"
  },
  "detaily": {
   "bazos-198354386": {
@@ -1662,32 +1666,289 @@
    "videlo": 148,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
    "stiahnute": "2026-12-19T06:51:03+00:00"
+  },
+  "bazos-198256364": {
+   "nazov": "Letné pneu Hankook Ventus S1 evo3 EV 235/50 R20– iba 2000 km",
+   "kategoria": "pneumatiky",
+   "popis": "Predám málo jazdené letné pneumatiky prémiového radu Hankook Ventus S1 evo3 EV v rozmere 235/50 R20 100T.\nIde o špeciálnu verziu EV optimalizovanú pre moderné SUV, crossovery a elektromobily (napr. Škoda Enyaq, Elroq, VW ID.4/ID.5, Audi Q4 e-tron a pod.), ktorá zabezpečuje nízku hlučnosť a vysokú nosnosť.\nPneumatiky sú v stave nových, boli jazdené minimálne – majú najazdených skutočných 2000 km. Dezén má 7,5 mm (stav novej pneumatiky, bez opotrebenia). Pneumatiky sú bez akéhokoľvek poškodenia, defektov či bublín.\nDôvod predaja: Prechod na celoročné pneu.\n• Rozmer: 235/50 R20 100T\n• Značka a model: Hankook Ventus S1 evo3 EV\n• Sezóna: Letné\n• Stav: Ako nové (jazdené 2000 km, dezén 7,5 mm)\n• Rok výroby (DOT): 1126 (vyrobené v marci 2026)\nCena: 550 € za kompletnú sadu 4 ks\nTel: 0917651827",
+   "fotky": [
+    "https://www.bazos.sk/img/1/364/198256364.jpg",
+    "https://www.bazos.sk/img/2/364/198256364.jpg",
+    "https://www.bazos.sk/img/3/364/198256364.jpg",
+    "https://www.bazos.sk/img/4/364/198256364.jpg",
+    "https://www.bazos.sk/img/5/364/198256364.jpg",
+    "https://www.bazos.sk/img/6/364/198256364.jpg",
+    "https://www.bazos.sk/img/7/364/198256364.jpg",
+    "https://www.bazos.sk/img/8/364/198256364.jpg",
+    "https://www.bazos.sk/img/9/364/198256364.jpg",
+    "https://www.bazos.sk/img/10/364/198256364.jpg"
+   ],
+   "predajca": "Marian",
+   "lat": 48.662829,
+   "lon": 20.533863,
+   "psc": "048 01",
+   "miesto": "Rožňava",
+   "cena": 550,
+   "videlo": 167,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:35+00:00"
+  },
+  "bazos-198231956": {
+   "nazov": "BRIDGESTONE TURANZA 6 235/55 R19 LETNÉ",
+   "kategoria": "pneumatiky",
+   "popis": "▶️PREDÁM 4KS LETNÝCH PNEUMATÍK ZNAČKY BRIDGESTONE TURANZA 6\n▶️4 KS\n▶️LETNÉ\n▶️BRIDGESTONE TURANZA 6 XL\n▶️VHODNÉ NA ELEKTROMOBIL\n▶️ROZMER 235/55 R19\n▶️2X DOT 1126, 2X DOT 0325\n▶️DEZÉN 6-6,5 MM\n▶️NEPOŠKODENÉ\n▶️POVODNÁ CENA CEZ 600 EUR\n❎INTERNÉ ČÍSLO 23\nLEN VOLAŤ ☎️0902 321 023 ☎️",
+   "fotky": [
+    "https://www.bazos.sk/img/1/956/198231956.jpg",
+    "https://www.bazos.sk/img/2/956/198231956.jpg",
+    "https://www.bazos.sk/img/3/956/198231956.jpg",
+    "https://www.bazos.sk/img/4/956/198231956.jpg",
+    "https://www.bazos.sk/img/5/956/198231956.jpg",
+    "https://www.bazos.sk/img/6/956/198231956.jpg",
+    "https://www.bazos.sk/img/7/956/198231956.jpg",
+    "https://www.bazos.sk/img/8/956/198231956.jpg",
+    "https://www.bazos.sk/img/9/956/198231956.jpg",
+    "https://www.bazos.sk/img/10/956/198231956.jpg"
+   ],
+   "predajca": "Car Well 0902 321 023",
+   "lat": 48.219292,
+   "lon": 18.601148,
+   "psc": "934 01",
+   "miesto": "Levice",
+   "cena": 400,
+   "videlo": 132,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:38+00:00"
+  },
+  "bazos-197853071": {
+   "nazov": "Hankook Ventus S1 evo 3 EV (255/45 R19 104W), DOT 17/26",
+   "kategoria": "pneumatiky",
+   "popis": "Predám sadu (4 ks) veľmi málo jazdených ( 4 mesiace/10 000 km ) letných pneumatík Hankook Ventus S1 evo 3 EV. Rozmer 255/45 R19 104W XL špeciálne určených pre elektromobily (nižší hluk, nižší valivý odpor, vyšší nájazd).\n​Stav: rovnomerne zjazdené, bez akéhokoľvek poškodenia či defektu.\n​Pôvod: Vyzuté z vozidla Tesla Model Y.\n​Dôvod predaja: Prechod na celoročné pneumatiky.\n​Špecifikácia:\n​Rozmer: 255/45 R19\n​Záťažový a rýchlostný index: 104W XL (Extra Load)\n​EV špecifikácia (vhodné pre elektromobily aj spaľovacie autá)\nDOT 17/26\nHĺbka dezénu 5,5 - 6,5mm, nové pneu z výroby majú od 6,4 do 6,6mm\nPo dohode a uhradení zálohy viem v prípade záujmu priviezť v rámci celého Slovenska.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/071/197853071.jpg?t=1795587487",
+    "https://www.bazos.sk/img/2/071/197853071.jpg?t=1795587487",
+    "https://www.bazos.sk/img/3/071/197853071.jpg?t=1795587487",
+    "https://www.bazos.sk/img/4/071/197853071.jpg?t=1795587487",
+    "https://www.bazos.sk/img/5/071/197853071.jpg?t=1795587487",
+    "https://www.bazos.sk/img/6/071/197853071.jpg?t=1795587487",
+    "https://www.bazos.sk/img/7/071/197853071.jpg?t=1795587487",
+    "https://www.bazos.sk/img/8/071/197853071.jpg?t=1795587487"
+   ],
+   "predajca": "Števo",
+   "lat": 49.124936,
+   "lon": 18.330171,
+   "psc": "020 01",
+   "miesto": "Púchov",
+   "cena": 400,
+   "videlo": 228,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:39+00:00"
+  },
+  "bazos-197846410": {
+   "nazov": "Hankook ion GT 215/60R17 cena za sadu",
+   "kategoria": "pneumatiky",
+   "popis": "Dot 4825\nPneu maju najazdene 4000km\nCena za sadu\nLetná pneumatika Hankook iON GT SUV IK41A v rozmere 215/60 R17 je špeciálne navrhnutá pre tiché, úsporné a bezpečné jazdenie s kompaktnými SUV a elektromobilmi.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/410/197846410.jpg",
+    "https://www.bazos.sk/img/2/410/197846410.jpg",
+    "https://www.bazos.sk/img/3/410/197846410.jpg"
+   ],
+   "predajca": "Pavol",
+   "lat": 48.780175,
+   "lon": 17.566452,
+   "psc": "907 01",
+   "miesto": "Myjava",
+   "cena": 300,
+   "videlo": 144,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:40+00:00"
+  },
+  "bazos-197775794": {
+   "nazov": "Wallbox Pulsar PRO 22kW/5m, NOVÝ + záruka BT, WiFi, LAN, LTE",
+   "kategoria": "prislusenstvo",
+   "popis": "Nabíjačka elektrického automobilu Wallbox Pulsar Pro 22 kW trojfázová, kábel Typ 2 s dĺžkou 5 m, RFID, 4G, WiFi a Bluetooth, IP55/IK10, 32 A, ovládanie cez aplikáciu a detekcia zvyškového jednosmerného prúdu 6 mA.\n(SIM karta funkčná 2 roky od aktivácie zariadenia, potom si možete dať vlastnú alebo pokračovať v predplatnom od výrobcu)\nNabíjacia stanica Wallbox Pulsar Pro je určená na pohodlné nabíjanie elektromobilov a plug-in hybridov doma alebo vo firemnej garáži, bez nutnosti hľadať verejnú nabíjaciu stanicu. Kompaktný čierny wallbox sa montuje na stenu a ponúka pevne pripojený nabíjací kábel so zástrčkou typu 2.\nNabíjací výkon až 22 kW pre rýchle dobitie\nPevne pripojený kábel so zástrčkou typu 2, dĺžka 5 m\nKompaktný dizajn pre montáž na stenu doma aj vo firme\nNízka hmotnosť uľahčujúca inštaláciu\nKonektor typu 2, výkon 22 kW, dĺžka kábla 5 m.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/794/197775794.jpg?t=1797517953",
+    "https://www.bazos.sk/img/2/794/197775794.jpg?t=1797517953",
+    "https://www.bazos.sk/img/3/794/197775794.jpg?t=1797517953"
+   ],
+   "predajca": "zvolencan",
+   "lat": 48.574963,
+   "lon": 19.126864,
+   "psc": "960 01",
+   "miesto": "Zvolen",
+   "cena": 700,
+   "videlo": 281,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:41+00:00"
+  },
+  "bazos-197710122": {
+   "nazov": "AKTIVNY VYFUK SOUND BOOSTER Active Sound MAXHAUST",
+   "kategoria": "tuning",
+   "popis": "Ponúkam na predaj kompletný prémiový elektronický výfukový systém soundbooster MAXHAUST (generátor zvuku motora).\nAk chcete brutálny zvuk pre vaše auto, tento systém simuluje reálny, hlboký a masívny zvuk športových motorov (V6, V8, tuning) presne podľa aktuálnych otáčok motora.\n- Ideálne riešenie pre autá, ktoré nemajú zvuk z výroby.\nVhodné pre: Diesel (nafta) / Benzínové motory / Hybrid / Elektromobil\n- Kompletná sada pripravená na montáž a obsahuje:\n1x Hlavný oceľový reproduktor (Deep Speaker / akustický aktuátor) s nerezovým kolenom na privarenie pod auto alebo montáž do kufra.\n1x Riadiacu jednotku MAXHAUST\n1x Rozširujúci modul „MAXHAUST“ (pre agresívnejšie a ostrejšie zvukové módy ovládané cez telefón)\n- Podpora (Backfire / Pop & Bang / Blow-off) reálne efekty praskania vo výfuku\n- Kompletná kabeláž pre zapojenie na CAN-bus zbernicu vozidla.\n- Hlavné výhody a funkcie:\n- Ovládanie cez mobil – kompletné nastavenie zvuku cez smartfón aplikáciu ASU (iOS aj Android)\n- Integrácia  s autom – prepínanie profilov priamo cez originálne tlačidlá v aute (zmena režimov Comfort / Eco / Dynamic, tempomat alebo ESP).\n- Plná personalizácia – nastaviteľná hlasitosť, voľnobeh, zvuk štartu, frekvencia, obmedzovač a brutálne praskanie (Pop & Bangs efekty).\nSystém je univerzálny a dá sa namontovať do akéhokoľvek auta (podmienkou je CAN-BUS zbernica)\n- montáž je vcelku úplne jednoduchá, stačí pripojiť napájanie a CANBUS kabeláž\n- môžem poslať video so zvukom na Whatsapp\nMožnosť montáže v Prešove, možnosť poslať aj kurierom.\nV PRIPADE ZAUJMU VOLAT NA +421909149522",
+   "fotky": [
+    "https://www.bazos.sk/img/1/122/197710122.jpg",
+    "https://www.bazos.sk/img/2/122/197710122.jpg",
+    "https://www.bazos.sk/img/3/122/197710122.jpg",
+    "https://www.bazos.sk/img/4/122/197710122.jpg",
+    "https://www.bazos.sk/img/5/122/197710122.jpg",
+    "https://www.bazos.sk/img/6/122/197710122.jpg",
+    "https://www.bazos.sk/img/7/122/197710122.jpg",
+    "https://www.bazos.sk/img/8/122/197710122.jpg",
+    "https://www.bazos.sk/img/9/122/197710122.jpg",
+    "https://www.bazos.sk/img/10/122/197710122.jpg",
+    "https://www.bazos.sk/img/11/122/197710122.jpg"
+   ],
+   "predajca": "MARKUS",
+   "lat": 48.722396,
+   "lon": 21.251593,
+   "psc": "040 01",
+   "miesto": "Košice",
+   "cena": 1150,
+   "videlo": 272,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:43+00:00"
+  },
+  "bazos-197650636": {
+   "nazov": "Predam kvalitny Wallbox 230V na nabijanie elektromobilu",
+   "kategoria": "prislusenstvo",
+   "popis": "Predam kvalitny Wallbox 230V na nabijanie elektromobilu\n16A s taskou\nMozete nabijat vsetky EU elektromobily\nTesla, 3 Y, X, Audi etron Q4 etron, BMW i3 i4, i5, i7, Mercedes EQA EQE EQS EQC, VW ID3 ID4 ID5 ID7 , Hyundai Ioniq, Kia EV...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/636/197650636.jpg",
+    "https://www.bazos.sk/img/2/636/197650636.jpg"
+   ],
+   "predajca": "MM",
+   "lat": 48.89576,
+   "lon": 18.029938,
+   "psc": "911 05",
+   "miesto": "Trenčín",
+   "cena": 300,
+   "videlo": 353,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:45+00:00"
+  },
+  "bazos-197344774": {
+   "nazov": "Letné pneu Elroq, Enyaq",
+   "kategoria": "pneumatiky",
+   "popis": "Predám sadu letných pneu na elektromobil. Pneu sú nové, demontované zo škody Elroq.\ngiti gitisynergy h2 255/45 r20 - 2 ks\ngiti gitisynergy h2 245/50 r20 - 2 ks\nCena spolu 300eu",
+   "fotky": [
+    "https://www.bazos.sk/img/1/774/197344774.jpg"
+   ],
+   "predajca": "Juraj",
+   "lat": 48.413084,
+   "lon": 16.927339,
+   "psc": "900 63",
+   "miesto": "Malacky",
+   "cena": 300,
+   "videlo": 241,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T07:28:46+00:00"
+  },
+  "autobazarsk-24329885": {
+   "nazov": "Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 000 km, 63 kW, M 5-st., POŠKODENÝ MOTOR",
+   "popis": "Technické údaje: 10, 2014, 101000, LPG + benzín, 1229, 63, 5-st. manuálna, Manuálna, Predný, Hatchback, Havarované, 195/55 R16, 1944, 1488, 3999, 172, Opravovacia sada, Opravovacia sada, 13.6, 45, 285, 124. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, ESP, Imobilizér, Deaktivácia airbagov, Airbag 4x, Airbag 12x, Airbag 12x, Airbag 12x. Ďalšia výbava: Hmlovky. Doplňujúce údaje: Červená tm., 5, 5, Euro 5.",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/vq08RJevN_fss?st=v8K9dGwdvYZ6f3c7tvCsW5aDt7wvW-VyU9bVlK-19eM&ts=1669829768&e=0"
+   ],
+   "cena": 1290,
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:50+00:00"
+  },
+  "autobazarsk-28563030": {
+   "nazov": "Chevrolet Aveo LPG",
+   "popis": "Technické údaje: 1, 2009, 203283, LPG + benzín, 1399, 69, 5-st. manuálna, Manuálna, Predný, Sedan, 1710, 1505, 4310, 176, 1100, 500, 6.7. Bezpečnosť: ABS, Alarm, Imobilizér, Isofix, Parkovacia kamera, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 4x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Čierna, 1, KL1SF697J8W030951, 4, 5.",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/vkv9Zz67P_fss?st=oBZp1CnYVF8PvdKDcOTzo5IxWFAcCKkqZknlBrVBj5c&ts=1796381329&e=0"
+   ],
+   "cena": 1400,
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:52+00:00"
+  },
+  "autobazarsk-25976936": {
+   "nazov": "Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 63 kW, M5, DIELY V CENE",
+   "popis": "Technické údaje: 12, 2009, 212000, LPG + benzín, 1390, 63, 5-st. manuálna, Manuálna, Predný, Combi, Havarované, 205/45 R16, 1684, 1607, 4205, 171, 13, 171. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, Imobilizér, Isofix, Airbag 12x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Červená tm., 5, 5, Euro 4.",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/o4MVqXovi_fss?st=7UaJVu4fUk3Kga4s_KSxGzPUJIBq8U96jzadx99du_4&ts=1712555166&e=0"
+   ],
+   "cena": 1490,
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:54+00:00"
+  },
+  "autobazarsk-28537897": {
+   "nazov": "Opel Meriva 1.4 Benzin-LPG",
+   "popis": "Technické údaje: 11, 2005, 207490, LPG + benzín, 1364, 66, Manuálna, Manuálna, Predný, Hatchback, Používané, 1694, 1624, 4042, Rezervné koleso, Rezervné koleso, 6. Bezpečnosť: ABS, Centrálne zamykanie, ESP, Imobilizér. Ďalšia výbava: Hliníkové disky, Hmlovky. Doplňujúce údaje: Šedá tm., 1, W0L0XCE7554385816, 5, 5, Euro 4.",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWJt/n4fk0zWcM_fss?st=mNjRAz7F9vrWkON5r1wQczOCWDGzwVw-kDx0mH4QQkk&ts=1795188382&e=0"
+   ],
+   "cena": 1599,
+   "predajca": "© 2015 - 2026",
+   "telefon": "0948 781 990",
+   "stiahnute": "2026-12-19T07:28:57+00:00"
+  },
+  "autobazarsk-28539201": {
+   "nazov": "Hyundai ix20 +LPG",
+   "popis": "Technické údaje: 4, 2013, 147991, LPG + benzín, 1396, 66, 5-st. manuálna, Manuálna, Predný, MPV, 1765, 1600, 4100, 167, Žiadne, Žiadne, 52, 440, 1300, 550, 6. Bezpečnosť: ABS, Alarm, Centrálne zamykanie, ESP, Imobilizér, Isofix, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 12x. Ďalšia výbava: Hmlovky, Asistent rozjazdu do kopca. Doplňujúce údaje: Červená tm., 5, 5.",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/AiNc8OdOk_fss?st=6zyQDjcCmj_2WVxKU88Ko_m7IRH4KwrqcgO81l6LtiQ&ts=1795604158&e=0"
+   ],
+   "cena": 1950,
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:28:59+00:00"
+  },
+  "autobazarsk-28189860": {
+   "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+   "popis": "Technické údaje: 8, 2009, 249500, Diesel, 1997, 100, Automatická, Automatická, Predný, Combi, 1815, 1556, 4500, 201, 1400, 750. Bezpečnosť: ABS, Airbagy, Alarm, ASR, Centrálne zamykanie, ESP, Imobilizér, Isofix, Systém kontroly tlaku v pneumatikách (TPMS), Airbag 12x. Ďalšia výbava: Dažďový senzor, Hliníkové disky, Hmlovky, Strešný nosič, Svetelný senzor, Panoramatická strecha, Ostrekovače svetlometov. Doplňujúce údaje: Šedá tm., 1, VF34HRHRJ55286031, 5, Euro 4.",
+   "fotky": [
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/-AY41QCr1_fss?st=XLpk5ntBd_0aHvxYV6LayThMqbgCDX8csDF3SFPbqN8&ts=1778007960&e=0"
+   ],
+   "cena": 2000,
+   "predajca": "© 2015 - 2026",
+   "stiahnute": "2026-12-19T07:29:01+00:00"
+  },
+  "autobazareu-AmdrCZ_LqOTf": {
+   "nazov": "Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 000 km, 63 kW, M 5-st., POŠKODENÝ MOTOR",
+   "fotky": [
+    "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hc2s=/vq08RJevN_fss?st=D3_fK6QhL_kg_opuXdohNBt9g7BLlf5S93j4vSnEOqQ&ts=1669829768&e=0"
+   ],
+   "popis": "Otváracie Hodiny:\r\n!!!PO TELEFONICKOM DOHOVORE VOPRED!!! \r\n \r\nMIMO PRACOVNEJ DOBY A CEZ VIKENDY__ PROSIM ___ N E R U S I T. ___ DAKUJEM.\r\n\r\nNA SMS NEREAGUJEM-POSLITE E-MAIL kliknutim na ikonu \"kontaktovat predajcu\"",
+   "cena": 1290,
+   "predajca": "1 290 €",
+   "stiahnute": "2026-12-19T07:29:02+00:00"
+  },
+  "autobazareu-Amlpz0fuqrZ": {
+   "nazov": "Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 63 kW, M5, DIELY V CENE",
+   "fotky": [
+    "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hc2s=/o4MVqXovi_fss?st=XZCGz2fjVCyEjHFWxacO4BnBahTHgewSG2f6Xq2mtNI&ts=1712555166&e=0"
+   ],
+   "popis": "Automatické zapnutie svetiel - Lightasistent,  Bocné airbagy,  Hlavové opierky vzadu,  Make-up zrkadlo vpravo,  Make-up zrkadlo vpravo a vlavo,  Nárazníky lakované vo farbe karosérie,  Odkladacia schránka pod sed. spolujazdca,  Odkladacia schránka pod sedadlom vodica,  Prachový a pelový filter,  Prídavné reflektory do hmly,  SunSet - zadné sklá s vyšším tónovaním od B-stlpika,  Ukazovatel vonkajšej teploty,  Výškovo a pozdlžne nastavitelný volant,  Výškovo nastavitelné sedadlo vodica,  Športové predné sedadlá",
+   "cena": 1490,
+   "predajca": "1 490 €",
+   "stiahnute": "2026-12-19T07:29:04+00:00"
   }
  },
  "vyradene": {
   "bazos-198586810": [
    "cena je len záloha/splátka",
-   "2026-12-19T06:49:05+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198529789": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T06:49:17+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198524337": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-19T06:49:18+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198410618": [
    "nie je auto (kategória voziky)",
-   "2026-12-19T06:49:22+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-197665114": [
    "nie je auto (kategória karavany)",
-   "2026-12-19T06:49:41+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198650344": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T06:50:13+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198646827": [
    "nie je auto (kategória pneumatiky)",
@@ -1695,31 +1956,31 @@
   ],
   "bazos-198624910": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T06:50:16+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198575337": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:19+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198568389": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:21+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198563943": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T06:50:23+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198531647": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-19T06:50:24+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198531646": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-19T06:50:26+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198463018": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T06:50:28+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198452438": [
    "nie je auto (kategória pneumatiky)",
@@ -1727,11 +1988,11 @@
   ],
   "bazos-198431877": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T06:50:33+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198109094": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:37+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198570240": [
    "nie je auto (kategória prislusenstvo)",
@@ -1739,31 +2000,31 @@
   ],
   "bazos-197163396": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:40+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-197027417": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:42+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-197027416": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:44+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-196967412": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:46+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198646145": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:47+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198632130": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:49+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198152963": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:51+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198615920": [
    "nie je auto (kategória pneumatiky)",
@@ -1771,11 +2032,11 @@
   ],
   "bazos-198562475": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:50:54+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198037479": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T06:50:56+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-197891936": [
    "nie je auto (kategória pneumatiky)",
@@ -1783,11 +2044,47 @@
   ],
   "bazos-198420671": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T06:51:00+00:00"
+   "2026-12-19T07:28:33+00:00"
   ],
   "bazos-198303373": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T06:51:03+00:00"
+   "2026-12-19T07:28:33+00:00"
+  ],
+  "bazos-198256364": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-19T07:28:35+00:00"
+  ],
+  "bazos-198231956": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-19T07:28:38+00:00"
+  ],
+  "bazos-197853071": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-19T07:28:39+00:00"
+  ],
+  "bazos-197846410": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-19T07:28:40+00:00"
+  ],
+  "bazos-197775794": [
+   "nie je auto (kategória prislusenstvo)",
+   "2026-12-19T07:28:41+00:00"
+  ],
+  "bazos-197710122": [
+   "nie je auto (kategória tuning)",
+   "2026-12-19T07:28:43+00:00"
+  ],
+  "bazos-197650636": [
+   "nie je auto (kategória prislusenstvo)",
+   "2026-12-19T07:28:45+00:00"
+  ],
+  "bazos-197344774": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-19T07:28:46+00:00"
+  ],
+  "autobazarsk-28189860": [
+   "nie je LPG / hybrid / elektro",
+   "2026-12-19T07:29:01+00:00"
   ]
  },
  "prehlady": [
