@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T08:10:24+00:00",
+ "aktualizovane": "2026-12-19T08:46:46+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -52,7 +52,8 @@
    "foto_lokal": [
     "foto/autobazareu-amlpz0fuqrz/01.jpg"
    ],
-   "nahlad": "foto/autobazareu-amlpz0fuqrz/nahlad.jpg"
+   "nahlad": "foto/autobazareu-amlpz0fuqrz/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "autobazarsk-24329885",
@@ -118,7 +119,8 @@
    "foto_lokal": [
     "foto/autobazarsk-24329885/01.jpg"
    ],
-   "nahlad": "foto/autobazarsk-24329885/nahlad.jpg"
+   "nahlad": null,
+   "foto_auta_v_inzerate": true
   },
   {
    "id": "autobazarsk-28563030",
@@ -174,7 +176,8 @@
    "foto_lokal": [
     "foto/autobazarsk-28563030/01.jpg"
    ],
-   "nahlad": "foto/autobazarsk-28563030/nahlad.jpg"
+   "nahlad": "foto/autobazarsk-28563030/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "autobazarsk-28539201",
@@ -232,7 +235,8 @@
    "foto_lokal": [
     "foto/autobazarsk-28539201/01.jpg"
    ],
-   "nahlad": "foto/autobazarsk-28539201/nahlad.jpg"
+   "nahlad": "foto/autobazarsk-28539201/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198354386",
@@ -331,7 +335,8 @@
     "foto/bazos-198354386/18.jpg",
     "foto/bazos-198354386/19.jpg"
    ],
-   "nahlad": "foto/bazos-198354386/nahlad.jpg"
+   "nahlad": "foto/bazos-198354386/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198550125",
@@ -410,7 +415,8 @@
     "foto/bazos-198550125/08.jpg",
     "foto/bazos-198550125/09.jpg"
    ],
-   "nahlad": "foto/bazos-198550125/nahlad.jpg"
+   "nahlad": "foto/bazos-198550125/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198591279",
@@ -482,7 +488,8 @@
     "foto/bazos-198591279/06.jpg",
     "foto/bazos-198591279/07.jpg"
    ],
-   "nahlad": "foto/bazos-198591279/nahlad.jpg"
+   "nahlad": "foto/bazos-198591279/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198570438",
@@ -553,7 +560,8 @@
     "foto/bazos-198570438/07.jpg",
     "foto/bazos-198570438/08.jpg"
    ],
-   "nahlad": "foto/bazos-198570438/nahlad.jpg"
+   "nahlad": "foto/bazos-198570438/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198569987",
@@ -624,7 +632,8 @@
     "foto/bazos-198569987/07.jpg",
     "foto/bazos-198569987/08.jpg"
    ],
-   "nahlad": "foto/bazos-198569987/nahlad.jpg"
+   "nahlad": "foto/bazos-198569987/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198567857",
@@ -676,7 +685,75 @@
     "foto/bazos-198567857/03.jpg",
     "foto/bazos-198567857/04.jpg"
    ],
-   "nahlad": "foto/bazos-198567857/nahlad.jpg"
+   "nahlad": "foto/bazos-198567857/nahlad.jpg",
+   "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-198566925",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198566925/skoda-felicia-13-mpi-lpg.php",
+   "nazov": "Škoda Felicia 1.3 MPI LPG",
+   "cena": 999,
+   "miesto": "Bratislava",
+   "psc": "841 04",
+   "popis_kratky": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s lpg .\r\nEK TK 9/2027\n\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
+   "fotky": [
+    "https://www.bazos.sk/img/1/925/198566925.jpg",
+    "https://www.bazos.sk/img/2/925/198566925.jpg",
+    "https://www.bazos.sk/img/3/925/198566925.jpg"
+   ],
+   "datum": "16.12.2026",
+   "top": false,
+   "kategoria": "skoda",
+   "popis": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s LPG.\nEK TK 9/2027\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
+   "predajca": "Janat",
+   "lat": 48.153444,
+   "lon": 17.060448,
+   "videlo": 268,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:49:13+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.3",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "09/2027",
+   "ek": "09/2027",
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "skoda felicia",
+   "km_od_ba": 5,
+   "farba": "zelena",
+   "model": {
+    "model": "Škoda Felicia",
+    "vyhody": [
+     "Veľmi lacná na údržbu",
+     "Jednoduchá technika, opraví sa aj doma",
+     "1.3 MPI s LPG bežne jazdí"
+    ],
+    "nevyhody": [
+     "Starý dizajn a slabá bezpečnosť",
+     "Korózia je takmer istá",
+     "Slabý motor"
+    ],
+    "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
+    "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
+    "lpg": "Bežne s LPG, bez problémov."
+   },
+   "vyhody_inzerat": [
+    "Platná STK (09/2027)",
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198566925/01.jpg",
+    "foto/bazos-198566925/02.jpg",
+    "foto/bazos-198566925/03.jpg"
+   ],
+   "nahlad": "foto/bazos-198566925/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198637356",
@@ -724,7 +801,8 @@
     "foto/bazos-198637356/01.jpg",
     "foto/bazos-198637356/02.jpg"
    ],
-   "nahlad": "foto/bazos-198637356/nahlad.jpg"
+   "nahlad": "foto/bazos-198637356/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198518867",
@@ -806,7 +884,8 @@
     "foto/bazos-198518867/08.jpg",
     "foto/bazos-198518867/09.jpg"
    ],
-   "nahlad": "foto/bazos-198518867/nahlad.jpg"
+   "nahlad": "foto/bazos-198518867/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198390695",
@@ -904,7 +983,8 @@
     "foto/bazos-198390695/18.jpg",
     "foto/bazos-198390695/19.jpg"
    ],
-   "nahlad": "foto/bazos-198390695/nahlad.jpg"
+   "nahlad": "foto/bazos-198390695/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198355302",
@@ -969,7 +1049,8 @@
     "foto/bazos-198355302/02.jpg",
     "foto/bazos-198355302/03.jpg"
    ],
-   "nahlad": "foto/bazos-198355302/nahlad.jpg"
+   "nahlad": "foto/bazos-198355302/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198348523",
@@ -1049,7 +1130,8 @@
     "foto/bazos-198348523/08.jpg",
     "foto/bazos-198348523/09.jpg"
    ],
-   "nahlad": "foto/bazos-198348523/nahlad.jpg"
+   "nahlad": "foto/bazos-198348523/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198126558",
@@ -1116,7 +1198,8 @@
     "foto/bazos-198126558/03.jpg",
     "foto/bazos-198126558/04.jpg"
    ],
-   "nahlad": "foto/bazos-198126558/nahlad.jpg"
+   "nahlad": "foto/bazos-198126558/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198012081",
@@ -1191,7 +1274,8 @@
     "foto/bazos-198012081/07.jpg",
     "foto/bazos-198012081/08.jpg"
    ],
-   "nahlad": "foto/bazos-198012081/nahlad.jpg"
+   "nahlad": "foto/bazos-198012081/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197983979",
@@ -1259,7 +1343,8 @@
     "foto/bazos-197983979/11.jpg",
     "foto/bazos-197983979/12.jpg"
    ],
-   "nahlad": "foto/bazos-197983979/nahlad.jpg"
+   "nahlad": "foto/bazos-197983979/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197890894",
@@ -1321,7 +1406,8 @@
     "foto/bazos-197890894/02.jpg",
     "foto/bazos-197890894/03.jpg"
    ],
-   "nahlad": "foto/bazos-197890894/nahlad.jpg"
+   "nahlad": "foto/bazos-197890894/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197685374",
@@ -1378,7 +1464,8 @@
    "foto_lokal": [
     "foto/bazos-197685374/01.jpg"
    ],
-   "nahlad": "foto/bazos-197685374/nahlad.jpg"
+   "nahlad": "foto/bazos-197685374/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197675545",
@@ -1439,7 +1526,8 @@
     "foto/bazos-197675545/01.jpg",
     "foto/bazos-197675545/02.jpg"
    ],
-   "nahlad": "foto/bazos-197675545/nahlad.jpg"
+   "nahlad": "foto/bazos-197675545/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197654245",
@@ -1522,7 +1610,68 @@
     "foto/bazos-197654245/10.jpg",
     "foto/bazos-197654245/11.jpg"
    ],
-   "nahlad": "foto/bazos-197654245/nahlad.jpg"
+   "nahlad": "foto/bazos-197654245/nahlad.jpg",
+   "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-197500839",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
+   "nazov": "Astra gtc 1.4 benzín plyn",
+   "cena": 400,
+   "miesto": "Topoľčany",
+   "psc": "955 01",
+   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
+   "fotky": [
+    "https://www.bazos.sk/img/1/839/197500839.jpg"
+   ],
+   "datum": "14.11.2026",
+   "top": false,
+   "kategoria": "opel",
+   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
+   "predajca": "Jan",
+   "lat": 48.558444,
+   "lon": 18.171697,
+   "videlo": 461,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:49:47+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.4",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "astra gtc",
+   "km_od_ba": 115,
+   "farba": "zelena",
+   "model": {
+    "model": "Opel Astra G / H (okrem 1.6)",
+    "vyhody": [
+     "Lacné diely",
+     "1.4 a 1.8 s LPG bežné"
+    ],
+    "nevyhody": [
+     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
+     "Korózia pri Astra G"
+    ],
+    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
+    "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
+    "lpg": "1.4/1.8 OK."
+   },
+   "vyhody_inzerat": [
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197500839/01.jpg"
+   ],
+   "nahlad": "foto/bazos-197500839/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198111142",
@@ -1598,7 +1747,8 @@
     "foto/bazos-198111142/07.jpg",
     "foto/bazos-198111142/08.jpg"
    ],
-   "nahlad": "foto/bazos-198111142/nahlad.jpg"
+   "nahlad": "foto/bazos-198111142/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197875736",
@@ -1663,7 +1813,8 @@
     "foto/bazos-197875736/01.jpg",
     "foto/bazos-197875736/02.jpg"
    ],
-   "nahlad": "foto/bazos-197875736/nahlad.jpg"
+   "nahlad": "foto/bazos-197875736/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197718656",
@@ -1736,7 +1887,8 @@
     "foto/bazos-197718656/05.jpg",
     "foto/bazos-197718656/06.jpg"
    ],
-   "nahlad": "foto/bazos-197718656/nahlad.jpg"
+   "nahlad": "foto/bazos-197718656/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197704655",
@@ -1809,7 +1961,8 @@
     "foto/bazos-197704655/06.jpg",
     "foto/bazos-197704655/07.jpg"
    ],
-   "nahlad": "foto/bazos-197704655/nahlad.jpg"
+   "nahlad": "foto/bazos-197704655/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197347409",
@@ -1882,7 +2035,8 @@
     "foto/bazos-197347409/10.jpg",
     "foto/bazos-197347409/11.jpg"
    ],
-   "nahlad": "foto/bazos-197347409/nahlad.jpg"
+   "nahlad": "foto/bazos-197347409/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197310667",
@@ -1956,7 +2110,8 @@
     "foto/bazos-197310667/05.jpg",
     "foto/bazos-197310667/06.jpg"
    ],
-   "nahlad": "foto/bazos-197310667/nahlad.jpg"
+   "nahlad": "foto/bazos-197310667/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197248739",
@@ -2022,7 +2177,8 @@
     "foto/bazos-197248739/01.jpg",
     "foto/bazos-197248739/03.jpg"
    ],
-   "nahlad": "foto/bazos-197248739/nahlad.jpg"
+   "nahlad": "foto/bazos-197248739/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197210010",
@@ -2087,7 +2243,8 @@
     "foto/bazos-197210010/07.jpg",
     "foto/bazos-197210010/08.jpg"
    ],
-   "nahlad": "foto/bazos-197210010/nahlad.jpg"
+   "nahlad": "foto/bazos-197210010/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197070650",
@@ -2164,7 +2321,8 @@
     "foto/bazos-197070650/05.jpg",
     "foto/bazos-197070650/06.jpg"
    ],
-   "nahlad": "foto/bazos-197070650/nahlad.jpg"
+   "nahlad": "foto/bazos-197070650/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198252076",
@@ -2241,7 +2399,8 @@
     "foto/bazos-198252076/04.jpg",
     "foto/bazos-198252076/05.jpg"
    ],
-   "nahlad": "foto/bazos-198252076/nahlad.jpg"
+   "nahlad": "foto/bazos-198252076/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198121496",
@@ -2293,7 +2452,8 @@
     "foto/bazos-198121496/03.jpg",
     "foto/bazos-198121496/04.jpg"
    ],
-   "nahlad": "foto/bazos-198121496/nahlad.jpg"
+   "nahlad": "foto/bazos-198121496/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197756000",
@@ -2359,7 +2519,8 @@
     "foto/bazos-197756000/02.jpg",
     "foto/bazos-197756000/03.jpg"
    ],
-   "nahlad": "foto/bazos-197756000/nahlad.jpg"
+   "nahlad": "foto/bazos-197756000/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197594106",
@@ -2426,7 +2587,8 @@
     "foto/bazos-197594106/04.jpg",
     "foto/bazos-197594106/05.jpg"
    ],
-   "nahlad": "foto/bazos-197594106/nahlad.jpg"
+   "nahlad": "foto/bazos-197594106/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197347969",
@@ -2491,143 +2653,19 @@
     "foto/bazos-197347969/03.jpg",
     "foto/bazos-197347969/04.jpg"
    ],
-   "nahlad": "foto/bazos-197347969/nahlad.jpg"
-  },
-  {
-   "id": "bazos-198566925",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198566925/skoda-felicia-13-mpi-lpg.php",
-   "nazov": "Škoda Felicia 1.3 MPI LPG",
-   "cena": 999,
-   "miesto": "Bratislava",
-   "psc": "841 04",
-   "popis_kratky": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s lpg .\r\nEK TK 9/2027\n\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
-   "fotky": [
-    "https://www.bazos.sk/img/1/925/198566925.jpg",
-    "https://www.bazos.sk/img/2/925/198566925.jpg",
-    "https://www.bazos.sk/img/3/925/198566925.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s LPG.\nEK TK 9/2027\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
-   "predajca": "Janat",
-   "lat": 48.153444,
-   "lon": 17.060448,
-   "videlo": 268,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:13+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.3",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "09/2027",
-   "ek": "09/2027",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "skoda felicia",
-   "km_od_ba": 5,
-   "farba": "zelena",
-   "model": {
-    "model": "Škoda Felicia",
-    "vyhody": [
-     "Veľmi lacná na údržbu",
-     "Jednoduchá technika, opraví sa aj doma",
-     "1.3 MPI s LPG bežne jazdí"
-    ],
-    "nevyhody": [
-     "Starý dizajn a slabá bezpečnosť",
-     "Korózia je takmer istá",
-     "Slabý motor"
-    ],
-    "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
-    "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
-    "lpg": "Bežne s LPG, bez problémov."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (09/2027)",
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-198566925/01.jpg",
-    "foto/bazos-198566925/02.jpg",
-    "foto/bazos-198566925/03.jpg"
-   ],
-   "nahlad": "foto/bazos-198566925/nahlad.jpg"
-  },
-  {
-   "id": "bazos-197500839",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
-   "nazov": "Astra gtc 1.4 benzín plyn",
-   "cena": 400,
-   "miesto": "Topoľčany",
-   "psc": "955 01",
-   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "fotky": [
-    "https://www.bazos.sk/img/1/839/197500839.jpg"
-   ],
-   "datum": "14.11.2026",
-   "top": false,
-   "kategoria": "opel",
-   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "predajca": "Jan",
-   "lat": 48.558444,
-   "lon": 18.171697,
-   "videlo": 461,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:47+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "astra gtc",
-   "km_od_ba": 115,
-   "farba": "zelena",
-   "model": {
-    "model": "Opel Astra G / H (okrem 1.6)",
-    "vyhody": [
-     "Lacné diely",
-     "1.4 a 1.8 s LPG bežné"
-    ],
-    "nevyhody": [
-     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
-     "Korózia pri Astra G"
-    ],
-    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
-    "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
-    "lpg": "1.4/1.8 OK."
-   },
-   "vyhody_inzerat": [
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-197500839/01.jpg"
-   ],
-   "nahlad": "foto/bazos-197500839/nahlad.jpg"
+   "nahlad": "foto/bazos-197347969/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 43,
-  "stiahnute_stranky": 23,
+  "trvanie_s": 45,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 182,
+    "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 34
    },
@@ -2669,14 +2707,14 @@
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
-   "nechcený model (focus 1.6)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
-   "nechcený model (astra 1.6)": 1
+   "nechcený model (astra 1.6)": 1,
+   "nechcený model (focus 1.6)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -2766,14 +2804,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198152955/mercedes-e280-4x4-lpg.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Ford Focus 1.6 LPG",
-    "cena": 890,
-    "miesto": "Martin",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198650888/ford-focus-16-lpg.php",
-    "dovod": "nechcený model (focus 1.6)"
    },
    {
     "nazov": "Škoda Fabia combi 1.4 LPG",
@@ -4064,13 +4094,15 @@
     "dovod": "nechcený model (v50)"
    }
   ],
-  "chyby": [
-   "galéria 24329885: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/opel-corsa-1-2-16v-cosmo-2014-benzin-lpg-101-000-km-63-kw-m-5-st-poskodeny-motor/24329885/",
-   "galéria 28563030: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/chevrolet-aveo-lpg/28563030/\nCall log:\n  - navigating to \"https://www.autobazar.sk/foto/ch",
-   "galéria 25976936: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/skoda-roomster-pojazdne-1-4-16v-2009-lpg-benzin-212-tkm-63-kw-m5-diely-v-cene/25976936/\nCa",
-   "galéria 28539201: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/hyundai-ix20-lpg/28539201/\nCall log:\n  - navigating to \"https://www.autobazar.sk/foto/hyun",
-   "galéria 28189860: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/peugeot-308-breaksw-peugeot-308sw-automat/28189860/\nCall log:\n  - navigating to \"https://w"
-  ],
-  "nove_teraz": 0
+  "chyby": [],
+  "nove_teraz": 0,
+  "modely_bez_info": [
+   "Altea XL",
+   "Honda Accord 6g",
+   "Kia Magentis 2.0L 106kw +LPG",
+   "PREDÁM BENZÍN PLYN",
+   "Predam",
+   "Predám: VAZ 2105, rok výroby 1988 motor 1.3 LPG - benzín"
+  ]
  }
 }
