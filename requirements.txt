@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+tzdata
+Pillow>=10
+onnxruntime>=1.17
+numpy
