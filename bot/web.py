@@ -21,6 +21,27 @@ class Web:
         self.pocet = 0
         self.chyby = []
 
+    def stiahni_binarne(self, url, referer=None):
+        """Stiahne obrázok. Vráti bajty alebo None."""
+        cakaj = 0.25 - (time.time() - self.posledne)
+        if cakaj > 0:
+            time.sleep(cakaj)
+        hlavicky = {"Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}
+        if referer:
+            hlavicky["Referer"] = referer
+        for pokus in range(2):
+            try:
+                r = self.s.get(url, headers=hlavicky, timeout=25)
+                self.posledne = time.time()
+                if r.status_code == 200 and r.content:
+                    return r.content
+                if r.status_code in (403, 404, 410):
+                    return None
+            except requests.RequestException:
+                pass
+            time.sleep(2)
+        return None
+
     def stiahni(self, url, params=None):
         cakaj = random.uniform(*self.pauza) - (time.time() - self.posledne)
         if cakaj > 0:

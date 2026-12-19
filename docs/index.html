@@ -331,6 +331,10 @@ const modelKey = a => (a.model_kluc || a.nazov.split(/\s+/).slice(0,2).join(" ")
 const isNew = a => lastVisit ? (a.prvy_krat && a.prvy_krat > lastVisit) : !!a.nove;
 const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#D6E2DA"/><g fill="none" stroke="#9DB2A5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M110 200h-14a10 10 0 0 1-10-10v-40l20-50h150l30 50h14a10 10 0 0 1 10 10v30a10 10 0 0 1-10 10h-10"/><circle cx="140" cy="200" r="20"/><circle cx="260" cy="200" r="20"/></g></svg>');
 
+function photos(a){
+  const lok = a.foto_lokal || [];
+  return lok.length ? lok : (a.fotky || []);
+}
 function visible(){
   return DATA.auta.filter(a => !hiddenCars[a.id] && !hiddenModels.some(m => (a.nazov + " " + (a.model_kluc||"")).toLowerCase().includes(m)));
 }
@@ -341,8 +345,10 @@ function sorted(list){
   else l.sort((a,b) => String(b.prvy_krat||"").localeCompare(String(a.prvy_krat||"")));
   return l;
 }
-function img(src, alt, eager){
-  return `<img src="${esc(src || PLACEHOLDER)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${eager ? "" : 'loading="lazy"'} onerror="this.onerror=null;this.src='${PLACEHOLDER}'">`;
+function img(src, alt, eager, zaloha){
+  // keď vlastná fotka chýba, skúsi fotku priamo z inzerátu, až potom náhradný obrázok
+  const z = zaloha && zaloha !== src ? esc(zaloha) : PLACEHOLDER;
+  return `<img src="${esc(src || PLACEHOLDER)}" alt="${esc(alt)}" referrerpolicy="no-referrer" decoding="async" ${eager ? "" : 'loading="lazy"'} onerror="if(this.dataset.z){this.onerror=null;this.src='${PLACEHOLDER}'}else{this.dataset.z=1;this.src='${z}'}">`;
 }
 function ago(iso){
   if (!iso) return "";
@@ -367,7 +373,7 @@ function renderList(){
   $("#empty").classList.toggle("hidden", list.length > 0);
   $("#grid").innerHTML = list.map(a => `
     <button class="card" data-id="${esc(a.id)}">
-      <div class="ph">${img(a.fotky && a.fotky[0], a.nazov)}
+      <div class="ph">${img(photos(a)[0], a.nazov, false, a.fotky && a.fotky[0])}
         ${isNew(a) ? '<span class="badge-new">Nové</span>' : ""}
         ${a.zavady && a.zavady.includes("nepojazdné") ? '<span class="badge-warn">Nepojazdné</span>' : ""}
       </div>
@@ -406,7 +412,9 @@ function openDetail(id, push){
   if (!a) return;
   current = a;
   if (push !== false) history.pushState({id}, "", "#auto/" + encodeURIComponent(id));
-  const fotky = (a.fotky && a.fotky.length) ? a.fotky : [null];
+  const lok = a.foto_lokal || [];
+  const fotky = lok.length ? lok : ((a.fotky && a.fotky.length) ? a.fotky : [null]);
+  const zalohy = lok.length ? (a.fotky || []) : [];
   const rc = {zelena:"var(--d-zelena)", zlta:"var(--d-zlta)", oranzova:"var(--d-oranzova)", cervena:"var(--d-cervena)"}[a.farba] || "var(--d-seda)";
   const fill = a.km_od_ba != null ? Math.min(100, Math.max(6, a.km_od_ba / 520 * 100)) : 0;
   const m = a.model || {};
@@ -421,13 +429,13 @@ function openDetail(id, push){
   const zav = a.zavady || [];
   $("#d-body").innerHTML = `
     <div class="g-wrap">
-      <div class="gallery" id="gal">${fotky.map((f,i) => img(f, a.nazov + " – fotka " + (i+1), i === 0)).join("")}</div>
+      <div class="gallery" id="gal">${fotky.map((f,i) => img(f, a.nazov + " – fotka " + (i+1), i < 2, zalohy[i])).join("")}</div>
       ${fotky.length > 1 ? `<span class="g-count" id="gcount">1 / ${fotky.length}</span>` : ""}
     </div>
     <div class="sheet">
       <h2 class="d-title">${esc(a.nazov)}</h2>
       <div class="d-price">${eur(a.cena)}</div>
-      <div class="d-src">${esc(a.zdroj)}${a.datum ? ", pridané " + esc(a.datum) : ""}</div>
+      <div class="d-src">${esc(a.zdroj)}${a.datum ? ", pridané " + esc(a.datum) : ""}${fotky.length <= 1 && a.zdroj !== "Bazoš.sk" ? ". Ďalšie fotky sú v inzeráte." : ""}</div>
 
       <div class="route" style="--rc:${rc}">
         <div class="route-lbl"><strong>Bratislava</strong><strong>${esc(a.miesto || "neuvedené")}</strong></div>
@@ -539,14 +547,28 @@ function renderRep(){
   $("#rep-sub").textContent = DATA.aktualizovane ? "Posledné hľadanie " + ago(DATA.aktualizovane) : "Bot ešte nebežal";
   if (!r){ $("#rep").innerHTML = '<div class="foot">Report sa zobrazí po prvom spustení bota.</div>'; return; }
   const zdroje = (r.zdroje||[]).map(z => `<div class="row"><div class="grow">${esc(z.nazov)}<small>${esc(z.poznamka || "")}</small></div><span class="${z.ok ? "st-ok" : "st-bad"}">${z.ok ? z.najdene + " áut" : "Chyba"}</span></div>`).join("");
+  const podla = {};
+  (r.vyradene_inzeraty || []).forEach(v => { (podla[v.dovod] = podla[v.dovod] || []).push(v); });
+  const vyrGroups = Object.entries(podla).sort((a,b) => b[1].length - a[1].length).map(([d, l]) =>
+    `<details class="acc"><summary><span class="ic" style="background:#8A978F">${ICON.minus}</span><span style="flex:1;min-width:0">${esc(d)}</span><span style="color:var(--ink2);font-size:15px">${l.length}</span>${CHEV}</summary>
+      <div class="body" style="padding-left:16px">${l.map(v => `<div class="kv"><span style="color:var(--ink)"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.nazov)}</a><br><small style="color:var(--ink2)">${esc(v.miesto || "")}, ${esc(v.zdroj || "")}</small></span><span>${v.cena != null ? eur(v.cena) : ""}</span></div>`).join("")}</div></details>`).join("");
   const vyradene = Object.entries(r.vyradene || {}).sort((a,b) => b[1]-a[1]).map(([k,v]) => `<div class="row"><div class="grow">${esc(k)}</div><span>${v}</span></div>`).join("");
   $("#rep").innerHTML = `
     <div class="hdr">Prehľadané zdroje</div><div class="group">${zdroje}</div>
     <div class="hdr">Čo bot vyradil a prečo</div><div class="group">${vyradene || '<div class="row">Nič</div>'}</div>
     <div class="hdr">Čo sa nepodarilo</div><div class="group">${(r.chyby||[]).length ? r.chyby.map(c => `<div class="row"><div class="grow" style="font-size:14.5px">${esc(c)}</div></div>`).join("") : '<div class="row"><span class="st-ok">Všetko prebehlo bez chýb</span></div>'}</div>
+    <div class="hdr">Čo bot hľadá (aktuálne pravidlá)</div>
+    <div class="group"><details class="acc"><summary><span class="ic" style="background:#0B8A4E">${ICON.fuel}</span>Zobraziť kritériá${CHEV}</summary>
+      <div class="body" style="padding-left:16px"><div id="pravidla" style="white-space:pre-line;font-size:14.5px">Načítavam…</div></div></details></div>
+    <div class="hdr">Vyradené inzeráty – skontroluj, či bot nevyhodil niečo dobré</div>
+    <div class="group">${vyrGroups || '<div class="row">Nič</div>'}</div>
+    <div class="foot">Ťukni na dôvod a uvidíš inzeráty. Ak niečo vyradil zle, napíš to Claudovi.</div>
     <div class="hdr">Nedá sa prehľadať automaticky</div>
     <div class="group"><div class="row"><div class="grow">Facebook Marketplace a skupiny<small>Facebook vyžaduje prihlásenie a botov blokuje – tieto treba pozrieť ručne.</small></div></div></div>
     <div class="foot">Stránok stiahnutých: ${r.stiahnute_stranky ?? "?"}. Režim: ${esc(r.rezim || "")}.</div>`;
+  fetch("pravidla.txt?t=" + Date.now(), {cache: "no-store"}).then(x => x.ok ? x.text() : Promise.reject())
+    .then(t => { const el = $("#pravidla"); if (el) el.textContent = t; })
+    .catch(() => { const el = $("#pravidla"); if (el) el.textContent = "Pravidlá sa nepodarilo načítať."; });
 }
 
 /* ---------- navigácia ---------- */

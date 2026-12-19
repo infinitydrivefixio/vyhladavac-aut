@@ -1,4 +1,5 @@
 """Autobazar.sk"""
+import base64
 import re
 from urllib.parse import urljoin
 
@@ -72,5 +73,75 @@ def dalsia_strana(html, aktualna_url):
     return None
 
 
+def _rozmer(url):
+    """img.autobazar.sk/foto/<base64 'fit-in/1024x768/...'>/<kľúč>?... -> (plocha, kľúč)"""
+    m = re.search(r"/foto/([A-Za-z0-9_\-=]+)/([A-Za-z0-9_\-]+)", url)
+    if not m:
+        return 0, url
+    try:
+        nastavenie = base64.urlsafe_b64decode(m.group(1) + "==").decode("utf-8", "ignore")
+    except Exception:
+        nastavenie = ""
+    r = re.search(r"(\d{2,4})x(\d{2,4})", nastavenie)
+    plocha = int(r.group(1)) * int(r.group(2)) if r else 1
+    return plocha, m.group(2)
+
+
+def fotky_z_html(html):
+    """Všetky fotky inzerátu (aj z galérie a skriptov), z každej najväčšia verzia, v poradí ako na stránke."""
+    najlepsie, poradie = {}, []
+    for url in re.findall(r"https?://img\.autobazar\.sk/foto/[^\s\"'<>\\)]+", html.replace("\\/", "/")):
+        url = url.replace("&amp;", "&").rstrip(",")
+        plocha, kluc = _rozmer(url)
+        if kluc not in najlepsie:
+            poradie.append(kluc)
+            najlepsie[kluc] = (plocha, url)
+        elif plocha > najlepsie[kluc][0]:
+            najlepsie[kluc] = (plocha, url)
+    return [najlepsie[k][1] for k in poradie]
+
+
+def _pole(text, nazov):
+    m = re.search(rf"{nazov}:?\s*\n\s*([^\n]+)", text)
+    return m.group(1).strip() if m else None
+
+
 def parsuj_detail(html, url):
-    return parsuj_detail_vseobecne(html, url, foto_vzor=r"aimg\.sk/.*\.(jpe?g|webp)")
+    d = parsuj_detail_vseobecne(html, url)
+    galeria = fotky_z_html(html)
+    if galeria:
+        d["fotky"] = galeria
+    t = d.get("_text", "")
+    rok = _pole(t, "Rok výroby")
+    if rok:
+        m = re.search(r"(19|20)\d{2}", rok)
+        if m:
+            d["rok"] = int(m.group(0))
+    km = _pole(t, "Najazdené")
+    if km and re.search(r"\d", km):
+        d["km"] = int(re.sub(r"[^\d]", "", km.split("km")[0]) or 0) or None
+    prev = _pole(t, "Prevodovka")
+    if prev:
+        d["prevodovka"] = prev.replace("manuálna", "manuál").replace("automatická", "automat")
+    kar = _pole(t, "Karoséria")
+    if kar:
+        d["karoseria"] = kar
+    objem, vykon = _pole(t, "Objem"), _pole(t, "Výkon")
+    if objem or vykon:
+        o = re.search(r"\((\d\.\d) l\)", objem or "")
+        v = re.search(r"(\d+)\s*kw", vykon or "", re.I)
+        d["motor"] = ", ".join(x for x in (o.group(1) if o else None, f"{v.group(1)} kW" if v else None) if x) or None
+    stav = _pole(t, "Stav")
+    m = re.search(r"\n([^\n]{2,40})\n\s*Lokalita predajcu", t) or re.search(r"([A-ZÁČĎÉÍĽĹŇÓÔŔŠŤÚÝŽ][^\n]{1,40}?)\s+Lokalita predajcu", t)
+    if m:
+        d["miesto"] = m.group(1).strip()
+    m = re.search(r"\n([^\n]{2,60})\n\s*Firma registrovaná od", t)
+    if m:
+        d["predajca"] = m.group(1).strip()
+        d["typ_predajcu"] = "autobazár / firma"
+    m = re.search(r"\nPoznámka\s*\n(.+?)(?:\nNavigovať|\nKontaktujte predajcu|$)", t, re.S)
+    popis = m.group(1).strip() if m else (d.get("popis") or "")
+    if stav and stav.lower() not in popis.lower():
+        popis = f"Stav: {stav}\n" + popis
+    d["popis"] = popis
+    return d

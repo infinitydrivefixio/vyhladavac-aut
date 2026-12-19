@@ -63,9 +63,10 @@ def popis_auta(a):
 
 def nove_auto(a):
     text = popis_auta(a)
-    ok1 = _ntfy(f"🚗 {a['nazov']}", text, klik=_odkaz(a), obrazok=(a.get("fotky") or [None])[0],
+    foto = a.get("foto_notifikacia") or (a.get("fotky") or [None])[0]
+    ok1 = _ntfy(f"🚗 {a['nazov']}", text, klik=_odkaz(a), obrazok=foto,
                 tagy=["new"], priorita=4)
-    ok2 = _telegram(f"🚗 Nové auto: {a['nazov']}\n{text}\n{_odkaz(a)}", (a.get("fotky") or [None])[0])
+    ok2 = _telegram(f"🚗 Nové auto: {a['nazov']}\n{text}\n{_odkaz(a)}", foto)
     return ok1 or ok2
 
 

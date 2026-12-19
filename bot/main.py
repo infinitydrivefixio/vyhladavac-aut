@@ -14,7 +14,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import config, filters, geo, notify, pravidla
+from . import config, filters, fotky, geo, notify, pravidla
 from .extract import bez_diakritiky
 from .sources import autobazar_eu, autobazar_sk, bazos
 from .spracuj import obohat
@@ -65,6 +65,7 @@ class Beh:
         self.slot = slot
         self.plne = plne or self.cas_prehladu or self.prvy_beh
         self.vyradene = Counter()
+        self.vyradene_zoznam = []
         self.zdroje = []
         self.chyby = []
 
@@ -122,6 +123,11 @@ class Beh:
         return najdene, ok
 
     # ---------- filtrovanie ----------
+    def zapis_vyradene(self, a, dovod):
+        if len(self.vyradene_zoznam) < 400:
+            self.vyradene_zoznam.append({"nazov": a.get("nazov"), "cena": a.get("cena"), "miesto": a.get("miesto"),
+                                         "zdroj": a.get("zdroj"), "url": a.get("url"), "dovod": dovod})
+
     def predfilter(self, a):
         text = f"{a['nazov']} {a.get('popis_kratky', '')}"
         for dovod in (filters.zla_cena(a.get("cena")), filters.zahranicie(a.get("miesto")),
@@ -191,9 +197,11 @@ class Beh:
             dovod = self.predfilter(a)
             if dovod:
                 self.vyradene[dovod] += 1
+                self.zapis_vyradene(a, dovod)
                 continue
             if iid in self.stav["vyradene"] and iid not in self.stav["detaily"]:
                 self.vyradene[self.stav["vyradene"][iid][0]] += 1
+                self.zapis_vyradene(a, self.stav["vyradene"][iid][0])
                 continue
             if iid not in self.stav["detaily"]:
                 if novych_detailov >= MAX_NOVYCH_DETAILOV:
@@ -208,6 +216,7 @@ class Beh:
             dovod = self.plny_filter(spolu)
             if dovod:
                 self.vyradene[dovod] += 1
+                self.zapis_vyradene(spolu, dovod)
                 self.stav["vyradene"][iid] = [dovod, teraz_utc().isoformat(timespec="seconds")]
                 continue
             vysledok[iid] = spolu
@@ -248,11 +257,32 @@ class Beh:
             auta.append(a)
         auta.sort(key=lambda x: x["prvy_krat"], reverse=True)
 
+        # ---------- fotky: stiahnuť do appky (nové autá najprv) ----------
+        novych_fotiek = 0
+        for a in auta:
+            hotove = os.path.exists(os.path.join(fotky.PRIECINOK, fotky.priecinok_auta(a["id"]), "hotovo.txt"))
+            if not hotove:
+                if novych_fotiek >= 30:
+                    a["foto_lokal"] = []
+                    continue
+                novych_fotiek += 1
+            try:
+                a["foto_lokal"] = fotky.stiahni_vsetky(self.web, a)
+            except Exception as e:
+                a["foto_lokal"] = []
+                self.chyby.append(f"Fotky pre {a['nazov'][:40]}: {type(e).__name__}")
+        bez_fotiek = sum(1 for a in auta if not a.get("foto_lokal"))
+        if bez_fotiek:
+            self.chyby.append(f"{bez_fotiek} áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).")
+
         # ---------- upozornenia ----------
         if self.upozornenia:
             if self.prvy_beh:
                 notify.prehlad(auta, 0)
             else:
+                for a in nove:
+                    if a.get("foto_lokal") and notify.APP_URL:
+                        a["foto_notifikacia"] = f"{notify.APP_URL}/{a['foto_lokal'][0]}"
                 if len(nove) <= MAX_UPOZORNENI:
                     for a in nove:
                         notify.nove_auto(a)
@@ -281,11 +311,13 @@ class Beh:
                 "stiahnute_stranky": self.web.pocet,
                 "zdroje": self.zdroje,
                 "vyradene": dict(self.vyradene.most_common()),
+                "vyradene_inzeraty": self.vyradene_zoznam,
                 "chyby": self.chyby,
                 "nove_teraz": len(nove),
             },
         }
         uloz(CARS_JSON, data)
+        fotky.uprac([a["id"] for a in auta])
         try:
             pravidla.uloz(notify.APP_URL)
         except OSError:

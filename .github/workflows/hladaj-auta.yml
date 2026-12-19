@@ -47,7 +47,7 @@ jobs:
         run: |
           git config user.name "bot-na-auta"
           git config user.email "bot-na-auta@users.noreply.github.com"
-          git add docs/data/cars.json docs/pravidla.txt bot/stav.json bot/geo_cache.json
+          git add -A docs/data docs/foto docs/pravidla.txt bot/stav.json bot/geo_cache.json
           if git diff --cached --quiet; then echo "Bez zmien"; exit 0; fi
           git commit -m "Autá $(date -u +'%Y-%m-%d %H:%M') UTC" -q
           git pull --rebase -q && git push -q
