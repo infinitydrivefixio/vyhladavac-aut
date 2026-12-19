@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T09:02:25+00:00",
+ "aktualizovane": "2026-12-19T09:05:15+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -370,7 +370,7 @@
    "stiahnute": "2026-12-19T06:49:02+00:00",
    "rok": 2005,
    "km": 235000,
-   "motor": "80 kW",
+   "motor": "1.6, 80 kW",
    "prevodovka": null,
    "pohon": "benzín + LPG",
    "stk": "12/2027",
@@ -1993,14 +1993,12 @@
    "stiahnute": "2026-12-19T06:49:58+00:00",
    "rok": 2009,
    "km": null,
-   "motor": "1.4, 20 kW",
+   "motor": "1.4, 77 kW",
    "prevodovka": null,
    "pohon": "benzín + LPG",
    "stk": "10/2027",
    "ek": "10/2027",
-   "zavady": [
-    "spojka na výmenu"
-   ],
+   "zavady": [],
    "pohlavie": "žena",
    "model_kluc": "kia ceed",
    "km_od_ba": 245,
@@ -2012,7 +2010,7 @@
      "Spoľahlivé"
     ],
     "nevyhody": [
-     "i30 1.6 je ten istý motor ako Kia Ceed 1.6, ktorý si nechcel"
+     "Pozor len pri verzii 1.6: je to ten istý motor ako Kia Ceed 1.6, ktorý máš v Nechcem"
     ],
     "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
     "fora": "1.4 CVVT je najmenej problémový.",
@@ -2020,12 +2018,9 @@
    },
    "vyhody_inzerat": [
     "Platná STK (10/2027)",
-    "Nová LPG nádrž"
+    "LPG nádrž vymenená 2025 (platná do 2035)"
    ],
-   "nevyhody_inzerat": [
-    "LPG nádrž treba vymeniť (platnosť 2025)",
-    "Spojka na výmenu"
-   ],
+   "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
    "foto_lokal": [
@@ -2466,7 +2461,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 34,
+  "trvanie_s": 38,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
