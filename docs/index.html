@@ -469,6 +469,7 @@ function ago(iso){
 }
 
 /* ---------- zoznam ---------- */
+const cardCache = new Map();
 function renderList(){
   const vsetky = visible();
   const list = sorted(vsetky.filter(passes));
@@ -485,7 +486,9 @@ function renderList(){
   $("#empty").classList.toggle("hidden", list.length > 0);
   if (!list.length && (fc || query)){ $("#empty-h").textContent = "Nič nezodpovedá filtru"; $("#empty-p").textContent = "Skús zmeniť hľadanie alebo zrušiť filtre."; }
   else { $("#empty-h").textContent = "Zatiaľ žiadne autá"; $("#empty-p").textContent = "Bot hľadá každých 30 minút. Nové autá sa tu objavia samé a príde ti upozornenie."; }
-  $("#grid").innerHTML = list.map(a => `
+  const grid = $("#grid");
+  const nove_karty = list.map(a => {
+    const html = `
     <button class="card" data-id="${esc(a.id)}">
       <div class="ph">${a.foto_auta_v_inzerate ? `<div class="nofoto">${CAR_SVG}<span>Fotky auta sú v inzeráte</span></div>` : img(a.nahlad || photos(a)[0], a.nazov, false, photos(a)[0])}
         ${isNew(a) ? '<span class="badge-new">Nové</span>' : ""}
@@ -495,7 +498,14 @@ function renderList(){
       <div class="price">${eur(a.cena)}</div>
       <div class="name">${esc(a.nazov)}</div>
       <div class="where"><span class="dot ${esc(a.farba||"seda")}"></span><span class="city">${esc(a.miesto || "neuvedené")}</span><span class="km">${a.km_od_ba != null ? a.km_od_ba + " km" : ""}</span></div>
-    </button>`).join("");
+    </button>`;
+    let el = cardCache.get(a.id);
+    if (!el || el._html !== html){ const t = document.createElement("template"); t.innerHTML = html.trim(); el = t.content.firstChild; el._html = html; cardCache.set(a.id, el); }
+    return el;
+  });
+  // DOM meníme len keď sa poradie/obsah naozaj zmenil
+  const teraz = Array.from(grid.children);
+  if (teraz.length !== nove_karty.length || teraz.some((e, i) => e !== nove_karty[i])) grid.replaceChildren(...nove_karty);
 }
 function setSort(s){
   sort = s; store.set("sort", s);
@@ -771,7 +781,6 @@ window.addEventListener("popstate", () => {
   if (m) openDetail(decodeURIComponent(m[1]), false); else if (current) closeDetail(true);
 });
 window.addEventListener("scroll", () => document.querySelectorAll(".top").forEach(t => t.classList.toggle("scrolled", scrollY > 4)), {passive:true});
-window.addEventListener("resize", () => setSort(sort));
 $("#refresh").addEventListener("click", () => load(true));
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(false); });
 
@@ -779,8 +788,11 @@ async function load(manual){
   try{
     const r = await fetch("data/cars.json?t=" + Date.now(), {cache: "no-store"});
     if (!r.ok) throw new Error(r.status);
-    DATA = await r.json();
+    const nove = await r.json();
+    const zmena = !DATA || nove.aktualizovane !== DATA.aktualizovane;
+    DATA = nove;
     if (manual) toast("Aktualizované");
+    if (!zmena && !manual && document.querySelector("#grid").children.length) return;
   }catch(e){
     if (manual) toast("Nepodarilo sa načítať – skús znova");
   }
