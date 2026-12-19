@@ -27,6 +27,9 @@ NECHCEM tieto autá:
 - Magentis 2.0
 - Felicia (všetky motory)
 - Golf 1.6
+- Vaz (všetky motory)
+- Mazda 6 (všetky motory)
+- Clk (všetky motory)
 - Renault (všetky motory)
 
 Ku každému autu uveď: odkaz na inzerát, cenu, mesto, km od Bratislavy, rok, km, motor, prevodovku,
