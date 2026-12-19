@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T07:29:04+00:00",
+ "aktualizovane": "2026-12-19T07:42:54+00:00",
  "auta": [
   {
    "id": "autobazarsk-24329885",
@@ -60,7 +60,10 @@
     "Havarované / po nehode"
    ],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/autobazarsk-24329885/01.jpg"
+   ]
   },
   {
    "id": "autobazarsk-28563030",
@@ -111,7 +114,10 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/autobazarsk-28563030/01.jpg"
+   ]
   },
   {
    "id": "autobazarsk-25976936",
@@ -168,7 +174,10 @@
     "Havarované / po nehode"
    ],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/autobazarsk-25976936/01.jpg"
+   ]
   },
   {
    "id": "autobazarsk-28539201",
@@ -221,7 +230,10 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/autobazarsk-28539201/01.jpg"
+   ]
   },
   {
    "id": "bazos-198354386",
@@ -298,7 +310,28 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198354386/01.jpg",
+    "foto/bazos-198354386/02.jpg",
+    "foto/bazos-198354386/03.jpg",
+    "foto/bazos-198354386/04.jpg",
+    "foto/bazos-198354386/05.jpg",
+    "foto/bazos-198354386/06.jpg",
+    "foto/bazos-198354386/07.jpg",
+    "foto/bazos-198354386/08.jpg",
+    "foto/bazos-198354386/09.jpg",
+    "foto/bazos-198354386/10.jpg",
+    "foto/bazos-198354386/11.jpg",
+    "foto/bazos-198354386/12.jpg",
+    "foto/bazos-198354386/13.jpg",
+    "foto/bazos-198354386/14.jpg",
+    "foto/bazos-198354386/15.jpg",
+    "foto/bazos-198354386/16.jpg",
+    "foto/bazos-198354386/17.jpg",
+    "foto/bazos-198354386/18.jpg",
+    "foto/bazos-198354386/19.jpg"
+   ]
   },
   {
    "id": "bazos-198550125",
@@ -365,7 +398,18 @@
     "Nepojazdné"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198550125/01.jpg",
+    "foto/bazos-198550125/02.jpg",
+    "foto/bazos-198550125/03.jpg",
+    "foto/bazos-198550125/04.jpg",
+    "foto/bazos-198550125/05.jpg",
+    "foto/bazos-198550125/06.jpg",
+    "foto/bazos-198550125/07.jpg",
+    "foto/bazos-198550125/08.jpg",
+    "foto/bazos-198550125/09.jpg"
+   ]
   },
   {
    "id": "bazos-198591279",
@@ -427,7 +471,16 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198591279/01.jpg",
+    "foto/bazos-198591279/02.jpg",
+    "foto/bazos-198591279/03.jpg",
+    "foto/bazos-198591279/04.jpg",
+    "foto/bazos-198591279/05.jpg",
+    "foto/bazos-198591279/06.jpg",
+    "foto/bazos-198591279/07.jpg"
+   ]
   },
   {
    "id": "bazos-198570438",
@@ -487,7 +540,17 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198570438/01.jpg",
+    "foto/bazos-198570438/02.jpg",
+    "foto/bazos-198570438/03.jpg",
+    "foto/bazos-198570438/04.jpg",
+    "foto/bazos-198570438/05.jpg",
+    "foto/bazos-198570438/06.jpg",
+    "foto/bazos-198570438/07.jpg",
+    "foto/bazos-198570438/08.jpg"
+   ]
   },
   {
    "id": "bazos-198569987",
@@ -547,7 +610,17 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198569987/01.jpg",
+    "foto/bazos-198569987/02.jpg",
+    "foto/bazos-198569987/03.jpg",
+    "foto/bazos-198569987/04.jpg",
+    "foto/bazos-198569987/05.jpg",
+    "foto/bazos-198569987/06.jpg",
+    "foto/bazos-198569987/07.jpg",
+    "foto/bazos-198569987/08.jpg"
+   ]
   },
   {
    "id": "bazos-198567857",
@@ -592,7 +665,13 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198567857/01.jpg",
+    "foto/bazos-198567857/02.jpg",
+    "foto/bazos-198567857/03.jpg",
+    "foto/bazos-198567857/04.jpg"
+   ]
   },
   {
    "id": "bazos-198637356",
@@ -635,7 +714,11 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198637356/01.jpg",
+    "foto/bazos-198637356/02.jpg"
+   ]
   },
   {
    "id": "bazos-198518867",
@@ -705,7 +788,18 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198518867/01.jpg",
+    "foto/bazos-198518867/02.jpg",
+    "foto/bazos-198518867/03.jpg",
+    "foto/bazos-198518867/04.jpg",
+    "foto/bazos-198518867/05.jpg",
+    "foto/bazos-198518867/06.jpg",
+    "foto/bazos-198518867/07.jpg",
+    "foto/bazos-198518867/08.jpg",
+    "foto/bazos-198518867/09.jpg"
+   ]
   },
   {
    "id": "bazos-198390695",
@@ -781,7 +875,28 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198390695/01.jpg",
+    "foto/bazos-198390695/02.jpg",
+    "foto/bazos-198390695/03.jpg",
+    "foto/bazos-198390695/04.jpg",
+    "foto/bazos-198390695/05.jpg",
+    "foto/bazos-198390695/06.jpg",
+    "foto/bazos-198390695/07.jpg",
+    "foto/bazos-198390695/08.jpg",
+    "foto/bazos-198390695/09.jpg",
+    "foto/bazos-198390695/10.jpg",
+    "foto/bazos-198390695/11.jpg",
+    "foto/bazos-198390695/12.jpg",
+    "foto/bazos-198390695/13.jpg",
+    "foto/bazos-198390695/14.jpg",
+    "foto/bazos-198390695/15.jpg",
+    "foto/bazos-198390695/16.jpg",
+    "foto/bazos-198390695/17.jpg",
+    "foto/bazos-198390695/18.jpg",
+    "foto/bazos-198390695/19.jpg"
+   ]
   },
   {
    "id": "bazos-198355302",
@@ -840,7 +955,12 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198355302/01.jpg",
+    "foto/bazos-198355302/02.jpg",
+    "foto/bazos-198355302/03.jpg"
+   ]
   },
   {
    "id": "bazos-198348523",
@@ -908,7 +1028,18 @@
     "Havarované / po nehode"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198348523/01.jpg",
+    "foto/bazos-198348523/02.jpg",
+    "foto/bazos-198348523/03.jpg",
+    "foto/bazos-198348523/04.jpg",
+    "foto/bazos-198348523/05.jpg",
+    "foto/bazos-198348523/06.jpg",
+    "foto/bazos-198348523/07.jpg",
+    "foto/bazos-198348523/08.jpg",
+    "foto/bazos-198348523/09.jpg"
+   ]
   },
   {
    "id": "bazos-198126558",
@@ -968,7 +1099,13 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198126558/01.jpg",
+    "foto/bazos-198126558/02.jpg",
+    "foto/bazos-198126558/03.jpg",
+    "foto/bazos-198126558/04.jpg"
+   ]
   },
   {
    "id": "bazos-198012081",
@@ -1032,7 +1169,17 @@
     "Havarované / po nehode"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198012081/01.jpg",
+    "foto/bazos-198012081/02.jpg",
+    "foto/bazos-198012081/03.jpg",
+    "foto/bazos-198012081/04.jpg",
+    "foto/bazos-198012081/05.jpg",
+    "foto/bazos-198012081/06.jpg",
+    "foto/bazos-198012081/07.jpg",
+    "foto/bazos-198012081/08.jpg"
+   ]
   },
   {
    "id": "bazos-197983979",
@@ -1085,7 +1232,21 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197983979/01.jpg",
+    "foto/bazos-197983979/02.jpg",
+    "foto/bazos-197983979/03.jpg",
+    "foto/bazos-197983979/04.jpg",
+    "foto/bazos-197983979/05.jpg",
+    "foto/bazos-197983979/06.jpg",
+    "foto/bazos-197983979/07.jpg",
+    "foto/bazos-197983979/08.jpg",
+    "foto/bazos-197983979/09.jpg",
+    "foto/bazos-197983979/10.jpg",
+    "foto/bazos-197983979/11.jpg",
+    "foto/bazos-197983979/12.jpg"
+   ]
   },
   {
    "id": "bazos-197890894",
@@ -1141,7 +1302,12 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197890894/01.jpg",
+    "foto/bazos-197890894/02.jpg",
+    "foto/bazos-197890894/03.jpg"
+   ]
   },
   {
    "id": "bazos-197685374",
@@ -1194,7 +1360,10 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197685374/01.jpg"
+   ]
   },
   {
    "id": "bazos-197675545",
@@ -1250,7 +1419,11 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197675545/01.jpg",
+    "foto/bazos-197675545/02.jpg"
+   ]
   },
   {
    "id": "bazos-197654245",
@@ -1319,7 +1492,20 @@
     "Svieti kontrolka"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197654245/01.jpg",
+    "foto/bazos-197654245/02.jpg",
+    "foto/bazos-197654245/03.jpg",
+    "foto/bazos-197654245/04.jpg",
+    "foto/bazos-197654245/05.jpg",
+    "foto/bazos-197654245/06.jpg",
+    "foto/bazos-197654245/07.jpg",
+    "foto/bazos-197654245/08.jpg",
+    "foto/bazos-197654245/09.jpg",
+    "foto/bazos-197654245/10.jpg",
+    "foto/bazos-197654245/11.jpg"
+   ]
   },
   {
    "id": "bazos-198111142",
@@ -1384,7 +1570,17 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198111142/01.jpg",
+    "foto/bazos-198111142/02.jpg",
+    "foto/bazos-198111142/03.jpg",
+    "foto/bazos-198111142/04.jpg",
+    "foto/bazos-198111142/05.jpg",
+    "foto/bazos-198111142/06.jpg",
+    "foto/bazos-198111142/07.jpg",
+    "foto/bazos-198111142/08.jpg"
+   ]
   },
   {
    "id": "bazos-197875736",
@@ -1444,7 +1640,11 @@
     "Veľa najazdené (350 000 km)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197875736/01.jpg",
+    "foto/bazos-197875736/02.jpg"
+   ]
   },
   {
    "id": "bazos-197718656",
@@ -1508,7 +1708,15 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197718656/01.jpg",
+    "foto/bazos-197718656/02.jpg",
+    "foto/bazos-197718656/03.jpg",
+    "foto/bazos-197718656/04.jpg",
+    "foto/bazos-197718656/05.jpg",
+    "foto/bazos-197718656/06.jpg"
+   ]
   },
   {
    "id": "bazos-197704655",
@@ -1571,7 +1779,16 @@
     "Ďaleko – cca 425 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197704655/01.jpg",
+    "foto/bazos-197704655/02.jpg",
+    "foto/bazos-197704655/03.jpg",
+    "foto/bazos-197704655/04.jpg",
+    "foto/bazos-197704655/05.jpg",
+    "foto/bazos-197704655/06.jpg",
+    "foto/bazos-197704655/07.jpg"
+   ]
   },
   {
    "id": "bazos-197347409",
@@ -1630,7 +1847,20 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197347409/01.jpg",
+    "foto/bazos-197347409/02.jpg",
+    "foto/bazos-197347409/03.jpg",
+    "foto/bazos-197347409/04.jpg",
+    "foto/bazos-197347409/05.jpg",
+    "foto/bazos-197347409/06.jpg",
+    "foto/bazos-197347409/07.jpg",
+    "foto/bazos-197347409/08.jpg",
+    "foto/bazos-197347409/09.jpg",
+    "foto/bazos-197347409/10.jpg",
+    "foto/bazos-197347409/11.jpg"
+   ]
   },
   {
    "id": "bazos-197310667",
@@ -1695,7 +1925,15 @@
     "Spojka na výmenu"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197310667/01.jpg",
+    "foto/bazos-197310667/02.jpg",
+    "foto/bazos-197310667/03.jpg",
+    "foto/bazos-197310667/04.jpg",
+    "foto/bazos-197310667/05.jpg",
+    "foto/bazos-197310667/06.jpg"
+   ]
   },
   {
    "id": "bazos-197248739",
@@ -1755,7 +1993,12 @@
     "Ďaleko – cca 415 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197248739/01.jpg",
+    "foto/bazos-197248739/02.jpg",
+    "foto/bazos-197248739/03.jpg"
+   ]
   },
   {
    "id": "bazos-197210010",
@@ -1809,7 +2052,17 @@
     "Problém s motorom"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197210010/01.jpg",
+    "foto/bazos-197210010/02.jpg",
+    "foto/bazos-197210010/03.jpg",
+    "foto/bazos-197210010/04.jpg",
+    "foto/bazos-197210010/05.jpg",
+    "foto/bazos-197210010/06.jpg",
+    "foto/bazos-197210010/07.jpg",
+    "foto/bazos-197210010/08.jpg"
+   ]
   },
   {
    "id": "bazos-197070650",
@@ -1877,7 +2130,8 @@
     "Niečo nefunguje (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   },
   {
    "id": "bazos-198252076",
@@ -1946,7 +2200,8 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   },
   {
    "id": "bazos-198121496",
@@ -1991,7 +2246,8 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   },
   {
    "id": "bazos-197756000",
@@ -2051,7 +2307,8 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   },
   {
    "id": "bazos-197594106",
@@ -2110,7 +2367,8 @@
     "Ďaleko – cca 445 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   },
   {
    "id": "bazos-197347969",
@@ -2168,7 +2426,8 @@
     "Ďaleko – cca 455 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   },
   {
    "id": "bazos-198566925",
@@ -2228,7 +2487,8 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   },
   {
    "id": "bazos-197500839",
@@ -2283,13 +2543,14 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true
+   "nove": true,
+   "foto_lokal": []
   }
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 67,
-  "stiahnute_stranky": 34,
+  "trvanie_s": 129,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -2301,7 +2562,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 17,
+    "inzeraty": 10,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 4
    },
@@ -2318,27 +2579,1351 @@
    "mimo Slovenska": 33,
    "nie je auto (diely/dopyt)": 23,
    "nie je auto (kategória pneumatiky)": 17,
-   "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
    "nechcený model (octavia)": 7,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
-   "nechcený model (focus 1.6)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "nechcený model (v50)": 2,
+   "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
-   "nechcený model (astra 1.6)": 1,
-   "nie je LPG / hybrid / elektro": 1
+   "nechcený model (astra 1.6)": 1
   },
-  "chyby": [],
-  "nove_teraz": 4
+  "vyradene_inzeraty": [
+   {
+    "nazov": "ŠKODA Kodiaq 1.5 TSi LPG - DSG - STYLE - 122.377KM (402989)",
+    "cena": 1899,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198504609/skoda-kodiaq-15-tsi-lpg-dsg-style-122377km-402989.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Škoda octavia ll facelift BENZÍN +LPG",
+    "cena": 1599,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198622573/skoda-octavia-ll-facelift-benzin-lpg.php",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "Motor 1,2 44kw Typ: CGP top stav komplet",
+    "cena": 704,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198450328/motor-12-44kw-typ-cgp-top-stav-komplet.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 2,0 tdi 100kw TYP: AZV kompletní top",
+    "cena": 792,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198450353/motor-20-tdi-100kw-typ-azv-kompletni-top.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,9 TDI 96kw Typ: ASZ super stav dovoz",
+    "cena": 667,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198450446/motor-19-tdi-96kw-typ-asz-super-stav-dovoz.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,2 HTP 40KW TYP: AVY top stav",
+    "cena": 667,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198450487/motor-12-htp-40kw-typ-avy-top-stav.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Ford C-MAX Ghia 1.8 BENZÍN + PLYN 92kw",
+    "cena": 750,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198555810/ford-c-max-ghia-18-benzin-plyn-92kw.php",
+    "dovod": "nechcený model (c-max)"
+   },
+   {
+    "nazov": "Motor 1,9 TDI Typ: ARL 110kw top stav komplet",
+    "cena": 875,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198450188/motor-19-tdi-typ-arl-110kw-top-stav-komplet.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 2,0 tdi 103kw Typ BRT 126.000km dovoz",
+    "cena": 1625,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198361361/motor-20-tdi-103kw-typ-brt-126000km-dovoz.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,9 tdi 75kw typ BRS transporter T5",
+    "cena": 1371,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198364273/motor-19-tdi-75kw-typ-brs-transporter-t5.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Mercedes e280 4x4 LPG",
+    "cena": 970,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198152955/mercedes-e280-4x4-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Ford Focus 1.6 LPG",
+    "cena": 890,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198650888/ford-focus-16-lpg.php",
+    "dovod": "nechcený model (focus 1.6)"
+   },
+   {
+    "nazov": "Škoda Fabia combi 1.4 LPG",
+    "cena": 1000,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198650032/skoda-fabia-combi-14-lpg.php",
+    "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Octavia benzin lpg",
+    "cena": 750,
+    "miesto": "Košice-okolie",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198649324/octavia-benzin-lpg.php",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "VYMENIM Renault Master alebo Opel Movano rv2005 NOVÁ STK a E",
+    "cena": 345,
+    "miesto": "Považská Bystrica",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198626417/vymenim-renault-master-alebo-opel-movano-rv2005-nova-stk-a-e.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Motor 2,0 tdi 103kw Typ CBA dovoz kompletní",
+    "cena": 1663,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198284737/motor-20-tdi-103kw-typ-cba-dovoz-kompletni.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,4 MPI 55kw Typ: BKR kompletní motor",
+    "cena": 500,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198284840/motor-14-mpi-55kw-typ-bkr-kompletni-motor.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 2,5 tdi 75kw TYP: ACV top stav a km",
+    "cena": 1454,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198285068/motor-25-tdi-75kw-typ-acv-top-stav-a-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,9 tdi 85kw typ AUY 191.000km",
+    "cena": 579,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198294738/motor-19-tdi-85kw-typ-auy-191000km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,2 44kw Typ: CGP top stav komplet",
+    "cena": 704,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198294891/motor-12-44kw-typ-cgp-top-stav-komplet.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,9 tdi 74kw TYP: AXR kompletní motor",
+    "cena": 620,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198295821/motor-19-tdi-74kw-typ-axr-kompletni-motor.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,9 TDI 96kw Typ: ASZ kompletní super km",
+    "cena": 663,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198296123/motor-19-tdi-96kw-typ-asz-kompletni-super-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,9 tdi 77kw Typ: AXB Transporter T5",
+    "cena": 1871,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198296311/motor-19-tdi-77kw-typ-axb-transporter-t5.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 1,9 tdi 74kw TYP ATD golf Octavia top",
+    "cena": 542,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198296575/motor-19-tdi-74kw-typ-atd-golf-octavia-top.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Motor 2,0 tdi TYP: CFF. Kompletní motor top",
+    "cena": 1625,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198296836/motor-20-tdi-typ-cff-kompletni-motor-top.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Citroen Berlingo 1.6i 16V 80kW LPG klima STK 11/2028 2007",
+    "cena": 1900,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198616602/citroen-berlingo-16i-16v-80kw-lpg-klima-stk-112028-2007.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Škoda Octavia lpg",
+    "cena": 1390,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198616202/skoda-octavia-lpg.php",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "KIA sportage 2.0l benzín 104kw benzín LPG",
+    "cena": 1999,
+    "miesto": "Veľký Krtíš",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198604437/kia-sportage-20l-benzin-104kw-benzin-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "LPG renault  CLIO 3",
+    "cena": 800,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198601361/lpg-renault-clio-3.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Súrne predám Hyundai Santa Fe",
+    "cena": 2000,
+    "miesto": "Nové Zámky",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198592857/surne-predam-hyundai-santa-fe.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Dacia Sandero 1.2 LPG",
+    "cena": 1799,
+    "miesto": "Trenčín",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198588706/dacia-sandero-12-lpg.php",
+    "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Škoda Fabia",
+    "cena": 1900,
+    "miesto": "Veľký Krtíš",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198586810/skoda-fabia.php",
+    "dovod": "cena je len záloha/splátka"
+   },
+   {
+    "nazov": "Predam motor na DACIA DOKKER 2019 1.6 SCe 16V LPG",
+    "cena": 700,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198584719/predam-motor-na-dacia-dokker-2019-16-sce-16v.php",
+    "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Motor 1,9 Tdi 66kw Typ: BXJ kompletní motor",
+    "cena": 1208,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197970913/motor-19-tdi-66kw-typ-bxj-kompletni-motor.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Ford C-Max 1.6Benzín+LPG",
+    "cena": 1650,
+    "miesto": "Trebišov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198646794/ford-c-max-16benzinlpg.php",
+    "dovod": "nechcený model (c-max)"
+   },
+   {
+    "nazov": "Nissan x-Trail T30 2.0 AT 103kw",
+    "cena": 1600,
+    "miesto": "Brezno",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198612915/nissan-x-trail-t30-20-at-103kw.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "VW Sharan 1.9 TDI, 85kW, r.v. 2008",
+    "cena": 1300,
+    "miesto": "Rožňava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198608265/vw-sharan-19-tdi-85kw-rv-2008.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Predám Renault Fluence 2015",
+    "cena": 1200,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198586934/predam-renault-fluence-2015.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Ručné riadenie na ľavu ruku do auta pre imobilnych",
+    "cena": 400,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198529789/rucne-riadenie-do-auta-pre-imobilnych.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
+   },
+   {
+    "nazov": "Renault Grand Scénic 1.6 LPG 7 miest nová STK panoráma",
+    "cena": 1900,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198526264/renault-grand-scenic-16-lpg-7-miest-nova-stk-panorama.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Predám",
+    "cena": 1000,
+    "miesto": "Rimavská Sobota",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198524337/predam.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Predám Mercedes-Benz ML320 W163",
+    "cena": 2000,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197077262/predam-mercedes-benz-ml320-w163.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Renault Clio kombi 1.2 benzin plyn",
+    "cena": 600,
+    "miesto": "Michalovce",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198437115/renault-clio-kombi-12-benzin-plyn.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Opel Zafira 1.6 benzín/LPG 2003",
+    "cena": 1100,
+    "miesto": "Banská Bystrica",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198421695/opel-zafira-16-benzinlpg-2003.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Obytny prives",
+    "cena": 1050,
+    "miesto": "Dunajská Streda",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198410618/obytny-prives.php",
+    "dovod": "nie je auto (kategória voziky)"
+   },
+   {
+    "nazov": "Rozpredam alebo predam v celku opel astra 1.6 16v benzinplyn",
+    "cena": 500,
+    "miesto": "Myjava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198241422/rozpredam-alebo-predam-v-celku-opel-astra-16-16v-benzinplyn.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Toyota raw 4",
+    "cena": 2000,
+    "miesto": "Prešov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197521659/toyota-raw-4.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Predám Subaru Forester 2.0X SG r.v. 2004",
+    "cena": 499,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197969820/predam-subaru-forester-20x-sg-rv-2004.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Predám Citroën C4 1,6 benzín+lpg 88kw",
+    "cena": 900,
+    "miesto": "Michalovce",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197931612/predam-citroen-c4-16-benzinlpg-88kw.php",
+    "dovod": "nechcený model (c4 1.6)"
+   },
+   {
+    "nazov": "Felicia combi LPG - nová nádrž",
+    "cena": 690,
+    "miesto": "Detva",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197901932/felicia-combi-lpg-nova-nadrz.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "BMW X5 e53 4,4i LPG system - kompletny so sanim a elektrikou",
+    "cena": 600,
+    "miesto": "Senica",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197862313/bmw-x5-e53-44i-lpg-system-kompletny-so-sanim-a-elektrikou.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Renault Espace 2.0 LPG",
+    "cena": 350,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197714231/renault-espace-20-lpg.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "S- Octavia lpg",
+    "cena": 1499,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197699071/s-octavia-lpg.php",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "Dometic chladnička",
+    "cena": 700,
+    "miesto": "Krupina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197665114/dometic-chladnicka.php",
+    "dovod": "nie je auto (kategória karavany)"
+   },
+   {
+    "nazov": "Hyundai tucson 2,0B + plyn",
+    "cena": 750,
+    "miesto": "Bánovce nad Bebravou",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197632625/hyundai-tucson-20b-plyn.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Peugeot Partner 1.6i",
+    "cena": 1100,
+    "miesto": "Bardejov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197604561/peugeot-partner-16i.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Lincoln navigator 5.4",
+    "cena": 1200,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197534262/lincoln-navigator-54.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Mercedes ML 320 benzín+LPG",
+    "cena": 1700,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198553473/mercedes-ml-320-benzinlpg.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Honda CRV 2.0 benzin+LPG 4x4 rok 2002",
+    "cena": 1200,
+    "miesto": "Prešov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198182320/honda-crv-20-benzinlpg-4x4-rok-2002.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Kia Sportage 4x4 LPG",
+    "cena": 1150,
+    "miesto": "Trebišov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198162494/kia-sportage-4x4-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Škoda Superb 1.8 T Benzin+LPG",
+    "cena": 750,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198014890/skoda-superb-18-t-benzinlpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Opel Astra H Kombi 1.6 LPG | 2013 |",
+    "cena": 1650,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197485912/opel-astra-h-kombi-16-lpg-2013.php",
+    "dovod": "nechcený model (astra 1.6)"
+   },
+   {
+    "nazov": "OPEL COMBO",
+    "cena": 700,
+    "miesto": "Krupina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197453744/opel-combo.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Predám Dacia Logan",
+    "cena": 1500,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197350083/predam-dacia-logan.php",
+    "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Renault Laguna 2.0 Benzin+LPG",
+    "cena": 300,
+    "miesto": "Liptovský Mikuláš",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197205569/renault-laguna-20-benzinlpg.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "FORD C-MAX",
+    "cena": 950,
+    "miesto": "Partizánske",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197126681/ford-c-max.php",
+    "dovod": "nechcený model (c-max)"
+   },
+   {
+    "nazov": "Jeep compass",
+    "cena": 1800,
+    "miesto": "Tvrdošín",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/196928636/jeep-compass.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Ford Maverick 2.3 110kw LPG",
+    "cena": null,
+    "miesto": "Kežmarok",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198624773/ford-maverick-23-110kw-lpg.php",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "Fiat Doblo Panorama 1,4 benzín+LPG, N1",
+    "cena": null,
+    "miesto": "Bardejov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198277445/fiat-doblo-panorama-14-benzinlpg.php",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "Subaru Forester SF",
+    "cena": null,
+    "miesto": "Lučenec",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197573710/subaru-sf.php",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "Škoda Fabia 2 combi",
+    "cena": 1200,
+    "miesto": "Zvolen",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198548258/skoda-fabia-2-combi.php",
+    "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Skoda octavia 2",
+    "cena": 450,
+    "miesto": "Trebišov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197145445/skoda-octavia-2.php",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "W211 E240 W211 2.6 LPG BENZIN PLYN.",
+    "cena": null,
+    "miesto": "Rimavská Sobota",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198447171/w211-e240-w211-26-lpg-benzin-plyn.php",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "Kúpim",
+    "cena": null,
+    "miesto": "Košice-okolie",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197789645/kupim.php",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "Predám Fiat Seicento",
+    "cena": null,
+    "miesto": "Prievidza",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/196755661/predam-fiat-seicento.php",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "Rozpredam peugeot 407 1.8 benzin+plyn",
+    "cena": null,
+    "miesto": "Nové Zámky",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/196704203/rozpredam-peugeot-407-18-benzinplyn.php",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "SEAT Ateca 1.5 TSi - DSG - XCELLENCE - LEN 85.548KM (530588)",
+    "cena": 1699,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198504487/seat-ateca-15-tsi-dsg-xcellence-len-85548km-530588.php",
+    "dovod": "cena je len záloha/splátka"
+   },
+   {
+    "nazov": "ŠKODA Karoq 1.6 TDi - DSG - SPORT STYLE - 166.952KM (010804)",
+    "cena": 1599,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198504392/skoda-karoq-16-tdi-dsg-sport-style-166952km-010804.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "ŠKODA Superb 2.0 TDi - DSG - AMBIENTE - 169.860KM (033877)",
+    "cena": 1799,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198504286/skoda-superb-20-tdi-dsg-ambiente-169860km-033877.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "ŠKODA Superb 2.0 TDi 4x4 - DSG - SPORT - 182.341KM (023520)",
+    "cena": 1699,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198504158/skoda-superb-20-tdi-4x4-dsg-sport-182341km-023520.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "ŠKODA Superb 2.0 TDi 4x4 - DSG - EXCL. - 165.796KM (016139)",
+    "cena": 1599,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198504011/skoda-superb-20-tdi-4x4-dsg-excl-165796km-016139.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "ŠKODA Karoq - 2.0 TDi EVO - DSG - STYLE - 103.721KM (218962)",
+    "cena": 1999,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198348300/skoda-karoq-20-tdi-evo-dsg-style-103721km-218962.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "VW Passat Variant 2.0 TDi - 4x4 - DSG - HIGHLINE (117601)",
+    "cena": 1399,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198347923/vw-passat-variant-20-tdi-4x4-dsg-highline-117601.php",
+    "dovod": "nechcený model (passat)"
+   },
+   {
+    "nazov": "ŠKODA Octavia IV - RS - 2.0 TDi - DSG - 146.836KM (107709)",
+    "cena": 1999,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198105161/skoda-octavia-iv-rs-20-tdi-dsg-146836km-107709.php",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "Hybridne turbo  volvo fh 13",
+    "cena": 400,
+    "miesto": "Trenčín",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198650344/hybridne-turbo-volvo-fh-13.php",
+    "dovod": "nie je auto (kategória tuning)"
+   },
+   {
+    "nazov": "Predam 4ks pneumatiky na nakladne auto",
+    "cena": 500,
+    "miesto": "Rožňava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198646827/predam-zimne-pneumatiky-na-nakladne-auto.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Fiat Freemont 2,0 JTD AWD AT, 2013, 210 tis. km",
+    "cena": 2000,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198638003/fiat-freemont-20-jtd-awd-at-2013-210-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Mazda CX 7 2,3 DISI, 2008, 282 tis. km",
+    "cena": 1100,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198637968/mazda-cx-7-23-disi-2008-282-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Škoda Octavia COMBI III. 1,6 TDI 4X4, 2015, 388 tis. km",
+    "cena": 1590,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198637897/skoda-octavia-combi-iii-16-tdi-4x4-2015-388-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "TOYOTA RAV4 XA50/HYBRID/PHEV/ ZIMNE 225 60 18",
+    "cena": 1080,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198148603/nissanr18original-sadatpmsleto.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "DTE Systems PowerControl tuningbox Bmw 4",
+    "cena": 500,
+    "miesto": "Dunajská Streda",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198624910/dte-systems-powercontrol-tuningbox-bmw-4.php",
+    "dovod": "nie je auto (kategória tuning)"
+   },
+   {
+    "nazov": "Turbo johndeere s200 hybrid",
+    "cena": 450,
+    "miesto": "Krupina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198616986/turbo-johndeere-s200-hybrid.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Predám passat b5,5 4motion 1.9tdi 96kw",
+    "cena": 1300,
+    "miesto": "Stará Ľubovňa",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198602607/predam-passat-b55-4motion-19tdi-96kw.php",
+    "dovod": "nechcený model (passat)"
+   },
+   {
+    "nazov": "VW Tiguan II 2.0 TDi - 4x4 - DSG - R-LINE - WEBASTO (358685)",
+    "cena": 1999,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198583927/vw-tiguan-ii-20-tdi-4x4-dsg-r-line-webasto-358685.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Suv celoročne pneumatiky 235/60 r18 michelin CrossClimate 2",
+    "cena": 425,
+    "miesto": "Piešťany",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198583217/suv-celorocne-pneumatiky-23560-r18-michelin-crossclimate-2.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Pirelli Scorpion 235/50 R20 Elect Seal Inside",
+    "cena": 400,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198575337/pirelli-scorpion-23550-r20-elect-seal-inside.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Nova letní sada Ford Ranger + vw Amarok 6x139,7 PHEV",
+    "cena": 1000,
+    "miesto": "Čadca",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198568389/nova-letni-sada-ford-ranger-vw-amarok-6x1397-phev.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "NOVÁ wallbox KEBA KeContact P30 c-series 22 kW, MID + RFID",
+    "cena": 590,
+    "miesto": "Bánovce nad Bebravou",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198563943/wallbox-keba-p30-22-kw-nabijacka-elektromobil-nova.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
+   },
+   {
+    "nazov": "20” New Porsche Cayenne Zimna Sada 275/45 R20&305/40 R20",
+    "cena": 450,
+    "miesto": "Senec",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198558035/20-new-porsche-cayenne-zimna-sada-27545-r2030540-r20.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Hybridné turbo 2.0 tdi BKP BKD",
+    "cena": 330,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198531647/hybridne-turbo-20-tdi-bkp-bkd.php",
+    "dovod": "nie je auto (kategória nahradnidily)"
+   },
+   {
+    "nazov": "Hybridné turbo 1.9 tdi 77kw BXE BKC ...",
+    "cena": 330,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198531646/hybridne-turbo-19-tdi-77kw-bxe-bkc.php",
+    "dovod": "nie je auto (kategória nahradnidily)"
+   },
+   {
+    "nazov": "Zimni nepoužitá sada Toyota RAV 4 5.generace 225/60R18",
+    "cena": 1396,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198528551/zimni-nepouzita-sada-toyota-rav-4-5generace-22560r18.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Originální zimní sada Toyota RAV4 225/60R18",
+    "cena": 1308,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198528483/originalni-zimni-sada-toyota-rav4-22560r18.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "SUBARU Forester - Oceľový kryt motora a prevodovky",
+    "cena": 335,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198488127/subaru-forester-ocelovy-kryt-motora-a-prevodovky.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Suzuki Scross 1.4hybrid 2022  4x4",
+    "cena": 777,
+    "miesto": "Komárno",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198480998/suzuki-scross-14hybrid-2022-4x4.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Passat b5,5 1.9 tdi 96kw",
+    "cena": 800,
+    "miesto": "Nové Zámky",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198480924/passat-b55-19-tdi-96kw.php",
+    "dovod": "nechcený model (passat)"
+   },
+   {
+    "nazov": "Odstupim leasing AUDI A6 AVANT  MILDHYBRID",
+    "cena": 399,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198478670/odstupim-leasing-audi-a6-avant-mildhybrid.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Hybridné Turbodúchadlo 1756vk • 260 HP •",
+    "cena": 450,
+    "miesto": "Senica",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198463018/hybridne-turboduchadlo-1756vk-260-hp.php",
+    "dovod": "nie je auto (kategória tuning)"
+   },
+   {
+    "nazov": "Zimné pneumatiky 205/55 R16 + disky-4ks",
+    "cena": 800,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198452438/zimne-pneumatiky-disky.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "BMW X6 E71 20\" Styling 297 Streamline",
+    "cena": 585,
+    "miesto": "Hurbanovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198442452/bmw-x6-e71-20-styling-297-streamline.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Klíma kompresor hybrid 2020",
+    "cena": 499,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198433200/klima-kompresor-hybrid-2020.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Walbox BMW 22Kw",
+    "cena": 420,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198431877/walbox-bmw-22kw.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
+   },
+   {
+    "nazov": "Kia Niro 2016 EGR Ventil",
+    "cena": 700,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198339453/kia-niro-egr-ventil-2016.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Nova letní sada Ford Ranger + vw Amarok 6x139,7",
+    "cena": 1000,
+    "miesto": "Čadca",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198109094/nova-letni-sada-ford-ranger-vw-amarok-6x1397.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "EV nabijacka elektromobil 230V/400V Škoda Universal Charger",
+    "cena": 600,
+    "miesto": "Prešov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198570240/ev-nabijacka-elektromobil-230v400v-skoda-universal-charger.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Letná sada VW Loen 5x112 R20 VW ID.4 a ID.5 Dvojrozmer",
+    "cena": 1499,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197163396/letna-sada-vw-loen-5x112-r20-vw-id4-a-id5-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Letná sada 5x112 R20 - VW ID.4 ID.5 - Drammen Dvojrozmer",
+    "cena": 1399,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197027417/letna-sada-5x112-r20-vw-id4-id5-drammen-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Nepoužitá letná sada VW ID.7 Mataró 5x112 R21 Dvojrozmer",
+    "cena": 1999,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197027416/nepouzita-letna-sada-vw-id7-mataro-5x112-r21-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Letná sada Škoda Enyaq - Vega 5x112 R20 Dvojrozmer",
+    "cena": 1149,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/196967412/letna-sada-skoda-enyaq-vega-5x112-r20-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Letné pneu Hankook Ventus S1 evo3 EV 255/45 R20 + 235/50 R20",
+    "cena": 450,
+    "miesto": "Košice-okolie",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198646145/letne-pneu-hankook-ventus-s1-evo3-ev-25545-r20-23550-r20.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
+    "cena": 699,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198632130/zimna-sada-vw-id4-id5-vw-loen-5x112-r19-q4-enyaq.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Zimná sada 5x112 R19 Audi Q4 E-tron 255/50/19 a 235/55/19",
+    "cena": 499,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198152963/zimna-sada-5x112-r19-audi-q4-e-tron-2555019-a-2355519.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Zimné pneumatiky 225/50 R18",
+    "cena": 350,
+    "miesto": "Michalovce",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198615920/zimne-pneumatiky-22550-r18.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Predám letné pneu Michelin Pilot Sport 2×265/40+2×235/45 R20",
+    "cena": 450,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198562475/predam-letne-pneu-michelin-pilot-sport-226540223545-r20.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Nabíjacia stanica pre elektromobily AgeVolt",
+    "cena": 770,
+    "miesto": "Senec",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198037479/nabijacia-stanica-pre-elektromobily-agevolt.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
+   },
+   {
+    "nazov": "Letné pneumatiky Bridgestone 235/50 R20",
+    "cena": 400,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197891936/letne-pneumatiky-bridgestone-23550-r20.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Kumho Ecsta PS71 EV 275/50 R20 113V XL, 4ks, 700 km",
+    "cena": 390,
+    "miesto": "Trenčín",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198420671/kumho-ecsta-ps71-ev-27550-r20-113v-xl-4ks-700-km.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Pneumatiky Hankook 205/50R17 letné nové 4ks",
+    "cena": 320,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198412680/pneumatiky-hankook-20550r17-letne-nove-4ks.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Pneumatiky Michelin 195/55R20 letné 4ks",
+    "cena": 360,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198412092/pneumatiky-michelin-19555r20-letne-4ks.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Ford Mondeo Mk4 kombi",
+    "cena": 1800,
+    "miesto": "Púchov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198323986/ford-mondeo-mk4-kombi.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Nástenný wallbox pre elektromobily dé",
+    "cena": 300,
+    "miesto": "Vranov nad Topľou",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198303373/nastenny-wallbox-pre-elektromobily-de.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
+   },
+   {
+    "nazov": "Pneumatiky Hankook 215/60R17 letné nové 4ks",
+    "cena": 340,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198302561/pneumatiky-hankook-21560r17-letne-nove-4ks.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Letné pneumatiky Michelin e.Primacy 205/55 R19",
+    "cena": 380,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198267721/letne-pneumatiky-michelin-eprimacy-20555-r19.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Letné pneu Hankook Ventus S1 evo3 EV 235/50 R20– iba 2000 km",
+    "cena": 550,
+    "miesto": "Rožňava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198256364/letne-pneu-hankook-ventus-s1-evo3-ev-23550-r20-iba-2000-km.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Hledám elektro vozidlo na spolupráci",
+    "cena": 500,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198234480/hledam-elektro-vozidlo.php",
+    "dovod": "cena je len záloha/splátka"
+   },
+   {
+    "nazov": "BRIDGESTONE TURANZA 6 235/55 R19 LETNÉ",
+    "cena": 400,
+    "miesto": "Levice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198231956/bridgestone-turanza-6-23555-r19-letne.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "⚡ NABÍJAČKA PRE ELEKTROMOBIL – WityPower 11 kW",
+    "cena": 350,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198074838/nabijacka-pre-elektromobil-witypower-11-kw.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Letné pneumatiky Bridgestone",
+    "cena": 300,
+    "miesto": "Levice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197891982/letne-pneumatiky-bridgestone.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Hankook Ventus S1 evo 3 EV (255/45 R19 104W), DOT 17/26",
+    "cena": 400,
+    "miesto": "Púchov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197853071/hankook-ventus-s1-evo-3-ev-25545-r19-104w-dot-1726.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Hankook ion GT 215/60R17 cena za sadu",
+    "cena": 300,
+    "miesto": "Myjava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197846410/hankook-ion-gt-21560r17-cena-za-sadu.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Letné pneumatiky 235/50 R20",
+    "cena": 350,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197806873/letne-pneumatiky-23550-r20.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Wallbox Pulsar PRO 22kW/5m, NOVÝ + záruka BT, WiFi, LAN, LTE",
+    "cena": 700,
+    "miesto": "Zvolen",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197775794/wallbox-pulsar-pro-22kw5m-cierny-novy-24m-zaruka.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
+   },
+   {
+    "nazov": "AKTIVNY VYFUK SOUND BOOSTER Active Sound MAXHAUST",
+    "cena": 1150,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197710122/aktivny-vyfuk-sound-booster-active-sound.php",
+    "dovod": "nie je auto (kategória tuning)"
+   },
+   {
+    "nazov": "Predam kvalitny Wallbox 230V na nabijanie elektromobilu",
+    "cena": 300,
+    "miesto": "Trenčín",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197650636/predam-kvalitny-wallbox-230v-na-nabijanie-elektromobilu.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
+   },
+   {
+    "nazov": "Predám sadu celoročných pneumatík 255/45 R19 Goodyear VECTOR",
+    "cena": 700,
+    "miesto": "Trenčín",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197595099/predam-sadu-celorocnych-pneumatik-25545-r19-goodyear-vector.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Motor z elektromobilu ,pripraveny set.",
+    "cena": 960,
+    "miesto": "Topoľčany",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197578595/motor-z-elektromobilu.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Prémiové letné pneumatiky Bridgestone Potenza Sport Enliten",
+    "cena": 380,
+    "miesto": "Bytča",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197476016/premiove-letne-pneumatiky-bridgestone-potenza-sport-enliten.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Pneumatiky",
+    "cena": 320,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197457549/pneumatiky.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Nabíjačka automobilová MOREK 11kW 3.8\" LCD, WiFi, LAN, RFID",
+    "cena": 350,
+    "miesto": "Zvolen",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197349788/nabijacka-automobilova-morek-11kw-38-lcd-wifi-lan-rfid.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Letné pneu Elroq, Enyaq",
+    "cena": 300,
+    "miesto": "Malacky",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197344774/letne-pneu-elroq-enyaq.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
+    "cena": 800,
+    "miesto": "NR kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28540728/volkswagen-sharan-4motion-vr6-150kw-lpg/",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Volvo XC90 2.5 LPG + benzín 154kW Automat. prevodovka",
+    "cena": 900,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28614508/volvo-xc90-2-5-lpg-benzin-154kw-automat-prevodovka/",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Volvo V50 1.8 Momentum 2005, LPG+Benzín-od 2018, 2...",
+    "cena": 1690,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/24287675/volvo-v50-1-8-momentum-2005-lpg-benzin-od-2018-264-tkm-92-kw-m5-po-go-motora-2021/",
+    "dovod": "nechcený model (v50)"
+   },
+   {
+    "nazov": "Skoda Octavia 1.6Ambiente , LPG, Eko.zaplacen",
+    "cena": 1700,
+    "miesto": "BB kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28619402/skoda-octavia-1-6ambiente-lpg-eko-zaplacen/",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "Škoda Fabia Combi 1,2MPI 51kW LPG",
+    "cena": 2000,
+    "miesto": "TN kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28477283/skoda-fabia-combi-1-2mpi-51kw-lpg/",
+    "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/mercedes-benz-eqe-350-burmester/Ab2C7np9mt0/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Škoda Enyaq 60 (62kWh) *SPORTLINE*DPH*",
+    "cena": null,
+    "miesto": null,
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/skoda-enyaq-60-62kwh-sportlinedph/AbEmV2oJfS3/",
+    "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/volkswagen-sharan-4motion-vr6-150kw-lpg/AeqNEnS4R9D/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Volkswagen Golf PRODÁM SVÉHO PRVNÍHO GOLFA",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/volkswagen-golf-prodam-sveho-prvniho-golfa/AerVNu34unZ/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Volvo XC90 2.5 LPG + benzín 154kW Automat. prevodovka",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/volvo-xc90-25-lpg-benzin-154kw-automat-prevodovka/Ae7w87GFSBl/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Mazda CX-60 Tacumi na prenájom",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/mazda-cx-60-tacumi-na-prenajom/AmPKqR5xxCb/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Chevrolet Aveo LPG",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/chevrolet-aveo-lpg/AeyxzqXW1vS/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Chevrolet Kalos 1.2 i LPG",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/chevrolet-kalos-12-i-lpg/AeK857nhLoz/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Opel Meriva 1.4 Benzin-LPG",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/opel-meriva/AmabW9iBZoM/",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Volvo V50 1.8 Momentum 2005, LPG+Benzín-od 2018, 264 TKM, 92",
+    "cena": 1690,
+    "miesto": null,
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/volvo-v50-18-momentum-2005-lpg-plusbenzin-od-2018-264-tkm-92-kw-m5-po-go-motora-2021/AmOWSP0wOTr/",
+    "dovod": "nechcený model (v50)"
+   }
+  ],
+  "chyby": [
+   "8 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+  ],
+  "nove_teraz": 0
  }
 }
