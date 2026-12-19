@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 
 from . import config, filters, fotky, geo, notify, pravidla
 from .extract import bez_diakritiky
-from .sources import autobazar_eu, autobazar_sk, bazos
+from .sources import autobazar_eu, autobazar_sk, bazos, facebook_muse
 from .spracuj import obohat
 from .web import Web
 
@@ -122,6 +122,13 @@ class Beh:
                               f"(web mohol zmeniť vzhľad – treba skontrolovať).")
         return najdene, ok
 
+    def zbieraj_facebook(self):
+        najdene, ok, poznamka = facebook_muse.nacitaj()
+        self.zdroje.append({"nazov": facebook_muse.NAZOV, "ok": ok, "inzeraty": len(najdene), "poznamka": poznamka})
+        if not ok:
+            self.chyby.append("Facebook (Muse): " + poznamka)
+        return najdene, ok
+
     # ---------- filtrovanie ----------
     def zapis_vyradene(self, a, dovod):
         if len(self.vyradene_zoznam) < 400:
@@ -159,6 +166,8 @@ class Beh:
         cache = self.stav["detaily"].get(a["id"])
         if cache:
             return cache
+        if a["zdroj"] == facebook_muse.NAZOV:
+            return {"stiahnute": teraz_utc().isoformat(timespec="seconds")}
         html = self.web.stiahni(a["url"])
         if html is None:
             return None
@@ -179,7 +188,8 @@ class Beh:
         kandidati, ok_zdroje = {}, {}
         for meno, fn in ((bazos.NAZOV, self.zbieraj_bazos),
                          (autobazar_sk.NAZOV, lambda: self.zbieraj_autobazar(autobazar_sk, autobazar_sk.HLADANIA)),
-                         (autobazar_eu.NAZOV, lambda: self.zbieraj_autobazar(autobazar_eu, autobazar_eu.HLADANIA))):
+                         (autobazar_eu.NAZOV, lambda: self.zbieraj_autobazar(autobazar_eu, autobazar_eu.HLADANIA)),
+                         (facebook_muse.NAZOV, self.zbieraj_facebook)):
             try:
                 najdene, ok = fn()
             except Exception as e:  # jeden pokazený web nesmie zastaviť ostatné

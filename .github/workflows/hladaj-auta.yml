@@ -5,7 +5,7 @@ on:
     - cron: "*/30 * * * *"     # každých 30 minút (GitHub to niekedy o pár minút oneskorí)
   push:                         # po každej úprave bota sa hneď spustí
     branches: [main]
-    paths: ["bot/**.py", "bot/model_notes.json", ".github/workflows/**", "requirements.txt"]
+    paths: ["bot/**.py", "bot/model_notes.json", "bot/fb_auta.json", ".github/workflows/**", "requirements.txt"]
   workflow_dispatch:            # tlačidlo "Run workflow" na ručné spustenie
     inputs:
       plne:
