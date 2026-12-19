@@ -262,7 +262,7 @@ class Beh:
         for a in auta:
             hotove = os.path.exists(os.path.join(fotky.PRIECINOK, fotky.priecinok_auta(a["id"]), "hotovo.txt"))
             if not hotove:
-                if novych_fotiek >= 30:
+                if novych_fotiek >= 60:
                     a["foto_lokal"] = []
                     continue
                 novych_fotiek += 1
