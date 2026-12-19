@@ -1,0 +1,6 @@
+venv/
+profil/
+videne.json
+log.txt*
+ladenie/
+__pycache__/

@@ -1,0 +1,43 @@
+PREZERAČ FACEBOOKU NA STAROM NOTEBOOKU – NÁVOD
+
+Čo to robí
+  Notebook každých ~30 minút otvorí Facebook Marketplace (v skrytom prehliadači),
+  vyhľadá autá 300–2000 € s LPG / plyn / hybrid / elektro, otvorí nové inzeráty
+  a pošle ich do databázy appky. Claude ich potom skontroluje podľa pravidiel
+  (docs/pravidla.txt) a bot ich ukáže v appke medzi ostatnými autami.
+
+Čo treba pripraviť
+  1. Notebook s Windows 10/11 (alebo Linux), 64-bit, aspoň 2 GB RAM, internet.
+  2. SAMOSTATNÝ Facebook účet (nie Filipov hlavný) – Facebook môže automatické
+     prezeranie občas obmedziť, nech to neodnesie hlavný účet.
+
+Inštalácia na Windows (raz, ~10 minút)
+  1. Stiahni zložku fb_notebook (ZIP) a rozbaľ ju napr. do C:\fb_notebook
+     (nie do Stiahnuté/Downloads ani na plochu s OneDrive).
+  2. Dvakrát klikni na instaluj.bat.
+     - Ak napíše, že nainštaloval Python, zatvor okno a klikni na instaluj.bat znova.
+  3. Otvorí sa okno prehliadača: prihlás sa do Facebooku (samostatný účet).
+     Potom choď na Marketplace a vľavo nastav polohu, napr. Banská Bystrica,
+     a okruh čo najväčší (aby to pokrylo celé Slovensko).
+     Vráť sa do čierneho okna a stlač Enter.
+  4. Spustí sa skúšobné kolo – vypíše, aké autá našiel (nič ešte neposiela).
+  5. Hotovo. Prezerač beží na pozadí a po každom zapnutí notebooku sa spustí sám
+     (po prihlásení do Windowsu – najlepšie nastaviť Windows bez hesla).
+
+Notebook
+  - Nechaj ho v nabíjačke, zapnutý, pripojený na Wi-Fi.
+  - Veko môže byť zavreté, ak v Nastavenia → Napájanie nastavíš
+    „Pri zatvorení veka: Nerobiť nič“.
+
+Keď niečo nejde
+  - log.txt  – záznam, čo prezerač robil.
+  - Ak je v logu „Facebook nie je prihlásený“ → dvakrát klikni na prihlasenie.bat.
+  - test.bat – jedno skúšobné kolo s výpisom (uloží aj stránky do zložky ladenie,
+    tie môžeš poslať Claudovi na opravu).
+
+Nastavenia (nastavenia.json, netreba meniť)
+  hladane      – hľadané výrazy
+  lokalita     – prázdne = poloha nastavená na Marketplace
+  min_cena / max_cena
+  interval_min – ako často prezerať (minúty)
+  max_detailov – koľko nových inzerátov najviac otvorí za jedno kolo

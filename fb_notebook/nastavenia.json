@@ -1,0 +1,8 @@
+{
+  "hladane": ["lpg", "plyn", "hybrid", "elektromobil", "elektro auto"],
+  "lokalita": "",
+  "min_cena": 300,
+  "max_cena": 2000,
+  "interval_min": 30,
+  "max_detailov": 15
+}
