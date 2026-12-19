@@ -104,6 +104,7 @@ main{padding:14px 14px calc(96px + var(--safe-b))}
   padding:4px 9px;border-radius:var(--r-pill);letter-spacing:.01em}
 .nofoto{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--ink3);font-size:12.5px;font-weight:600;text-align:center;padding:10px}
 .nofoto svg{width:46px;height:46px}
+.gallery.nogal{background:var(--surface2)}.nogal .nofoto{flex:0 0 100%;font-size:15px;gap:14px;padding:70px 24px 40px}.nogal .nofoto svg{width:56px;height:56px}.nogal .btn{flex:none;text-decoration:none;padding:0 20px;height:44px;display:inline-flex;align-items:center;justify-content:center}
 .badge-fb{position:absolute;right:8px;top:8px;background:#1877F2;color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:var(--r-pill)}
 .badge-warn{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.62);color:#fff;font-size:11.5px;font-weight:600;
   padding:4px 8px;border-radius:var(--r-pill);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
@@ -592,8 +593,10 @@ function openDetail(id, push){
   const zav = a.zavady || [];
   $("#d-body").innerHTML = `
     <div class="g-wrap">
-      <div class="gallery" id="gal">${fotky.map((f,i) => img(f, a.nazov + " – fotka " + (i+1), i < 2, zalohy[i])).join("")}</div>
-      ${fotky.length > 1 ? `<span class="g-count" id="gcount">1 / ${fotky.length}</span>` : ""}
+      ${a.foto_auta_v_inzerate
+        ? `<div class="gallery nogal"><div class="nofoto">${CAR_SVG}<span>Predajca tu dal len nálepku, fotky auta sú v inzeráte</span><a class="btn primary" href="${esc(a.url)}" target="_blank" rel="noopener">Pozrieť fotky v inzeráte</a></div></div>`
+        : `<div class="gallery" id="gal">${fotky.map((f,i) => img(f, a.nazov + " – fotka " + (i+1), i < 2, zalohy[i])).join("")}</div>`}
+      ${!a.foto_auta_v_inzerate && fotky.length > 1 ? `<span class="g-count" id="gcount">1 / ${fotky.length}</span>` : ""}
     </div>
     <div class="sheet">
       <h2 class="d-title">${esc(a.nazov)}</h2>
