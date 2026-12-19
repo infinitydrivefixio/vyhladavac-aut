@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T08:06:13+00:00",
+ "aktualizovane": "2026-12-19T08:10:24+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -19,9 +19,6 @@
    "popis": "Automatické zapnutie svetiel - Lightasistent,  Bocné airbagy,  Hlavové opierky vzadu,  Make-up zrkadlo vpravo,  Make-up zrkadlo vpravo a vlavo,  Nárazníky lakované vo farbe karosérie,  Odkladacia schránka pod sed. spolujazdca,  Odkladacia schránka pod sedadlom vodica,  Prachový a pelový filter,  Prídavné reflektory do hmly,  SunSet - zadné sklá s vyšším tónovaním od B-stlpika,  Ukazovatel vonkajšej teploty,  Výškovo a pozdlžne nastavitelný volant,  Výškovo nastavitelné sedadlo vodica,  Športové predné sedadlá",
    "predajca": "1 490 €",
    "stiahnute": "2026-12-19T07:29:04+00:00",
-   "aj_na": [
-    "Autobazar.sk"
-   ],
    "motor": "1.4, 63 kW",
    "prevodovka": "automat",
    "pohon": "benzín + LPG",
@@ -55,8 +52,7 @@
    "foto_lokal": [
     "foto/autobazareu-amlpz0fuqrz/01.jpg"
    ],
-   "nahlad": "foto/autobazareu-amlpz0fuqrz/nahlad.jpg",
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/autobazareu-amlpz0fuqrz/01.jpg"
+   "nahlad": "foto/autobazareu-amlpz0fuqrz/nahlad.jpg"
   },
   {
    "id": "autobazarsk-24329885",
@@ -78,8 +74,8 @@
    "predajca": "Velvet",
    "prevodovka": "5-st. manuál",
    "motor": "1.2, 63 kW",
-   "stiahnute": "2026-12-19T08:05:59+00:00",
-   "galeria_skusena": true,
+   "stiahnute": "2026-12-19T08:10:16+00:00",
+   "galeria_v2": true,
    "aj_na": [
     "Autobazar.eu"
    ],
@@ -144,8 +140,8 @@
    "predajca": "© 2015 - 2026",
    "prevodovka": "5-st. manuál",
    "motor": "1.4, 69 kW",
-   "stiahnute": "2026-12-19T08:06:01+00:00",
-   "galeria_skusena": true,
+   "stiahnute": "2026-12-19T08:10:18+00:00",
+   "galeria_v2": true,
    "pohon": "benzín + LPG",
    "stk": null,
    "ek": null,
@@ -200,8 +196,8 @@
    "predajca": "© 2015 - 2026",
    "prevodovka": "5-st. manuál",
    "motor": "1.4, 66 kW",
-   "stiahnute": "2026-12-19T08:06:07+00:00",
-   "galeria_skusena": true,
+   "stiahnute": "2026-12-19T08:10:22+00:00",
+   "galeria_v2": true,
    "pohon": "benzín + LPG",
    "stk": null,
    "ek": null,
@@ -2625,8 +2621,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 58,
-  "stiahnute_stranky": 24,
+  "trvanie_s": 43,
+  "stiahnute_stranky": 23,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -4068,7 +4064,13 @@
     "dovod": "nechcený model (v50)"
    }
   ],
-  "chyby": [],
-  "nove_teraz": 1
+  "chyby": [
+   "galéria 24329885: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/opel-corsa-1-2-16v-cosmo-2014-benzin-lpg-101-000-km-63-kw-m-5-st-poskodeny-motor/24329885/",
+   "galéria 28563030: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/chevrolet-aveo-lpg/28563030/\nCall log:\n  - navigating to \"https://www.autobazar.sk/foto/ch",
+   "galéria 25976936: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/skoda-roomster-pojazdne-1-4-16v-2009-lpg-benzin-212-tkm-63-kw-m5-diely-v-cene/25976936/\nCa",
+   "galéria 28539201: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/hyundai-ix20-lpg/28539201/\nCall log:\n  - navigating to \"https://www.autobazar.sk/foto/hyun",
+   "galéria 28189860: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.autobazar.sk/foto/peugeot-308-breaksw-peugeot-308sw-automat/28189860/\nCall log:\n  - navigating to \"https://w"
+  ],
+  "nove_teraz": 0
  }
 }
