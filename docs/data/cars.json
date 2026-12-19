@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T09:09:54+00:00",
+ "aktualizovane": "2026-12-19T09:12:07+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -686,89 +686,6 @@
     "foto/bazos-198567857/04.jpg"
    ],
    "nahlad": "foto/bazos-198567857/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198518867",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198518867/predam-mercedes-benz.php",
-   "nazov": "Predam Mercedes-Benz",
-   "cena": 1100,
-   "miesto": "Myjava",
-   "psc": "906 06",
-   "popis_kratky": "Predam Mercedes-Benz W 208, CLK-200, 2L benzin, 100 KW atmosfera, rok vyroby - 1998. Je to automat s 5 - stupnovou prevodkovkou. STK a emisna je do 14.4.2027.. Najazdene ma pravych 180 000 cca km. Vymenene boli brzdy, tlmice predne, sviecky, klinovy remen,tehlica. Gumy maju 2 roky - zimne.\r\nZavady - ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/867/198518867.jpg",
-    "https://www.bazos.sk/img/2/867/198518867.jpg",
-    "https://www.bazos.sk/img/3/867/198518867.jpg",
-    "https://www.bazos.sk/img/4/867/198518867.jpg",
-    "https://www.bazos.sk/img/5/867/198518867.jpg",
-    "https://www.bazos.sk/img/6/867/198518867.jpg",
-    "https://www.bazos.sk/img/7/867/198518867.jpg",
-    "https://www.bazos.sk/img/8/867/198518867.jpg",
-    "https://www.bazos.sk/img/9/867/198518867.jpg"
-   ],
-   "datum": "14.12.2026",
-   "top": false,
-   "kategoria": "mercedes",
-   "popis": "Predam Mercedes-Benz W 208, CLK-200, 2L benzin, 100 KW atmosfera, rok vyroby - 1998. Je to automat s 5 - stupnovou prevodkovkou. STK a emisna je do 14.4.2027.. Najazdene ma pravych 180 000 cca km. Vymenene boli brzdy, tlmice predne, sviecky, klinovy remen,tehlica. Gumy maju 2 roky - zimne.\nZavady - bol burany, nejaky problem s elektrinou alebo s riadiacou jednotkou. Auto ide. Za studena nechce drzat otacky (cca 1 minutu pridavat plyn a potom drzi). Na aute sa da jazdit, je v celku zachovale. Kto je fanusik mercedesov vie aku to ma cenu. My sme dali auto do poriadku po havarii podla svojich moznosti. Predavam ho bud na diely alebo kto si ho chce porobit ako zalubu. Na cene sa da dohodnut pri rychlom jednani. Este jedna vec, auto je original fialovej farby, je tam dana folia vojenskej farby. Je to zapisane. Auto je mi luto dat do srotu, lebo ma malo najazdene a je zachovale. Ludia predavaju vselijake stare sunky za vela penazi a ja by som chcela, aby sa este mercedes zuzitkoval. Mne iba stoji na pozemku. Verim ze cena je prijatelna.",
-   "predajca": "Kornelia",
-   "lat": 48.799078,
-   "lon": 17.468679,
-   "videlo": 443,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:20+00:00",
-   "rok": 1998,
-   "km": null,
-   "motor": "100 kW",
-   "prevodovka": "automat",
-   "pohon": "benzín + LPG",
-   "stk": "04/2027",
-   "ek": "04/2027",
-   "zavady": [
-    "havarované / po nehode",
-    "uvedené chyby (pozri popis)"
-   ],
-   "pohlavie": "žena",
-   "model_kluc": "mercedes-benz",
-   "km_od_ba": 100,
-   "farba": "zelena",
-   "model": {
-    "model": "Mercedes-Benz A-trieda",
-    "vyhody": [
-     "Malé auto s vysokým sedením",
-     "Bezpečnosť"
-    ],
-    "nevyhody": [
-     "Drahšie diely",
-     "W168: problémy so spojkou a motorom 1.4/1.6"
-    ],
-    "diely": "Diely len z Mercedesu – drahšie.",
-    "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
-    "lpg": "Áno, ale montáž zložitejšia."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (04/2027)",
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [
-    "Havarované / po nehode",
-    "Uvedené chyby (pozri popis)"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-198518867/01.jpg",
-    "foto/bazos-198518867/02.jpg",
-    "foto/bazos-198518867/03.jpg",
-    "foto/bazos-198518867/04.jpg",
-    "foto/bazos-198518867/05.jpg",
-    "foto/bazos-198518867/06.jpg",
-    "foto/bazos-198518867/07.jpg",
-    "foto/bazos-198518867/08.jpg",
-    "foto/bazos-198518867/09.jpg"
-   ],
-   "nahlad": "foto/bazos-198518867/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -1972,7 +1889,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 33,
+  "trvanie_s": 34,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -1980,7 +1897,7 @@
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 24
+    "najdene": 23
    },
    {
     "nazov": "Autobazar.sk",
@@ -2020,9 +1937,9 @@
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nechcený model (felicia)": 2,
+   "nechcený model (clk)": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
-   "nechcený model (clk)": 1,
    "nechcený model (mazda 6)": 1,
    "nechcený model (vaz)": 1,
    "nechcený model (c4 1.6)": 1,
@@ -2371,6 +2288,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198524337/predam.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Predam Mercedes-Benz",
+    "cena": 1100,
+    "miesto": "Myjava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198518867/predam-mercedes-benz.php",
+    "dovod": "nechcený model (clk)"
    },
    {
     "nazov": "Predám Mercedes-Benz ML320 W163",
