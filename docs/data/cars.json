@@ -1,6 +1,112 @@
 {
- "aktualizovane": "2026-12-19T09:34:26+00:00",
+ "aktualizovane": "2026-12-19T11:15:35+00:00",
  "auta": [
+  {
+   "id": "bazos-197433237",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/197433237/mercedes-a-15-plyn-benzin.php",
+   "nazov": "Mercedes A 1.5 plyn benzín",
+   "cena": 800,
+   "miesto": "Liptovský Mikuláš",
+   "psc": "032 23",
+   "popis_kratky": "Predám súper autíčko na plyn treba urobiť STK a môže sa jazdiť \r\nAkurát boli dvere buchnute tak sa menili druhé motor tam je druhý nové rozvody sú tam aj oleje a brzdy nové",
+   "fotky": [
+    "https://www.bazos.sk/img/1/237/197433237.jpg",
+    "https://www.bazos.sk/img/2/237/197433237.jpg"
+   ],
+   "datum": "12.11.2026",
+   "top": false,
+   "kategoria": "mercedes",
+   "popis": "Predám súper autíčko na plyn treba urobiť STK a môže sa jazdiť\nAkurát boli dvere buchnute tak sa menili druhé motor tam je druhý nové rozvody sú tam aj oleje a brzdy nové",
+   "predajca": "Maroš",
+   "lat": 49.145716,
+   "lon": 19.514088,
+   "videlo": 608,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T11:15:32+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.5",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "mercedes a",
+   "km_od_ba": 265,
+   "farba": "zlta",
+   "model": {
+    "model": "Mercedes-Benz A-trieda",
+    "vyhody": [
+     "Malé auto s vysokým sedením",
+     "Bezpečnosť"
+    ],
+    "nevyhody": [
+     "Drahšie diely",
+     "W168: problémy so spojkou a motorom 1.4/1.6"
+    ],
+    "diely": "Diely len z Mercedesu – drahšie.",
+    "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
+    "lpg": "Áno, ale montáž zložitejšia."
+   },
+   "vseobecne": {
+    "id": "mercedes-a-w168",
+    "nazov": "Mercedes-Benz A (W168)",
+    "generacia": "1. generácia (W168), 1997–2004",
+    "karoseria": "malé MPV / hatchback",
+    "benzin": [
+     {
+      "motor": "A140 1.4",
+      "kw": 60,
+      "ps": 82,
+      "kod": "M166.940",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "A160 1.6",
+      "kw": 75,
+      "ps": 102,
+      "kod": "M166.960",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "A190 1.9",
+      "kw": 92,
+      "ps": 125,
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "A210 2.1",
+      "kw": 103,
+      "ps": 140
+     }
+    ],
+    "nafta": "A160 CDI, A170 CDI",
+    "podobne": "Vaneo (W414) má rovnaké motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "podľa názvu z inzerátu",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T11:15:32+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-197433237/01.jpg",
+    "foto/bazos-197433237/02.jpg"
+   ],
+   "nahlad": "foto/bazos-197433237/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-197433237/01.jpg"
+  },
   {
    "id": "autobazareu-Amlpz0fuqrZ",
    "zdroj": "Autobazar.eu",
@@ -3229,15 +3335,15 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 39,
+  "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 21
+    "najdene": 22
    },
    {
     "nazov": "Autobazar.sk",
@@ -3255,9 +3361,9 @@
    },
    {
     "nazov": "Facebook (cez Muse)",
-    "ok": true,
+    "ok": false,
     "inzeraty": 0,
-    "poznamka": "zatiaľ od Muse nič neprišlo",
+    "poznamka": "0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
     "najdene": 0
    }
   ],
@@ -3266,7 +3372,7 @@
    "mimo Slovenska": 33,
    "nie je auto (diely/dopyt)": 24,
    "nie je auto (kategória pneumatiky)": 16,
-   "nechcený model (octavia)": 9,
+   "nechcený model (octavia)": 8,
    "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
    "nie je auto (kategória prislusenstvo)": 7,
@@ -3582,14 +3688,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198646794/ford-c-max-16benzinlpg.php",
     "dovod": "nechcený model (c-max)"
-   },
-   {
-    "nazov": "PREDÁM BENZÍN PLYN",
-    "cena": 650,
-    "miesto": "Ružomberok",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198637356/predam-benzin-plyn.php",
-    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Nissan x-Trail T30 2.0 AT 103kw",
@@ -4776,8 +4874,10 @@
     "dovod": "nechcený model (v50)"
    }
   ],
-  "chyby": [],
-  "nove_teraz": 0,
+  "chyby": [
+   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam)."
+  ],
+  "nove_teraz": 1,
   "modely_bez_info": [
    "Honda Accord 6g",
    "Predam"

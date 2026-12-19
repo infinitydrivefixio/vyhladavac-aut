@@ -43,7 +43,8 @@
   "autobazarsk-28563030": "2026-12-19T07:29:04+00:00",
   "autobazarsk-25976936": "2026-12-19T07:29:04+00:00",
   "autobazarsk-28539201": "2026-12-19T07:29:04+00:00",
-  "autobazareu-Amlpz0fuqrZ": "2026-12-19T08:06:09+00:00"
+  "autobazareu-Amlpz0fuqrZ": "2026-12-19T08:06:09+00:00",
+  "bazos-197433237": "2026-12-19T11:15:32+00:00"
  },
  "detaily": {
   "bazos-198354386": {
@@ -1964,32 +1965,50 @@
    "cena": 1490,
    "predajca": "1 490 €",
    "stiahnute": "2026-12-19T07:29:04+00:00"
+  },
+  "bazos-197433237": {
+   "nazov": "Mercedes A 1.5 plyn benzín",
+   "kategoria": "mercedes",
+   "popis": "Predám súper autíčko na plyn treba urobiť STK a môže sa jazdiť\nAkurát boli dvere buchnute tak sa menili druhé motor tam je druhý nové rozvody sú tam aj oleje a brzdy nové",
+   "fotky": [
+    "https://www.bazos.sk/img/1/237/197433237.jpg",
+    "https://www.bazos.sk/img/2/237/197433237.jpg"
+   ],
+   "predajca": "Maroš",
+   "lat": 49.145716,
+   "lon": 19.514088,
+   "psc": "032 23",
+   "miesto": "Liptovský Mikuláš",
+   "cena": 800,
+   "videlo": 608,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T11:15:32+00:00"
   }
  },
  "vyradene": {
   "bazos-198586810": [
    "cena je len záloha/splátka",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:31+00:00"
   ],
   "bazos-198529789": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:31+00:00"
   ],
   "bazos-198524337": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:31+00:00"
   ],
   "bazos-198410618": [
    "nie je auto (kategória voziky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:31+00:00"
   ],
   "bazos-197665114": [
    "nie je auto (kategória karavany)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:31+00:00"
   ],
   "bazos-198650344": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198646827": [
    "nie je auto (kategória pneumatiky)",
@@ -1997,19 +2016,19 @@
   ],
   "bazos-198624910": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198575337": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198568389": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198563943": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198531647": [
    "nie je auto (kategória nahradnidily)",
@@ -2017,11 +2036,11 @@
   ],
   "bazos-198531646": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198463018": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198452438": [
    "nie je auto (kategória pneumatiky)",
@@ -2029,7 +2048,7 @@
   ],
   "bazos-198431877": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198109094": [
    "nie je auto (kategória pneumatiky)",
@@ -2041,31 +2060,31 @@
   ],
   "bazos-197163396": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197027417": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197027416": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-196967412": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198646145": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198632130": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198152963": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198615920": [
    "nie je auto (kategória pneumatiky)",
@@ -2073,11 +2092,11 @@
   ],
   "bazos-198562475": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198037479": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197891936": [
    "nie je auto (kategória pneumatiky)",
@@ -2085,59 +2104,59 @@
   ],
   "bazos-198420671": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198303373": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198256364": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198231956": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197853071": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197846410": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197775794": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197710122": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197650636": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-197344774": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "autobazarsk-28189860": [
    "karoséria Combi",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "autobazarsk-25976936": [
    "karoséria Combi",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:32+00:00"
   ],
   "bazos-198570438": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:31+00:00"
   ],
   "bazos-197675545": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-19T09:34:26+00:00"
+   "2026-12-19T11:15:31+00:00"
   ]
  },
  "prehlady": [
