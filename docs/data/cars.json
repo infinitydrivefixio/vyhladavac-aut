@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T21:57:50+00:00",
+ "aktualizovane": "2026-12-19T23:49:43+00:00",
  "auta": [
   {
    "id": "bazos-198672402",
@@ -525,7 +525,7 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T11:15:32+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197433237/01.jpg",
     "foto/bazos-197433237/02.jpg"
@@ -1054,7 +1054,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "19.12.2026",
+   "datum": "20.12.2026",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -1222,7 +1222,7 @@
     "https://www.bazos.sk/img/8/125/198550125.jpg?t=1797348852",
     "https://www.bazos.sk/img/9/125/198550125.jpg?t=1797348852"
    ],
-   "datum": "19.12.2026",
+   "datum": "20.12.2026",
    "top": true,
    "kategoria": "peugeot",
    "popis": "Predám PEUGEOT 307, r.v.2005, 235 000 km, objem valcov 1587 cm3 , výkon 80 kW,\nPäťrýchlostná prevodovka, benzín + LPG, TK+EK 12/2027. K autu sú zimné plášte na oceľových diskoch a letné na hliníkových. Auto je nepojazdné, má poškodenú riadiacu jednotku. Karoséria AB Hatchback 5dv, farba šedá metalíza.",
@@ -4298,7 +4298,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 10,
+    "inzeraty": 17,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -4323,16 +4323,18 @@
    "nie je auto (diely/dopyt)": 24,
    "nie je auto (kategória pneumatiky)": 17,
    "nechcený model (octavia)": 9,
+   "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
-   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nechcený model (clk)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -4346,7 +4348,7 @@
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
    "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nechcený model (focus 1.6)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -5686,6 +5688,62 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
+    "cena": 1500,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
+    "dovod": "nechcený model (focus 1.6)"
+   },
+   {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -5767,9 +5825,7 @@
    }
   ],
   "chyby": [
-   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam)."
   ],
   "nove_teraz": 0,
   "modely_bez_info": [
