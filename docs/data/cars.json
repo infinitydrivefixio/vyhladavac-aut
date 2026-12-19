@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T08:46:46+00:00",
+ "aktualizovane": "2026-12-19T09:02:25+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -1817,80 +1817,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-197718656",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197718656/mercedes-benz-c200-benzinlpg-120kw.php",
-   "nazov": "Mercedes Benz C200 benzin+lpg 120kw",
-   "cena": 900,
-   "miesto": "Žilina",
-   "psc": "010 01",
-   "popis_kratky": "Predám Mercedes Benz C200 120kw benzin+plyn\r\nPlátna stk/ek\r\nRok výroby 2000\r\nPrasknuté čelne sklo, treba spraviť ručnú brzdu.\r\nBežná korózia, plne pojazdné.\r\nCena 900",
-   "fotky": [
-    "https://www.bazos.sk/img/1/656/197718656.jpg",
-    "https://www.bazos.sk/img/2/656/197718656.jpg",
-    "https://www.bazos.sk/img/3/656/197718656.jpg",
-    "https://www.bazos.sk/img/4/656/197718656.jpg",
-    "https://www.bazos.sk/img/5/656/197718656.jpg",
-    "https://www.bazos.sk/img/6/656/197718656.jpg"
-   ],
-   "datum": "20.11.2026",
-   "top": false,
-   "kategoria": "mercedes",
-   "popis": "Predám Mercedes Benz C200 120kw benzin+plyn\nPlátna stk/ek\nRok výroby 2000\nPrasknuté čelne sklo, treba spraviť ručnú brzdu.\nBežná korózia, plne pojazdné.\nCena 900",
-   "predajca": "Ivan",
-   "lat": 49.224969,
-   "lon": 18.737483,
-   "videlo": 861,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:52+00:00",
-   "rok": 2000,
-   "km": null,
-   "motor": "120 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "hrdza / korózia",
-    "uvedené chyby (pozri popis)"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "mercedes benz",
-   "km_od_ba": 215,
-   "farba": "zlta",
-   "model": {
-    "model": "Mercedes-Benz A-trieda",
-    "vyhody": [
-     "Malé auto s vysokým sedením",
-     "Bezpečnosť"
-    ],
-    "nevyhody": [
-     "Drahšie diely",
-     "W168: problémy so spojkou a motorom 1.4/1.6"
-    ],
-    "diely": "Diely len z Mercedesu – drahšie.",
-    "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
-    "lpg": "Áno, ale montáž zložitejšia."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Hrdza / korózia",
-    "Uvedené chyby (pozri popis)"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-197718656/01.jpg",
-    "foto/bazos-197718656/02.jpg",
-    "foto/bazos-197718656/03.jpg",
-    "foto/bazos-197718656/04.jpg",
-    "foto/bazos-197718656/05.jpg",
-    "foto/bazos-197718656/06.jpg"
-   ],
-   "nahlad": "foto/bazos-197718656/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-197704655",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/197704655/mercedes-b170-benzinlpg.php",
@@ -2181,72 +2107,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-197210010",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197210010/magentis-20l-106kw-lpg.php",
-   "nazov": "Kia Magentis 2.0L 106kw +LPG",
-   "cena": 1300,
-   "miesto": "Žilina",
-   "psc": "010 08",
-   "popis_kratky": "Predám kiu Magentis 2.0L 106kw benzín+lpg rok 2007 \r\nMotor po repase neklepe nebucha reťaz menena pri 350 000....auto má 409000\r\nVymenená spojka .komplet brzdy \r\nAuto má slušnú výbavu : 4x elektrické okná Dažďový senzor cúvacie senzory vyhrievané čelné sklo a kopu ďalšieho  ... STK EK je platná do 2 ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/010/197210010.jpg?t=1797446190",
-    "https://www.bazos.sk/img/2/010/197210010.jpg?t=1797446190",
-    "https://www.bazos.sk/img/3/010/197210010.jpg?t=1797446190",
-    "https://www.bazos.sk/img/4/010/197210010.jpg?t=1797446190",
-    "https://www.bazos.sk/img/5/010/197210010.jpg?t=1797446190",
-    "https://www.bazos.sk/img/6/010/197210010.jpg?t=1797446190",
-    "https://www.bazos.sk/img/7/010/197210010.jpg?t=1797446190",
-    "https://www.bazos.sk/img/8/010/197210010.jpg?t=1797446190"
-   ],
-   "datum": "5.11.2026",
-   "top": false,
-   "kategoria": "kia",
-   "popis": "Predám kiu Magentis 2.0L 106kw benzín+LPG rok 2007\nMotor po repase neklepe nebucha reťaz menena pri 350 000....auto má 409000\nVymenená spojka .komplet brzdy\nAuto má slušnú výbavu : 4x elektrické okná Dažďový senzor cúvacie senzory vyhrievané čelné sklo a kopu ďalšieho  ... STK EK je platná do 25.11.2028 LPG zapísané V TP .....nejaká kozmetika (viď foto ) treba trochu opraviť ...kto vie aké to je auto nebude špekulovať\nTelefón na mňa 0904827248. Na email neodpovedam . Ak sa nedá dovolať pošlite sms",
-   "predajca": "Roman",
-   "lat": 49.213736,
-   "lon": 18.755734,
-   "videlo": 1293,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:01+00:00",
-   "rok": 2007,
-   "km": null,
-   "motor": "2.0, 106 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "11/2028",
-   "ek": "11/2028",
-   "zavady": [
-    "problém s motorom"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "kia magentis",
-   "km_od_ba": 215,
-   "farba": "zlta",
-   "model": null,
-   "vyhody_inzerat": [
-    "Platná STK (11/2028)",
-    "LPG zapísané v technickom preukaze"
-   ],
-   "nevyhody_inzerat": [
-    "Problém s motorom"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-197210010/01.jpg",
-    "foto/bazos-197210010/02.jpg",
-    "foto/bazos-197210010/03.jpg",
-    "foto/bazos-197210010/04.jpg",
-    "foto/bazos-197210010/05.jpg",
-    "foto/bazos-197210010/06.jpg",
-    "foto/bazos-197210010/07.jpg",
-    "foto/bazos-197210010/08.jpg"
-   ],
-   "nahlad": "foto/bazos-197210010/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-197070650",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/197070650/predam-skoda-felicia-13-benzinlpg-rv-2000.php",
@@ -2400,59 +2260,6 @@
     "foto/bazos-198252076/05.jpg"
    ],
    "nahlad": "foto/bazos-198252076/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198121496",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198121496/altea-xl.php",
-   "nazov": "Altea XL",
-   "cena": 1590,
-   "miesto": "Galanta",
-   "psc": "926 01",
-   "popis_kratky": "Predám Seat Altea XL benzín+plyn R.v.2007 naj.215000km. 1.6.,75kw\r\nTel.č.0905454860",
-   "fotky": [
-    "https://www.bazos.sk/img/1/496/198121496.jpg",
-    "https://www.bazos.sk/img/2/496/198121496.jpg",
-    "https://www.bazos.sk/img/3/496/198121496.jpg",
-    "https://www.bazos.sk/img/4/496/198121496.jpg"
-   ],
-   "datum": "2.12.2026",
-   "top": false,
-   "kategoria": "seat",
-   "popis": "Predám Seat Altea XL benzín+plyn\nR.v.2007 naj.215000km. 1.6.,75kw\nTel.č.0905454860",
-   "predajca": "Miloš",
-   "lat": 48.286905,
-   "lon": 17.737427,
-   "videlo": 735,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:06+00:00",
-   "rok": 2007,
-   "km": 215000,
-   "motor": "1.6, 75 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "altea xl",
-   "km_od_ba": 65,
-   "farba": "zelena",
-   "model": null,
-   "vyhody_inzerat": [
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-198121496/01.jpg",
-    "foto/bazos-198121496/02.jpg",
-    "foto/bazos-198121496/03.jpg",
-    "foto/bazos-198121496/04.jpg"
-   ],
-   "nahlad": "foto/bazos-198121496/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -2659,7 +2466,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 45,
+  "trvanie_s": 34,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -2667,12 +2474,12 @@
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 34
+    "najdene": 31
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 17,
+    "inzeraty": 10,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -2696,25 +2503,26 @@
    "mimo Slovenska": 33,
    "nie je auto (diely/dopyt)": 23,
    "nie je auto (kategória pneumatiky)": 17,
-   "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
    "nechcený model (octavia)": 7,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nie je auto (kategória nahradnidily)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
    "nechcený model (astra 1.6)": 1,
-   "nechcený model (focus 1.6)": 1
+   "nechcený model (mercedes c)": 1,
+   "nechcený model (magentis 2.0)": 1,
+   "nechcený model (altea)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -3206,6 +3014,14 @@
     "dovod": "nechcený model (astra 1.6)"
    },
    {
+    "nazov": "Mercedes Benz C200 benzin+lpg 120kw",
+    "cena": 900,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197718656/mercedes-benz-c200-benzinlpg-120kw.php",
+    "dovod": "nechcený model (mercedes c)"
+   },
+   {
     "nazov": "OPEL COMBO",
     "cena": 700,
     "miesto": "Krupina",
@@ -3220,6 +3036,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197350083/predam-dacia-logan.php",
     "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Kia Magentis 2.0L 106kw +LPG",
+    "cena": 1300,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197210010/magentis-20l-106kw-lpg.php",
+    "dovod": "nechcený model (magentis 2.0)"
    },
    {
     "nazov": "Renault Laguna 2.0 Benzin+LPG",
@@ -3276,6 +3100,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198548258/skoda-fabia-2-combi.php",
     "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Altea XL",
+    "cena": 1590,
+    "miesto": "Galanta",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198121496/altea-xl.php",
+    "dovod": "nechcený model (altea)"
    },
    {
     "nazov": "Skoda octavia 2",
@@ -3958,62 +3790,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
-    "cena": 1500,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
-    "dovod": "nechcený model (focus 1.6)"
-   },
-   {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -4094,12 +3870,13 @@
     "dovod": "nechcený model (v50)"
    }
   ],
-  "chyby": [],
+  "chyby": [
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+  ],
   "nove_teraz": 0,
   "modely_bez_info": [
-   "Altea XL",
    "Honda Accord 6g",
-   "Kia Magentis 2.0L 106kw +LPG",
    "PREDÁM BENZÍN PLYN",
    "Predam",
    "Predám: VAZ 2105, rok výroby 1988 motor 1.3 LPG - benzín"

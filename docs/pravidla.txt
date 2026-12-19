@@ -22,6 +22,9 @@ NECHCEM tieto autá:
 - A4 (všetky motory)
 - Fabia Combi (všetky motory)
 - Dacia (všetky motory)
+- Mercedes C (všetky motory)
+- Altea (všetky motory)
+- Magentis 2.0
 - Renault (všetky motory)
 
 Ku každému autu uveď: odkaz na inzerát, cenu, mesto, km od Bratislavy, rok, km, motor, prevodovku,
