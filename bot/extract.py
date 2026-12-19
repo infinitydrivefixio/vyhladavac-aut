@@ -64,13 +64,24 @@ def najdi_km(text):
 def najdi_motor(text):
     t = text or ""
     objem = None
-    m = re.search(r"\b([0-4][\.,]\d)\s*(?:l\b|i\b|mpi|16v|8v|benz|htp|fsi|tsi|vvt|dohc|sohc|ecotec|lpg|\b)", t, re.I)
+    m = re.search(r"(?<![\d\.,])([0-4][\.,]\d)\s*(?:l\b|i\b|mpi|16v|8v|benz|htp|fsi|tsi|vvt|cvvt|dohc|sohc|ecotec|lpg|\b)", t, re.I)
     if m:
         objem = m.group(1).replace(",", ".")
+    else:
+        # objem v cm³, napr. „1396 cm³“ alebo „1598 ccm“ → 1.4 / 1.6
+        m = re.search(r"(?<!\d)(\d{3,4})\s*(?:cm3|cm³|ccm|cm\^3|kubik)", t, re.I)
+        if m and 600 <= int(m.group(1)) <= 4000:
+            objem = f"{int(m.group(1)) / 1000:.1f}"
     kw = None
-    m = re.search(r"(\d{2,3})\s*kw", t, re.I)
-    if m:
-        kw = m.group(1)
+    # „77,20 kW“ = 77 kW (nie 20); berieme celé číslo pred desatinnou čiarkou
+    for m in re.finditer(r"(?<![\d\.,])(\d{2,3})(?:[\.,]\d{1,2})?\s*kw\b", t, re.I):
+        if 25 <= int(m.group(1)) <= 300:
+            kw = m.group(1)
+            break
+    if not kw:
+        m = re.search(r"(?<![\d\.,])(\d{2,3})\s*(?:ps|hp|koní|koni|konskych|k\.s\.)\b", t, re.I)
+        if m and 35 <= int(m.group(1)) <= 400:
+            kw = str(round(int(m.group(1)) * 0.7355))
     casti = []
     if objem:
         casti.append(objem)
@@ -152,7 +163,7 @@ ZAVADY = [
     (r"havarovan|po havarii|po nehode|bur[aá]?n", "havarované / po nehode"),
     (r"hrdz|kor[oó]z", "hrdza / korózia"),
     (r"prevodovk\w*[^.\n]{0,25}(zle|chyb|piskot|hucí|huci|nejde|nefunk)", "problém s prevodovkou"),
-    (r"spojk\w*[^.\n]{0,25}(zabera|zle|vymen|chyb|prekluz)", "spojka na výmenu"),
+    (r"spojk\w*[^.\n]{0,25}(zle|chyb|prekluz|preklz|na vymenu|treba|vymenit|nezabera|slabo|smrdi)|(treba|potrebuje|bude treba)[^.\n]{0,20}spojk", "spojka na výmenu"),
     (r"dočasne vyraden|docasne vyraden|odhl[aá]sen|vyraden\w* z evidencie", "dočasne vyradené / odhlásené"),
     (r"(stk|ek)[^.\n]{0,15}(prepadnut|neplatn)|prepadnut\w*\s+(stk|ek)", "prepadnutá STK/EK"),
     (r"nefunk", "niečo nefunguje (pozri popis)"),

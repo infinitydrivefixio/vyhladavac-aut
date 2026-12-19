@@ -96,13 +96,24 @@ def obohat(a, geokoder=None):
     t = bez_diakritiky(text)
     if re.search(r"(lpg|plyn)\w*[^.\n]{0,30}(zapisan|v tp|v technick)", t):
         plus.append("LPG zapísané v technickom preukaze")
-    m2 = re.search(r"nadrz\w*[^.\n]{0,25}?(20[2-4]\d)", t)
+    m2 = re.search(r"nadrz\w*[^.\n]{0,25}?(20[1-4]\d)", t)
+    veta = ""
     if m2:
+        zac = max(t.rfind(".", 0, m2.start()), t.rfind("\n", 0, m2.start())) + 1
+        veta = t[zac:m2.end() + 40]
+    if m2 and re.search(r"\bnov|menen|vymenen|montovan|osaden", veta):
+        # rok, kedy bola nádrž nová/vymenená – platí 10 rokov
+        do = int(m2.group(1)) + 10
+        if do >= teraz + 2:
+            plus.append(f"LPG nádrž vymenená {m2.group(1)} (platná do {do})")
+        elif do <= teraz:
+            minus.append(f"LPG nádrž treba vymeniť (platnosť {do})")
+    elif m2:
         if int(m2.group(1)) >= teraz + 2:
             plus.append(f"LPG nádrž platná do {m2.group(1)}")
         elif int(m2.group(1)) <= teraz:
             minus.append(f"LPG nádrž treba vymeniť (platnosť {m2.group(1)})")
-    if re.search(r"nova nadrz|novou nadrz|vymenen\w* (lpg |plyn\w* )?nadrz|nadrz\w* (bola )?vymenen", t):
+    if not any("nádrž vymenená" in x for x in plus) and re.search(r"nov\w* (lpg |plynov\w* )?nadrz|vymenen\w* (lpg |plyn\w* )?nadrz|nadrz\w* (bola )?(vy)?menen", t):
         plus.append("Nová LPG nádrž")
     if re.search(r"\b(1\.? ?majitel|prvy majitel)", t):
         plus.append("Prvý majiteľ")
