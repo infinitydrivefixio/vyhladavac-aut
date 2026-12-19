@@ -24,7 +24,7 @@ def nechcem(nazov, popis=""):
     t = bez_diakritiky(nazov)
     plny = bez_diakritiky(f"{nazov} {popis}")
     # keď v názve nie je žiadna značka („PREDÁM BENZÍN PLYN“), model hľadáme aj na začiatku popisu
-    if not re.search(rf"(?<![a-z0-9])({ZNACKY})", t):
+    if not re.search(rf"(?<![a-z0-9])({ZNACKY})", t) or len(re.findall(r"[a-z0-9]+", t)) <= 3:
         t = t + " " + bez_diakritiky((popis or "")[:160])
     for model, motor in config.NECHCEM:
         vzor = rf"(?<![a-z0-9])({bez_diakritiky(model)})(?![a-z0-9])"

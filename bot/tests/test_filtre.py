@@ -102,6 +102,7 @@ def test_nechcene_modely_od_filipa():
     assert filters.nechcem("Kia Magentis 2.0L 106kw +LPG")
     assert filters.nechcem("Mercedes CLK 200 Cupe")
     assert filters.nechcem("Mazda 6 GY")
+    assert filters.nechcem("Predam Mercedes-Benz", "Predam Mercedes-Benz W 208, CLK-200, 2L benzin")
     assert filters.nechcem("PREDÁM BENZÍN PLYN", "PREDÁM TÚTO OCTAVIU PLNE POJAZDNU")
     assert filters.nechcem("Škoda Felícia 1.3")
     assert filters.nechcem("Predam VW Golf 1.6 benzin+Lpg")
