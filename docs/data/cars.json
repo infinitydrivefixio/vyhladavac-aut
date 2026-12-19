@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T09:05:15+00:00",
+ "aktualizovane": "2026-12-19T09:07:21+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -686,73 +686,6 @@
     "foto/bazos-198567857/04.jpg"
    ],
    "nahlad": "foto/bazos-198567857/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198566925",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198566925/skoda-felicia-13-mpi-lpg.php",
-   "nazov": "Škoda Felicia 1.3 MPI LPG",
-   "cena": 999,
-   "miesto": "Bratislava",
-   "psc": "841 04",
-   "popis_kratky": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s lpg .\r\nEK TK 9/2027\n\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
-   "fotky": [
-    "https://www.bazos.sk/img/1/925/198566925.jpg",
-    "https://www.bazos.sk/img/2/925/198566925.jpg",
-    "https://www.bazos.sk/img/3/925/198566925.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predám Škodu Felicia, päťdverový hatchback v bielej farbe s LPG.\nEK TK 9/2027\nVIN: TMBEEF613X5O83539\nNajazdené km: 153000",
-   "predajca": "Janat",
-   "lat": 48.153444,
-   "lon": 17.060448,
-   "videlo": 268,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:13+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.3",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "09/2027",
-   "ek": "09/2027",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "skoda felicia",
-   "km_od_ba": 5,
-   "farba": "zelena",
-   "model": {
-    "model": "Škoda Felicia",
-    "vyhody": [
-     "Veľmi lacná na údržbu",
-     "Jednoduchá technika, opraví sa aj doma",
-     "1.3 MPI s LPG bežne jazdí"
-    ],
-    "nevyhody": [
-     "Starý dizajn a slabá bezpečnosť",
-     "Korózia je takmer istá",
-     "Slabý motor"
-    ],
-    "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
-    "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
-    "lpg": "Bežne s LPG, bez problémov."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (09/2027)",
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-198566925/01.jpg",
-    "foto/bazos-198566925/02.jpg",
-    "foto/bazos-198566925/03.jpg"
-   ],
-   "nahlad": "foto/bazos-198566925/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -1751,72 +1684,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-197875736",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197875736/predam-vw-golf-16-benzinlpg.php",
-   "nazov": "Predam VW Golf 1.6 benzin+Lpg",
-   "cena": 1590,
-   "miesto": "Bratislava",
-   "psc": "821 04",
-   "popis_kratky": "Predam VW Golf 1.6 benzin+Lpg, nova STK a EK do 20.5.2027 najazdenych 350000km\r\n– Najazdené350000 km.\r\n– Vymenené olej a filtre.\r\n– STK a EK do roku 2028.\r\n– Bez hrdze.\r\n– Bezproblémová jednotka LPG - platná do roku 2034.vyhrievané sedadlá\r\nV prípade seriózneho jednania, sa na cene vieme určite doho ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/736/197875736.jpg?t=1796508365",
-    "https://www.bazos.sk/img/2/736/197875736.jpg?t=1796508365",
-    "https://www.bazos.sk/img/3/736/197875736.jpg?t=1796508365"
-   ],
-   "datum": "24.11.2026",
-   "top": false,
-   "kategoria": "volkswagen",
-   "popis": "Predam VW Golf 1.6 benzin+Lpg, nova STK a EK do 20.5.2027 najazdenych 350000km\n– Najazdené350000 km.\n– Vymenené olej a filtre.\n– STK a EK do roku 2028.\n– Bez hrdze.\n– Bezproblémová jednotka LPG - platná do roku 2034.vyhrievané sedadlá\nV prípade seriózneho jednania, sa na cene vieme určite dohodnúť.\nV prípade záujmu pošlem kompletnú videoprezentáciu do sms.\nCena : 1990,- €.\nT.č. : 0949 890 595.\npíšte cez WhatsApp!",
-   "predajca": "IXA",
-   "lat": 48.170639,
-   "lon": 17.147464,
-   "videlo": 1161,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:50+00:00",
-   "rok": 1990,
-   "km": 350000,
-   "motor": "1.6",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "05/2027",
-   "ek": "05/2027",
-   "zavady": [],
-   "pohlavie": "žena",
-   "model_kluc": "vw golf",
-   "km_od_ba": 5,
-   "farba": "zelena",
-   "model": {
-    "model": "Volkswagen Golf IV / V",
-    "vyhody": [
-     "Diely všade",
-     "1.6 8V (AKL/AEE/BFQ) je na LPG výborný"
-    ],
-    "nevyhody": [
-     "Pri tejto cene vysoké km",
-     "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné"
-    ],
-    "diely": "Golf IV = Bora, Octavia I, Seat Leon I/Toledo II, Audi A3 8L. Golf V = Octavia II, Leon II, Audi A3 8P.",
-    "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky).",
-    "lpg": "8V motory ideálne; FSI radšej nie."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (05/2027)",
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [
-    "Veľa najazdené (350 000 km)"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-197875736/01.jpg",
-    "foto/bazos-197875736/02.jpg"
-   ],
-   "nahlad": "foto/bazos-197875736/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-197704655",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/197704655/mercedes-b170-benzinlpg.php",
@@ -2004,13 +1871,10 @@
    "km_od_ba": 245,
    "farba": "zlta",
    "model": {
-    "model": "Hyundai i30 / Kia cee'd (okrem cee'd 1.6)",
+    "model": "Hyundai i30 / Kia cee'd",
     "vyhody": [
      "Dobrá výbava",
      "Spoľahlivé"
-    ],
-    "nevyhody": [
-     "Pozor len pri verzii 1.6: je to ten istý motor ako Kia Ceed 1.6, ktorý máš v Nechcem"
     ],
     "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
     "fora": "1.4 CVVT je najmenej problémový.",
@@ -2099,84 +1963,6 @@
     "foto/bazos-197248739/03.jpg"
    ],
    "nahlad": "foto/bazos-197248739/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197070650",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197070650/predam-skoda-felicia-13-benzinlpg-rv-2000.php",
-   "nazov": "Škoda Felícia 1.3 benzín+LPG r.v. 2000",
-   "cena": 300,
-   "miesto": "Banská Bystrica",
-   "psc": "974 01",
-   "popis_kratky": "Predam nepojazdnú Škodu Felíciu 1.3. Nefunkčný prívod paliva z nádrže. benzín+lpg /nefunkčné/. STK,EK platná 4/2028. Mám aj letné pneu na diskoch, náhradné svetlomety. Iba s prepisom. Dohoda možná. Auto sa nachádza v Banskej Bystrici.\r\nKed nezdviham telefon prosim písat správu.\r\n\r\nVIN: TMBEFF613Y7269 ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/650/197070650.jpg?t=1794157233",
-    "https://www.bazos.sk/img/2/650/197070650.jpg?t=1794157233",
-    "https://www.bazos.sk/img/3/650/197070650.jpg?t=1794157233",
-    "https://www.bazos.sk/img/4/650/197070650.jpg?t=1794157233",
-    "https://www.bazos.sk/img/5/650/197070650.jpg?t=1794157233",
-    "https://www.bazos.sk/img/6/650/197070650.jpg?t=1794157233"
-   ],
-   "datum": "1.11.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predam nepojazdnú Škodu Felíciu 1.3. Nefunkčný prívod paliva z nádrže. Benzín+LPG/nefunkčné/. STK,EK platná 4/2028. Mám aj letné pneu na diskoch, náhradné svetlomety. Iba s prepisom. Dohoda možná. Auto sa nachádza v Banskej Bystrici.\nKed nezdviham telefon prosim písat správu.\nVIN: TMBEFF613Y7269745\nNajazdené km: 220000",
-   "predajca": "Julius Hubinský",
-   "lat": 48.737682,
-   "lon": 19.145994,
-   "videlo": 2247,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:03+00:00",
-   "rok": 2000,
-   "km": null,
-   "motor": "1.3",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "04/2028",
-   "ek": "04/2028",
-   "zavady": [
-    "nepojazdné",
-    "niečo nefunguje (pozri popis)"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "skoda felicia",
-   "km_od_ba": 210,
-   "farba": "zlta",
-   "model": {
-    "model": "Škoda Felicia",
-    "vyhody": [
-     "Veľmi lacná na údržbu",
-     "Jednoduchá technika, opraví sa aj doma",
-     "1.3 MPI s LPG bežne jazdí"
-    ],
-    "nevyhody": [
-     "Starý dizajn a slabá bezpečnosť",
-     "Korózia je takmer istá",
-     "Slabý motor"
-    ],
-    "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
-    "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
-    "lpg": "Bežne s LPG, bez problémov."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (04/2028)"
-   ],
-   "nevyhody_inzerat": [
-    "Nepojazdné",
-    "Niečo nefunguje (pozri popis)"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-197070650/01.jpg",
-    "foto/bazos-197070650/02.jpg",
-    "foto/bazos-197070650/03.jpg",
-    "foto/bazos-197070650/04.jpg",
-    "foto/bazos-197070650/05.jpg",
-    "foto/bazos-197070650/06.jpg"
-   ],
-   "nahlad": "foto/bazos-197070650/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -2461,7 +2247,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
+  "trvanie_s": 36,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -2469,7 +2255,7 @@
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 31
+    "najdene": 28
    },
    {
     "nazov": "Autobazar.sk",
@@ -2508,11 +2294,13 @@
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
+   "nechcený model (felicia)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
+   "nechcený model (golf 1.6)": 1,
    "nechcený model (astra 1.6)": 1,
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
@@ -2785,6 +2573,14 @@
     "dovod": "mimo Slovenska"
    },
    {
+    "nazov": "Škoda Felicia 1.3 MPI LPG",
+    "cena": 999,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198566925/skoda-felicia-13-mpi-lpg.php",
+    "dovod": "nechcený model (felicia)"
+   },
+   {
     "nazov": "Ford C-Max 1.6Benzín+LPG",
     "cena": 1650,
     "miesto": "Trebišov",
@@ -3001,6 +2797,14 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
+    "nazov": "Predam VW Golf 1.6 benzin+Lpg",
+    "cena": 1590,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197875736/predam-vw-golf-16-benzinlpg.php",
+    "dovod": "nechcený model (golf 1.6)"
+   },
+   {
     "nazov": "Opel Astra H Kombi 1.6 LPG | 2013 |",
     "cena": 1650,
     "miesto": "Nitra",
@@ -3055,6 +2859,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197126681/ford-c-max.php",
     "dovod": "nechcený model (c-max)"
+   },
+   {
+    "nazov": "Škoda Felícia 1.3 benzín+LPG r.v. 2000",
+    "cena": 300,
+    "miesto": "Banská Bystrica",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197070650/predam-skoda-felicia-13-benzinlpg-rv-2000.php",
+    "dovod": "nechcený model (felicia)"
    },
    {
     "nazov": "Jeep compass",

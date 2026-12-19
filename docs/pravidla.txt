@@ -25,6 +25,8 @@ NECHCEM tieto autá:
 - Mercedes C (všetky motory)
 - Altea (všetky motory)
 - Magentis 2.0
+- Felicia (všetky motory)
+- Golf 1.6
 - Renault (všetky motory)
 
 Ku každému autu uveď: odkaz na inzerát, cenu, mesto, km od Bratislavy, rok, km, motor, prevodovku,
