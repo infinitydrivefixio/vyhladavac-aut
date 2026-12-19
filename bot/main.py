@@ -219,6 +219,8 @@ class Beh:
             zdroj_ok = ok_zdroje.get(a.get("zdroj"), False)
             if self.plne and zdroj_ok:
                 continue      # pri plnom prehľade zmizlo z webu = predané / zmazané
+            if self.predfilter(a) or self.plny_filter(a):
+                continue      # pravidlá sa medzitým zmenili
             vysledok[iid] = a
 
         # zlúč rovnaké autá z viacerých webov (rovnaký názov + cena)

@@ -63,7 +63,7 @@ NIE_TYP_AUTA = [
     r"\bavant\b", r"\bsw\b",
     # SUV a terénne
     r"\bsuv\b", r"\b4x4\b", r"\bkodiaq\b", r"\bkaroq\b", r"\byeti\b", r"\bsportage\b", r"\btucson\b",
-    r"\bsanta ?fe\b", r"\bix35\b", r"\bqashqai\b", r"\bx-?trail\b", r"\brav ?4\b", r"\bcr-?v\b",
+    r"\bsanta ?fe\b", r"\bix35\b", r"\bqashqai\b", r"\bx-?trail\b", r"\bra[vw] ?4\b", r"\blincoln\b", r"\bnavigator\b", r"\bhummer\b", r"\bcadillac\b", r"\bcr-?v\b",
     r"\bkuga\b", r"\bxc ?\d0\b", r"\boutlander\b", r"\bpajero\b", r"\bgrand vitara\b",
     r"\btouareg\b", r"\btiguan\b", r"\bq[3578]\b", r"\bx[1356]\b", r"\bmercedes.{0,15}\b(ml|gl[ack]?) ?\d",
     r"\bcaptiva\b", r"\bfreelander\b", r"\bdiscovery\b", r"\brange rover\b", r"\bcayenne\b",
@@ -88,6 +88,10 @@ NIE_JE_AUTO = [
     r"^\s*lpg (sada|nádrž|nadrz|redukt|systém|komplet)", r"^\s*nádrž", r"^\s*multiventil",
     r"\bkúpim\b", r"\bkupim\b", r"\bhľadám\b", r"\bhladam\b", r"\bvýkup\b", r"\bvykup\b",
     r"\bna diely\b", r"\bna náhradné diely\b", r"\bvýmena za\b",
+    r"\begr\b", r"\bventil\b", r"kompresor", r"^\s*turbo\b", r"john ?deere", r"\bštartér", r"\bstarter\b",
+    r"\balternátor", r"\bkatalyzátor", r"\bnádrž\b", r"\btlmiče?\b", r"\bdisky\b", r"\bpneumatik",
+    r"\bsvetl[oá]\b", r"\bnárazník", r"\bnaraznik", r"\bdvere\b", r"\bsedačk", r"\briadiaca jednotka", r"\bkábel",
+    r"\bbatéria\b", r"\bnabíjačk",
 ]
 
 # Podvodné/splátkové ceny (napr. "stačí mať 1.899 € + splátka")
