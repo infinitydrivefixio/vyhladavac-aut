@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T09:21:24+00:00",
+ "aktualizovane": "2026-12-19T09:23:05+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -1857,7 +1857,7 @@
     ],
     "motor": "1.8 T GTI – 110 kW (≈ 150 k), kód BJX",
     "motor_isty": true,
-    "urcenie": "podľa fotiek – Polo 9N3 GTI (2005–2009)",
+    "urcenie": "podľa fotiek – Polo 9N3 GTI (2006–2009)",
     "poznamka": "V inzeráte je rok 2000, ale na fotkách je Polo GTI 9N3 vyrábané 2006–2009 – s ním sedí aj motor 1.8 T 110 kW. Polo z roku 2000 vyzerá inak, tak si rok over v TP."
    },
    "vyhody_inzerat": [
@@ -3229,7 +3229,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 39,
+  "trvanie_s": 36,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -3242,7 +3242,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 17,
+    "inzeraty": 10,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -3267,11 +3267,10 @@
    "nie je auto (diely/dopyt)": 24,
    "nie je auto (kategória pneumatiky)": 16,
    "nechcený model (octavia)": 9,
-   "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (dacia)": 3,
@@ -3279,7 +3278,6 @@
    "nechcený model (passat)": 3,
    "nechcený model (felicia)": 2,
    "nechcený model (clk)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -3292,7 +3290,7 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (altea)": 1,
    "nie je auto (kategória nahradnidily)": 1,
-   "nechcený model (focus 1.6)": 1
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -4640,62 +4638,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
-    "cena": 1500,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
-    "dovod": "nechcený model (focus 1.6)"
-   },
-   {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -4776,7 +4718,10 @@
     "dovod": "nechcený model (v50)"
    }
   ],
-  "chyby": [],
+  "chyby": [
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+  ],
   "nove_teraz": 0,
   "modely_bez_info": [
    "Honda Accord 6g",
