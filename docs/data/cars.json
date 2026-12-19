@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T20:59:06+00:00",
+ "aktualizovane": "2026-12-19T21:57:50+00:00",
  "auta": [
   {
    "id": "bazos-198672402",
@@ -82,7 +82,96 @@
     ],
     "aktualizovane": "2026-12-19"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60,
+      "tento": true
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68,
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW, 1.4 16V 55 kW, 1.4 16V 59 kW, 1.4 16V 74 kW",
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Fabia I sedan (6Y): štvordverová karoséria s kufrom, zadné svetlá a nápis FABIA na veku kufra 1. generácie",
+    "poznamka": "Rok v inzeráte chýba (sedan sa vyrábal približne 2000–2007) a z fotiek sa nedá isto povedať, či je pred faceliftom alebo po ňom. „1.4i“ môže byť 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW, od 2006 aj 59 kW) – výkon a kód motora over v TP. Predajca píše, že LPG nie je zapísané v TP."
+   },
    "vyhody_inzerat": [
     "LPG zapísané v technickom preukaze"
    ],
@@ -99,8 +188,7 @@
     "foto/bazos-198672402/03.jpg"
    ],
    "nahlad": "foto/bazos-198672402/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198672402/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198670351",
@@ -139,8 +227,166 @@
    "model_kluc": "volvo s80",
    "km_od_ba": 215,
    "farba": "zlta",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Volvo S80 I",
+    "vyhody": [
+     "Priestranný a pohodlný sedan, prehľadné ovládanie",
+     "Dobrá ochrana proti hrdzi (TÜV ju hodnotil veľmi dobre)",
+     "T6: silný 6-valec biturbo 200 kW"
+    ],
+    "nevyhody": [
+     "T6 má len 4-stupňový automat GM, ktorý na tento výkon nestačí – časté opravy",
+     "Drahšie diely a údržba, treba dobrého mechanika na Volvo",
+     "Veľa kusov v zlom technickom stave"
+    ],
+    "poruchy": [
+     "T6: automat GM 4T65E – menič, diferenciál, natiahnutá reťaz v prevodovke, prehrievanie",
+     "T6 2.9: variátory vačiek presakujú olej, rozvodový remeň nemusí vydržať predpísaný interval (pri pretrhnutí sa ohnú ventily)",
+     "Prehrievanie motora – zanesený chladič, slabý ventilátor a jeho riadiaca jednotka",
+     "Zadná viacprvková náprava (veľa silentblokov), uloženia stabilizátora, koncovky tyčí",
+     "Modul ABS – studené spoje, elektronika sedadiel a palubná elektronika"
+    ],
+    "diely": "Platforma P2 – veľa dielov spoločných s Volvo S60 I, V70 II a XC90 I (T6 2.9 je aj v XC90).",
+    "fora": "Auto Świat dáva S80 I hodnotenie 3+ a odporúča skôr 2.4 alebo 2.5T; ruské skúsenosti označujú T6 za jedinú vyslovene zlú voľbu kvôli automatu a nákladom na údržbu. Nemecký Auto Bild chváli priestor a ochranu proti hrdzi, ale sťažuje sa na opotrebenie interiéru a drahé diely.",
+    "lpg": "Z výroby existovala len 2.4 Bi-Fuel (103 kW). Pri T6 s dodatočným LPG nemám overené skúsenosti – dôležitý je stav montáže a nádrže (v tomto inzeráte treba nádrž meniť).",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Volvo S80 I (1998–2006)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volvo-s80-i-1998-2006-tak-ale-potrzebny-dobry-mechanik/r6kwmst"
+     },
+     {
+      "nazov": "autobild.de – Volvo S80 (ab 1998)",
+      "url": "https://www.autobild.de/artikel/volvo-s80-ab-1998--43321.html"
+     },
+     {
+      "nazov": "kolesa.ru – Volvo S80 I s nájazdom: podvozok, prevodovky, motory",
+      "url": "https://www.kolesa.ru/article/volvo-s80-i-s-probegom-22-saylentbloka-zadney-podveski-i-opasnaya-turboshesterka"
+     },
+     {
+      "nazov": "mymotorlist.com – motor Volvo B6294T",
+      "url": "https://mymotorlist.com/engines/volvo/b6294t/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": {
+    "id": "volvo-s80-1",
+    "nazov": "Volvo S80 I (TS/184)",
+    "generacia": "1. generácia, 1998–2006 (facelift 2003)",
+    "karoseria": "sedan",
+    "benzin": [
+     {
+      "motor": "2.0 T 20V",
+      "kw": 120,
+      "ps": 163,
+      "kod": "B5204T4"
+     },
+     {
+      "motor": "2.0 T 20V",
+      "kw": 132,
+      "ps": 180,
+      "kod": "B5204T5"
+     },
+     {
+      "motor": "2.0 T5 20V",
+      "kw": 166,
+      "ps": 226,
+      "kod": "B5204T3"
+     },
+     {
+      "motor": "2.4 20V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "B5244S2",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.4 20V",
+      "kw": 125,
+      "ps": 170,
+      "kod": "B5244S",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.4 Bi-Fuel (LPG z výroby)",
+      "kw": 103,
+      "ps": 140,
+      "kod": "B5244SG",
+      "pozn": "od 2001"
+     },
+     {
+      "motor": "2.4 T 20V",
+      "kw": 147,
+      "ps": 200,
+      "kod": "B5244T3"
+     },
+     {
+      "motor": "2.5 T 20V",
+      "kw": 154,
+      "ps": 209,
+      "kod": "B5254T2",
+      "pozn": "od 2003 (po facelifte)"
+     },
+     {
+      "motor": "2.9 24V",
+      "kw": 144,
+      "ps": 196,
+      "kod": "B6294S2",
+      "tento": true
+     },
+     {
+      "motor": "2.9 24V",
+      "kw": 147,
+      "ps": 200,
+      "kod": "B6294S",
+      "tento": true
+     },
+     {
+      "motor": "2.8 T6 biturbo",
+      "kw": 200,
+      "ps": 272,
+      "kod": "B6284T",
+      "pozn": "1998–2001, len automat"
+     },
+     {
+      "motor": "2.9 T6 biturbo",
+      "kw": 200,
+      "ps": 272,
+      "kod": "B6294T",
+      "rozvody": "remeň",
+      "pozn": "2001–2006, len automat",
+      "tento": true
+     }
+    ],
+    "nafta": "2.4 D / D5 (5-valec Volvo), do 2001 aj 2.5 TDI od Audi",
+    "podobne": "Platforma P2 – spoločné diely s Volvo S60 I, V70 II a XC70/XC90 I (motory 2.4/2.5T a T6 2.9 aj v XC90).",
+    "zdroje": [
+     {
+      "nazov": "cesomot.cz – motorizácie Volvo S80 I (184)",
+      "url": "https://www.cesomot.cz/nahradni-motorove-dily-na-osobni-auta/volvo/s80-i-184-1998"
+     },
+     {
+      "nazov": "auto-data.net – Volvo S80 2.8 T6 (B6284T)",
+      "url": "https://www.auto-data.net/en/volvo-s80-2.8-24v-t6-272hp-9379"
+     },
+     {
+      "nazov": "autodata1.com – Volvo S80 facelift 2003 2.9 T6 (B6294T, 200 kW)",
+      "url": "https://www.autodata1.com/en/car/volvo/s80/s80-facelift-2003-29-t6-24v-272-hp-automatic/m:amp"
+     },
+     {
+      "nazov": "mymotorlist.com – motor Volvo B6294T",
+      "url": "https://mymotorlist.com/engines/volvo/b6294t/"
+     },
+     {
+      "nazov": "matthewsvolvosite.com – S80 (T6 2.8 / 2.9)",
+      "url": "https://www.matthewsvolvosite.com/s80/"
+     }
+    ],
+    "motor": "Jeden z týchto: 2.9 24V 144 kW, 2.9 24V 147 kW, 2.9 T6 biturbo 200 kW",
+    "motor_isty": false,
+    "urcenie": "z inzerátu (S80 T6, 2.9 biturbo, Geartronic) a fotky – sedan S80 1. generácie",
+    "poznamka": "Rok v inzeráte chýba. T6 s objemom 2.9 (B6294T, 200 kW) sa vyrábal približne 2001–2006; staršie T6 (1998–2001) mali 2.8 biturbo B6284T s rovnakým výkonom – ktorý motor auto naozaj má, over v TP. Z jednej fotky zboku sa nedá isto určiť, či je pred faceliftom (2003) alebo po ňom."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
     "Dočasne vyradené / odhlásené",
@@ -152,8 +398,7 @@
     "foto/bazos-198670351/01.jpg"
    ],
    "nahlad": "foto/bazos-198670351/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198670351/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197433237",
@@ -322,15 +567,32 @@
     "model": "Škoda Roomster",
     "vyhody": [
      "Priestranná, ale malá",
-     "Diely spoločné s Fabiou II"
+     "Diely spoločné s Fabiou II",
+     "Variabilné zadné sedadlá VarioFlex a veľký kufor",
+     "Podvozok sa opravuje lacno a ľahko"
     ],
     "nevyhody": [
      "1.2 HTP slabý s reťazou",
-     "Väčšia spotreba ako Fabia"
+     "Väčšia spotreba ako Fabia",
+     "1.4 16V je ťahavý až vo vyšších otáčkach, reálne okolo 7 l/100 km",
+     "Citlivý na bočný vietor, len 5-stupňové prevodovky"
+    ],
+    "poruchy": [
+     "1.4 16V: rozvodový remeň meniť zhruba každých 90 000 km, ideálne aj s vodnou pumpou",
+     "1.4 16V: občas cievky a nerovnomerný chod – väčšinou to vyriešil update softvéru",
+     "Opotrebované silentbloky predných ramien, klepajúce tyčky stabilizátora, vôľa v uložení zadnej nápravy",
+     "Korózia zadného dielu výfuku"
     ],
     "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
-    "fora": "Majitelia chvália priestor; najlepšia voľba je 1.4 16V alebo 1.6 16V.",
-    "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily."
+    "fora": "Autojournal v teste ojazdenky chváli priestor, ovládanie a ľahké opravy podvozku; z benzínov je 1.4 16V lepšia voľba ako 3-valec 1.2 HTP, ktorému vyčítajú spoľahlivosť.",
+    "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily.",
+    "zdroje": [
+     {
+      "nazov": "autojournal.cz – Test ojetiny Škoda Roomster",
+      "url": "https://www.autojournal.cz/test-ojetiny-skoda-roomster/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
    },
    "vseobecne": {
     "id": "skoda-roomster-5j",
@@ -447,15 +709,40 @@
     "model": "Opel Corsa C / D",
     "vyhody": [
      "Veľa áut na trhu, lacné diely",
-     "Nízka spotreba, LPG častá úprava"
+     "Nízka spotreba, LPG častá úprava",
+     "Karoséria Corsy D dobre odoláva hrdzi (12-ročná záruka proti prehrdzaveniu)"
     ],
     "nevyhody": [
      "1.2/1.4 Twinport: EGR ventil a rozvodová reťaz",
-     "Easytronic (polo-automat) robí problémy"
+     "Easytronic (polo-automat) robí problémy",
+     "Motory majú sklon brať olej",
+     "Kvalita manuálnej prevodovky je priemerná – hlučné ložiská"
+    ],
+    "poruchy": [
+     "1.2 16V: natiahnutá rozvodová reťaz (hrkot po studenom štarte) – podľa servisov sa objavuje okolo 80 000–120 000 km",
+     "Termostat – kúrenie slabo hreje, motor nedosiahne teplotu",
+     "Zanesená škrtiaca klapka / EGR – nerovnomerný voľnobeh",
+     "Ložiská manuálnej prevodovky, hlučnosť v niektorých rýchlostiach",
+     "Elektrický posilňovač riadenia, motorčeky okien, centrálne zamykanie, prasknuté pružiny"
     ],
     "diely": "Corsa D zdieľa platformu s Fiat Grande Punto / Punto Evo; Corsa C s Opel Meriva A a Combo C.",
-    "fora": "Na fórach sa veľa rieši rozvodová reťaz a hrkot pri štarte (Z12XEP/Z14XEP); vyhnúť sa Easytronicu.",
-    "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok."
+    "fora": "Nemecký test ojazdenky Corsy D chváli nenáročnú a odolnú konštrukciu, ale upozorňuje na reťaze a spotrebu oleja; ruské skúsenosti radia vyhnúť sa Easytronicu a počítať s výmenou termostatu.",
+    "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok.",
+    "zdroje": [
+     {
+      "nazov": "autobild.de – Opel Corsa D Gebrauchtwagen-Test",
+      "url": "https://www.autobild.de/artikel/opel-corsa-d-gebrauchtwagen-test-4560512.html"
+     },
+     {
+      "nazov": "zr.ru – Opel Corsa D (2007–2014): poruchy",
+      "url": "https://www.zr.ru/content/articles/931750-opel-corsa-d-2007-2014-neispravnosti/"
+     },
+     {
+      "nazov": "autodoc.co.uk – Problems with the Opel Corsa D",
+      "url": "https://www.autodoc.co.uk/info/problems-with-the-opel-corsa-d"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
    },
    "vseobecne": {
     "id": "opel-corsa-d",
@@ -796,15 +1083,35 @@
     "model": "Opel Meriva A",
     "vyhody": [
      "Priestranná, vysoké sedenie",
-     "Technika z Corsy C – lacné diely"
+     "Technika z Corsy C – lacné diely",
+     "Podľa TÜV patrila medzi spoľahlivejšie autá svojho veku"
     ],
     "nevyhody": [
      "1.6 16V / 1.8: termostat, cievky",
-     "Easytronic problémový"
+     "Easytronic problémový",
+     "Vŕzgajúce plasty, predné sedadlá bez bočného vedenia"
+    ],
+    "poruchy": [
+     "1.4 Twinport: rozvodová reťaz sa naťahuje pri zanedbanej výmene oleja a krátkych jazdách – hrkot po studenom štarte je varovanie",
+     "Presakujúci snímač tlaku oleja – olej môže vzlínať po kábli až do riadiacej jednotky",
+     "Cievky zapaľovania (nerovnomerný chod, strata výkonu)",
+     "Presakujúca vodná pumpa pri 16V motoroch",
+     "Hrdza na hranách dverí, porucha centrálneho zamykania, prerušené káble v piatych dverách"
     ],
     "diely": "Postavená na Opel Corsa C – veľa dielov spoločných.",
-    "fora": "1.4 Twinport s LPG je najčastejšia kombinácia; kontrolovať reťaz.",
-    "lpg": "Bežné, bez väčších problémov."
+    "fora": "Auto.cz chváli Merivu A za spoľahlivosť a priestor; nemecké rady pri 1.4 Twinport zdôrazňujú stav reťaze a pri Easytronicu rýchle opotrebenie spojky v meste.",
+    "lpg": "Bežné, bez väčších problémov.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Opel Meriva (2003–): Spoľahlivý priestor",
+      "url": "https://www.auto.cz/opel-meriva-2003-dosud-spolehlivy-prostor-1804"
+     },
+     {
+      "nazov": "gebrauchtwagenberater.de – Opel Meriva A Probleme",
+      "url": "https://gebrauchtwagenberater.de/opel-meriva-a-probleme/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
    },
    "vseobecne": {
     "id": "opel-meriva-a",
@@ -1319,6 +1626,14 @@
      },
      {
       "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
       "kw": 74,
       "ps": 101,
       "kod": "AUB / BBZ",
@@ -1337,6 +1652,14 @@
      {
       "nazov": "auto-data.net – technické údaje",
       "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
      }
     ],
     "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
@@ -1498,6 +1821,14 @@
      },
      {
       "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
       "kw": 74,
       "ps": 101,
       "kod": "AUB / BBZ",
@@ -1516,6 +1847,14 @@
      {
       "nazov": "auto-data.net – technické údaje",
       "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
      }
     ],
     "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
@@ -1971,15 +2310,40 @@
     "model": "Volkswagen Polo (9N / 6R)",
     "vyhody": [
      "Kvalitné spracovanie",
-     "Diely zhodné s Fabiou a Ibizou – lacné"
+     "Diely zhodné s Fabiou a Ibizou – lacné",
+     "Veľa kusov na trhu a dobrá dostupnosť servisu",
+     "GTI 1.8 T (110 kW) je vzácna a žiadaná verzia"
     ],
     "nevyhody": [
      "1.2 3-valec – reťaz",
-     "1.4 16V môže brať olej"
+     "1.4 16V môže brať olej",
+     "Pred faceliftom (2005) mäkký podvozok",
+     "GTI 1.8 T reálne míňa okolo 10 l/100 km"
+    ],
+    "poruchy": [
+     "1.2 HTP: naťahovanie rozvodovej reťaze, hrkot po studenom štarte – pri preskočení hrozí stret ventilov s piestami",
+     "1.2 HTP 6V (40 kW): prepálené výfukové ventily (nestabilný voľnobeh) – rizikovejší ako 12V (47 kW)",
+     "1.2 HTP: občas cievky, zanesená škrtiaca klapka a EGR",
+     "Predné zavesenie – najčastejšia typická porucha podľa nemeckých kupných rád"
     ],
     "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
-    "fora": "Fóra odporúčajú 1.4 16V s overenou spotrebou oleja; 1.2 len so servisnou históriou reťaze.",
-    "lpg": "1.4 16V s LPG bežne; kontrola ventilov."
+    "fora": "České weby o 1.2 HTP: šesťventil je najrizikovejší, lepší je 12V; motor beží horúco, preto servisy radia meniť olej častejšie a pýtať sa na výmenu reťaze. Poľské testy odporúčajú skôr 1.4 a za 3-valec dávajú mínus. Nemecké rady: po facelifte (2005) je tuhší podvozok, GTI je vzácne a drží cenu.",
+    "lpg": "1.4 16V s LPG bežne; kontrola ventilov.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Motor 1.2 HTP: prečo má zlú povesť",
+      "url": "https://autotrip.cz/?p=54206"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Volkswagen Polo IV (2001–09)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-polo-iv-2001-09-nasza-ocena/0cjv57p"
+     },
+     {
+      "nazov": "autoscout24.de – Gebrauchtwagen-Kaufberater VW Polo (2001–2009)",
+      "url": "https://www.autoscout24.de/informieren/testberichte/volkswagen/polo/gebrauchtwagen-kaufberater-vw-polo-2001-2009/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
    },
    "vseobecne": {
     "id": "vw-polo-9n",
@@ -2365,6 +2729,14 @@
      },
      {
       "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
       "kw": 74,
       "ps": 101,
       "kod": "AUB / BBZ",
@@ -2383,6 +2755,14 @@
      {
       "nazov": "auto-data.net – technické údaje",
       "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
      }
     ],
     "motor": "Jeden z týchto: 1.2 HTP 6V 40 kW, 1.2 HTP 12V 47 kW",
@@ -3054,6 +3434,14 @@
      },
      {
       "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
       "kw": 74,
       "ps": 101,
       "kod": "AUB / BBZ",
@@ -3072,6 +3460,14 @@
      {
       "nazov": "auto-data.net – technické údaje",
       "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
      }
     ],
     "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW",
@@ -3222,6 +3618,14 @@
      },
      {
       "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
       "kw": 74,
       "ps": 101,
       "kod": "AUB / BBZ",
@@ -3240,6 +3644,14 @@
      {
       "nazov": "auto-data.net – technické údaje",
       "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
      }
     ],
     "motor": null,
@@ -3304,15 +3716,40 @@
     "model": "Volkswagen Polo (9N / 6R)",
     "vyhody": [
      "Kvalitné spracovanie",
-     "Diely zhodné s Fabiou a Ibizou – lacné"
+     "Diely zhodné s Fabiou a Ibizou – lacné",
+     "Veľa kusov na trhu a dobrá dostupnosť servisu",
+     "GTI 1.8 T (110 kW) je vzácna a žiadaná verzia"
     ],
     "nevyhody": [
      "1.2 3-valec – reťaz",
-     "1.4 16V môže brať olej"
+     "1.4 16V môže brať olej",
+     "Pred faceliftom (2005) mäkký podvozok",
+     "GTI 1.8 T reálne míňa okolo 10 l/100 km"
+    ],
+    "poruchy": [
+     "1.2 HTP: naťahovanie rozvodovej reťaze, hrkot po studenom štarte – pri preskočení hrozí stret ventilov s piestami",
+     "1.2 HTP 6V (40 kW): prepálené výfukové ventily (nestabilný voľnobeh) – rizikovejší ako 12V (47 kW)",
+     "1.2 HTP: občas cievky, zanesená škrtiaca klapka a EGR",
+     "Predné zavesenie – najčastejšia typická porucha podľa nemeckých kupných rád"
     ],
     "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
-    "fora": "Fóra odporúčajú 1.4 16V s overenou spotrebou oleja; 1.2 len so servisnou históriou reťaze.",
-    "lpg": "1.4 16V s LPG bežne; kontrola ventilov."
+    "fora": "České weby o 1.2 HTP: šesťventil je najrizikovejší, lepší je 12V; motor beží horúco, preto servisy radia meniť olej častejšie a pýtať sa na výmenu reťaze. Poľské testy odporúčajú skôr 1.4 a za 3-valec dávajú mínus. Nemecké rady: po facelifte (2005) je tuhší podvozok, GTI je vzácne a drží cenu.",
+    "lpg": "1.4 16V s LPG bežne; kontrola ventilov.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Motor 1.2 HTP: prečo má zlú povesť",
+      "url": "https://autotrip.cz/?p=54206"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Volkswagen Polo IV (2001–09)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-polo-iv-2001-09-nasza-ocena/0cjv57p"
+     },
+     {
+      "nazov": "autoscout24.de – Gebrauchtwagen-Kaufberater VW Polo (2001–2009)",
+      "url": "https://www.autoscout24.de/informieren/testberichte/volkswagen/polo/gebrauchtwagen-kaufberater-vw-polo-2001-2009/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
    },
    "vseobecne": {
     "id": "vw-polo-9n",
@@ -3787,6 +4224,15 @@
      },
      {
       "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
       "kw": 74,
       "ps": 101,
       "kod": "AUB / BBZ",
@@ -3806,12 +4252,20 @@
      {
       "nazov": "auto-data.net – technické údaje",
       "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
      }
     ],
-    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW, 1.4 16V 55 kW, 1.4 16V 74 kW",
+    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW, 1.4 16V 55 kW, 1.4 16V 59 kW, 1.4 16V 74 kW",
     "motor_isty": false,
     "urcenie": "podľa fotiek – Fabia I sedan (budíky a karoséria 1. generácie)",
-    "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW) – výkon over v TP."
+    "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW, od 2006 aj 59 kW) – výkon over v TP."
    },
    "vyhody_inzerat": [
     "Platná STK (05/2027)"
@@ -3831,13 +4285,13 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 45,
-  "stiahnute_stranky": 20,
+  "trvanie_s": 38,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 182,
+    "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 24
    },
@@ -3851,7 +4305,7 @@
    {
     "nazov": "Autobazar.eu",
     "ok": true,
-    "inzeraty": 11,
+    "inzeraty": 12,
     "poznamka": "LPG / hybrid / elektro",
     "najdene": 1
    },
@@ -3864,11 +4318,11 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 35,
-   "mimo Slovenska": 32,
+   "veľké auto / SUV / kombi / dodávka": 36,
+   "mimo Slovenska": 33,
    "nie je auto (diely/dopyt)": 24,
    "nie je auto (kategória pneumatiky)": 17,
-   "nechcený model (octavia)": 8,
+   "nechcený model (octavia)": 9,
    "bez ceny / dohodou": 8,
    "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
@@ -3878,7 +4332,6 @@
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
-   "nechcený model (golf 1.6)": 2,
    "nechcený model (clk)": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
@@ -3886,6 +4339,7 @@
    "nechcený model (vaz)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
+   "nechcený model (golf 1.6)": 1,
    "nechcený model (astra 1.6)": 1,
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
@@ -3902,6 +4356,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198504609/skoda-kodiaq-15-tsi-lpg-dsg-style-122377km-402989.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Škoda octavia 2 facelift  BENZIN LPG",
+    "cena": 1499,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198672649/skoda-octavia-2-facelift-benzin-lpg.php",
+    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Motor 1,2 44kw Typ: CGP top stav komplet",
@@ -4168,14 +4630,6 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
-    "nazov": "Golf 5",
-    "cena": 1500,
-    "miesto": "Prešov",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198672630/golf-5.php",
-    "dovod": "nechcený model (golf 1.6)"
-   },
-   {
     "nazov": "Ford C-Max 1.6Benzín+LPG",
     "cena": 1650,
     "miesto": "Trebišov",
@@ -4389,6 +4843,14 @@
     "miesto": "Martin",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197534262/lincoln-navigator-54.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Predám Peugeot 307 sw",
+    "cena": 890,
+    "miesto": "Poprad",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197403580/predam-peugeot-307-sw.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
@@ -5240,6 +5702,14 @@
     "dovod": "bez ceny / dohodou"
    },
    {
+    "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
+    "cena": 375,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/volkswagen-sharan-4motion-vr6-150kw-lpg/AeqNEnS4R9D/",
+    "dovod": "mimo Slovenska"
+   },
+   {
     "nazov": "Volkswagen Golf PRODÁM SVÉHO PRVNÍHO GOLFA",
     "cena": 375,
     "miesto": "BA kraj",
@@ -5301,11 +5771,10 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 2,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "Honda Accord 6g",
-   "Predam",
-   "Predám Volvo S80 T6"
+   "Predam"
   ]
  }
 }
