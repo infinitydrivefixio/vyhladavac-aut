@@ -42,4 +42,8 @@ def nacitaj():
             "telefon": x.get("telefon") or "v inzeráte na Facebooku",
             "datum": x.get("datum"), "kategoria": None,
         }
-    return vysledky, True, f"{len(vysledky)} áut z e-mailov od Muse (posledný: {data.get('posledny_email', '?')})"
+    kontrola = [k for k in (data.get("kontrola") or []) if isinstance(k, str)][:10]
+    poznamka = f"{len(vysledky)} áut z e-mailov od Muse (posledný: {data.get('posledny_email', '?')})"
+    if kontrola:
+        poznamka += " – problémy: " + "; ".join(kontrola)
+    return vysledky, not kontrola, poznamka
