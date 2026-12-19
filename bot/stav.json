@@ -42,7 +42,8 @@
   "autobazarsk-24329885": "2026-12-19T07:29:04+00:00",
   "autobazarsk-28563030": "2026-12-19T07:29:04+00:00",
   "autobazarsk-25976936": "2026-12-19T07:29:04+00:00",
-  "autobazarsk-28539201": "2026-12-19T07:29:04+00:00"
+  "autobazarsk-28539201": "2026-12-19T07:29:04+00:00",
+  "autobazareu-Amlpz0fuqrZ": "2026-12-19T08:06:09+00:00"
  },
  "detaily": {
   "bazos-198354386": {
@@ -1845,64 +1846,104 @@
   },
   "autobazarsk-24329885": {
    "nazov": "Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 000 km, 63 kW, M 5-st., POŠKODENÝ MOTOR",
-   "popis": "Technické údaje: 10, 2014, 101000, LPG + benzín, 1229, 63, 5-st. manuálna, Manuálna, Predný, Hatchback, Havarované, 195/55 R16, 1944, 1488, 3999, 172, Opravovacia sada, Opravovacia sada, 13.6, 45, 285, 124. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, ESP, Imobilizér, Deaktivácia airbagov, Airbag 4x, Airbag 12x, Airbag 12x, Airbag 12x. Ďalšia výbava: Hmlovky. Doplňujúce údaje: Červená tm., 5, 5, Euro 5.",
+   "popis": "Stav: Havarované\nVOZIDLO MA POSKODENY MOTOR\nBocné airbagy, Signalizácia nezapnutých bezp. pásov, Vonkajšie spätné zrkadlá vo farbe karosérie,",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/vq08RJevN_fss?st=v8K9dGwdvYZ6f3c7tvCsW5aDt7wvW-VyU9bVlK-19eM&ts=1669829768&e=0"
    ],
    "cena": 1290,
-   "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:50+00:00"
+   "predajca": "Velvet",
+   "rok": 2014,
+   "km": 101000,
+   "prevodovka": "5-st. manuál",
+   "karoseria": "Hatchback",
+   "motor": "1.2, 63 kW",
+   "typ_predajcu": "autobazár / firma",
+   "stiahnute": "2026-12-19T08:05:59+00:00",
+   "galeria_skusena": true
   },
   "autobazarsk-28563030": {
    "nazov": "Chevrolet Aveo LPG",
-   "popis": "Technické údaje: 1, 2009, 203283, LPG + benzín, 1399, 69, 5-st. manuálna, Manuálna, Predný, Sedan, 1710, 1505, 4310, 176, 1100, 500, 6.7. Bezpečnosť: ABS, Alarm, Imobilizér, Isofix, Parkovacia kamera, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 4x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Čierna, 1, KL1SF697J8W030951, 4, 5.",
+   "popis": "Auto po komplet Go, všetky silentbloky vymenené, úplne nové riadenie, filtre a kvapaliny. Sadnúť a jazdiť. LPG Auto sa nepoužíva a je škoda, aby tu len stálo.",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/vkv9Zz67P_fss?st=oBZp1CnYVF8PvdKDcOTzo5IxWFAcCKkqZknlBrVBj5c&ts=1796381329&e=0"
    ],
    "cena": 1400,
    "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:52+00:00"
+   "rok": 2009,
+   "km": 203283,
+   "prevodovka": "5-st. manuál",
+   "karoseria": "Sedan",
+   "motor": "1.4, 69 kW",
+   "stiahnute": "2026-12-19T08:06:01+00:00",
+   "galeria_skusena": true
   },
   "autobazarsk-25976936": {
    "nazov": "Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 63 kW, M5, DIELY V CENE",
-   "popis": "Technické údaje: 12, 2009, 212000, LPG + benzín, 1390, 63, 5-st. manuálna, Manuálna, Predný, Combi, Havarované, 205/45 R16, 1684, 1607, 4205, 171, 13, 171. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, Imobilizér, Isofix, Airbag 12x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Červená tm., 5, 5, Euro 4.",
+   "popis": "Stav: Havarované\nVOZIDLO JE PLNE POJAZDNE  . DIELY NA OPRAVU SU V CENE(2xDVERE A STLPIK) . ___NEMA POZASTAVENU PREVADZKU V REGISTRI ZAZNAMOV VOZIDLA___  CCA PRED ROKOM MENENA NADRZ NA LPG__\nAutomatické zapnutie svetiel - Lightasistent, Bocné airbagy, Hlavové opierky vzadu, Make-up zrkadlo vpravo, Make-up zrkadlo vpravo a vlavo, Nárazníky lakované vo farbe karosérie, Odkladacia schránka pod sed. spolujazdca, Odkladacia schránka pod sedadlom vodica, Prachový a pelový filter, Prídavné reflektory do hmly, SunSet - zadné sklá s vyšším tónovaním od B-stlpika, Ukazovatel vonkajšej teploty, Výškovo a pozdlžne nastavitelný volant, Výškovo nastavitelné sedadlo vodica, Športové predné sedadlá,",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/o4MVqXovi_fss?st=7UaJVu4fUk3Kga4s_KSxGzPUJIBq8U96jzadx99du_4&ts=1712555166&e=0"
    ],
    "cena": 1490,
-   "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:54+00:00"
+   "predajca": "Velvet",
+   "rok": 2009,
+   "km": 212000,
+   "prevodovka": "5-st. manuál",
+   "karoseria": "Combi",
+   "motor": "1.4, 63 kW",
+   "typ_predajcu": "autobazár / firma",
+   "stiahnute": "2026-12-19T08:06:03+00:00",
+   "galeria_skusena": true
   },
   "autobazarsk-28537897": {
    "nazov": "Opel Meriva 1.4 Benzin-LPG",
    "popis": "Technické údaje: 11, 2005, 207490, LPG + benzín, 1364, 66, Manuálna, Manuálna, Predný, Hatchback, Používané, 1694, 1624, 4042, Rezervné koleso, Rezervné koleso, 6. Bezpečnosť: ABS, Centrálne zamykanie, ESP, Imobilizér. Ďalšia výbava: Hliníkové disky, Hmlovky. Doplňujúce údaje: Šedá tm., 1, W0L0XCE7554385816, 5, 5, Euro 4.",
    "fotky": [
-    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWJt/n4fk0zWcM_fss?st=mNjRAz7F9vrWkON5r1wQczOCWDGzwVw-kDx0mH4QQkk&ts=1795188382&e=0"
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWJt/n4fk0zWcM_fss?st=mNjRAz7F9vrWkON5r1wQczOCWDGzwVw-kDx0mH4QQkk&ts=1795188382&e=0",
+    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/01YLnqh0c_fss?st=44J59A8YzXjsW0XZXXxE5_RRCjwhp-10PcbFEJ5yL4k&ts=1697742902&e=0"
    ],
    "cena": 1599,
-   "predajca": "© 2015 - 2026",
+   "predajca": "AUTOPP, s.r.o.",
    "telefon": "0948 781 990",
-   "stiahnute": "2026-12-19T07:28:57+00:00"
+   "rok": 2005,
+   "km": 207490,
+   "prevodovka": "Manuálna",
+   "karoseria": "Hatchback",
+   "motor": "1.4, 66 kW",
+   "typ_predajcu": "autobazár / firma",
+   "stiahnute": "2026-12-19T08:06:05+00:00",
+   "galeria_skusena": true
   },
   "autobazarsk-28539201": {
    "nazov": "Hyundai ix20 +LPG",
-   "popis": "Technické údaje: 4, 2013, 147991, LPG + benzín, 1396, 66, 5-st. manuálna, Manuálna, Predný, MPV, 1765, 1600, 4100, 167, Žiadne, Žiadne, 52, 440, 1300, 550, 6. Bezpečnosť: ABS, Alarm, Centrálne zamykanie, ESP, Imobilizér, Isofix, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 12x. Ďalšia výbava: Hmlovky, Asistent rozjazdu do kopca. Doplňujúce údaje: Červená tm., 5, 5.",
+   "popis": "Na LPG nepravidelny chod - auto je pojazdne\nnutna vymena LPG nadrze pred STK.\nStedry vnutorny priestor aj na zadnych sedackach. Posuvatelne zadne sedacky pre zvacsenie objemu kufra, po sklopeni komplet rovina. Zimne pneu na diskoch.",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/AiNc8OdOk_fss?st=6zyQDjcCmj_2WVxKU88Ko_m7IRH4KwrqcgO81l6LtiQ&ts=1795604158&e=0"
    ],
    "cena": 1950,
    "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:59+00:00"
+   "rok": 2013,
+   "km": 147991,
+   "prevodovka": "5-st. manuál",
+   "karoseria": "MPV",
+   "motor": "1.4, 66 kW",
+   "stiahnute": "2026-12-19T08:06:07+00:00",
+   "galeria_skusena": true
   },
   "autobazarsk-28189860": {
    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-   "popis": "Technické údaje: 8, 2009, 249500, Diesel, 1997, 100, Automatická, Automatická, Predný, Combi, 1815, 1556, 4500, 201, 1400, 750. Bezpečnosť: ABS, Airbagy, Alarm, ASR, Centrálne zamykanie, ESP, Imobilizér, Isofix, Systém kontroly tlaku v pneumatikách (TPMS), Airbag 12x. Ďalšia výbava: Dažďový senzor, Hliníkové disky, Hmlovky, Strešný nosič, Svetelný senzor, Panoramatická strecha, Ostrekovače svetlometov. Doplňujúce údaje: Šedá tm., 1, VF34HRHRJ55286031, 5, Euro 4.",
+   "popis": "Predám vymením Peugeot 308 SW 2.0 HDi, automat Ponúkam na predaj alebo výmenu Peugeot 308 SW s motorom 2.0 HDi a automatickou prevodovkou. Rok výroby 2009 Najazdené 249 000 km Nová STK a emisná kontrola Auto po novom servise oleja Nový katalyzátor Nový DPF filter Nové turbo Nový servis bez nutných investícií Spoľahlivý dieselový motor Pohodlné rodinné kombi s veľkým kufrom Výmena možná za auto na plyn LPG s platnými papiermi. Cena pri predaji 2000 Pre viac informácií ma neváhajte kontaktovať. Záruka 12 mesiacov na Diely a servis",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/-AY41QCr1_fss?st=XLpk5ntBd_0aHvxYV6LayThMqbgCDX8csDF3SFPbqN8&ts=1778007960&e=0"
    ],
    "cena": 2000,
    "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:29:01+00:00"
+   "rok": 2009,
+   "km": 249500,
+   "prevodovka": "Automatická",
+   "karoseria": "Combi",
+   "motor": "100 kW",
+   "stiahnute": "2026-12-19T08:06:09+00:00",
+   "galeria_skusena": true
   },
   "autobazareu-AmdrCZ_LqOTf": {
    "nazov": "Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 000 km, 63 kW, M 5-st., POŠKODENÝ MOTOR",
@@ -1928,27 +1969,27 @@
  "vyradene": {
   "bazos-198586810": [
    "cena je len záloha/splátka",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198529789": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198524337": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198410618": [
    "nie je auto (kategória voziky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197665114": [
    "nie je auto (kategória karavany)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198650344": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198646827": [
    "nie je auto (kategória pneumatiky)",
@@ -1956,31 +1997,31 @@
   ],
   "bazos-198624910": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198575337": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198568389": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198563943": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198531647": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198531646": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198463018": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198452438": [
    "nie je auto (kategória pneumatiky)",
@@ -1988,11 +2029,11 @@
   ],
   "bazos-198431877": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198109094": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198570240": [
    "nie je auto (kategória prislusenstvo)",
@@ -2000,31 +2041,31 @@
   ],
   "bazos-197163396": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197027417": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197027416": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-196967412": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198646145": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198632130": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198152963": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198615920": [
    "nie je auto (kategória pneumatiky)",
@@ -2032,11 +2073,11 @@
   ],
   "bazos-198562475": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198037479": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197891936": [
    "nie je auto (kategória pneumatiky)",
@@ -2044,47 +2085,51 @@
   ],
   "bazos-198420671": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198303373": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198256364": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-198231956": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197853071": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197846410": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197775794": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197710122": [
    "nie je auto (kategória tuning)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197650636": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "bazos-197344774": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-19T07:59:22+00:00"
+   "2026-12-19T08:05:55+00:00"
   ],
   "autobazarsk-28189860": [
-   "nie je LPG / hybrid / elektro",
-   "2026-12-19T07:59:22+00:00"
+   "karoséria Combi",
+   "2026-12-19T08:06:09+00:00"
+  ],
+  "autobazarsk-25976936": [
+   "karoséria Combi",
+   "2026-12-19T08:06:03+00:00"
   ]
  },
  "prehlady": [

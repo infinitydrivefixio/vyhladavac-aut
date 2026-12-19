@@ -1,6 +1,63 @@
 {
- "aktualizovane": "2026-12-19T07:59:22+00:00",
+ "aktualizovane": "2026-12-19T08:06:13+00:00",
  "auta": [
+  {
+   "id": "autobazareu-Amlpz0fuqrZ",
+   "zdroj": "Autobazar.eu",
+   "url": "https://www.autobazar.eu/detail/skoda-roomster-pojazdne-14-16v-2009-lpg-plusbenzin-212-tkm-63-kw-m5-diely-v-cene/Amlpz0fuqrZ/",
+   "nazov": "Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 63 kW, M5, DIELY V CENE",
+   "cena": 1490,
+   "miesto": null,
+   "psc": null,
+   "popis_kratky": "1 490 € Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 6",
+   "fotky": [
+    "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hc2s=/o4MVqXovi_fss?st=XZCGz2fjVCyEjHFWxacO4BnBahTHgewSG2f6Xq2mtNI&ts=1712555166&e=0"
+   ],
+   "rok": 2009,
+   "km": 212000,
+   "zahranicie": false,
+   "popis": "Automatické zapnutie svetiel - Lightasistent,  Bocné airbagy,  Hlavové opierky vzadu,  Make-up zrkadlo vpravo,  Make-up zrkadlo vpravo a vlavo,  Nárazníky lakované vo farbe karosérie,  Odkladacia schránka pod sed. spolujazdca,  Odkladacia schránka pod sedadlom vodica,  Prachový a pelový filter,  Prídavné reflektory do hmly,  SunSet - zadné sklá s vyšším tónovaním od B-stlpika,  Ukazovatel vonkajšej teploty,  Výškovo a pozdlžne nastavitelný volant,  Výškovo nastavitelné sedadlo vodica,  Športové predné sedadlá",
+   "predajca": "1 490 €",
+   "stiahnute": "2026-12-19T07:29:04+00:00",
+   "aj_na": [
+    "Autobazar.sk"
+   ],
+   "motor": "1.4, 63 kW",
+   "prevodovka": "automat",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "skoda roomster",
+   "lat": null,
+   "lon": null,
+   "km_od_ba": null,
+   "farba": "seda",
+   "model": {
+    "model": "Škoda Roomster",
+    "vyhody": [
+     "Priestranná, ale malá",
+     "Diely spoločné s Fabiou II"
+    ],
+    "nevyhody": [
+     "1.2 HTP slabý s reťazou",
+     "Väčšia spotreba ako Fabia"
+    ],
+    "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
+    "fora": "Majitelia chvália priestor; najlepšia voľba je 1.4 16V alebo 1.6 16V.",
+    "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily."
+   },
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T08:06:09+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/autobazareu-amlpz0fuqrz/01.jpg"
+   ],
+   "nahlad": "foto/autobazareu-amlpz0fuqrz/nahlad.jpg",
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/autobazareu-amlpz0fuqrz/01.jpg"
+  },
   {
    "id": "autobazarsk-24329885",
    "zdroj": "Autobazar.sk",
@@ -15,16 +72,17 @@
    ],
    "rok": 2014,
    "km": 101000,
-   "typ_predajcu": null,
-   "karoseria": null,
-   "popis": "Technické údaje: 10, 2014, 101000, LPG + benzín, 1229, 63, 5-st. manuálna, Manuálna, Predný, Hatchback, Havarované, 195/55 R16, 1944, 1488, 3999, 172, Opravovacia sada, Opravovacia sada, 13.6, 45, 285, 124. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, ESP, Imobilizér, Deaktivácia airbagov, Airbag 4x, Airbag 12x, Airbag 12x, Airbag 12x. Ďalšia výbava: Hmlovky. Doplňujúce údaje: Červená tm., 5, 5, Euro 5.",
-   "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:50+00:00",
+   "typ_predajcu": "autobazár / firma",
+   "karoseria": "Hatchback",
+   "popis": "Stav: Havarované\nVOZIDLO MA POSKODENY MOTOR\nBocné airbagy, Signalizácia nezapnutých bezp. pásov, Vonkajšie spätné zrkadlá vo farbe karosérie,",
+   "predajca": "Velvet",
+   "prevodovka": "5-st. manuál",
+   "motor": "1.2, 63 kW",
+   "stiahnute": "2026-12-19T08:05:59+00:00",
+   "galeria_skusena": true,
    "aj_na": [
     "Autobazar.eu"
    ],
-   "motor": "1.2, 63 kW",
-   "prevodovka": "manuál 5-st.",
    "pohon": "benzín + LPG",
    "stk": null,
    "ek": null,
@@ -32,7 +90,7 @@
     "problém s motorom",
     "havarované / po nehode"
    ],
-   "pohlavie": "firma",
+   "pohlavie": "muž",
    "model_kluc": "opel corsa",
    "lat": 48.4794512,
    "lon": 20.4018726,
@@ -81,12 +139,13 @@
    "rok": 2009,
    "km": 203283,
    "typ_predajcu": null,
-   "karoseria": null,
-   "popis": "Technické údaje: 1, 2009, 203283, LPG + benzín, 1399, 69, 5-st. manuálna, Manuálna, Predný, Sedan, 1710, 1505, 4310, 176, 1100, 500, 6.7. Bezpečnosť: ABS, Alarm, Imobilizér, Isofix, Parkovacia kamera, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 4x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Čierna, 1, KL1SF697J8W030951, 4, 5.",
+   "karoseria": "Sedan",
+   "popis": "Auto po komplet Go, všetky silentbloky vymenené, úplne nové riadenie, filtre a kvapaliny. Sadnúť a jazdiť. LPG Auto sa nepoužíva a je škoda, aby tu len stálo.",
    "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:52+00:00",
-   "motor": null,
-   "prevodovka": "manuál 5-st.",
+   "prevodovka": "5-st. manuál",
+   "motor": "1.4, 69 kW",
+   "stiahnute": "2026-12-19T08:06:01+00:00",
+   "galeria_skusena": true,
    "pohon": "benzín + LPG",
    "stk": null,
    "ek": null,
@@ -122,67 +181,6 @@
    "nahlad": "foto/autobazarsk-28563030/nahlad.jpg"
   },
   {
-   "id": "autobazarsk-25976936",
-   "zdroj": "Autobazar.sk",
-   "url": "https://www.autobazar.sk/25976936/skoda-roomster-pojazdne-1-4-16v-2009-lpg-benzin-212-tkm-63-kw-m5-diely-v-cene/",
-   "nazov": "Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 63 kW, M5, DIELY V CENE",
-   "cena": 1490,
-   "miesto": "KE kraj",
-   "psc": null,
-   "popis_kratky": "13 Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, ... r. 2009 Manuál 5-st. 212 000 km KE kraj 1 490 € klimatizácia, airbag 12x, hliníkové disky, kožený interiér, elektrické zrkadlá, elektrické okná, autorádio, isofix, imobilizér, centrálne zamykanie, ASR, airbagy, ABS, klimatizácia automatická, 1.majiteľ, garáž... 20.11.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
-   "fotky": [
-    "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/o4MVqXovi_fss?st=7UaJVu4fUk3Kga4s_KSxGzPUJIBq8U96jzadx99du_4&ts=1712555166&e=0"
-   ],
-   "rok": 2009,
-   "km": 212000,
-   "typ_predajcu": null,
-   "karoseria": null,
-   "popis": "Technické údaje: 12, 2009, 212000, LPG + benzín, 1390, 63, 5-st. manuálna, Manuálna, Predný, Combi, Havarované, 205/45 R16, 1684, 1607, 4205, 171, 13, 171. Bezpečnosť: ABS, Airbagy, ASR, Centrálne zamykanie, Imobilizér, Isofix, Airbag 12x. Ďalšia výbava: Hliníkové disky. Doplňujúce údaje: Červená tm., 5, 5, Euro 4.",
-   "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:54+00:00",
-   "aj_na": [
-    "Autobazar.eu"
-   ],
-   "motor": "1.4, 63 kW",
-   "prevodovka": "manuál 5-st.",
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "havarované / po nehode"
-   ],
-   "pohlavie": "firma",
-   "model_kluc": "skoda roomster",
-   "lat": 48.4794512,
-   "lon": 20.4018726,
-   "km_od_ba": 315,
-   "farba": "oranzova",
-   "model": {
-    "model": "Škoda Roomster",
-    "vyhody": [
-     "Priestranná, ale malá",
-     "Diely spoločné s Fabiou II"
-    ],
-    "nevyhody": [
-     "1.2 HTP slabý s reťazou",
-     "Väčšia spotreba ako Fabia"
-    ],
-    "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
-    "fora": "Majitelia chvália priestor; najlepšia voľba je 1.4 16V alebo 1.6 16V.",
-    "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Havarované / po nehode"
-   ],
-   "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/autobazarsk-25976936/01.jpg"
-   ],
-   "nahlad": "foto/autobazarsk-25976936/nahlad.jpg"
-  },
-  {
    "id": "autobazarsk-28539201",
    "zdroj": "Autobazar.sk",
    "url": "https://www.autobazar.sk/28539201/hyundai-ix20-lpg/",
@@ -197,12 +195,13 @@
    "rok": 2013,
    "km": 147991,
    "typ_predajcu": null,
-   "karoseria": null,
-   "popis": "Technické údaje: 4, 2013, 147991, LPG + benzín, 1396, 66, 5-st. manuálna, Manuálna, Predný, MPV, 1765, 1600, 4100, 167, Žiadne, Žiadne, 52, 440, 1300, 550, 6. Bezpečnosť: ABS, Alarm, Centrálne zamykanie, ESP, Imobilizér, Isofix, Deaktivácia airbagov, Airbag spolujazdca, Airbag vodiča, Airbagy bočné vpredu, Airbag 12x. Ďalšia výbava: Hmlovky, Asistent rozjazdu do kopca. Doplňujúce údaje: Červená tm., 5, 5.",
+   "karoseria": "MPV",
+   "popis": "Na LPG nepravidelny chod - auto je pojazdne\nnutna vymena LPG nadrze pred STK.\nStedry vnutorny priestor aj na zadnych sedackach. Posuvatelne zadne sedacky pre zvacsenie objemu kufra, po sklopeni komplet rovina. Zimne pneu na diskoch.",
    "predajca": "© 2015 - 2026",
-   "stiahnute": "2026-12-19T07:28:59+00:00",
-   "motor": null,
-   "prevodovka": "manuál 5-st.",
+   "prevodovka": "5-st. manuál",
+   "motor": "1.4, 66 kW",
+   "stiahnute": "2026-12-19T08:06:07+00:00",
+   "galeria_skusena": true,
    "pohon": "benzín + LPG",
    "stk": null,
    "ek": null,
@@ -2023,8 +2022,8 @@
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
    "foto_lokal": [
-    "foto/bazos-197248739/01.jpg",
     "foto/bazos-197248739/02.jpg",
+    "foto/bazos-197248739/01.jpg",
     "foto/bazos-197248739/03.jpg"
    ],
    "nahlad": "foto/bazos-197248739/nahlad.jpg"
@@ -2626,8 +2625,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 58,
+  "stiahnute_stranky": 24,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -2641,14 +2640,14 @@
     "ok": true,
     "inzeraty": 17,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
-    "najdene": 4
+    "najdene": 3
    },
    {
     "nazov": "Autobazar.eu",
     "ok": true,
     "inzeraty": 12,
     "poznamka": "LPG / hybrid / elektro",
-    "najdene": 0
+    "najdene": 1
    },
    {
     "nazov": "Facebook (cez Muse)",
@@ -2676,12 +2675,12 @@
    "nechcený model (passat)": 3,
    "nechcený model (focus 1.6)": 2,
    "nie je auto (kategória nahradnidily)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
-   "nechcený model (astra 1.6)": 1,
-   "nie je LPG / hybrid / elektro": 1
+   "nechcený model (astra 1.6)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -3901,6 +3900,14 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
+    "nazov": "Škoda Roomster POJAZDNÉ 1.4 16V 2009, LPG+Benzín, 212 TKM, 63 kW, M5, DIELY V CENE",
+    "cena": 1490,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/25976936/skoda-roomster-pojazdne-1-4-16v-2009-lpg-benzin-212-tkm-63-kw-m5-diely-v-cene/",
+    "dovod": "karoséria Combi"
+   },
+   {
     "nazov": "Volvo V50 1.8 Momentum 2005, LPG+Benzín-od 2018, 2...",
     "cena": 1690,
     "miesto": "KE kraj",
@@ -3946,7 +3953,7 @@
     "miesto": "KE kraj",
     "zdroj": "Autobazar.sk",
     "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "nie je LPG / hybrid / elektro"
+    "dovod": "karoséria Combi"
    },
    {
     "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
@@ -4062,6 +4069,6 @@
    }
   ],
   "chyby": [],
-  "nove_teraz": 0
+  "nove_teraz": 1
  }
 }
