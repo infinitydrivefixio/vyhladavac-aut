@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T09:12:07+00:00",
+ "aktualizovane": "2026-12-19T09:20:10+00:00",
  "auta": [
   {
    "id": "autobazareu-Amlpz0fuqrZ",
@@ -44,6 +44,69 @@
     "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
     "fora": "Majitelia chvália priestor; najlepšia voľba je 1.4 16V alebo 1.6 16V.",
     "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily."
+   },
+   "vseobecne": {
+    "id": "skoda-roomster-5j",
+    "nazov": "Škoda Roomster (5J)",
+    "generacia": "1. generácia, 2006–2015",
+    "karoseria": "malé MPV",
+    "benzin": [
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 51,
+      "ps": 69,
+      "kod": "BZG / CGPA",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 TSI",
+      "kw": 63,
+      "ps": 86,
+      "kod": "CBZA",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 TSI",
+      "kw": 77,
+      "ps": 105,
+      "kod": "CBZB",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 63,
+      "ps": 86,
+      "kod": "BXW / CGGB",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 77,
+      "ps": 105,
+      "kod": "BTS / CFNA",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 TDI, 1.6 TDI",
+    "podobne": "Fabia II má rovnakú prednú časť, motory aj väčšinu podvozku.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 16V – 63 kW (≈ 86 k), kód BXW / CGGB",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (model, rok, motor 1.4 16V 63 kW)",
+    "poznamka": null
    },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
@@ -107,6 +170,73 @@
     "fora": "Na fórach sa veľa rieši rozvodová reťaz a hrkot pri štarte (Z12XEP/Z14XEP); vyhnúť sa Easytronicu.",
     "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok."
    },
+   "vseobecne": {
+    "id": "opel-corsa-d",
+    "nazov": "Opel Corsa D",
+    "generacia": "4. generácia (D), 2006–2014",
+    "karoseria": "hatchback 3/5 dverí",
+    "benzin": [
+     {
+      "motor": "1.0 12V",
+      "kw": 44,
+      "ps": 60,
+      "kod": "Z10XEP / A10XEP",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "Z12XEP",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 63,
+      "ps": 86,
+      "kod": "A12XER",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 66,
+      "ps": 90,
+      "kod": "Z14XEP",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "A14XER",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 Turbo",
+      "kw": 110,
+      "ps": 150,
+      "kod": "Z16LER"
+     },
+     {
+      "motor": "1.6 Turbo OPC",
+      "kw": 141,
+      "ps": 192
+     }
+    ],
+    "nafta": "1.3 CDTI, 1.7 CDTI",
+    "podobne": "Fiat Grande Punto má rovnakú platformu (veľa dielov podvozku).",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.2 16V – 63 kW (≈ 86 k), kód A12XER",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2014, 1.2 63 kW)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Na svoj vek menej km (101 000 km)"
    ],
@@ -169,6 +299,53 @@
     "fora": "Lacné na prevádzku, ale rozvodový remeň meniť načas (pri pretrhnutí ničí motor).",
     "lpg": "Bežné, ide dobre."
    },
+   "vseobecne": {
+    "id": "chevrolet-aveo-t250",
+    "nazov": "Chevrolet Aveo (T250)",
+    "generacia": "1. generácia po faceliftu (T250), 2006–2011",
+    "karoseria": "sedan / hatchback",
+    "benzin": [
+     {
+      "motor": "1.2 8V",
+      "kw": 53,
+      "ps": 72,
+      "kod": "B12S1"
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 62,
+      "ps": 84,
+      "kod": "B12D1"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 69,
+      "ps": 94,
+      "pozn": "do 2008",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "F14D4",
+      "rozvody": "remeň",
+      "pozn": "od 2008"
+     }
+    ],
+    "nafta": "—",
+    "podobne": "Daewoo Kalos – takmer rovnaké auto.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 16V – 69 kW (≈ 94 k)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2009) a fotky – sedan",
+    "poznamka": null
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
@@ -225,6 +402,41 @@
     "diely": "Hyundai ix20 a Kia Venga sú dvojčatá – diely sú rovnaké; motor 1.4 Gamma je aj v Hyundai i20 a Kia Rio.",
     "fora": "Na fórach chvália spoľahlivosť; spomína sa hlučná reťaz pri vysokých km.",
     "lpg": "1.4 Gamma s LPG OK, odporúča sa nastavenie ventilov."
+   },
+   "vseobecne": {
+    "id": "hyundai-ix20",
+    "nazov": "Hyundai ix20",
+    "generacia": "2010–2019",
+    "karoseria": "malé MPV",
+    "benzin": [
+     {
+      "motor": "1.4 CVVT",
+      "kw": 66,
+      "ps": 90,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 CVVT",
+      "kw": 92,
+      "ps": 125,
+      "kod": "G4FC",
+      "rozvody": "reťaz"
+     }
+    ],
+    "nafta": "1.4 CRDi, 1.6 CRDi",
+    "podobne": "Kia Venga – rovnaké auto (motory aj podvozok).",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 CVVT – 66 kW (≈ 90 k), kód G4FA",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2013, 1.4 66 kW)",
+    "poznamka": null
    },
    "vyhody_inzerat": [
     "Na svoj vek menej km (147 991 km)"
@@ -306,6 +518,64 @@
     "diely": "Postavená na Opel Corsa C – veľa dielov spoločných.",
     "fora": "1.4 Twinport s LPG je najčastejšia kombinácia; kontrolovať reťaz.",
     "lpg": "Bežné, bez väčších problémov."
+   },
+   "vseobecne": {
+    "id": "opel-meriva-a",
+    "nazov": "Opel Meriva A",
+    "generacia": "1. generácia (A), 2003–2010",
+    "karoseria": "malé MPV",
+    "benzin": [
+     {
+      "motor": "1.4 16V Twinport",
+      "kw": 66,
+      "ps": 90,
+      "kod": "Z14XEP",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 8V",
+      "kw": 64,
+      "ps": 87,
+      "kod": "Z16SE"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "Z16XE"
+     },
+     {
+      "motor": "1.6 16V Twinport",
+      "kw": 77,
+      "ps": 105,
+      "kod": "Z16XEP"
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 92,
+      "ps": 125,
+      "kod": "Z18XE"
+     },
+     {
+      "motor": "1.6 Turbo OPC",
+      "kw": 132,
+      "ps": 180,
+      "kod": "Z16LET"
+     }
+    ],
+    "nafta": "1.3 CDTI, 1.7 DTI / CDTI",
+    "podobne": "Opel Corsa C – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 16V Twinport – 66 kW (≈ 90 k), kód Z14XEP",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2005, 1.4 66 kW)",
+    "poznamka": null
    },
    "vyhody_inzerat": [
     "Nová LPG nádrž",
@@ -396,6 +666,54 @@
     "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú.",
     "lpg": "TU motory áno, VTi radšej nie."
    },
+   "vseobecne": {
+    "id": "peugeot-307",
+    "nazov": "Peugeot 307",
+    "generacia": "2001–2008",
+    "karoseria": "hatchback / sedan / SW",
+    "benzin": [
+     {
+      "motor": "1.4 8V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "TU3JP (KFW)",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 65,
+      "ps": 88,
+      "kod": "ET3J4 (KFU)",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 80,
+      "ps": 109,
+      "kod": "TU5JP4 (NFU)",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.0 16V",
+      "kw": 100,
+      "ps": 136,
+      "kod": "EW10J4 (RFN)"
+     }
+    ],
+    "nafta": "1.4 HDi, 1.6 HDi, 2.0 HDi",
+    "podobne": "Citroën C4 (2004–2010) – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.6 16V – 80 kW (≈ 109 k), kód TU5JP4 (NFU)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2005, 1587 cm³, 80 kW)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Platná STK (12/2027)"
    ],
@@ -472,6 +790,62 @@
     "fora": "Rieši sa reťaz pri 1.2 – počúvať hrkot pri štarte.",
     "lpg": "Bežne s LPG."
    },
+   "vseobecne": {
+    "id": "nissan-micra-k12",
+    "nazov": "Nissan Micra (K12)",
+    "generacia": "3. generácia (K12), 2002–2010",
+    "karoseria": "hatchback",
+    "benzin": [
+     {
+      "motor": "1.0 16V",
+      "kw": 48,
+      "ps": 65,
+      "kod": "CR10DE",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 48,
+      "ps": 65,
+      "kod": "CR12DE",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "CR12DE",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 65,
+      "ps": 88,
+      "kod": "CR14DE",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 16V (160SR)",
+      "kw": 81,
+      "ps": 110,
+      "kod": "HR16DE",
+      "rozvody": "reťaz"
+     }
+    ],
+    "nafta": "1.5 dCi (Renault)",
+    "podobne": "Nissan Note E11 – rovnaká platforma a motory 1.4 / 1.6.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.0 16V – 48 kW (≈ 65 k), kód CR10DE",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2005, 1.0)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Na svoj vek menej km (92 000 km)",
     "LPG zapísané v technickom preukaze"
@@ -489,78 +863,6 @@
     "foto/bazos-198591279/07.jpg"
    ],
    "nahlad": "foto/bazos-198591279/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198570438",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198570438/ford-focus-20-benzin-lpg.php",
-   "nazov": "Ford Focus 2.0 benzín LPG",
-   "cena": 1300,
-   "miesto": "Rožňava",
-   "psc": "048 01",
-   "popis_kratky": "Predám uvedené auto Ford focus mk2 comby \n2.0 benzín + lpg od výroby.. 107kw najazdených 195xxxkm Rok 2009 \nStk/EK- platná, nádrž platná .. \n\nVybava : \n4xel okná,palubný počítač, centrál na DO,dvoj zonova clima, vyhrievané zadne okno, atď všetko funguje ako má..\n\nAuto jazdí denne bez zavad ma plynulý ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/438/198570438.jpg",
-    "https://www.bazos.sk/img/2/438/198570438.jpg",
-    "https://www.bazos.sk/img/3/438/198570438.jpg",
-    "https://www.bazos.sk/img/4/438/198570438.jpg",
-    "https://www.bazos.sk/img/5/438/198570438.jpg",
-    "https://www.bazos.sk/img/6/438/198570438.jpg",
-    "https://www.bazos.sk/img/7/438/198570438.jpg",
-    "https://www.bazos.sk/img/8/438/198570438.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "ford",
-   "popis": "Predám uvedené auto Ford focus mk2 comby\n2.0 benzín +LPG od výroby.. 107kw najazdených 195xxxkm Rok 2009\nStk/EK- platná, nádrž platná ..\nVybava :\n4xel okná,palubný počítač, centrál na DO,dvoj zonova clima, vyhrievané zadne okno, atď všetko funguje ako má..\nAuto jazdí denne bez zavad ma plynulý chod dobrý ťah,npravy pevne dobre\nNove: olej filtre, komplet 4xbrzdy , batéria, alternator , tlmiče,\nViac po tel .. Dohoda",
-   "predajca": "M.H",
-   "lat": 48.662829,
-   "lon": 20.533863,
-   "videlo": 328,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:07+00:00",
-   "rok": 2009,
-   "km": 195000,
-   "motor": "2.0, 107 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": null,
-   "model_kluc": "ford focus",
-   "km_od_ba": 330,
-   "farba": "oranzova",
-   "model": {
-    "model": "Ford Focus",
-    "vyhody": [
-     "Výborne sa jazdí",
-     "Diely lacné"
-    ],
-    "nevyhody": [
-     "Korózia pri Mk1",
-     "1.8/2.0 vyššia spotreba"
-    ],
-    "diely": "Focus Mk2 = Mazda 3 (BK) = Volvo S40 (platforma C1).",
-    "fora": "Mk2 1.8 Duratec + LPG je obľúbené spojenie.",
-    "lpg": "1.8/2.0 Duratec vhodné."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-198570438/01.jpg",
-    "foto/bazos-198570438/02.jpg",
-    "foto/bazos-198570438/03.jpg",
-    "foto/bazos-198570438/04.jpg",
-    "foto/bazos-198570438/05.jpg",
-    "foto/bazos-198570438/06.jpg",
-    "foto/bazos-198570438/07.jpg",
-    "foto/bazos-198570438/08.jpg"
-   ],
-   "nahlad": "foto/bazos-198570438/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -618,6 +920,40 @@
     "fora": "Rieši sa reťaz pri 1.2 – počúvať hrkot pri štarte.",
     "lpg": "Bežne s LPG."
    },
+   "vseobecne": {
+    "id": "nissan-note-e11",
+    "nazov": "Nissan Note (E11)",
+    "generacia": "1. generácia (E11), 2006–2013",
+    "karoseria": "malé MPV",
+    "benzin": [
+     {
+      "motor": "1.4 16V",
+      "kw": 65,
+      "ps": 88,
+      "kod": "CR14DE",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 81,
+      "ps": 110,
+      "kod": "HR16DE",
+      "rozvody": "reťaz"
+     }
+    ],
+    "nafta": "1.5 dCi (Renault K9K) – 50, 63, 66 alebo 76 kW",
+    "podobne": "Nissan Micra K12 – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Note 1. generácie (E11)",
+    "poznamka": "Rok ani motor v inzeráte nie sú. Mohol mať benzín 1.4 (65 kW) alebo 1.6 (81 kW) – opýtaj sa predajcu alebo pozri v TP."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
@@ -673,6 +1009,79 @@
    "km_od_ba": 350,
    "farba": "oranzova",
    "model": null,
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60,
+      "tento": true
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68,
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW, 1.4 16V 55 kW, 1.4 16V 74 kW",
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Fabia I sedan (budíky a karoséria 1. generácie)",
+    "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW) – výkon over v TP."
+   },
    "vyhody_inzerat": [
     "Platná STK (05/2027)"
    ],
@@ -755,6 +1164,76 @@
     "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
     "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
     "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+   },
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2003, 1.2 HTP 40 kW)",
+    "poznamka": null
    },
    "vyhody_inzerat": [
     "Platná STK (11/2027)",
@@ -839,6 +1318,76 @@
     "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
     "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
    },
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (1.2 40 kW – taký motor mala len Fabia I)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Nová LPG nádrž"
    ],
@@ -903,6 +1452,51 @@
     "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
     "fora": "Rieši sa reťaz pri 1.2 – počúvať hrkot pri štarte.",
     "lpg": "Bežne s LPG."
+   },
+   "vseobecne": {
+    "id": "nissan-almera-n16",
+    "nazov": "Nissan Almera (N16)",
+    "generacia": "2. generácia (N16), 2000–2006",
+    "karoseria": "hatchback / sedan",
+    "benzin": [
+     {
+      "motor": "1.5 16V",
+      "kw": 66,
+      "ps": 90,
+      "kod": "QG15DE",
+      "rozvody": "reťaz",
+      "pozn": "do 2003",
+      "tento": true
+     },
+     {
+      "motor": "1.5 16V",
+      "kw": 72,
+      "ps": 98,
+      "kod": "QG15DE",
+      "rozvody": "reťaz",
+      "pozn": "od 2003",
+      "tento": true
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 84,
+      "ps": 114,
+      "kod": "QG18DE",
+      "rozvody": "reťaz"
+     }
+    ],
+    "nafta": "1.5 dCi, 2.2 Di / dCi",
+    "podobne": "Nissan Primera P12 má motor 1.8 QG18DE.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.5 16V 66 kW, 1.5 16V 72 kW",
+    "motor_isty": false,
+    "urcenie": "z inzerátu (motor QG15DE)",
+    "poznamka": null
    },
    "vyhody_inzerat": [
     "Platná STK (05/2027)",
@@ -972,6 +1566,54 @@
     "fora": "1.2 a 1.4 8V FIRE chvália; 1.4 16V je citlivejší.",
     "lpg": "Výborné, FIRE motory LPG znášajú dobre."
    },
+   "vseobecne": {
+    "id": "fiat-punto-188-fl",
+    "nazov": "Fiat Punto II (188) po faceliftu",
+    "generacia": "2. generácia (188) facelift 2003–2010 (aj Punto Classic)",
+    "karoseria": "hatchback 3/5 dverí",
+    "benzin": [
+     {
+      "motor": "1.2 8V",
+      "kw": 44,
+      "ps": 60,
+      "kod": "188A4000",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "188A5000",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 70,
+      "ps": 95,
+      "kod": "843A1000",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.8 16V HGT",
+      "kw": 96,
+      "ps": 131
+     }
+    ],
+    "nafta": "1.3 Multijet, 1.9 JTD / Multijet",
+    "podobne": "Fiat Panda II a Lancia Ypsilon majú motor 1.2 8V.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.2 8V 44 kW, 1.2 16V 59 kW",
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Punto II po faceliftu, 3-dverové",
+    "poznamka": "V inzeráte je len 1.2. Mohol mať 1.2 8V (44 kW) alebo 1.2 16V (59 kW) – over v TP."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
@@ -1032,6 +1674,52 @@
     "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
     "lpg": "Áno, ale montáž zložitejšia."
    },
+   "vseobecne": {
+    "id": "mercedes-a-w168",
+    "nazov": "Mercedes-Benz A (W168)",
+    "generacia": "1. generácia (W168), 1997–2004",
+    "karoseria": "malé MPV / hatchback",
+    "benzin": [
+     {
+      "motor": "A140 1.4",
+      "kw": 60,
+      "ps": 82,
+      "kod": "M166.940",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "A160 1.6",
+      "kw": 75,
+      "ps": 102,
+      "kod": "M166.960",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "A190 1.9",
+      "kw": 92,
+      "ps": 125,
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "A210 2.1",
+      "kw": 103,
+      "ps": 140
+     }
+    ],
+    "nafta": "A160 CDI, A170 CDI",
+    "podobne": "Vaneo (W414) má rovnaké motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "A160 1.6 – 75 kW (≈ 102 k), kód M166.960",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (A 1.6 = A160, mal ho len W168)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
@@ -1040,68 +1728,6 @@
     "foto/bazos-197685374/01.jpg"
    ],
    "nahlad": "foto/bazos-197685374/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197675545",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197675545/skoda-fabia-12.php",
-   "nazov": "Škoda Fabia 1,2",
-   "cena": 350,
-   "miesto": "Rožňava",
-   "psc": "048 01",
-   "popis_kratky": "Škoda Fabia 1,2  combi , plyn legálny, rozobratá prístrojovka, motor funkčný,TP",
-   "fotky": [
-    "https://www.bazos.sk/img/1/545/197675545.jpg",
-    "https://www.bazos.sk/img/2/545/197675545.jpg"
-   ],
-   "datum": "19.11.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Škoda Fabia 1,2  combi , plyn legálny, rozobratá prístrojovka, motor funkčný,TP",
-   "predajca": "Škoda Fabia combi",
-   "lat": 48.662829,
-   "lon": 20.533863,
-   "videlo": 608,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:40+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.2",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "žena",
-   "model_kluc": "skoda fabia",
-   "km_od_ba": 330,
-   "farba": "oranzova",
-   "model": {
-    "model": "Škoda Fabia I / II",
-    "vyhody": [
-     "Lacné a dostupné diely všade na Slovensku",
-     "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre"
-    ],
-    "nevyhody": [
-     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
-     "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
-    ],
-    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-197675545/01.jpg",
-    "foto/bazos-197675545/02.jpg"
-   ],
-   "nahlad": "foto/bazos-197675545/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -1163,6 +1789,76 @@
     "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
     "fora": "Fóra odporúčajú 1.4 16V s overenou spotrebou oleja; 1.2 len so servisnou históriou reťaze.",
     "lpg": "1.4 16V s LPG bežne; kontrola ventilov."
+   },
+   "vseobecne": {
+    "id": "vw-polo-9n",
+    "nazov": "Volkswagen Polo (9N / 9N3)",
+    "generacia": "4. generácia (9N 2001–2005, facelift 9N3 2005–2009)",
+    "karoseria": "hatchback / sedan",
+    "benzin": [
+     {
+      "motor": "1.2 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "BBY / BKY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 FSI",
+      "kw": 63,
+      "ps": 86,
+      "kod": "BKR"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 77,
+      "ps": 105,
+      "kod": "BTS",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.8 T GTI",
+      "kw": 110,
+      "ps": 150,
+      "kod": "BJX",
+      "rozvody": "remeň",
+      "pozn": "9N3 GTI 2006–2009",
+      "tento": true
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "Škoda Fabia I a Seat Ibiza 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.8 T GTI – 110 kW (≈ 150 k), kód BJX",
+    "motor_isty": true,
+    "urcenie": "podľa fotiek – Polo 9N3 GTI (2005–2009)",
+    "poznamka": "V inzeráte je rok 2000, ale na fotkách je Polo GTI 9N3 vyrábané 2006–2009 – s ním sedí aj motor 1.8 T 110 kW. Polo z roku 2000 vyzerá inak, tak si rok over v TP."
    },
    "vyhody_inzerat": [
     "LPG zapísané v technickom preukaze"
@@ -1236,6 +1932,82 @@
     "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
     "lpg": "1.4/1.8 OK."
    },
+   "vseobecne": {
+    "id": "opel-astra-h",
+    "nazov": "Opel Astra H",
+    "generacia": "3. generácia (H), 2004–2010 (aj GTC 3-dverová)",
+    "karoseria": "hatchback / sedan / GTC / combi",
+    "benzin": [
+     {
+      "motor": "1.4 16V Twinport",
+      "kw": 66,
+      "ps": 90,
+      "kod": "Z14XEP",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 16V Twinport",
+      "kw": 77,
+      "ps": 105,
+      "kod": "Z16XEP"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "Z16XER"
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 92,
+      "ps": 125,
+      "kod": "Z18XE"
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "Z18XER"
+     },
+     {
+      "motor": "1.6 Turbo",
+      "kw": 132,
+      "ps": 180,
+      "kod": "Z16LET"
+     },
+     {
+      "motor": "2.0 Turbo",
+      "kw": 125,
+      "ps": 170,
+      "kod": "Z20LEL"
+     },
+     {
+      "motor": "2.0 Turbo",
+      "kw": 147,
+      "ps": 200,
+      "kod": "Z20LER"
+     },
+     {
+      "motor": "2.0 Turbo OPC",
+      "kw": 177,
+      "ps": 241,
+      "kod": "Z20LEH"
+     }
+    ],
+    "nafta": "1.3 CDTI, 1.7 CDTI, 1.9 CDTI",
+    "podobne": "Opel Zafira B – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 16V Twinport – 66 kW (≈ 90 k), kód Z14XEP",
+    "motor_isty": true,
+    "urcenie": "podľa fotiek – Astra H (GTC je 3-dverová verzia)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
    ],
@@ -1304,6 +2076,77 @@
     "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
     "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
     "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+   },
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.2 HTP 6V 40 kW, 1.2 HTP 12V 47 kW",
+    "motor_isty": false,
+    "urcenie": "z inzerátu (rok 2005, 1.2)",
+    "poznamka": "1.2 vo Fabii I bol 1.2 HTP 6V (40 kW) alebo 12V (47 kW) – over v TP."
    },
    "vyhody_inzerat": [
     "Platná STK (2027)",
@@ -1379,6 +2222,55 @@
     "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
     "lpg": "Áno, ale montáž zložitejšia."
    },
+   "vseobecne": {
+    "id": "mercedes-b-w245",
+    "nazov": "Mercedes-Benz B (W245)",
+    "generacia": "1. generácia (W245), 2005–2011",
+    "karoseria": "kompaktné MPV",
+    "benzin": [
+     {
+      "motor": "B150 1.5",
+      "kw": 70,
+      "ps": 95,
+      "kod": "M266.920",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "B170 1.7",
+      "kw": 85,
+      "ps": 116,
+      "kod": "M266.940",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "B200 2.0",
+      "kw": 100,
+      "ps": 136,
+      "kod": "M266.960",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "B200 Turbo 2.0",
+      "kw": 142,
+      "ps": 193,
+      "kod": "M266.980",
+      "rozvody": "reťaz"
+     }
+    ],
+    "nafta": "B180 CDI, B200 CDI",
+    "podobne": "Mercedes A (W169) – rovnaké motory a veľa dielov.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "B170 1.7 – 85 kW (≈ 116 k), kód M266.940",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (B170, rok 2005)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Platná STK (06/2027)"
    ],
@@ -1446,6 +2338,59 @@
    "km_od_ba": 215,
    "farba": "zlta",
    "model": null,
+   "vseobecne": {
+    "id": "honda-accord-6",
+    "nazov": "Honda Accord 6. generácia (európska)",
+    "generacia": "6. generácia (CG / CH), 1998–2002",
+    "karoseria": "sedan / liftback",
+    "benzin": [
+     {
+      "motor": "1.6",
+      "kw": 85,
+      "ps": 116
+     },
+     {
+      "motor": "1.8 VTEC",
+      "kw": 100,
+      "ps": 136,
+      "kod": "F18B2",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 VTEC",
+      "kw": 108,
+      "ps": 147,
+      "kod": "F20B6",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.3 VTEC",
+      "kw": 113,
+      "ps": 154,
+      "pozn": "od 2001"
+     },
+     {
+      "motor": "2.2 VTEC Type R",
+      "kw": 156,
+      "ps": 212,
+      "kod": "H22A7",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "2.0 TDi (Rover) 77 kW",
+    "podobne": "Honda Prelude – motor H22.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "2.0 VTEC – 108 kW (≈ 147 k), kód F20B6",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Accord 6g, motor F20B6)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Platná STK (09/2028)",
     "LPG zapísané v technickom preukaze",
@@ -1522,6 +2467,65 @@
     "fora": "1.4 CVVT je najmenej problémový.",
     "lpg": "1.4 s LPG OK."
    },
+   "vseobecne": {
+    "id": "kia-ceed-ed",
+    "nazov": "Kia cee'd (ED)",
+    "generacia": "1. generácia (ED), 2006–2012, facelift 2009",
+    "karoseria": "hatchback / SW / pro_cee'd",
+    "benzin": [
+     {
+      "motor": "1.4 CVVT",
+      "kw": 80,
+      "ps": 109,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "pozn": "2006–2009"
+     },
+     {
+      "motor": "1.4 CVVT",
+      "kw": 66,
+      "ps": 90,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "pozn": "2009–2012"
+     },
+     {
+      "motor": "1.4 CVVT",
+      "kw": 77,
+      "ps": 105,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "pozn": "2009–2012",
+      "tento": true
+     },
+     {
+      "motor": "1.6 CVVT",
+      "kw": 90,
+      "ps": 122,
+      "kod": "G4FC",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "2.0 CVVT",
+      "kw": 105,
+      "ps": 143,
+      "kod": "G4GC",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "1.6 CRDi, 2.0 CRDi",
+    "podobne": "Hyundai i30 (FD) – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 CVVT – 77 kW (≈ 105 k), kód G4FA",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (cee'd ED, 2009, 1396 cm³, 77 kW)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "Platná STK (10/2027)",
     "LPG nádrž vymenená 2025 (platná do 2035)"
@@ -1589,6 +2593,55 @@
     "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307.",
     "fora": "C3 1.4 + LPG je lacné auto na každý deň.",
     "lpg": "1.4 8V ideálne."
+   },
+   "vseobecne": {
+    "id": "citroen-c3-1",
+    "nazov": "Citroën C3 (1. generácia)",
+    "generacia": "1. generácia, 2002–2009",
+    "karoseria": "hatchback",
+    "benzin": [
+     {
+      "motor": "1.1i 8V",
+      "kw": 44,
+      "ps": 60,
+      "kod": "TU1JP (HFX)",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.4i 8V",
+      "kw": 54,
+      "ps": 73,
+      "kod": "TU3JP (KFV)",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 65,
+      "ps": 88,
+      "kod": "ET3J4 (KFU)",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 80,
+      "ps": 109,
+      "kod": "TU5JP4 (NFU)",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "1.4 HDi, 1.6 HDi",
+    "podobne": "Peugeot 206 a 207 majú rovnaké motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.1i 8V – 44 kW (≈ 60 k), kód TU1JP (HFX)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2007, 1.1i)",
+    "poznamka": null
    },
    "vyhody_inzerat": [
     "Platná STK (05/2028)",
@@ -1664,6 +2717,77 @@
     "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
     "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
    },
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60,
+      "tento": true
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68,
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW",
+    "motor_isty": false,
+    "urcenie": "z inzerátu (rok 2002, 1.4 MPI)",
+    "poznamka": "1.4 MPI mal 44 alebo 50 kW – over v TP."
+   },
    "vyhody_inzerat": [
     "Platná STK (2027)",
     "Blízko Bratislavy"
@@ -1737,6 +2861,75 @@
     "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
     "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
    },
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "z inzerátu (rok 2001) a fotky – Fabia I hatchback",
+    "poznamka": "Motor v inzeráte nie je. Fabia z roku 2001 mala najčastejšie 1.4 MPI (44/50 kW), 1.4 16V (55/74 kW) alebo 1.0 MPI (37 kW)."
+   },
    "vyhody_inzerat": [
     "Platná STK (02/2027)",
     "Blízko Bratislavy"
@@ -1803,6 +2996,77 @@
     "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
     "fora": "Fóra odporúčajú 1.4 16V s overenou spotrebou oleja; 1.2 len so servisnou históriou reťaze.",
     "lpg": "1.4 16V s LPG bežne; kontrola ventilov."
+   },
+   "vseobecne": {
+    "id": "vw-polo-9n",
+    "nazov": "Volkswagen Polo (9N / 9N3)",
+    "generacia": "4. generácia (9N 2001–2005, facelift 9N3 2005–2009)",
+    "karoseria": "hatchback / sedan",
+    "benzin": [
+     {
+      "motor": "1.2 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.2 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "BBY / BKY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 FSI",
+      "kw": 63,
+      "ps": 86,
+      "kod": "BKR"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 77,
+      "ps": 105,
+      "kod": "BTS",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.8 T GTI",
+      "kw": 110,
+      "ps": 150,
+      "kod": "BJX",
+      "rozvody": "remeň",
+      "pozn": "9N3 GTI 2006–2009"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "Škoda Fabia I a Seat Ibiza 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.2 6V 40 kW, 1.2 12V 47 kW",
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Polo 9N pred faceliftom (2001–2005)",
+    "poznamka": "V inzeráte je len 1.2: buď 1.2 6V (40 kW), alebo 1.2 12V (47 kW) – over v TP."
    },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
@@ -1871,6 +3135,82 @@
     "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
     "lpg": "1.4/1.8 OK."
    },
+   "vseobecne": {
+    "id": "opel-astra-h",
+    "nazov": "Opel Astra H",
+    "generacia": "3. generácia (H), 2004–2010 (aj GTC 3-dverová)",
+    "karoseria": "hatchback / sedan / GTC / combi",
+    "benzin": [
+     {
+      "motor": "1.4 16V Twinport",
+      "kw": 66,
+      "ps": 90,
+      "kod": "Z14XEP",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 16V Twinport",
+      "kw": 77,
+      "ps": 105,
+      "kod": "Z16XEP"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "Z16XER"
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 92,
+      "ps": 125,
+      "kod": "Z18XE"
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "Z18XER"
+     },
+     {
+      "motor": "1.6 Turbo",
+      "kw": 132,
+      "ps": 180,
+      "kod": "Z16LET"
+     },
+     {
+      "motor": "2.0 Turbo",
+      "kw": 125,
+      "ps": 170,
+      "kod": "Z20LEL"
+     },
+     {
+      "motor": "2.0 Turbo",
+      "kw": 147,
+      "ps": 200,
+      "kod": "Z20LER"
+     },
+     {
+      "motor": "2.0 Turbo OPC",
+      "kw": 177,
+      "ps": 241,
+      "kod": "Z20LEH"
+     }
+    ],
+    "nafta": "1.3 CDTI, 1.7 CDTI, 1.9 CDTI",
+    "podobne": "Opel Zafira B – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 16V Twinport – 66 kW (≈ 90 k), kód Z14XEP",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2009, 1.4 66 kW, hatchback)",
+    "poznamka": null
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
     "Ďaleko – cca 455 km cesta"
@@ -1889,7 +3229,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 34,
+  "trvanie_s": 32,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -1897,7 +3237,7 @@
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 23
+    "najdene": 21
    },
    {
     "nazov": "Autobazar.sk",
@@ -1922,10 +3262,10 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 35,
+   "veľké auto / SUV / kombi / dodávka": 37,
    "mimo Slovenska": 33,
-   "nie je auto (diely/dopyt)": 23,
-   "nie je auto (kategória pneumatiky)": 17,
+   "nie je auto (diely/dopyt)": 24,
+   "nie je auto (kategória pneumatiky)": 16,
    "nechcený model (octavia)": 9,
    "bez ceny / dohodou": 8,
    "nechcený model (renault)": 7,
@@ -2218,6 +3558,14 @@
     "dovod": "mimo Slovenska"
    },
    {
+    "nazov": "Ford Focus 2.0 benzín LPG",
+    "cena": 1300,
+    "miesto": "Rožňava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198570438/ford-focus-20-benzin-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
     "nazov": "Škoda Felicia 1.3 MPI LPG",
     "cena": 999,
     "miesto": "Bratislava",
@@ -2416,6 +3764,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197699071/s-octavia-lpg.php",
     "dovod": "nechcený model (octavia)"
+   },
+   {
+    "nazov": "Škoda Fabia 1,2",
+    "cena": 350,
+    "miesto": "Rožňava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197675545/skoda-fabia-12.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Dometic chladnička",
@@ -2706,6 +4062,14 @@
     "dovod": "nechcený model (octavia)"
    },
    {
+    "nazov": "Pneumatiky BRIDGESTONE 225/55/R80/98V",
+    "cena": 300,
+    "miesto": "Liptovský Mikuláš",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198655186/pneumatiky-bridgestone-22555r8098v.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
     "nazov": "Hybridne turbo  volvo fh 13",
     "cena": 400,
     "miesto": "Trenčín",
@@ -2936,14 +4300,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198339453/kia-niro-egr-ventil-2016.php",
     "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
-    "nazov": "Nova letní sada Ford Ranger + vw Amarok 6x139,7",
-    "cena": 1000,
-    "miesto": "Čadca",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198109094/nova-letni-sada-ford-ranger-vw-amarok-6x1397.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
     "nazov": "EV nabijacka elektromobil 230V/400V Škoda Universal Charger",
