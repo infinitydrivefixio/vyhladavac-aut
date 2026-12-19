@@ -80,3 +80,25 @@ def test_extrakcia():
     assert odhadni_pohlavie("Jana Kováčová") == "žena"
     assert odhadni_pohlavie("Peter") == "muž"
     assert odhadni_pohlavie("AUTOPP") == "firma"
+
+
+def test_vykon_a_objem():
+    from bot import extract
+    assert extract.najdi_motor("Objem motora: 1396 cm³ (1.4 CVVT) Výkon: 77,20 kW") == "1.4, 77 kW"
+    assert extract.najdi_motor("1598 ccm, 74kw") == "1.6, 74 kW"
+    assert extract.najdi_motor("motor 1,4 75 PS") == "1.4, 55 kW"
+
+
+def test_vymenena_spojka_nie_je_chyba():
+    from bot import extract
+    assert extract.najdi_zavady("Novo vymenená kompletná spojka, spojka zaberá perfektne") == []
+    assert "spojka na výmenu" in extract.najdi_zavady("spojka prekĺzava")
+
+
+def test_nechcene_modely_od_filipa():
+    from bot import filters
+    assert filters.nechcem("Mercedes Benz C200 benzin+lpg")
+    assert filters.nechcem("Altea XL")
+    assert filters.nechcem("Kia Magentis 2.0L 106kw +LPG")
+    assert not filters.nechcem("Mercedes CLK 200 Cupe")
+    assert not filters.nechcem("Mercedes A 1.6 plyn benzín")
