@@ -77,3 +77,19 @@ def uprac(aktualne_ids):
                 shutil.rmtree(cesta, ignore_errors=True)
             else:
                 os.remove(cesta)
+
+
+def nahlad(auto_id, prva):
+    """Malá verzia prvej fotky pre zoznam (rýchle načítanie v mobile). Vráti relatívnu cestu alebo None."""
+    if not prva:
+        return None
+    meno = priecinok_auta(auto_id)
+    ciel = os.path.join(PRIECINOK, meno, "nahlad.jpg")
+    if not os.path.exists(ciel):
+        zdroj = os.path.join(KOREN, "docs", prva)
+        if not os.path.exists(zdroj):
+            return None
+        img = Image.open(zdroj).convert("RGB")
+        img.thumbnail((440, 440), Image.LANCZOS)
+        img.save(ciel, "JPEG", quality=70, progressive=True)
+    return f"foto/{meno}/nahlad.jpg"

@@ -268,6 +268,7 @@ class Beh:
                 novych_fotiek += 1
             try:
                 a["foto_lokal"] = fotky.stiahni_vsetky(self.web, a)
+                a["nahlad"] = fotky.nahlad(a["id"], (a["foto_lokal"] or [None])[0])
             except Exception as e:
                 a["foto_lokal"] = []
                 self.chyby.append(f"Fotky pre {a['nazov'][:40]}: {type(e).__name__}")

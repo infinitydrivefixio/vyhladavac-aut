@@ -373,7 +373,7 @@ function renderList(){
   $("#empty").classList.toggle("hidden", list.length > 0);
   $("#grid").innerHTML = list.map(a => `
     <button class="card" data-id="${esc(a.id)}">
-      <div class="ph">${img(photos(a)[0], a.nazov, false, a.fotky && a.fotky[0])}
+      <div class="ph">${img(a.nahlad || photos(a)[0], a.nazov, false, photos(a)[0])}
         ${isNew(a) ? '<span class="badge-new">Nové</span>' : ""}
         ${a.zavady && a.zavady.includes("nepojazdné") ? '<span class="badge-warn">Nepojazdné</span>' : ""}
       </div>
