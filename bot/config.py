@@ -52,6 +52,9 @@ NECHCEM = [
     ("a4", None),                 # Audi A4
     ("fabia combi|fabia kombi|fabia ii combi|fabia 2 combi|fabia sedan combi", None),
     ("dacia|logan|sandero|duster|lodgy|dokker", None),   # žiadne Dacie
+    ("mercedes c|mercedes benz c|mercedes-benz c|mb c|c ?(160|180|200|220|230|240|250|270|280|320)( ?k| ?kompressor| ?cdi)?|c-trieda|c trieda|c-class|c class|c-klasse", None),  # Mercedes C – nechce
+    ("altea", None),              # Seat Altea – nechce
+    ("magentis", "2.0"),          # Kia Magentis 2.0 – nechce              # Seat Altea – nechce
     ("renault|clio|megane|mégane|scenic|scénic|laguna|kangoo|thalia|twingo|modus|espace|fluence|captur|zoe|trafic|master", None),  # žiadne Renaulty
 ]
 

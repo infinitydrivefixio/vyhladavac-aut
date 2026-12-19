@@ -25,13 +25,13 @@
   --round: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif;
   --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px);
   --blur: saturate(180%) blur(20px);
-  --bar: rgba(243,246,243,.78);
+  --bar: rgb(243,246,243);
 }
 @media (prefers-color-scheme: dark){
   :root{
     --bg:#0D1511; --surface:#16211B; --surface2:#1F2C25; --ink:#EEF4F0; --ink2:#A7B5AD; --ink3:#71807A;
     --line:rgba(238,244,240,.09); --green:#2DBE74; --green-deep:#5AD796; --green-soft:#16382A;
-    --warn:#FF9D78; --warn-soft:#3A2119; --bar: rgba(13,21,17,.76);
+    --warn:#FF9D78; --warn-soft:#3A2119; --bar: rgb(13,21,17);
   }
   .glass{background:rgba(30,42,36,.72)!important;color:#EEF4F0!important}
   .btn.primary{color:#04210F!important}
@@ -49,7 +49,7 @@ img{display:block}
 
 /* ---------- hlavička ---------- */
 .top{position:sticky;top:0;z-index:20;padding:calc(var(--safe-t) + 8px) 20px 10px;
-  background:var(--bar);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  background:var(--bar);transform:translateZ(0);
   border-bottom:.5px solid transparent;transition:border-color .2s}
 .top.scrolled{border-bottom-color:var(--line)}
 .top-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
@@ -106,8 +106,8 @@ main{padding:14px 14px calc(96px + var(--safe-b))}
 .nofoto svg{width:46px;height:46px}
 .gallery.nogal{background:var(--surface2)}.nogal .nofoto{flex:0 0 100%;font-size:15px;gap:14px;padding:70px 24px 40px}.nogal .nofoto svg{width:56px;height:56px}.nogal .btn{flex:none;text-decoration:none;padding:0 20px;height:44px;display:inline-flex;align-items:center;justify-content:center}
 .badge-fb{position:absolute;right:8px;top:8px;background:#1877F2;color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:var(--r-pill)}
-.badge-warn{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.62);color:#fff;font-size:11.5px;font-weight:600;
-  padding:4px 8px;border-radius:var(--r-pill);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.badge-warn{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.78);color:#fff;font-size:11.5px;font-weight:600;
+  padding:4px 8px;border-radius:var(--r-pill)}
 .price{font-family:var(--round);font-weight:800;font-size:22px;letter-spacing:-.01em;margin:9px 2px 1px}
 .name{font-size:15px;font-weight:600;margin:0 2px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .where{display:flex;align-items:center;gap:6px;margin:5px 2px 0;color:var(--ink2);font-size:13.5px}
@@ -121,7 +121,7 @@ main{padding:14px 14px calc(96px + var(--safe-b))}
 
 /* ---------- spodná lišta ---------- */
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:space-around;
-  padding:8px 10px calc(6px + var(--safe-b));background:var(--bar);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  padding:8px 10px calc(6px + var(--safe-b));background:var(--bar);transform:translateZ(0);
   border-top:.5px solid var(--line)}
 .tabs button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--ink3);min-width:78px;position:relative}
 .tabs button svg{width:26px;height:26px}
@@ -491,7 +491,7 @@ function renderList(){
   const nove_karty = list.map(a => {
     const html = `
     <button class="card" data-id="${esc(a.id)}">
-      <div class="ph">${a.foto_auta_v_inzerate ? `<div class="nofoto">${CAR_SVG}<span>Fotky auta sú v inzeráte</span></div>` : img(a.nahlad || photos(a)[0], a.nazov, false, photos(a)[0])}
+      <div class="ph">${a.foto_auta_v_inzerate ? `<div class="nofoto">${CAR_SVG}<span>Fotky auta sú v inzeráte</span></div>` : img(a.nahlad || photos(a)[0], a.nazov, true, photos(a)[0])}
         ${isNew(a) ? '<span class="badge-new">Nové</span>' : ""}
         ${a.zavady && a.zavady.includes("nepojazdné") ? '<span class="badge-warn">Nepojazdné</span>' : ""}
         ${String(a.zdroj || "").startsWith("Facebook") ? '<span class="badge-fb">Facebook</span>' : ""}
