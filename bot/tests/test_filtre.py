@@ -11,7 +11,7 @@ def vyradene(nazov, popis="", miesto="Bratislava", cena=1500, rok=None, karoseri
     return None
 
 def test_prejdu():
-    for n, p in [("Opel Meriva 1.4 Benzin-LPG", ""), ("✅ ŠKODA FELICIA 1.3 MPI - LPG ✅", ""),
+    for n, p in [("Opel Meriva 1.4 Benzin-LPG", ""), ("✅ ŠKODA FABIA 1.2 HTP - LPG ✅", ""),
                  ("Škoda Fabia 1 hatchback 1.4MPI + LPG", ""), ("Skoda Fabia 1.4 LPG", ""),
                  ("Citröen c5", "Citroën C5 1.8 16V + lpg"), ("Hyundai ix20 +LPG", ""),
                  ("Chevrolet Aveo LPG", ""), ("Toyota Prius 1.5 hybrid", ""),
@@ -28,7 +28,7 @@ def test_vyradene():
         ("Megane 1.6 LPG combi", "nechcený"),
         ("Ford C-MAX Ghia 1.8 BENZÍN + PLYN 92kw", "nechcený"),
         ("Volvo V50 1.8 Momentum 2005, LPG+Benzín", "nechcený"),
-        ("Felicia Kombi LPG+Benzin, STK 3/28", "veľké"),
+        ("Peugeot 307 Kombi LPG+Benzin, STK 3/28", "veľké"),
         ("KIA sportage 2.0l benzín 104kw benzín LPG", "veľké"),
         ("Citroen Berlingo 1.6i 16V 80kW LPG klima", "veľké"),
         ("Mercedes e280 4x4 LPG", "veľké"),

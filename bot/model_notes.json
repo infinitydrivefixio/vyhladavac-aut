@@ -123,7 +123,7 @@
  },
  {
   "vzor": "leon",
-  "model": "Seat Leon (okrem 1.6)",
+  "model": "Seat Leon",
   "vyhody": [
    "Diely z koncernu VW",
    "Dobre sa jazdí"
@@ -167,7 +167,7 @@
  },
  {
   "vzor": "astra",
-  "model": "Opel Astra G / H (okrem 1.6)",
+  "model": "Opel Astra G / H",
   "vyhody": [
    "Lacné diely",
    "1.4 a 1.8 s LPG bežné"
@@ -347,7 +347,7 @@
  },
  {
   "vzor": "focus",
-  "model": "Ford Focus (okrem 1.6)",
+  "model": "Ford Focus",
   "vyhody": [
    "Výborne sa jazdí",
    "Diely lacné"
@@ -633,7 +633,7 @@
  },
  {
   "vzor": "audi|a2\\b|a3\\b",
-  "model": "Audi A2 / A3 (okrem 1.6)",
+  "model": "Audi A2 / A3",
   "vyhody": [
    "Kvalitné spracovanie",
    "Diely z koncernu VW"

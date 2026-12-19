@@ -57,6 +57,7 @@ NECHCEM = [
     ("magentis", "2.0"),          # Kia Magentis 2.0 – nechce
     ("felicia|felícia", None),    # Škoda Felicia – nechce
     ("golf", "1.6"),              # VW Golf 1.6 – nechce
+    ("vaz|lada|ziguli|zhiguli|zigulik", None),  # VAZ / Lada – nechce
     ("renault|clio|megane|mégane|scenic|scénic|laguna|kangoo|thalia|twingo|modus|espace|fluence|captur|zoe|trafic|master", None),  # žiadne Renaulty
 ]
 
