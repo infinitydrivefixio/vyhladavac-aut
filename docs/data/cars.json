@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T07:50:42+00:00",
+ "aktualizovane": "2026-12-19T07:59:22+00:00",
  "auta": [
   {
    "id": "autobazarsk-24329885",
@@ -2626,7 +2626,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 35,
+  "trvanie_s": 38,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -2648,6 +2648,13 @@
     "ok": true,
     "inzeraty": 12,
     "poznamka": "LPG / hybrid / elektro",
+    "najdene": 0
+   },
+   {
+    "nazov": "Facebook (cez Muse)",
+    "ok": true,
+    "inzeraty": 0,
+    "poznamka": "zatiaľ žiadny e-mail od Muse",
     "najdene": 0
    }
   ],
