@@ -150,6 +150,9 @@ def parsuj_detail(html, url):
     return d
 
 
+DIAGNOSTIKA = []
+
+
 def galeria_prehliadacom(url_detailu):
     """Veľké fotky z galérie Autobazar.sk – načítava ich až skript, preto stránku otvoríme v prehliadači (Playwright).
     Vráti zoznam URL (najväčšia verzia každej fotky, v poradí galérie) alebo []."""
@@ -159,7 +162,8 @@ def galeria_prehliadacom(url_detailu):
     url = f"https://www.autobazar.sk/foto/{m.group(2)}/{m.group(1)}/"
     try:
         from playwright.sync_api import sync_playwright
-    except ImportError:
+    except ImportError as e:
+        DIAGNOSTIKA.append(f"galéria: chýba Playwright ({e})")
         return []
     videne = []
     try:
@@ -167,7 +171,8 @@ def galeria_prehliadacom(url_detailu):
             b = p.chromium.launch()
             pg = b.new_page(viewport={"width": 1280, "height": 900}, locale="sk-SK")
             pg.on("request", lambda r: videne.append(r.url) if "img.autobazar.sk/foto/" in r.url else None)
-            pg.goto(url, wait_until="networkidle", timeout=45000)
+            pg.goto(url, wait_until="domcontentloaded", timeout=45000)
+            pg.wait_for_timeout(3500)
             text = pg.inner_text("body")
             pocet = re.search(r"\d+\s*/\s*(\d+)", text)
             pocet = int(pocet.group(1)) if pocet else 30
@@ -177,8 +182,10 @@ def galeria_prehliadacom(url_detailu):
             pg.wait_for_timeout(800)
             html = pg.content()
             b.close()
-    except Exception:
+    except Exception as e:
+        DIAGNOSTIKA.append(f"galéria {m.group(1)}: {type(e).__name__}: {str(e)[:160]}")
         return []
+    DIAGNOSTIKA.append(f"galéria {m.group(1)}: zachytených {len(videne)} adries fotiek")
     # zoradíme podľa poradia v galérii (náhľady v HTML), z každej fotky vezmeme najväčšiu verziu
     poradie = [_rozmer(u)[1] for u in fotky_z_html(html)]
     najlepsie = {}

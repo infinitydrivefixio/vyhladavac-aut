@@ -165,7 +165,7 @@ class Beh:
     def detail(self, a):
         cache = self.stav["detaily"].get(a["id"])
         if cache and a["zdroj"] == autobazar_sk.NAZOV and len(cache.get("fotky") or []) <= 1 \
-                and not cache.get("galeria_skusena"):
+                and not cache.get("galeria_v2"):
             cache = None      # skúsime znova stiahnuť celú galériu
         if cache:
             return cache
@@ -183,7 +183,7 @@ class Beh:
         d.pop("_text", None)
         d["stiahnute"] = teraz_utc().isoformat(timespec="seconds")
         if a["zdroj"] == autobazar_sk.NAZOV:
-            d["galeria_skusena"] = True
+            d["galeria_v2"] = True
         self.stav["detaily"][a["id"]] = d
         return d
 
@@ -322,6 +322,7 @@ class Beh:
         for z in self.zdroje:
             z["najdene"] = sum(1 for a in auta if a["zdroj"] == z["nazov"])
         self.chyby.extend(self.web.chyby[:10])
+        self.chyby.extend(autobazar_sk.DIAGNOSTIKA[:8])
         data = {
             "aktualizovane": teraz_utc().isoformat(timespec="seconds"),
             "auta": auta,
