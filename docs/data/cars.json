@@ -1,6 +1,160 @@
 {
- "aktualizovane": "2026-12-19T17:33:01+00:00",
+ "aktualizovane": "2026-12-19T20:59:06+00:00",
  "auta": [
+  {
+   "id": "bazos-198672402",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198672402/fabia-14i-lpg.php",
+   "nazov": "Fabia 1.4i lpg",
+   "cena": 600,
+   "miesto": "Sabinov",
+   "psc": "082 71",
+   "popis_kratky": "Plné funkčná, chyba hrdza prahu soferova strana, lpg neni zapísané, viac info telefon",
+   "fotky": [
+    "https://www.bazos.sk/img/1/402/198672402.jpg",
+    "https://www.bazos.sk/img/2/402/198672402.jpg",
+    "https://www.bazos.sk/img/3/402/198672402.jpg"
+   ],
+   "datum": "19.12.2026",
+   "top": false,
+   "kategoria": "skoda",
+   "popis": "Plné funkčná, chyba hrdza prahu soferova strana,lpg neni zapísané, viac info telefon",
+   "predajca": "Simeon",
+   "lat": 49.152912,
+   "lon": 20.96345,
+   "videlo": 17,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T20:59:01+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.4",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "hrdza / korózia",
+    "uvedené chyby (pozri popis)"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "fabia 1",
+   "km_od_ba": 390,
+   "farba": "oranzova",
+   "model": {
+    "model": "Škoda Fabia I / II",
+    "vyhody": [
+     "Lacné a dostupné diely všade na Slovensku",
+     "Jednoduchá oprava, pozná ju každý servis",
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
+    ],
+    "nevyhody": [
+     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
+     "1.4 16V (BBY/BUD) môže papať olej",
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
+    ],
+    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "LPG zapísané v technickom preukaze"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 390 km cesta",
+    "Hrdza / korózia",
+    "Uvedené chyby (pozri popis)"
+   ],
+   "prvy_krat": "2026-12-19T20:59:04+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198672402/01.jpg",
+    "foto/bazos-198672402/02.jpg",
+    "foto/bazos-198672402/03.jpg"
+   ],
+   "nahlad": "foto/bazos-198672402/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198672402/01.jpg"
+  },
+  {
+   "id": "bazos-198670351",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198670351/predam-volvo-s80-t6.php",
+   "nazov": "Predám Volvo S80 T6",
+   "cena": 500,
+   "miesto": "Žilina",
+   "psc": "010 01",
+   "popis_kratky": "Predám pojazdné Volvo S80 T6, geartronic, 2,9 biturbo, lpg .\r\nZánovná prevodovka, čiže plne funkčná. Vozidlo je dočasne odhlasené z dôvodu prepadnutej STK/EK. Nutná výmena nádrže lpg . Podmienka - nutný prepis na nového majiteľa.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/351/198670351.jpg?t=1797706599"
+   ],
+   "datum": "19.12.2026",
+   "top": false,
+   "kategoria": "volvo",
+   "popis": "Predám pojazdné Volvo S80 T6, geartronic, 2,9 biturbo, LPG.\nZánovná prevodovka, čiže plne funkčná. Vozidlo je dočasne odhlasené z dôvodu prepadnutej STK/EK. Nutná výmena nádrže LPG. Podmienka - nutný prepis na nového majiteľa.",
+   "predajca": "Volvo",
+   "lat": 49.224969,
+   "lon": 18.737483,
+   "videlo": 113,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T20:59:04+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "2.9",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "dočasne vyradené / odhlásené",
+    "prepadnutá STK/EK"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "volvo s80",
+   "km_od_ba": 215,
+   "farba": "zlta",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [
+    "Dočasne vyradené / odhlásené",
+    "Prepadnutá STK/EK"
+   ],
+   "prvy_krat": "2026-12-19T20:59:04+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198670351/01.jpg"
+   ],
+   "nahlad": "foto/bazos-198670351/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198670351/01.jpg"
+  },
   {
    "id": "bazos-197433237",
    "zdroj": "Bazoš.sk",
@@ -244,7 +398,7 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T08:06:09+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/autobazareu-amlpz0fuqrz/01.jpg"
    ],
@@ -378,7 +532,7 @@
     "Havarované / po nehode"
    ],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/autobazarsk-24329885/01.jpg"
    ],
@@ -482,7 +636,7 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/autobazarsk-28563030/01.jpg"
    ],
@@ -576,7 +730,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T07:29:04+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/autobazarsk-28539201/01.jpg"
    ],
@@ -716,7 +870,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198354386/01.jpg",
     "foto/bazos-198354386/02.jpg",
@@ -854,7 +1008,7 @@
     "Nepojazdné"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198550125/01.jpg",
     "foto/bazos-198550125/02.jpg",
@@ -1013,7 +1167,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198591279/01.jpg",
     "foto/bazos-198591279/02.jpg",
@@ -1024,140 +1178,6 @@
     "foto/bazos-198591279/07.jpg"
    ],
    "nahlad": "foto/bazos-198591279/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198569987",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198569987/predam-nissan-note-lpg.php",
-   "nazov": "Predam Nissan Note lpg",
-   "cena": 1300,
-   "miesto": "Banská Bystrica",
-   "psc": "974 05",
-   "popis_kratky": "Predam Nissam Note benzin + lpg , vsetko funkcne, nova spojka, karoseria obuchana ale auto funguje na 100%.\r\nCena 1300 euro",
-   "fotky": [
-    "https://www.bazos.sk/img/1/987/198569987.jpg",
-    "https://www.bazos.sk/img/2/987/198569987.jpg",
-    "https://www.bazos.sk/img/3/987/198569987.jpg",
-    "https://www.bazos.sk/img/4/987/198569987.jpg",
-    "https://www.bazos.sk/img/5/987/198569987.jpg",
-    "https://www.bazos.sk/img/6/987/198569987.jpg",
-    "https://www.bazos.sk/img/7/987/198569987.jpg",
-    "https://www.bazos.sk/img/8/987/198569987.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "nissan",
-   "popis": "Predam Nissam Note benzin + lpg, vsetko funkcne, nova spojka, karoseria obuchana ale auto funguje na 100%.\nCena 1300 euro",
-   "predajca": "Roland",
-   "lat": 48.720839,
-   "lon": 19.133034,
-   "videlo": 325,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:09+00:00",
-   "rok": null,
-   "km": null,
-   "motor": null,
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "nissan note",
-   "km_od_ba": 210,
-   "farba": "zlta",
-   "model": {
-    "model": "Nissan Micra / Note / Almera",
-    "vyhody": [
-     "Spoľahlivé motory",
-     "Micra – ideálna do mesta",
-     "Note: veľa miesta, zadné sedadlo sa posúva, veľký kufor na malé auto"
-    ],
-    "nevyhody": [
-     "Micra K12 1.2: rozvodová reťaz",
-     "Korózia",
-     "Micra K12: automat radšej nie – horšie jazdí a oprava je drahá",
-     "Note: 1.4 je slabší a pomerne smädný"
-    ],
-    "poruchy": [
-     "Micra K12: naťahuje sa rozvodová reťaz – hrkot po štarte, často po ~100 tis. km",
-     "Micra K12: elektrický posilňovač riadenia je v stĺpiku – nový je veľmi drahý, rieši sa použitým",
-     "Micra K12: spínacia skrinka sa môže zaseknúť v polohe štart a zničiť štartér",
-     "Micra K12: spínač piatych dverí, chyby airbagov, vlhké konektory svetiel",
-     "Micra K12: snímač polohy kľukového hriadeľa a lambda sonda; chýba ukazovateľ hladiny chladiacej kvapaliny – kontrolovať úniky",
-     "Note: 1.4 – naťahovanie reťaze (ťažké štartovanie, kontrolka motora), úniky oleja spod veka ventilov a vane",
-     "Note: horné ložiská predných tlmičov a gumy stabilizátora – klepanie; skorá hrdza na dieloch podvozku a výfuku",
-     "Note: zatekanie čelného skla, motorček stieračov, často prepálené žiarovky svetlometov"
-    ],
-    "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
-    "fora": "Poľské testy ojazdeniek ich hodnotia ako praktické autá, ktoré málokedy nechajú stáť, ale majú veľa drobných porúch. Najčastejšie sa rieši natiahnutá rozvodová reťaz – pri obhliadke počúvať hrkot hneď po štarte studeného motora.",
-    "lpg": "Bežne s LPG.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Nissan Micra K12",
-      "url": "https://www.auto-swiat.pl/uzywane/uzywany-nissan-micra-k12-nowoczesnosc-omal-jej-nie-popsula/sp8y7jg"
-     },
-     {
-      "nazov": "auto-swiat.pl – Nissan Micra K12: uroczy i praktyczny, ale z wadami",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-nissan-micra-k12-uroczy-i-praktyczny-ale-z-wadami/p6mkfgw"
-     },
-     {
-      "nazov": "auto-swiat.pl – Nissan Note: kapryśny, ale praktyczny",
-      "url": "https://www.auto-swiat.pl/uzywane/nissan-note-kaprysny-ale-praktyczny/8rshgjw"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "nissan-note-e11",
-    "nazov": "Nissan Note (E11)",
-    "generacia": "1. generácia (E11), 2006–2013",
-    "karoseria": "malé MPV",
-    "benzin": [
-     {
-      "motor": "1.4 16V",
-      "kw": 65,
-      "ps": 88,
-      "kod": "CR14DE",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 81,
-      "ps": 110,
-      "kod": "HR16DE",
-      "rozvody": "reťaz"
-     }
-    ],
-    "nafta": "1.5 dCi (Renault K9K) – 50, 63, 66 alebo 76 kW",
-    "podobne": "Nissan Micra K12 – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": null,
-    "motor_isty": false,
-    "urcenie": "podľa fotiek – Note 1. generácie (E11)",
-    "poznamka": "Rok ani motor v inzeráte nie sú. Mohol mať benzín 1.4 (65 kW) alebo 1.6 (81 kW) – opýtaj sa predajcu alebo pozri v TP."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-198569987/01.jpg",
-    "foto/bazos-198569987/02.jpg",
-    "foto/bazos-198569987/03.jpg",
-    "foto/bazos-198569987/04.jpg",
-    "foto/bazos-198569987/05.jpg",
-    "foto/bazos-198569987/06.jpg",
-    "foto/bazos-198569987/07.jpg",
-    "foto/bazos-198569987/08.jpg"
-   ],
-   "nahlad": "foto/bazos-198569987/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -1330,7 +1350,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198390695/01.jpg",
     "foto/bazos-198390695/02.jpg",
@@ -1508,7 +1528,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198355302/01.jpg",
     "foto/bazos-198355302/02.jpg",
@@ -1648,7 +1668,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198126558/01.jpg",
     "foto/bazos-198126558/02.jpg",
@@ -1760,7 +1780,7 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197890894/01.jpg",
     "foto/bazos-197890894/02.jpg",
@@ -1894,7 +1914,7 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197685374/01.jpg"
    ],
@@ -2038,7 +2058,7 @@
     "Svieti kontrolka"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197654245/01.jpg",
     "foto/bazos-197654245/02.jpg",
@@ -2209,7 +2229,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197500839/01.jpg"
    ],
@@ -2376,7 +2396,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198111142/01.jpg",
     "foto/bazos-198111142/02.jpg",
@@ -2523,7 +2543,7 @@
     "Ďaleko – cca 425 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197704655/01.jpg",
     "foto/bazos-197704655/02.jpg",
@@ -2646,7 +2666,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197347409/01.jpg",
     "foto/bazos-197347409/02.jpg",
@@ -2777,7 +2797,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197310667/01.jpg",
     "foto/bazos-197310667/02.jpg",
@@ -2896,7 +2916,7 @@
     "Ďaleko – cca 415 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197248739/02.jpg",
     "foto/bazos-197248739/01.jpg",
@@ -3069,7 +3089,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198252076/01.jpg",
     "foto/bazos-198252076/02.jpg",
@@ -3233,7 +3253,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197756000/01.jpg",
     "foto/bazos-197756000/02.jpg",
@@ -3370,7 +3390,7 @@
     "Ďaleko – cca 445 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197594106/01.jpg",
     "foto/bazos-197594106/02.jpg",
@@ -3538,7 +3558,7 @@
     "Ďaleko – cca 455 km cesta"
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-197347969/01.jpg",
     "foto/bazos-197347969/02.jpg",
@@ -3546,6 +3566,140 @@
     "foto/bazos-197347969/04.jpg"
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
+   "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-198569987",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198569987/predam-nissan-note-lpg.php",
+   "nazov": "Predam Nissan Note lpg",
+   "cena": 1300,
+   "miesto": "Banská Bystrica",
+   "psc": "974 05",
+   "popis_kratky": "Predam Nissam Note benzin + lpg , vsetko funkcne, nova spojka, karoseria obuchana ale auto funguje na 100%.\r\nCena 1300 euro",
+   "fotky": [
+    "https://www.bazos.sk/img/1/987/198569987.jpg",
+    "https://www.bazos.sk/img/2/987/198569987.jpg",
+    "https://www.bazos.sk/img/3/987/198569987.jpg",
+    "https://www.bazos.sk/img/4/987/198569987.jpg",
+    "https://www.bazos.sk/img/5/987/198569987.jpg",
+    "https://www.bazos.sk/img/6/987/198569987.jpg",
+    "https://www.bazos.sk/img/7/987/198569987.jpg",
+    "https://www.bazos.sk/img/8/987/198569987.jpg"
+   ],
+   "datum": "16.12.2026",
+   "top": false,
+   "kategoria": "nissan",
+   "popis": "Predam Nissam Note benzin + lpg, vsetko funkcne, nova spojka, karoseria obuchana ale auto funguje na 100%.\nCena 1300 euro",
+   "predajca": "Roland",
+   "lat": 48.720839,
+   "lon": 19.133034,
+   "videlo": 325,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:49:09+00:00",
+   "rok": null,
+   "km": null,
+   "motor": null,
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "nissan note",
+   "km_od_ba": 210,
+   "farba": "zlta",
+   "model": {
+    "model": "Nissan Micra / Note / Almera",
+    "vyhody": [
+     "Spoľahlivé motory",
+     "Micra – ideálna do mesta",
+     "Note: veľa miesta, zadné sedadlo sa posúva, veľký kufor na malé auto"
+    ],
+    "nevyhody": [
+     "Micra K12 1.2: rozvodová reťaz",
+     "Korózia",
+     "Micra K12: automat radšej nie – horšie jazdí a oprava je drahá",
+     "Note: 1.4 je slabší a pomerne smädný"
+    ],
+    "poruchy": [
+     "Micra K12: naťahuje sa rozvodová reťaz – hrkot po štarte, často po ~100 tis. km",
+     "Micra K12: elektrický posilňovač riadenia je v stĺpiku – nový je veľmi drahý, rieši sa použitým",
+     "Micra K12: spínacia skrinka sa môže zaseknúť v polohe štart a zničiť štartér",
+     "Micra K12: spínač piatych dverí, chyby airbagov, vlhké konektory svetiel",
+     "Micra K12: snímač polohy kľukového hriadeľa a lambda sonda; chýba ukazovateľ hladiny chladiacej kvapaliny – kontrolovať úniky",
+     "Note: 1.4 – naťahovanie reťaze (ťažké štartovanie, kontrolka motora), úniky oleja spod veka ventilov a vane",
+     "Note: horné ložiská predných tlmičov a gumy stabilizátora – klepanie; skorá hrdza na dieloch podvozku a výfuku",
+     "Note: zatekanie čelného skla, motorček stieračov, často prepálené žiarovky svetlometov"
+    ],
+    "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
+    "fora": "Poľské testy ojazdeniek ich hodnotia ako praktické autá, ktoré málokedy nechajú stáť, ale majú veľa drobných porúch. Najčastejšie sa rieši natiahnutá rozvodová reťaz – pri obhliadke počúvať hrkot hneď po štarte studeného motora.",
+    "lpg": "Bežne s LPG.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Nissan Micra K12",
+      "url": "https://www.auto-swiat.pl/uzywane/uzywany-nissan-micra-k12-nowoczesnosc-omal-jej-nie-popsula/sp8y7jg"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Micra K12: uroczy i praktyczny, ale z wadami",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-nissan-micra-k12-uroczy-i-praktyczny-ale-z-wadami/p6mkfgw"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Note: kapryśny, ale praktyczny",
+      "url": "https://www.auto-swiat.pl/uzywane/nissan-note-kaprysny-ale-praktyczny/8rshgjw"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
+   },
+   "vseobecne": {
+    "id": "nissan-note-e11",
+    "nazov": "Nissan Note (E11)",
+    "generacia": "1. generácia (E11), 2006–2013",
+    "karoseria": "malé MPV",
+    "benzin": [
+     {
+      "motor": "1.4 16V",
+      "kw": 65,
+      "ps": 88,
+      "kod": "CR14DE",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 81,
+      "ps": 110,
+      "kod": "HR16DE",
+      "rozvody": "reťaz"
+     }
+    ],
+    "nafta": "1.5 dCi (Renault K9K) – 50, 63, 66 alebo 76 kW",
+    "podobne": "Nissan Micra K12 – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Note 1. generácie (E11)",
+    "poznamka": "Rok ani motor v inzeráte nie sú. Mohol mať benzín 1.4 (65 kW) alebo 1.6 (81 kW) – opýtaj sa predajcu alebo pozri v TP."
+   },
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": false,
+   "foto_lokal": [
+    "foto/bazos-198569987/01.jpg",
+    "foto/bazos-198569987/02.jpg",
+    "foto/bazos-198569987/03.jpg",
+    "foto/bazos-198569987/04.jpg",
+    "foto/bazos-198569987/05.jpg",
+    "foto/bazos-198569987/06.jpg",
+    "foto/bazos-198569987/07.jpg",
+    "foto/bazos-198569987/08.jpg"
+   ],
+   "nahlad": "foto/bazos-198569987/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -3664,7 +3818,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198567857/01.jpg",
     "foto/bazos-198567857/02.jpg",
@@ -3677,15 +3831,15 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 37,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 45,
+  "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 183,
+    "inzeraty": 182,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 22
+    "najdene": 24
    },
    {
     "nazov": "Autobazar.sk",
@@ -3697,7 +3851,7 @@
    {
     "nazov": "Autobazar.eu",
     "ok": true,
-    "inzeraty": 12,
+    "inzeraty": 11,
     "poznamka": "LPG / hybrid / elektro",
     "najdene": 1
    },
@@ -3710,13 +3864,13 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 37,
-   "mimo Slovenska": 33,
+   "veľké auto / SUV / kombi / dodávka": 35,
+   "mimo Slovenska": 32,
    "nie je auto (diely/dopyt)": 24,
-   "nie je auto (kategória pneumatiky)": 16,
-   "nechcený model (octavia)": 9,
-   "nechcený model (renault)": 8,
+   "nie je auto (kategória pneumatiky)": 17,
+   "nechcený model (octavia)": 8,
    "bez ceny / dohodou": 8,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
    "nechcený model (c-max)": 3,
@@ -3724,6 +3878,7 @@
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
+   "nechcený model (golf 1.6)": 2,
    "nechcený model (clk)": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
@@ -3731,7 +3886,6 @@
    "nechcený model (vaz)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
-   "nechcený model (golf 1.6)": 1,
    "nechcený model (astra 1.6)": 1,
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
@@ -3748,22 +3902,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198504609/skoda-kodiaq-15-tsi-lpg-dsg-style-122377km-402989.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Renault Mégane II kombi LPG",
-    "cena": 590,
-    "miesto": "Detva",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198074588/renault-megane-ii-kombi-lpg.php",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Škoda octavia ll facelift BENZÍN +LPG",
-    "cena": 1599,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198622573/skoda-octavia-ll-facelift-benzin-lpg.php",
-    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Motor 1,2 44kw Typ: CGP top stav komplet",
@@ -4030,6 +4168,14 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
+    "nazov": "Golf 5",
+    "cena": 1500,
+    "miesto": "Prešov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198672630/golf-5.php",
+    "dovod": "nechcený model (golf 1.6)"
+   },
+   {
     "nazov": "Ford C-Max 1.6Benzín+LPG",
     "cena": 1650,
     "miesto": "Trebišov",
@@ -4243,14 +4389,6 @@
     "miesto": "Martin",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197534262/lincoln-navigator-54.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Predám Peugeot 307 sw",
-    "cena": 890,
-    "miesto": "Poprad",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197403580/predam-peugeot-307-sw.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
@@ -4702,14 +4840,6 @@
     "dovod": "nechcený model (passat)"
    },
    {
-    "nazov": "Odstupim leasing AUDI A6 AVANT  MILDHYBRID",
-    "cena": 399,
-    "miesto": "Košice",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198478670/odstupim-leasing-audi-a6-avant-mildhybrid.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
     "nazov": "Hybridné Turbodúchadlo 1756vk • 260 HP •",
     "cena": 450,
     "miesto": "Senica",
@@ -4748,6 +4878,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198339453/kia-niro-egr-ventil-2016.php",
     "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Nova letní sada Ford Ranger + vw Amarok 6x139,7",
+    "cena": 1000,
+    "miesto": "Čadca",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198109094/nova-letni-sada-ford-ranger-vw-amarok-6x1397.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
     "nazov": "EV nabijacka elektromobil 230V/400V Škoda Universal Charger",
@@ -5102,14 +5240,6 @@
     "dovod": "bez ceny / dohodou"
    },
    {
-    "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
-    "cena": 375,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.eu",
-    "url": "https://www.autobazar.eu/detail/volkswagen-sharan-4motion-vr6-150kw-lpg/AeqNEnS4R9D/",
-    "dovod": "mimo Slovenska"
-   },
-   {
     "nazov": "Volkswagen Golf PRODÁM SVÉHO PRVNÍHO GOLFA",
     "cena": 375,
     "miesto": "BA kraj",
@@ -5171,10 +5301,11 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 2,
   "modely_bez_info": [
    "Honda Accord 6g",
-   "Predam"
+   "Predam",
+   "Predám Volvo S80 T6"
   ]
  }
 }
