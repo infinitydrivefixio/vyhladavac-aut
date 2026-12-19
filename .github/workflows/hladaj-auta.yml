@@ -34,9 +34,6 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Prehliadač pre galérie Autobazar.sk
-        run: python -m playwright install --with-deps chromium
-
       - name: Spusti bota
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}

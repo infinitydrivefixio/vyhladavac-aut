@@ -108,10 +108,9 @@ def _pole(text, nazov):
 
 def parsuj_detail(html, url):
     d = parsuj_detail_vseobecne(html, url)
-    galeria = galeria_prehliadacom(url)
-    if len(galeria) <= 1:
-        # bez prehliadača máme aspoň hlavnú fotku (náhľady 110×83 sú na appku príliš malé)
-        galeria = [u for u in fotky_z_html(html) if _rozmer(u)[0] >= 400 * 300] or galeria
+    # Autobazar.sk dá bez prehliadača len hlavnú fotku vo veľkosti; ostatné sú len 110×83 náhľady
+    # a prehliadač z GitHubu blokuje. Berieme preto len veľké fotky.
+    galeria = [u for u in fotky_z_html(html) if _rozmer(u)[0] >= 400 * 300]
     if galeria:
         d["fotky"] = galeria
     t = d.get("_text", "")
@@ -149,50 +148,3 @@ def parsuj_detail(html, url):
     d["popis"] = popis
     return d
 
-
-DIAGNOSTIKA = []
-
-
-def galeria_prehliadacom(url_detailu):
-    """Veľké fotky z galérie Autobazar.sk – načítava ich až skript, preto stránku otvoríme v prehliadači (Playwright).
-    Vráti zoznam URL (najväčšia verzia každej fotky, v poradí galérie) alebo []."""
-    m = re.match(r"https?://www\.autobazar\.sk/(\d+)/([^/]+)/?", url_detailu or "")
-    if not m:
-        return []
-    url = f"https://www.autobazar.sk/foto/{m.group(2)}/{m.group(1)}/"
-    try:
-        from playwright.sync_api import sync_playwright
-    except ImportError as e:
-        DIAGNOSTIKA.append(f"galéria: chýba Playwright ({e})")
-        return []
-    videne = []
-    try:
-        with sync_playwright() as p:
-            b = p.chromium.launch()
-            pg = b.new_page(viewport={"width": 1280, "height": 900}, locale="sk-SK")
-            pg.on("request", lambda r: videne.append(r.url) if "img.autobazar.sk/foto/" in r.url else None)
-            pg.goto(url, wait_until="domcontentloaded", timeout=45000)
-            pg.wait_for_timeout(3500)
-            text = pg.inner_text("body")
-            pocet = re.search(r"\d+\s*/\s*(\d+)", text)
-            pocet = int(pocet.group(1)) if pocet else 30
-            for _ in range(min(pocet, 40)):
-                pg.keyboard.press("ArrowRight")
-                pg.wait_for_timeout(450)
-            pg.wait_for_timeout(800)
-            html = pg.content()
-            b.close()
-    except Exception as e:
-        DIAGNOSTIKA.append(f"galéria {m.group(1)}: {type(e).__name__}: {str(e)[:160]}")
-        return []
-    DIAGNOSTIKA.append(f"galéria {m.group(1)}: zachytených {len(videne)} adries fotiek")
-    # zoradíme podľa poradia v galérii (náhľady v HTML), z každej fotky vezmeme najväčšiu verziu
-    poradie = [_rozmer(u)[1] for u in fotky_z_html(html)]
-    najlepsie = {}
-    for u in videne + fotky_z_html(html):
-        plocha, kluc = _rozmer(u)
-        if kluc not in najlepsie or plocha > najlepsie[kluc][0]:
-            najlepsie[kluc] = (plocha, u)
-    kluce = poradie + [k for k in najlepsie if k not in poradie]
-    # vynecháme drobné náhľady (menšie ako 400×300)
-    return [najlepsie[k][1] for k in kluce if k in najlepsie and najlepsie[k][0] >= 400 * 300]

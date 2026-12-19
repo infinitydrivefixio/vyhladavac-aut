@@ -78,7 +78,8 @@ def obohat(a, geokoder=None):
     a["farba"] = geo.farba(a["km_od_ba"])
 
     m = najdi_model(a.get("nazov", ""), a.get("popis", ""))
-    a["model"] = {k: m.get(k) for k in ("model", "vyhody", "nevyhody", "diely", "fora", "lpg", "fora_zdroje") if m and m.get(k)} if m else None
+    a["model"] = {k: m.get(k) for k in ("model", "prehlad", "vyhody", "nevyhody", "poruchy", "diely", "fora", "lpg",
+                                        "zdroje", "aktualizovane") if m and m.get(k)} if m else None
 
     # výhody a nevýhody tohto konkrétneho inzerátu
     plus, minus = [], []

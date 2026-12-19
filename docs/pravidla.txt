@@ -27,5 +27,3 @@ NECHCEM tieto autá:
 Ku každému autu uveď: odkaz na inzerát, cenu, mesto, km od Bratislavy, rok, km, motor, prevodovku,
 STK/EK, stav a závady, meno predajcu a či predáva žena alebo muž. Čo v inzeráte nie je, označ „neuvedené“.
 Fotky musia patriť k tomu istému inzerátu.
-
-Appka s autami: https://infinitydrivefixio.github.io/vyhladavac-aut

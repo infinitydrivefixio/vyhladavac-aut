@@ -79,6 +79,8 @@ main{padding:14px 14px calc(96px + var(--safe-b))}
 .card:active .ph img{transform:scale(.97)}
 .badge-new{position:absolute;left:8px;top:8px;background:var(--green);color:#fff;font-size:12px;font-weight:700;
   padding:4px 9px;border-radius:var(--r-pill);letter-spacing:.01em}
+.nofoto{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--ink3);font-size:12.5px;font-weight:600;text-align:center;padding:10px}
+.nofoto svg{width:46px;height:46px}
 .badge-fb{position:absolute;right:8px;top:8px;background:#1877F2;color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:var(--r-pill)}
 .badge-warn{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.62);color:#fff;font-size:11.5px;font-weight:600;
   padding:4px 8px;border-radius:var(--r-pill);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
@@ -138,6 +140,24 @@ main{padding:14px 14px calc(96px + var(--safe-b))}
 .route-lbl strong{color:var(--ink);font-size:16px}
 .route-km{font-family:var(--round);font-weight:800;font-size:20px;color:var(--ink)}
 
+.infobtn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--surface);border-radius:var(--r-group);padding:13px 16px;margin:14px 0 0}
+.infobtn .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;flex:none}
+.infobtn .ic svg{width:20px;height:20px}
+.infobtn small{display:block;color:var(--ink2);font-size:13px;margin-top:1px}
+.infobtn .chev{margin-left:auto;color:var(--ink3)}
+.mi{position:fixed;inset:0;z-index:70;background:var(--bg);overflow-y:auto;transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.9,.25,1);padding:calc(var(--safe-t) + 14px) 18px calc(40px + var(--safe-b))}
+.mi.open{transform:none}
+.mi-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.mi h2{font-family:var(--round);font-size:28px;font-weight:800;letter-spacing:-.02em;margin:8px 0 4px;line-height:1.1}
+.mi .sub{margin-bottom:14px}
+.mi .block{background:var(--surface);border-radius:var(--r-group);padding:14px 16px;margin:10px 0}
+.mi .block h3{display:flex;align-items:center;gap:10px;font-size:17px;margin:0 0 8px}
+.mi .block h3 .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;color:#fff}
+.mi .block h3 .ic svg{width:17px;height:17px}
+.mi .block ul{margin:0;padding-left:18px;line-height:1.5}
+.mi .block p{margin:4px 0;line-height:1.5}
+.mi .src a{color:var(--green);word-break:break-word}
+@media (min-width:700px){.mi > div{max-width:720px;margin:0 auto}}
 .specs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-radius:var(--r-group);overflow:hidden;margin:14px 0}
 .spec{background:var(--surface);padding:12px 12px 11px;min-height:66px}
 .spec span{display:block;color:var(--ink3);font-size:12.5px}
@@ -298,6 +318,7 @@ h3.sec{font-size:20px;font-weight:700;margin:26px 2px 10px;letter-spacing:-.01em
   </div>
 </article>
 
+<section class="mi" id="mi" aria-hidden="true" role="dialog" aria-label="Informácie o aute"><div id="mi-body"></div></section>
 <div class="scrim" id="scrim"></div>
 <div class="asheet" id="asheet" role="dialog" aria-modal="true">
   <div class="grp">
@@ -332,6 +353,7 @@ const modelKey = a => (a.model_kluc || a.nazov.split(/\s+/).slice(0,2).join(" ")
 const isNew = a => lastVisit ? (a.prvy_krat && a.prvy_krat > lastVisit) : !!a.nove;
 const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#D6E2DA"/><g fill="none" stroke="#9DB2A5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M110 200h-14a10 10 0 0 1-10-10v-40l20-50h150l30 50h14a10 10 0 0 1 10 10v30a10 10 0 0 1-10 10h-10"/><circle cx="140" cy="200" r="20"/><circle cx="260" cy="200" r="20"/></g></svg>');
 
+const CAR_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h-1a1 1 0 0 1-1-1v-4l2-5h11l3 5h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1"/><path d="M9 17h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>';
 function photos(a){
   const lok = a.foto_lokal || [];
   return lok.length ? lok : (a.fotky || []);
@@ -374,7 +396,7 @@ function renderList(){
   $("#empty").classList.toggle("hidden", list.length > 0);
   $("#grid").innerHTML = list.map(a => `
     <button class="card" data-id="${esc(a.id)}">
-      <div class="ph">${img(a.nahlad || photos(a)[0], a.nazov, false, photos(a)[0])}
+      <div class="ph">${a.foto_auta_v_inzerate ? `<div class="nofoto">${CAR_SVG}<span>Fotky auta sú v inzeráte</span></div>` : img(a.nahlad || photos(a)[0], a.nazov, false, photos(a)[0])}
         ${isNew(a) ? '<span class="badge-new">Nové</span>' : ""}
         ${a.zavady && a.zavady.includes("nepojazdné") ? '<span class="badge-warn">Nepojazdné</span>' : ""}
         ${String(a.zdroj || "").startsWith("Facebook") ? '<span class="badge-fb">Facebook</span>' : ""}
@@ -400,6 +422,8 @@ const ICON = {
   gear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>',
   person:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
   chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>',
+  book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h5"/></svg>',
+  warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h0"/></svg>',
   fuel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/><path d="M7 8h4"/></svg>'
 };
 const CHEV = '<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
@@ -445,6 +469,11 @@ function openDetail(id, push){
         <div class="route-lbl"><span>tvoja základňa</span><span class="route-km">${a.km_od_ba != null ? "cca " + a.km_od_ba + " km" : "vzdialenosť neznáma"}</span></div>
       </div>
 
+      <button class="infobtn" id="infobtn">
+        <span class="ic" style="background:var(--green)">${ICON.book}</span>
+        <span class="grow"><b>Informácie o aute</b><small>${m.model ? esc(m.model) + (m.aktualizovane ? ", aktualizované " + esc(m.aktualizovane) : "") : "Pripravujem – doplnia sa automaticky"}</small></span>${CHEV}
+      </button>
+
       <div class="specs">
         ${spec("Rok", a.rok)}${spec("Najazdené", a.km ? kmF(a.km) : null)}${spec("Pohon", a.pohon)}
         ${spec("Motor", a.motor)}${spec("Prevodovka", a.prevodovka)}${spec("STK / EK", (a.stk || a.ek) ? `${a.stk || "?"} / ${a.ek || "?"}` : null)}
@@ -468,6 +497,7 @@ function openDetail(id, push){
       <textarea class="note" id="note" placeholder="Napr. volať po 17:00, pýtať sa na spojku…">${esc((notes[a.id]||{}).text || "")}</textarea>
     </div>`;
   $("#open").href = a.url;
+  $("#infobtn").addEventListener("click", () => openInfo(a));
   const gal = $("#gal"), gc = $("#gcount");
   if (gc) gal.addEventListener("scroll", () => { gc.textContent = `${Math.round(gal.scrollLeft / gal.clientWidth) + 1} / ${fotky.length}`; }, {passive:true});
   $("#more").addEventListener("click", e => { const d = $("#desc"); d.classList.toggle("clamp"); e.target.textContent = d.classList.contains("clamp") ? "Zobraziť celý popis" : "Skryť popis"; });
@@ -481,11 +511,35 @@ function openDetail(id, push){
   document.body.style.overflow = "hidden";
 }
 function closeDetail(fromPop){
+  $("#mi").classList.remove("open"); $("#mi").setAttribute("aria-hidden","true");
   $("#detail").classList.remove("open"); $("#detail").setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
   current = null;
   if (!fromPop && location.hash.startsWith("#auto/")) history.back();
   renderList();
+}
+
+/* ---------- informácie o modeli ---------- */
+function blk(color, icon, title, inner){ return `<div class="block"><h3><span class="ic" style="background:${color}">${ICON[icon]}</span>${title}</h3>${inner}</div>`; }
+function openInfo(a){
+  const m = a.model || {};
+  const body = m.model ? `
+    ${m.prehlad ? `<div class="block"><p>${esc(m.prehlad)}</p></div>` : ""}
+    ${blk("#1FA55B","plus","Výhody", list(m.vyhody))}
+    ${blk("#DF4436","minus","Nevýhody", list(m.nevyhody))}
+    ${m.poruchy && m.poruchy.length ? blk("#E58A1F","warn","Časté poruchy – na čo sa pozrieť", list(m.poruchy)) : ""}
+    ${m.lpg ? blk("#0B8A4E","fuel","LPG", `<p>${esc(m.lpg)}</p>`) : ""}
+    ${blk("#3C7DD9","gear","Rovnaké a podobné diely", m.diely ? `<p>${esc(m.diely)}</p>` : '<p class="muted">Zatiaľ bez poznámok.</p>')}
+    ${blk("#8E5BD6","chat","Čo hovoria majitelia na fórach", m.fora ? `<p>${esc(m.fora)}</p>` : '<p class="muted">Zatiaľ bez poznámok z fór.</p>')}
+    ${m.zdroje && m.zdroje.length ? `<div class="block src"><h3 style="font-size:15px">Zdroje</h3>${m.zdroje.map(z => `<p><a href="${esc(z.url || z)}" target="_blank" rel="noopener">${esc(z.nazov || z.url || z)}</a></p>`).join("")}</div>` : ""}`
+    : `<div class="block"><p>K tomuto modelu ešte nemám uložené informácie. Bot ich každý deň dohľadáva na fórach a doplní ich sem automaticky.</p></div>`;
+  $("#mi-body").innerHTML = `<div>
+    <div class="mi-top"><button class="glass" id="mi-back" style="background:var(--surface2);color:var(--ink);box-shadow:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Späť</button></div>
+    <h2>${esc(m.model || a.nazov)}</h2>
+    <div class="sub">${m.aktualizovane ? "Informácie aktualizované " + esc(m.aktualizovane) : "Informácie o modeli"}</div>
+    ${body}</div>`;
+  $("#mi-back").addEventListener("click", () => { $("#mi").classList.remove("open"); $("#mi").setAttribute("aria-hidden","true"); });
+  $("#mi").scrollTop = 0; $("#mi").classList.add("open"); $("#mi").setAttribute("aria-hidden","false");
 }
 
 /* ---------- akčné menu „Nechcem“ ---------- */

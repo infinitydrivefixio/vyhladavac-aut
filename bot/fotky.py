@@ -83,16 +83,19 @@ def uprac(aktualne_ids):
 
 
 def vyber_obal(auto_id, foto_lokal):
-    """Titulná fotka = prvá fotka, na ktorej model rozpozná auto (nie nálepka, logo, interiér)."""
+    """Titulná fotka = prvá fotka, na ktorej model rozpozná auto (nie nálepka, logo, interiér).
+    Ak auto nie je na žiadnej fotke, vráti None (appka ukáže „Fotky auta sú v inzeráte“)."""
     if not foto_lokal:
         return None
     meno = priecinok_auta(auto_id)
-    zaznam = os.path.join(PRIECINOK, meno, "obal.txt")
+    zaznam = os.path.join(PRIECINOK, meno, "obal2.txt")
     if os.path.exists(zaznam):
         with open(zaznam, encoding="utf-8") as f:
             ulozene = f.read().strip()
         if ulozene in foto_lokal:
             return ulozene
+        if ulozene == "":
+            return None
     try:
         from .je_auto import skore_auta
     except Exception:
@@ -110,9 +113,12 @@ def vyber_obal(auto_id, foto_lokal):
             break
         if sk > najlepsie_skore:
             najlepsia, najlepsie_skore = rel, sk
+    else:
+        if najlepsie_skore < 0.15:
+            najlepsia = ""          # žiadna fotka auta
     with open(zaznam, "w", encoding="utf-8") as f:
         f.write(najlepsia)
-    return najlepsia
+    return najlepsia or None
 
 
 def nahlad(auto_id, obal):

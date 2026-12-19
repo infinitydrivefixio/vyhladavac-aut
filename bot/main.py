@@ -164,9 +164,6 @@ class Beh:
 
     def detail(self, a):
         cache = self.stav["detaily"].get(a["id"])
-        if cache and a["zdroj"] == autobazar_sk.NAZOV and len(cache.get("fotky") or []) <= 1 \
-                and not cache.get("galeria_v2"):
-            cache = None      # skúsime znova stiahnuť celú galériu
         if cache:
             return cache
         if a["zdroj"] == facebook_muse.NAZOV:
@@ -182,8 +179,6 @@ class Beh:
             d = autobazar_eu.parsuj_detail(html, a["url"])
         d.pop("_text", None)
         d["stiahnute"] = teraz_utc().isoformat(timespec="seconds")
-        if a["zdroj"] == autobazar_sk.NAZOV:
-            d["galeria_v2"] = True
         self.stav["detaily"][a["id"]] = d
         return d
 
@@ -287,7 +282,8 @@ class Beh:
                 if obal and a["foto_lokal"] and a["foto_lokal"][0] != obal:
                     # titulná fotka (auto) ide na začiatok galérie, ostatné ostávajú v pôvodnom poradí
                     a["foto_lokal"] = [obal] + [f for f in a["foto_lokal"] if f != obal]
-                a["nahlad"] = fotky.nahlad(a["id"], obal)
+                a["nahlad"] = fotky.nahlad(a["id"], obal) if obal else None
+                a["foto_auta_v_inzerate"] = bool(a["foto_lokal"]) and not obal
             except Exception as e:
                 a["foto_lokal"] = []
                 self.chyby.append(f"Fotky pre {a['nazov'][:40]}: {type(e).__name__}")
@@ -322,7 +318,6 @@ class Beh:
         for z in self.zdroje:
             z["najdene"] = sum(1 for a in auta if a["zdroj"] == z["nazov"])
         self.chyby.extend(self.web.chyby[:10])
-        self.chyby.extend(autobazar_sk.DIAGNOSTIKA[:8])
         data = {
             "aktualizovane": teraz_utc().isoformat(timespec="seconds"),
             "auta": auta,
@@ -335,6 +330,8 @@ class Beh:
                 "vyradene_inzeraty": self.vyradene_zoznam,
                 "chyby": self.chyby,
                 "nove_teraz": len(nove),
+                # autá, ku ktorým ešte nemáme poznámky o modeli – doplní ich úloha „Informácie o modeloch“
+                "modely_bez_info": sorted({a["nazov"] for a in auta if not a.get("model")})[:60],
             },
         }
         uloz(CARS_JSON, data)
