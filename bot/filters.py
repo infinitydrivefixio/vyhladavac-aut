@@ -15,18 +15,27 @@ def _motor_zhoda(text, motor):
     return re.search(rf"(?<![\d\.,]){m}(?![\d])", text) is not None
 
 
+ZNACKY = ("skoda|vw|volkswagen|opel|ford|hyundai|kia|toyota|honda|mazda|nissan|suzuki|mitsubishi|fiat|peugeot|"
+          "citroen|seat|chevrolet|daewoo|mercedes|bmw|audi|volvo|alfa|lada|vaz|smart|mini|subaru|lancia|rover|saab|"
+          "dacia|renault|chrysler|dodge|jeep|tesla|fabia|octavia|felicia|golf|polo|astra|corsa|focus|fiesta|micra|yaris")
+
+
 def nechcem(nazov, popis=""):
     t = bez_diakritiky(nazov)
     plny = bez_diakritiky(f"{nazov} {popis}")
+    # keď v názve nie je žiadna značka („PREDÁM BENZÍN PLYN“), model hľadáme aj na začiatku popisu
+    if not re.search(rf"(?<![a-z0-9])({ZNACKY})", t):
+        t = t + " " + bez_diakritiky((popis or "")[:160])
     for model, motor in config.NECHCEM:
         vzor = rf"(?<![a-z0-9])({bez_diakritiky(model)})(?![a-z0-9])"
         if re.search(vzor, t):
+            meno = model.split('|')[0].replace("[a-z]*", "a").replace(" ?", " ")
             if motor is None:
-                return f"nechcený model ({model.split('|')[0]})"
+                return f"nechcený model ({meno})"
             # motor hľadáme v názve, a keď v názve nie je žiadny objem, tak aj v popise
             ma_objem = re.search(r"(?<![\d\.,])[0-4][\.,]\d(?!\d)", t)
             if _motor_zhoda(t, motor) or (not ma_objem and _motor_zhoda(plny, motor)):
-                return f"nechcený model ({model.split('|')[0]} {motor})"
+                return f"nechcený model ({meno} {motor})"
     return None
 
 

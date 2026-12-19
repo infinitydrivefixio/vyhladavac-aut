@@ -9,7 +9,7 @@ CIEL = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 def text_pravidiel(app_url=""):
     nechcem = []
     for model, motor in config.NECHCEM:
-        meno = model.split("|")[0].strip().title()
+        meno = model.split("|")[0].replace("[a-z]*", "a").replace(" ?", " ").strip().title()
         nechcem.append(f"- {meno}" + (f" {motor}" if motor else " (všetky motory)"))
     riadky = [
         "PRAVIDLÁ HĽADANIA ÁUT – Filip (aktuálna verzia, vždy platí táto)",
