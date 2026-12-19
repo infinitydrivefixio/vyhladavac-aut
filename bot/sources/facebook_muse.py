@@ -23,7 +23,7 @@ def nacitaj():
         with open(SUBOR, encoding="utf-8") as f:
             data = json.load(f)
     except FileNotFoundError:
-        return {}, True, "zatiaľ žiadny e-mail od Muse"
+        return {}, True, "zatiaľ od Muse nič neprišlo"
     except ValueError:
         return {}, False, "súbor od Muse je poškodený"
     hranica = (datetime.now(timezone.utc) - timedelta(days=PLATNOST_DNI)).isoformat()
@@ -43,7 +43,7 @@ def nacitaj():
             "datum": x.get("datum"), "kategoria": None,
         }
     kontrola = [k for k in (data.get("kontrola") or []) if isinstance(k, str)][:10]
-    poznamka = f"{len(vysledky)} áut z e-mailov od Muse (posledný: {data.get('posledny_email', '?')})"
+    poznamka = f"{len(vysledky)} áut od Muse (posledné: {data.get('posledny_email', '?')})"
     if kontrola:
         poznamka += " – problémy: " + "; ".join(kontrola)
     return vysledky, not kontrola, poznamka
