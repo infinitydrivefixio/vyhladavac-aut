@@ -65,6 +65,29 @@ img{display:block}
 .seg .thumb{position:absolute;top:2px;bottom:2px;border-radius:9px;background:var(--surface);
   box-shadow:0 1px 3px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04);transition:transform .32s cubic-bezier(.3,.9,.3,1),width .32s}
 
+.search{display:flex;align-items:center;gap:8px;background:var(--surface2);border-radius:12px;padding:0 12px;margin-top:12px;height:40px}
+.search svg{width:18px;height:18px;color:var(--ink3);flex:none}
+.search input{flex:1;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);outline:none;min-width:0}
+.search input::placeholder{color:var(--ink3)}
+.tools{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.tools::-webkit-scrollbar{display:none}
+.pill{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:var(--r-pill);background:var(--surface);font-size:14.5px;font-weight:600;white-space:nowrap;flex:none;box-shadow:0 0 0 .5px var(--line)}
+.pill svg{width:16px;height:16px}
+.pill.ghost{background:none;box-shadow:none;color:var(--green)}
+.sortpill{position:relative}.sortpill select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;-webkit-appearance:none;appearance:none}
+.fcount{background:var(--green);color:#fff;border-radius:9px;min-width:18px;height:18px;font-size:11.5px;display:grid;place-items:center;padding:0 5px}
+.fsheet{position:fixed;left:0;right:0;bottom:0;z-index:81;background:var(--bg);border-radius:22px 22px 0 0;max-height:86vh;display:flex;flex-direction:column;transform:translateY(105%);transition:transform .38s cubic-bezier(.2,.9,.25,1);box-shadow:0 -10px 40px rgba(0,0,0,.18)}
+.fsheet.on{transform:none}
+.fs-head{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 6px;font-size:19px}
+.fs-body{overflow-y:auto;padding:0 18px 10px}
+.fs-body h4{font-size:14px;color:var(--ink2);font-weight:600;margin:16px 0 8px}
+.chipset{display:flex;flex-wrap:wrap;gap:8px}
+.fchip{height:36px;padding:0 14px;border-radius:var(--r-pill);background:var(--surface);font-size:15px;font-weight:500;box-shadow:0 0 0 .5px var(--line)}
+.fchip[aria-pressed="true"]{background:var(--green);color:#fff;box-shadow:none}
+.fchip small{opacity:.7;margin-left:4px}
+.fs-foot{display:flex;gap:10px;padding:10px 18px calc(12px + var(--safe-b));border-top:.5px solid var(--line)}
+@media (min-width:700px){.fsheet{max-width:620px;margin:0 auto}}
+
 /* ---------- zoznam ---------- */
 main{padding:14px 14px calc(96px + var(--safe-b))}
 .banner{display:flex;gap:12px;align-items:center;background:var(--green-soft);color:var(--green-deep);
@@ -246,11 +269,23 @@ h3.sec{font-size:20px;font-weight:700;margin:26px 2px 10px;letter-spacing:-.01em
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
       </button>
     </div>
-    <div class="seg" role="group" aria-label="Zoradiť">
-      <span class="thumb" id="thumb"></span>
-      <button data-sort="nove" aria-pressed="true">Najnovšie</button>
-      <button data-sort="cena" aria-pressed="false">Najlacnejšie</button>
-      <button data-sort="km" aria-pressed="false">Najbližšie</button>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Hľadať – napr. fabia, 1.4, Žilina" autocomplete="off" enterkeyhint="search">
+    </div>
+    <div class="tools">
+      <label class="pill sortpill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></svg>
+        <span id="sortlbl">Najnovšie</span><select id="sort" aria-label="Zoradiť">
+          <option value="nove">Najnovšie</option>
+          <option value="cena">Najlacnejšie</option>
+          <option value="cena_d">Najdrahšie</option>
+          <option value="km">Najbližšie k BA</option>
+          <option value="rok_d">Najmladšie</option>
+          <option value="najazd">Najmenej najazdené</option>
+          <option value="objem">Najmenší motor</option>
+        </select></label>
+      <button class="pill" id="fbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtre<span class="fcount hidden" id="fcount"></span></button>
+      <button class="pill ghost hidden" id="freset">Zrušiť</button>
     </div>
   </header>
   <main>
@@ -319,6 +354,11 @@ h3.sec{font-size:20px;font-weight:700;margin:26px 2px 10px;letter-spacing:-.01em
 </article>
 
 <section class="mi" id="mi" aria-hidden="true" role="dialog" aria-label="Informácie o aute"><div id="mi-body"></div></section>
+<div class="fsheet" id="fsheet" role="dialog" aria-modal="true" aria-label="Filtre">
+  <div class="fs-head"><b>Filtre</b><button id="fs-close" class="pill ghost">Hotovo</button></div>
+  <div class="fs-body" id="fs-body"></div>
+  <div class="fs-foot"><button class="btn ghost" id="fs-reset">Vymazať</button><button class="btn primary" id="fs-apply">Zobraziť autá</button></div>
+</div>
 <div class="scrim" id="scrim"></div>
 <div class="asheet" id="asheet" role="dialog" aria-modal="true">
   <div class="grp">
@@ -340,6 +380,46 @@ const store = {
 };
 let DATA = {auta: [], report: null, aktualizovane: null};
 let sort = store.get("sort", "nove");
+let query = "";
+let filt = store.get("filt", {znacka: [], objem: [], palivo: [], cena: null, vzd: null, rok: null});
+const ZNACKY = ["Škoda","Volkswagen","Opel","Ford","Hyundai","Kia","Toyota","Honda","Mazda","Nissan","Suzuki","Mitsubishi","Fiat","Peugeot","Citroën","Seat","Chevrolet","Daewoo","Mercedes","BMW","Audi","Volvo","Alfa Romeo","Lada","Smart","Mini","Subaru","Lancia","Rover","Saab","Jaguar","Dodge","Chrysler","Tesla"];
+const ALIAS = {"skoda":"Škoda","vw":"Volkswagen","volkswagen":"Volkswagen","citroen":"Citroën","citröen":"Citroën","mercedes-benz":"Mercedes","mb":"Mercedes","vaz":"Lada","lada":"Lada",
+  "fabia":"Škoda","felicia":"Škoda","felícia":"Škoda","roomster":"Škoda","rapid":"Škoda","golf":"Volkswagen","polo":"Volkswagen","bora":"Volkswagen","astra":"Opel","corsa":"Opel","meriva":"Opel","vectra":"Opel",
+  "focus":"Ford","fiesta":"Ford","fusion":"Ford","mondeo":"Ford","punto":"Fiat","panda":"Fiat","bravo":"Fiat","stilo":"Fiat","aveo":"Chevrolet","lacetti":"Chevrolet","matiz":"Daewoo","lanos":"Daewoo",
+  "micra":"Nissan","note":"Nissan","almera":"Nissan","ceed":"Kia","rio":"Kia","picanto":"Kia","magentis":"Kia","yaris":"Toyota","corolla":"Toyota","prius":"Toyota","civic":"Honda","jazz":"Honda","accord":"Honda",
+  "ix20":"Hyundai","i30":"Hyundai","i20":"Hyundai","getz":"Hyundai","altea":"Seat","ibiza":"Seat","leon":"Seat","toledo":"Seat","swift":"Suzuki","colt":"Mitsubishi","lancer":"Mitsubishi","clk":"Mercedes"};
+const norm = t => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+function znacka(a){
+  if (a._zn !== undefined) return a._zn;
+  const hladaj = t => {
+    for (const n of ZNACKY){ if (new RegExp("(^|[^a-z])" + norm(n).replace(" ", "\\s?") + "([^a-z]|$)").test(t)) return n; }
+    for (const [k, v] of Object.entries(ALIAS)){ if (new RegExp("(^|[^a-z0-9])" + norm(k) + "([^a-z0-9]|$)").test(t)) return v; }
+    return null;
+  };
+  // najprv názov inzerátu, popis len keď v názve nič nie je (slovo „škoda“ v popise je často len „je to škoda“)
+  return (a._zn = hladaj(norm(a.nazov)) || hladaj(norm((a.popis || "").slice(0, 80))) || "Iné");
+}
+function objem(a){
+  if (a._ob !== undefined) return a._ob;
+  const m = String(a.motor || "").match(/([0-4][.,]\d)/) || String(a.nazov).match(/(?<![\d.,])([0-4][.,]\d)(?!\d)/);
+  return (a._ob = m ? parseFloat(m[1].replace(",", ".")) : null);
+}
+const OBJEMY = [["do 1.2", 0, 1.25], ["1.3 – 1.4", 1.25, 1.45], ["1.5 – 1.6", 1.45, 1.65], ["1.7 – 2.0", 1.65, 2.05], ["nad 2.0", 2.05, 9]];
+const palivo = a => /hybrid/i.test(a.pohon || "") ? "hybrid" : /elektro/i.test(a.pohon || "") ? "elektro" : "LPG";
+function filterCount(){ return filt.znacka.length + filt.objem.length + filt.palivo.length + (filt.cena ? 1 : 0) + (filt.vzd ? 1 : 0) + (filt.rok ? 1 : 0); }
+function passes(a){
+  if (query){
+    const t = norm([a.nazov, a.miesto, a.motor, a.rok, znacka(a), (a.model || {}).model, a.popis].join(" "));
+    if (!norm(query).split(/\s+/).filter(Boolean).every(w => t.includes(w.replace(",", ".")) || t.includes(w))) return false;
+  }
+  if (filt.znacka.length && !filt.znacka.includes(znacka(a))) return false;
+  if (filt.objem.length){ const o = objem(a); if (o == null || !filt.objem.some(i => o >= OBJEMY[i][1] && o < OBJEMY[i][2])) return false; }
+  if (filt.palivo.length && !filt.palivo.includes(palivo(a))) return false;
+  if (filt.cena && (a.cena == null || a.cena > filt.cena)) return false;
+  if (filt.vzd && (a.km_od_ba == null || a.km_od_ba > filt.vzd)) return false;
+  if (filt.rok && (!a.rok || a.rok < filt.rok)) return false;
+  return true;
+}
 let hiddenCars = store.get("hiddenCars", {});       // id -> {nazov, kedy}
 let hiddenModels = store.get("hiddenModels", []);   // ["opel meriva", ...]
 let notes = store.get("notes", {});                 // id -> {text, nazov}
@@ -363,8 +443,13 @@ function visible(){
 }
 function sorted(list){
   const l = list.slice();
-  if (sort === "cena") l.sort((a,b) => (a.cena ?? 1e9) - (b.cena ?? 1e9));
-  else if (sort === "km") l.sort((a,b) => (a.km_od_ba ?? 1e9) - (b.km_od_ba ?? 1e9));
+  const by = (f, desc) => l.sort((a,b) => { const x = f(a), y = f(b); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return desc ? y - x : x - y; });
+  if (sort === "cena") by(a => a.cena);
+  else if (sort === "cena_d") by(a => a.cena, true);
+  else if (sort === "km") by(a => a.km_od_ba);
+  else if (sort === "rok_d") by(a => a.rok, true);
+  else if (sort === "najazd") by(a => a.km);
+  else if (sort === "objem") by(a => objem(a));
   else l.sort((a,b) => String(b.prvy_krat||"").localeCompare(String(a.prvy_krat||"")));
   return l;
 }
@@ -385,15 +470,21 @@ function ago(iso){
 
 /* ---------- zoznam ---------- */
 function renderList(){
-  const list = sorted(visible());
-  const nove = list.filter(isNew).length;
+  const vsetky = visible();
+  const list = sorted(vsetky.filter(passes));
+  const nove = vsetky.filter(isNew).length;
+  const fc = filterCount();
+  $("#fcount").textContent = fc; $("#fcount").classList.toggle("hidden", !fc);
+  $("#freset").classList.toggle("hidden", !fc && !query);
   $("#sub").innerHTML = DATA.aktualizovane
-    ? (nove ? `<b>${nove} ${nove === 1 ? "nové" : nove < 5 ? "nové" : "nových"}</b> z ${list.length} áut` : `${list.length} áut, aktualizované ${ago(DATA.aktualizovane)}`)
+    ? ((fc || query) ? `<b>${list.length}</b> z ${vsetky.length} áut podľa filtra` : nove ? `<b>${nove} ${nove < 5 ? "nové" : "nových"}</b> z ${list.length} áut` : `${list.length} áut, aktualizované ${ago(DATA.aktualizovane)}`)
     : "Čakám na prvé hľadanie";
   const tc = $("#tab-count");
   tc.textContent = nove; tc.classList.toggle("hidden", !nove);
   if (DATA.ukazka){ $("#banner").classList.remove("hidden"); $("#banner-t").textContent = "Ukážka – skutočné autá sa načítajú po prvom spustení bota."; }
   $("#empty").classList.toggle("hidden", list.length > 0);
+  if (!list.length && (fc || query)){ $("#empty-h").textContent = "Nič nezodpovedá filtru"; $("#empty-p").textContent = "Skús zmeniť hľadanie alebo zrušiť filtre."; }
+  else { $("#empty-h").textContent = "Zatiaľ žiadne autá"; $("#empty-p").textContent = "Bot hľadá každých 30 minút. Nové autá sa tu objavia samé a príde ti upozornenie."; }
   $("#grid").innerHTML = list.map(a => `
     <button class="card" data-id="${esc(a.id)}">
       <div class="ph">${a.foto_auta_v_inzerate ? `<div class="nofoto">${CAR_SVG}<span>Fotky auta sú v inzeráte</span></div>` : img(a.nahlad || photos(a)[0], a.nazov, false, photos(a)[0])}
@@ -408,12 +499,48 @@ function renderList(){
 }
 function setSort(s){
   sort = s; store.set("sort", s);
-  document.querySelectorAll(".seg button").forEach((b,i) => {
-    const on = b.dataset.sort === s; b.setAttribute("aria-pressed", on);
-    if (on){ const t = $("#thumb"); t.style.width = b.offsetWidth + "px"; t.style.transform = `translateX(${b.offsetLeft - 2}px)`; }
-  });
+  $("#sort").value = s;
+  $("#sortlbl").textContent = $("#sort").selectedOptions[0]?.textContent || "Najnovšie";
   renderList();
 }
+/* ---------- filtre ---------- */
+function chips(key, items){
+  return `<div class="chipset">${items.map(([val, label, n]) => `<button class="fchip" data-k="${key}" data-v="${esc(val)}" aria-pressed="${filt[key].includes(val)}">${esc(label)}${n != null ? `<small>${n}</small>` : ""}</button>`).join("")}</div>`;
+}
+function single(key, items){
+  return `<div class="chipset">${items.map(([val, label]) => `<button class="fchip" data-s="${key}" data-v="${val}" aria-pressed="${filt[key] === val}">${esc(label)}</button>`).join("")}</div>`;
+}
+function renderFilters(){
+  const v = visible();
+  const zn = {}; v.forEach(a => { const z = znacka(a); zn[z] = (zn[z] || 0) + 1; });
+  const znList = Object.entries(zn).sort((a,b) => b[1] - a[1]).map(([z, n]) => [z, z, n]);
+  const obList = OBJEMY.map(([l, lo, hi], i) => [i, l, v.filter(a => { const o = objem(a); return o != null && o >= lo && o < hi; }).length]);
+  $("#fs-body").innerHTML = `
+    <h4>Značka</h4>${chips("znacka", znList)}
+    <h4>Objem motora</h4>${chips("objem", obList)}
+    <h4>Palivo</h4>${chips("palivo", [["LPG","LPG"],["hybrid","Hybrid"],["elektro","Elektro"]])}
+    <h4>Cena najviac</h4>${single("cena", [[800,"800 €"],[1000,"1 000 €"],[1300,"1 300 €"],[1600,"1 600 €"]])}
+    <h4>Vzdialenosť od BA najviac</h4>${single("vzd", [[50,"50 km"],[100,"100 km"],[200,"200 km"],[300,"300 km"]])}
+    <h4>Rok výroby od</h4>${single("rok", [[2000,"2000"],[2005,"2005"],[2008,"2008"],[2010,"2010"]])}`;
+}
+function openFilters(on){ if (on) renderFilters(); $("#fsheet").classList.toggle("on", on); $("#scrim").classList.toggle("on", on); }
+$("#fbtn").addEventListener("click", () => openFilters(true));
+$("#fs-close").addEventListener("click", () => openFilters(false));
+$("#fs-apply").addEventListener("click", () => openFilters(false));
+$("#fs-reset").addEventListener("click", () => { filt = {znacka: [], objem: [], palivo: [], cena: null, vzd: null, rok: null}; store.set("filt", filt); renderFilters(); renderList(); });
+$("#freset").addEventListener("click", () => { filt = {znacka: [], objem: [], palivo: [], cena: null, vzd: null, rok: null}; store.set("filt", filt); query = ""; $("#q").value = ""; renderList(); });
+$("#fs-body").addEventListener("click", e => {
+  const c = e.target.closest(".fchip"); if (!c) return;
+  if (c.dataset.k){
+    const k = c.dataset.k; let val = c.dataset.v; if (k === "objem") val = +val;
+    filt[k] = filt[k].includes(val) ? filt[k].filter(x => x !== val) : [...filt[k], val];
+  } else {
+    const k = c.dataset.s, val = +c.dataset.v; filt[k] = filt[k] === val ? null : val;
+  }
+  store.set("filt", filt); renderFilters(); renderList();
+});
+$("#sort").addEventListener("change", e => setSort(e.target.value));
+let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { query = e.target.value.trim(); renderList(); }, 120); });
 
 /* ---------- detail ---------- */
 const ICON = {
@@ -562,7 +689,7 @@ $("#as-model").addEventListener("click", () => {
   sheet(false); closeDetail(); toast("Model je skrytý");
 });
 $("#as-cancel").addEventListener("click", () => sheet(false));
-$("#scrim").addEventListener("click", () => sheet(false));
+$("#scrim").addEventListener("click", () => { sheet(false); openFilters(false); });
 $("#share").addEventListener("click", async () => {
   if (!current) return;
   const data = {title: current.nazov, text: `${current.nazov} – ${eur(current.cena)}, ${current.miesto || ""}`, url: current.url};
@@ -637,7 +764,6 @@ function tab(name){
   window.scrollTo(0, 0);
 }
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => tab(b.dataset.tab)));
-document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => setSort(b.dataset.sort)));
 $("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openDetail(c.dataset.id); });
 $("#back").addEventListener("click", () => closeDetail());
 window.addEventListener("popstate", () => {
