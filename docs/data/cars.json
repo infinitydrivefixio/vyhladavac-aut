@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T12:59:45+00:00",
+ "aktualizovane": "2026-12-19T13:51:30+00:00",
  "auta": [
   {
    "id": "bazos-197433237",
@@ -40,15 +40,43 @@
     "model": "Mercedes-Benz A-trieda",
     "vyhody": [
      "Malé auto s vysokým sedením",
-     "Bezpečnosť"
+     "Bezpečnosť",
+     "W168: variabilný interiér – zadné sedadlá sa dajú sklopiť, posunúť aj vybrať",
+     "Dobrý výhľad a ľahké parkovanie"
     ],
     "nevyhody": [
      "Drahšie diely",
-     "W168: problémy so spojkou a motorom 1.4/1.6"
+     "W168: problémy so spojkou a motorom 1.4/1.6",
+     "W168: tvrdý podvozok a citlivosť na bočný vietor"
+    ],
+    "poruchy": [
+     "W168: výmena spojky je drahá – musí sa spustiť motor s prevodovkou",
+     "W168: poloautomatická spojka (bez pedálu) často robí problémy",
+     "W168: hrkot rozvodovej reťaze alebo napínača – meniť oboje",
+     "W168: merač hmotnosti vzduchu – podľa dielenského postupu sa mení aj riadiaca jednotka, drahé",
+     "W168: klepanie prednej nápravy (uloženie stabilizátora, guľové čapy), pozrieť ramená a ložiská kolies",
+     "W168: centrálne zamykanie, imobilizér, riadiace jednotky; nepresný ukazovateľ paliva",
+     "W168: porucha ventilátora chladiča sa ľahko prehliadne – hrozí prehriatie motora",
+     "W168: mäkký lak – kamienky na kapote a prednej časti a potom hrdza; lamelové strešné okno zateká; staršie brzdové hadice"
     ],
     "diely": "Diely len z Mercedesu – drahšie.",
-    "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
-    "lpg": "Áno, ale montáž zložitejšia."
+    "fora": "Nemecké a české poradne odporúčajú hlavne A140 s úplnou servisnou históriou a manuálom; benzíny sa kazia menej ako naftové CDI. Veľa W168 sa predáva so zamlčanými chybami, preto pred kúpou dôkladná obhliadka. Majitelia chvália jednoduché opravy doma a dostupné diely.",
+    "lpg": "Áno, ale montáž zložitejšia.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Mercedes-Benz A (1997–2004): německá bonsaj",
+      "url": "https://www.auto.cz/mercedes-benz-a-1997-2004-nemecka-bonsaj-1297"
+     },
+     {
+      "nazov": "AutoScout24 – Gebrauchtwagen-Kaufberater Mercedes A-Klasse W168",
+      "url": "https://www.autoscout24.de/informieren/testberichte/mercedes-benz/180/gebrauchtwagen-kaufberater-mercedes-a-klasse-w168-1997-2004/"
+     },
+     {
+      "nazov": "zwischengas.com – znovuobjavenie W168",
+      "url": "https://www.zwischengas.com/en/blog/2025/09/20/Zwischen-Restwagen-und-Kultobjekt-die-Wiederentdeckung-des-W168-A-Klasse-.html"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "mercedes-a-w168",
@@ -92,8 +120,8 @@
     ],
     "motor": null,
     "motor_isty": false,
-    "urcenie": "podľa názvu z inzerátu",
-    "poznamka": null
+    "urcenie": "podľa fotiek – Mercedes A 1. generácie (W168): bok karosérie, trojuholníkové okienko pri zrkadle, rovné dvere bez prelisu",
+    "poznamka": "V inzeráte je „A 1.5“, ale motor 1.5 W168 nemal (A150 je až nová A-trieda W169 od roku 2004). Na fotkách je len bok auta, no tvar zodpovedá W168 – motor bude A140 1.4 (60 kW) alebo A160 1.6 (75 kW). Over v TP; rok v inzeráte nie je."
    },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
@@ -885,15 +913,43 @@
     "model": "Nissan Micra / Note / Almera",
     "vyhody": [
      "Spoľahlivé motory",
-     "Micra – ideálna do mesta"
+     "Micra – ideálna do mesta",
+     "Note: veľa miesta, zadné sedadlo sa posúva, veľký kufor na malé auto"
     ],
     "nevyhody": [
      "Micra K12 1.2: rozvodová reťaz",
-     "Korózia"
+     "Korózia",
+     "Micra K12: automat radšej nie – horšie jazdí a oprava je drahá",
+     "Note: 1.4 je slabší a pomerne smädný"
+    ],
+    "poruchy": [
+     "Micra K12: naťahuje sa rozvodová reťaz – hrkot po štarte, často po ~100 tis. km",
+     "Micra K12: elektrický posilňovač riadenia je v stĺpiku – nový je veľmi drahý, rieši sa použitým",
+     "Micra K12: spínacia skrinka sa môže zaseknúť v polohe štart a zničiť štartér",
+     "Micra K12: spínač piatych dverí, chyby airbagov, vlhké konektory svetiel",
+     "Micra K12: snímač polohy kľukového hriadeľa a lambda sonda; chýba ukazovateľ hladiny chladiacej kvapaliny – kontrolovať úniky",
+     "Note: 1.4 – naťahovanie reťaze (ťažké štartovanie, kontrolka motora), úniky oleja spod veka ventilov a vane",
+     "Note: horné ložiská predných tlmičov a gumy stabilizátora – klepanie; skorá hrdza na dieloch podvozku a výfuku",
+     "Note: zatekanie čelného skla, motorček stieračov, často prepálené žiarovky svetlometov"
     ],
     "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
-    "fora": "Rieši sa reťaz pri 1.2 – počúvať hrkot pri štarte.",
-    "lpg": "Bežne s LPG."
+    "fora": "Poľské testy ojazdeniek ich hodnotia ako praktické autá, ktoré málokedy nechajú stáť, ale majú veľa drobných porúch. Najčastejšie sa rieši natiahnutá rozvodová reťaz – pri obhliadke počúvať hrkot hneď po štarte studeného motora.",
+    "lpg": "Bežne s LPG.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Nissan Micra K12",
+      "url": "https://www.auto-swiat.pl/uzywane/uzywany-nissan-micra-k12-nowoczesnosc-omal-jej-nie-popsula/sp8y7jg"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Micra K12: uroczy i praktyczny, ale z wadami",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-nissan-micra-k12-uroczy-i-praktyczny-ale-z-wadami/p6mkfgw"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Note: kapryśny, ale praktyczny",
+      "url": "https://www.auto-swiat.pl/uzywane/nissan-note-kaprysny-ale-praktyczny/8rshgjw"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "nissan-micra-k12",
@@ -1015,15 +1071,43 @@
     "model": "Nissan Micra / Note / Almera",
     "vyhody": [
      "Spoľahlivé motory",
-     "Micra – ideálna do mesta"
+     "Micra – ideálna do mesta",
+     "Note: veľa miesta, zadné sedadlo sa posúva, veľký kufor na malé auto"
     ],
     "nevyhody": [
      "Micra K12 1.2: rozvodová reťaz",
-     "Korózia"
+     "Korózia",
+     "Micra K12: automat radšej nie – horšie jazdí a oprava je drahá",
+     "Note: 1.4 je slabší a pomerne smädný"
+    ],
+    "poruchy": [
+     "Micra K12: naťahuje sa rozvodová reťaz – hrkot po štarte, často po ~100 tis. km",
+     "Micra K12: elektrický posilňovač riadenia je v stĺpiku – nový je veľmi drahý, rieši sa použitým",
+     "Micra K12: spínacia skrinka sa môže zaseknúť v polohe štart a zničiť štartér",
+     "Micra K12: spínač piatych dverí, chyby airbagov, vlhké konektory svetiel",
+     "Micra K12: snímač polohy kľukového hriadeľa a lambda sonda; chýba ukazovateľ hladiny chladiacej kvapaliny – kontrolovať úniky",
+     "Note: 1.4 – naťahovanie reťaze (ťažké štartovanie, kontrolka motora), úniky oleja spod veka ventilov a vane",
+     "Note: horné ložiská predných tlmičov a gumy stabilizátora – klepanie; skorá hrdza na dieloch podvozku a výfuku",
+     "Note: zatekanie čelného skla, motorček stieračov, často prepálené žiarovky svetlometov"
     ],
     "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
-    "fora": "Rieši sa reťaz pri 1.2 – počúvať hrkot pri štarte.",
-    "lpg": "Bežne s LPG."
+    "fora": "Poľské testy ojazdeniek ich hodnotia ako praktické autá, ktoré málokedy nechajú stáť, ale majú veľa drobných porúch. Najčastejšie sa rieši natiahnutá rozvodová reťaz – pri obhliadke počúvať hrkot hneď po štarte studeného motora.",
+    "lpg": "Bežne s LPG.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Nissan Micra K12",
+      "url": "https://www.auto-swiat.pl/uzywane/uzywany-nissan-micra-k12-nowoczesnosc-omal-jej-nie-popsula/sp8y7jg"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Micra K12: uroczy i praktyczny, ale z wadami",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-nissan-micra-k12-uroczy-i-praktyczny-ale-z-wadami/p6mkfgw"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Note: kapryśny, ale praktyczny",
+      "url": "https://www.auto-swiat.pl/uzywane/nissan-note-kaprysny-ale-praktyczny/8rshgjw"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "nissan-note-e11",
@@ -1074,132 +1158,6 @@
     "foto/bazos-198569987/08.jpg"
    ],
    "nahlad": "foto/bazos-198569987/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198567857",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198567857/predam.php",
-   "nazov": "Predam",
-   "cena": 1150,
-   "miesto": "Kežmarok",
-   "psc": "059 01",
-   "popis_kratky": "Predam fafiu 1.4 lpg . Teraz robene, nova spojka,rozvody,ramena,olej.... nove zimne pneumatiky mam aj letne na dojaz vsetko vimenene po velkom servise sadnut a jadit lacne vozenie lpg STK do 5/2027",
-   "fotky": [
-    "https://www.bazos.sk/img/1/857/198567857.jpg",
-    "https://www.bazos.sk/img/2/857/198567857.jpg",
-    "https://www.bazos.sk/img/3/857/198567857.jpg",
-    "https://www.bazos.sk/img/4/857/198567857.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predam fafiu 1.4 LPG. Teraz robene, nova spojka,rozvody,ramena,olej.... nove zimne pneumatiky mam aj letne na dojaz vsetko vimenene po velkom servise sadnut a jadit lacne vozenie LPG STK do 5/2027",
-   "predajca": "L.",
-   "lat": 49.188539,
-   "lon": 20.455788,
-   "videlo": 234,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:11+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "05/2027",
-   "ek": null,
-   "zavady": [],
-   "pohlavie": null,
-   "model_kluc": "",
-   "km_od_ba": 350,
-   "farba": "oranzova",
-   "model": null,
-   "vseobecne": {
-    "id": "skoda-fabia-1",
-    "nazov": "Škoda Fabia I (6Y)",
-    "generacia": "1. generácia (6Y), 1999–2007",
-    "karoseria": "hatchback / sedan / combi",
-    "benzin": [
-     {
-      "motor": "1.0 MPI 8V",
-      "kw": 37,
-      "ps": 50
-     },
-     {
-      "motor": "1.2 HTP 6V",
-      "kw": 40,
-      "ps": 54,
-      "kod": "AWY / BMD",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 47,
-      "ps": 64,
-      "kod": "AZQ / BME",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 44,
-      "ps": 60,
-      "tento": true
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 50,
-      "ps": 68,
-      "tento": true
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 55,
-      "ps": 75,
-      "kod": "AUA / BBY",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 74,
-      "ps": 101,
-      "kod": "AUB / BBZ",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "2.0 8V",
-      "kw": 85,
-      "ps": 116,
-      "kod": "AZL / BBX"
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
-    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW, 1.4 16V 55 kW, 1.4 16V 74 kW",
-    "motor_isty": false,
-    "urcenie": "podľa fotiek – Fabia I sedan (budíky a karoséria 1. generácie)",
-    "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW) – výkon over v TP."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (05/2027)"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": true,
-   "foto_lokal": [
-    "foto/bazos-198567857/01.jpg",
-    "foto/bazos-198567857/02.jpg",
-    "foto/bazos-198567857/03.jpg",
-    "foto/bazos-198567857/04.jpg"
-   ],
-   "nahlad": "foto/bazos-198567857/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -1259,16 +1217,42 @@
     "vyhody": [
      "Lacné a dostupné diely všade na Slovensku",
      "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre"
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
     ],
     "nevyhody": [
      "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
      "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
     ],
     "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "skoda-fabia-1",
@@ -1412,16 +1396,42 @@
     "vyhody": [
      "Lacné a dostupné diely všade na Slovensku",
      "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre"
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
     ],
     "nevyhody": [
      "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
      "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
     ],
     "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "skoda-fabia-1",
@@ -1548,15 +1558,43 @@
     "model": "Nissan Micra / Note / Almera",
     "vyhody": [
      "Spoľahlivé motory",
-     "Micra – ideálna do mesta"
+     "Micra – ideálna do mesta",
+     "Note: veľa miesta, zadné sedadlo sa posúva, veľký kufor na malé auto"
     ],
     "nevyhody": [
      "Micra K12 1.2: rozvodová reťaz",
-     "Korózia"
+     "Korózia",
+     "Micra K12: automat radšej nie – horšie jazdí a oprava je drahá",
+     "Note: 1.4 je slabší a pomerne smädný"
+    ],
+    "poruchy": [
+     "Micra K12: naťahuje sa rozvodová reťaz – hrkot po štarte, často po ~100 tis. km",
+     "Micra K12: elektrický posilňovač riadenia je v stĺpiku – nový je veľmi drahý, rieši sa použitým",
+     "Micra K12: spínacia skrinka sa môže zaseknúť v polohe štart a zničiť štartér",
+     "Micra K12: spínač piatych dverí, chyby airbagov, vlhké konektory svetiel",
+     "Micra K12: snímač polohy kľukového hriadeľa a lambda sonda; chýba ukazovateľ hladiny chladiacej kvapaliny – kontrolovať úniky",
+     "Note: 1.4 – naťahovanie reťaze (ťažké štartovanie, kontrolka motora), úniky oleja spod veka ventilov a vane",
+     "Note: horné ložiská predných tlmičov a gumy stabilizátora – klepanie; skorá hrdza na dieloch podvozku a výfuku",
+     "Note: zatekanie čelného skla, motorček stieračov, často prepálené žiarovky svetlometov"
     ],
     "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
-    "fora": "Rieši sa reťaz pri 1.2 – počúvať hrkot pri štarte.",
-    "lpg": "Bežne s LPG."
+    "fora": "Poľské testy ojazdeniek ich hodnotia ako praktické autá, ktoré málokedy nechajú stáť, ale majú veľa drobných porúch. Najčastejšie sa rieši natiahnutá rozvodová reťaz – pri obhliadke počúvať hrkot hneď po štarte studeného motora.",
+    "lpg": "Bežne s LPG.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Nissan Micra K12",
+      "url": "https://www.auto-swiat.pl/uzywane/uzywany-nissan-micra-k12-nowoczesnosc-omal-jej-nie-popsula/sp8y7jg"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Micra K12: uroczy i praktyczny, ale z wadami",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-nissan-micra-k12-uroczy-i-praktyczny-ale-z-wadami/p6mkfgw"
+     },
+     {
+      "nazov": "auto-swiat.pl – Nissan Note: kapryśny, ale praktyczny",
+      "url": "https://www.auto-swiat.pl/uzywane/nissan-note-kaprysny-ale-praktyczny/8rshgjw"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "nissan-almera-n16",
@@ -1769,15 +1807,43 @@
     "model": "Mercedes-Benz A-trieda",
     "vyhody": [
      "Malé auto s vysokým sedením",
-     "Bezpečnosť"
+     "Bezpečnosť",
+     "W168: variabilný interiér – zadné sedadlá sa dajú sklopiť, posunúť aj vybrať",
+     "Dobrý výhľad a ľahké parkovanie"
     ],
     "nevyhody": [
      "Drahšie diely",
-     "W168: problémy so spojkou a motorom 1.4/1.6"
+     "W168: problémy so spojkou a motorom 1.4/1.6",
+     "W168: tvrdý podvozok a citlivosť na bočný vietor"
+    ],
+    "poruchy": [
+     "W168: výmena spojky je drahá – musí sa spustiť motor s prevodovkou",
+     "W168: poloautomatická spojka (bez pedálu) často robí problémy",
+     "W168: hrkot rozvodovej reťaze alebo napínača – meniť oboje",
+     "W168: merač hmotnosti vzduchu – podľa dielenského postupu sa mení aj riadiaca jednotka, drahé",
+     "W168: klepanie prednej nápravy (uloženie stabilizátora, guľové čapy), pozrieť ramená a ložiská kolies",
+     "W168: centrálne zamykanie, imobilizér, riadiace jednotky; nepresný ukazovateľ paliva",
+     "W168: porucha ventilátora chladiča sa ľahko prehliadne – hrozí prehriatie motora",
+     "W168: mäkký lak – kamienky na kapote a prednej časti a potom hrdza; lamelové strešné okno zateká; staršie brzdové hadice"
     ],
     "diely": "Diely len z Mercedesu – drahšie.",
-    "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
-    "lpg": "Áno, ale montáž zložitejšia."
+    "fora": "Nemecké a české poradne odporúčajú hlavne A140 s úplnou servisnou históriou a manuálom; benzíny sa kazia menej ako naftové CDI. Veľa W168 sa predáva so zamlčanými chybami, preto pred kúpou dôkladná obhliadka. Majitelia chvália jednoduché opravy doma a dostupné diely.",
+    "lpg": "Áno, ale montáž zložitejšia.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Mercedes-Benz A (1997–2004): německá bonsaj",
+      "url": "https://www.auto.cz/mercedes-benz-a-1997-2004-nemecka-bonsaj-1297"
+     },
+     {
+      "nazov": "AutoScout24 – Gebrauchtwagen-Kaufberater Mercedes A-Klasse W168",
+      "url": "https://www.autoscout24.de/informieren/testberichte/mercedes-benz/180/gebrauchtwagen-kaufberater-mercedes-a-klasse-w168-1997-2004/"
+     },
+     {
+      "nazov": "zwischengas.com – znovuobjavenie W168",
+      "url": "https://www.zwischengas.com/en/blog/2025/09/20/Zwischen-Restwagen-und-Kultobjekt-die-Wiederentdeckung-des-W168-A-Klasse-.html"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "mercedes-a-w168",
@@ -2027,15 +2093,40 @@
     "model": "Opel Astra G / H",
     "vyhody": [
      "Lacné diely",
-     "1.4 a 1.8 s LPG bežné"
+     "1.4 a 1.8 s LPG bežné",
+     "Astra H: dobrý podvozok, tuhá karoséria a priestranný interiér"
     ],
     "nevyhody": [
      "1.8 Z18XER: termostat, olejový chladič, presakovanie",
-     "Korózia pri Astra G"
+     "Korózia pri Astra G",
+     "Astra H: Easytronic (robotizovaná prevodovka) – pomalé radenie a trhané rozbiehanie, neodporúča sa"
+    ],
+    "poruchy": [
+     "Astra H 1.4: reťazový rozvod – pri dlhých intervaloch oleja trpí napínač; olej meniť asi každých 15 tis. km",
+     "Astra H: zanesený ventil EGR, občas lambda sonda, termostat a zapaľovacia cievka (najmä pri zriedkavej výmene sviečok)",
+     "Astra H: podľa ADAC/TÜV hlavne úniky oleja z motora a zlomené pružiny",
+     "Astra H: hrdza na horných uloženiach predných tlmičov, pätkách zrkadiel, krytoch zadných bŕzd a predných pružinách; prehrdzavený zadný tlmič výfuku a praskajúci flexibilný spoj",
+     "Astra H: vôľa tyčí riadenia a tyčiek stabilizátora, potiace sa zadné tlmiče, rozpadnuté dorazy zadných tlmičov",
+     "Astra H: klapka kúrenia, zahmlené svetlomety, pri starších kusoch únik z kompresora klímy"
     ],
     "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
-    "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
-    "lpg": "1.4/1.8 OK."
+    "fora": "České a poľské testy ojazdeniek opisujú Astru H ako lacnú, no prehliadanú voľbu: v štatistike porúch ADAC je v strede, diely a opravy podvozku sú lacné. Pri 1.4 Twinport je hlavné pravidelne meniť olej kvôli reťazi a vyhnúť sa Easytronicu.",
+    "lpg": "1.4/1.8 OK.",
+    "zdroje": [
+     {
+      "nazov": "autojournal.cz – Test ojetiny: Opel Astra H",
+      "url": "https://www.autojournal.cz/test-ojetiny-opel-astra-h-levna-ale-prehlizena-volba-2/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Opel Astra H: niezły pomysł na niedrogi kompakt",
+      "url": "https://www.auto-swiat.pl/uzywane/opel-astra-h-niezly-pomysl-na-niedrogi-kompakt/9wk6e28"
+     },
+     {
+      "nazov": "ADAC – Opel Astra (2004–2010) benzín, správa o ojazdenom aute",
+      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0009-opel-astra-2004-2010-benziner-bericht.pdf"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "opel-astra-h",
@@ -2171,16 +2262,42 @@
     "vyhody": [
      "Lacné a dostupné diely všade na Slovensku",
      "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre"
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
     ],
     "nevyhody": [
      "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
      "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
     ],
     "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "skoda-fabia-1",
@@ -2314,18 +2431,41 @@
    "km_od_ba": 425,
    "farba": "cervena",
    "model": {
-    "model": "Mercedes-Benz A-trieda",
+    "model": "Mercedes-Benz B-trieda",
     "vyhody": [
-     "Malé auto s vysokým sedením",
-     "Bezpečnosť"
+     "Priestranné kompaktné MPV s vysokým sedením",
+     "Benzínové motory M266 sa považujú za odolné – bez problémov s reťazou a variátorom vačiek ako pri novších Mercedesoch"
     ],
     "nevyhody": [
-     "Drahšie diely",
-     "W168: problémy so spojkou a motorom 1.4/1.6"
+     "Väčšie opravy motora sú drahé – motor sa spúšťa dole",
+     "Automat Autotronic (variátor) je poruchový a oprava sa málokedy oplatí",
+     "Servis v značkovom servise je drahý"
     ],
-    "diely": "Diely len z Mercedesu – drahšie.",
-    "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
-    "lpg": "Áno, ale montáž zložitejšia."
+    "poruchy": [
+     "Hrdza na spojoch a pod gumou na spodku dverí, na piatych dverách a lemoch zadných podbehov – hlavne autá 2005–2007 pred faceliftom",
+     "Autotronic: snímače otáčok, riadiaca jednotka, opotrebovaný tlačný pás – olej v prevodovke meniť každých 50–60 tis. km",
+     "Pružiny, poloosi a kĺby riadenia (časté nálezy na nemeckej STK), korózia brzdových trubiek",
+     "Displej prístrojovky v horúčave bledne alebo zhasne",
+     "Hrkajúce zámky dverí, štartér zlyháva v teple, lamelové strešné okno sa zasekne alebo zateká"
+    ],
+    "diely": "Motory M266 a veľa dielov je spoločných s Mercedesom A (W169).",
+    "fora": "Na českých fórach radia kupovať kus so servisnou históriou – najlepšie od prvého majiteľa alebo zo značkového servisu, vyhnúť sa variátoru a pozrieť hrdzu na spodku dverí a pri dovezených autách aj záznam o taxi.",
+    "lpg": "Majiteľ B200 s LPG (BRC Sequent) na autocentrum.pl hlási, že funguje bez problémov. Pri B150/B170 overené skúsenosti zatiaľ nemám – pýtať sa na servis a nastavenie LPG.",
+    "zdroje": [
+     {
+      "nazov": "gebrauchtwagenberater.de – Mercedes B-Klasse T245 Probleme",
+      "url": "https://gebrauchtwagenberater.de/mercedes-b-klasse-t245-probleme/"
+     },
+     {
+      "nazov": "tipcars.com fórum – Ojetý Mercedes-Benz B: na co si dát pozor",
+      "url": "https://www.tipcars.com/forum/mercedes-benz-tridy-b/ojety-mercedes-benz-b-na-co-si-dat-pozor-pri-jeho-koupi-113792.html"
+     },
+     {
+      "nazov": "autocentrum.pl – názory na LPG v Mercedesoch",
+      "url": "https://www.autocentrum.pl/opinie-lpg/mercedes/"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "mercedes-b-w245",
@@ -2811,16 +2951,42 @@
     "vyhody": [
      "Lacné a dostupné diely všade na Slovensku",
      "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre"
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
     ],
     "nevyhody": [
      "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
      "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
     ],
     "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "skoda-fabia-1",
@@ -2955,16 +3121,42 @@
     "vyhody": [
      "Lacné a dostupné diely všade na Slovensku",
      "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre"
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
     ],
     "nevyhody": [
      "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
      "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
     ],
     "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "skoda-fabia-1",
@@ -3230,15 +3422,40 @@
     "model": "Opel Astra G / H",
     "vyhody": [
      "Lacné diely",
-     "1.4 a 1.8 s LPG bežné"
+     "1.4 a 1.8 s LPG bežné",
+     "Astra H: dobrý podvozok, tuhá karoséria a priestranný interiér"
     ],
     "nevyhody": [
      "1.8 Z18XER: termostat, olejový chladič, presakovanie",
-     "Korózia pri Astra G"
+     "Korózia pri Astra G",
+     "Astra H: Easytronic (robotizovaná prevodovka) – pomalé radenie a trhané rozbiehanie, neodporúča sa"
+    ],
+    "poruchy": [
+     "Astra H 1.4: reťazový rozvod – pri dlhých intervaloch oleja trpí napínač; olej meniť asi každých 15 tis. km",
+     "Astra H: zanesený ventil EGR, občas lambda sonda, termostat a zapaľovacia cievka (najmä pri zriedkavej výmene sviečok)",
+     "Astra H: podľa ADAC/TÜV hlavne úniky oleja z motora a zlomené pružiny",
+     "Astra H: hrdza na horných uloženiach predných tlmičov, pätkách zrkadiel, krytoch zadných bŕzd a predných pružinách; prehrdzavený zadný tlmič výfuku a praskajúci flexibilný spoj",
+     "Astra H: vôľa tyčí riadenia a tyčiek stabilizátora, potiace sa zadné tlmiče, rozpadnuté dorazy zadných tlmičov",
+     "Astra H: klapka kúrenia, zahmlené svetlomety, pri starších kusoch únik z kompresora klímy"
     ],
     "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
-    "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
-    "lpg": "1.4/1.8 OK."
+    "fora": "České a poľské testy ojazdeniek opisujú Astru H ako lacnú, no prehliadanú voľbu: v štatistike porúch ADAC je v strede, diely a opravy podvozku sú lacné. Pri 1.4 Twinport je hlavné pravidelne meniť olej kvôli reťazi a vyhnúť sa Easytronicu.",
+    "lpg": "1.4/1.8 OK.",
+    "zdroje": [
+     {
+      "nazov": "autojournal.cz – Test ojetiny: Opel Astra H",
+      "url": "https://www.autojournal.cz/test-ojetiny-opel-astra-h-levna-ale-prehlizena-volba-2/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Opel Astra H: niezły pomysł na niedrogi kompakt",
+      "url": "https://www.auto-swiat.pl/uzywane/opel-astra-h-niezly-pomysl-na-niedrogi-kompakt/9wk6e28"
+     },
+     {
+      "nazov": "ADAC – Opel Astra (2004–2010) benzín, správa o ojazdenom aute",
+      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0009-opel-astra-2004-2010-benziner-bericht.pdf"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
    },
    "vseobecne": {
     "id": "opel-astra-h",
@@ -3330,11 +3547,137 @@
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
    "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-198567857",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198567857/predam.php",
+   "nazov": "Predam",
+   "cena": 1150,
+   "miesto": "Kežmarok",
+   "psc": "059 01",
+   "popis_kratky": "Predam fafiu 1.4 lpg . Teraz robene, nova spojka,rozvody,ramena,olej.... nove zimne pneumatiky mam aj letne na dojaz vsetko vimenene po velkom servise sadnut a jadit lacne vozenie lpg STK do 5/2027",
+   "fotky": [
+    "https://www.bazos.sk/img/1/857/198567857.jpg",
+    "https://www.bazos.sk/img/2/857/198567857.jpg",
+    "https://www.bazos.sk/img/3/857/198567857.jpg",
+    "https://www.bazos.sk/img/4/857/198567857.jpg"
+   ],
+   "datum": "16.12.2026",
+   "top": false,
+   "kategoria": "skoda",
+   "popis": "Predam fafiu 1.4 LPG. Teraz robene, nova spojka,rozvody,ramena,olej.... nove zimne pneumatiky mam aj letne na dojaz vsetko vimenene po velkom servise sadnut a jadit lacne vozenie LPG STK do 5/2027",
+   "predajca": "L.",
+   "lat": 49.188539,
+   "lon": 20.455788,
+   "videlo": 234,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:49:11+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.4",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "05/2027",
+   "ek": null,
+   "zavady": [],
+   "pohlavie": null,
+   "model_kluc": "",
+   "km_od_ba": 350,
+   "farba": "oranzova",
+   "model": null,
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60,
+      "tento": true
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68,
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW, 1.4 16V 55 kW, 1.4 16V 74 kW",
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Fabia I sedan (budíky a karoséria 1. generácie)",
+    "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW) – výkon over v TP."
+   },
+   "vyhody_inzerat": [
+    "Platná STK (05/2027)"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198567857/01.jpg",
+    "foto/bazos-198567857/02.jpg",
+    "foto/bazos-198567857/03.jpg",
+    "foto/bazos-198567857/04.jpg"
+   ],
+   "nahlad": "foto/bazos-198567857/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 41,
+  "trvanie_s": 37,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -3372,8 +3715,8 @@
    "nie je auto (diely/dopyt)": 24,
    "nie je auto (kategória pneumatiky)": 16,
    "nechcený model (renault)": 9,
+   "nechcený model (octavia)": 8,
    "bez ceny / dohodou": 8,
-   "nechcený model (octavia)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
    "karoséria SUV": 4,
@@ -3471,6 +3814,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198450188/motor-19-tdi-typ-arl-110kw-top-stav-komplet.php",
     "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Skoda Octavia 2  1.4 mpi 59kw benzin + LPG",
+    "cena": 2000,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198661765/skoda-octavia-2-14-mpi-59kw-benzin-lpg.php",
+    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Motor 2,0 tdi 103kw Typ BRT 126.000km dovoz",
