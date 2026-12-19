@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T07:46:40+00:00",
+ "aktualizovane": "2026-12-19T07:50:42+00:00",
  "auta": [
   {
    "id": "autobazarsk-24329885",
@@ -63,7 +63,8 @@
    "nove": true,
    "foto_lokal": [
     "foto/autobazarsk-24329885/01.jpg"
-   ]
+   ],
+   "nahlad": "foto/autobazarsk-24329885/nahlad.jpg"
   },
   {
    "id": "autobazarsk-28563030",
@@ -117,7 +118,8 @@
    "nove": true,
    "foto_lokal": [
     "foto/autobazarsk-28563030/01.jpg"
-   ]
+   ],
+   "nahlad": "foto/autobazarsk-28563030/nahlad.jpg"
   },
   {
    "id": "autobazarsk-25976936",
@@ -177,7 +179,8 @@
    "nove": true,
    "foto_lokal": [
     "foto/autobazarsk-25976936/01.jpg"
-   ]
+   ],
+   "nahlad": "foto/autobazarsk-25976936/nahlad.jpg"
   },
   {
    "id": "autobazarsk-28539201",
@@ -233,7 +236,8 @@
    "nove": true,
    "foto_lokal": [
     "foto/autobazarsk-28539201/01.jpg"
-   ]
+   ],
+   "nahlad": "foto/autobazarsk-28539201/nahlad.jpg"
   },
   {
    "id": "bazos-198354386",
@@ -331,7 +335,8 @@
     "foto/bazos-198354386/17.jpg",
     "foto/bazos-198354386/18.jpg",
     "foto/bazos-198354386/19.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198354386/nahlad.jpg"
   },
   {
    "id": "bazos-198550125",
@@ -409,7 +414,8 @@
     "foto/bazos-198550125/07.jpg",
     "foto/bazos-198550125/08.jpg",
     "foto/bazos-198550125/09.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198550125/nahlad.jpg"
   },
   {
    "id": "bazos-198591279",
@@ -480,7 +486,8 @@
     "foto/bazos-198591279/05.jpg",
     "foto/bazos-198591279/06.jpg",
     "foto/bazos-198591279/07.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198591279/nahlad.jpg"
   },
   {
    "id": "bazos-198570438",
@@ -550,7 +557,8 @@
     "foto/bazos-198570438/06.jpg",
     "foto/bazos-198570438/07.jpg",
     "foto/bazos-198570438/08.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198570438/nahlad.jpg"
   },
   {
    "id": "bazos-198569987",
@@ -620,7 +628,8 @@
     "foto/bazos-198569987/06.jpg",
     "foto/bazos-198569987/07.jpg",
     "foto/bazos-198569987/08.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198569987/nahlad.jpg"
   },
   {
    "id": "bazos-198567857",
@@ -671,7 +680,8 @@
     "foto/bazos-198567857/02.jpg",
     "foto/bazos-198567857/03.jpg",
     "foto/bazos-198567857/04.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198567857/nahlad.jpg"
   },
   {
    "id": "bazos-198637356",
@@ -718,7 +728,8 @@
    "foto_lokal": [
     "foto/bazos-198637356/01.jpg",
     "foto/bazos-198637356/02.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198637356/nahlad.jpg"
   },
   {
    "id": "bazos-198518867",
@@ -799,7 +810,8 @@
     "foto/bazos-198518867/07.jpg",
     "foto/bazos-198518867/08.jpg",
     "foto/bazos-198518867/09.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198518867/nahlad.jpg"
   },
   {
    "id": "bazos-198390695",
@@ -896,7 +908,8 @@
     "foto/bazos-198390695/17.jpg",
     "foto/bazos-198390695/18.jpg",
     "foto/bazos-198390695/19.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198390695/nahlad.jpg"
   },
   {
    "id": "bazos-198355302",
@@ -960,7 +973,8 @@
     "foto/bazos-198355302/01.jpg",
     "foto/bazos-198355302/02.jpg",
     "foto/bazos-198355302/03.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198355302/nahlad.jpg"
   },
   {
    "id": "bazos-198348523",
@@ -1039,7 +1053,8 @@
     "foto/bazos-198348523/07.jpg",
     "foto/bazos-198348523/08.jpg",
     "foto/bazos-198348523/09.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198348523/nahlad.jpg"
   },
   {
    "id": "bazos-198126558",
@@ -1105,7 +1120,8 @@
     "foto/bazos-198126558/02.jpg",
     "foto/bazos-198126558/03.jpg",
     "foto/bazos-198126558/04.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198126558/nahlad.jpg"
   },
   {
    "id": "bazos-198012081",
@@ -1179,7 +1195,8 @@
     "foto/bazos-198012081/06.jpg",
     "foto/bazos-198012081/07.jpg",
     "foto/bazos-198012081/08.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198012081/nahlad.jpg"
   },
   {
    "id": "bazos-197983979",
@@ -1246,7 +1263,8 @@
     "foto/bazos-197983979/10.jpg",
     "foto/bazos-197983979/11.jpg",
     "foto/bazos-197983979/12.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197983979/nahlad.jpg"
   },
   {
    "id": "bazos-197890894",
@@ -1307,7 +1325,8 @@
     "foto/bazos-197890894/01.jpg",
     "foto/bazos-197890894/02.jpg",
     "foto/bazos-197890894/03.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197890894/nahlad.jpg"
   },
   {
    "id": "bazos-197685374",
@@ -1363,7 +1382,8 @@
    "nove": true,
    "foto_lokal": [
     "foto/bazos-197685374/01.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197685374/nahlad.jpg"
   },
   {
    "id": "bazos-197675545",
@@ -1423,7 +1443,8 @@
    "foto_lokal": [
     "foto/bazos-197675545/01.jpg",
     "foto/bazos-197675545/02.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197675545/nahlad.jpg"
   },
   {
    "id": "bazos-197654245",
@@ -1505,7 +1526,8 @@
     "foto/bazos-197654245/09.jpg",
     "foto/bazos-197654245/10.jpg",
     "foto/bazos-197654245/11.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197654245/nahlad.jpg"
   },
   {
    "id": "bazos-198111142",
@@ -1580,7 +1602,8 @@
     "foto/bazos-198111142/06.jpg",
     "foto/bazos-198111142/07.jpg",
     "foto/bazos-198111142/08.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198111142/nahlad.jpg"
   },
   {
    "id": "bazos-197875736",
@@ -1644,7 +1667,8 @@
    "foto_lokal": [
     "foto/bazos-197875736/01.jpg",
     "foto/bazos-197875736/02.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197875736/nahlad.jpg"
   },
   {
    "id": "bazos-197718656",
@@ -1716,7 +1740,8 @@
     "foto/bazos-197718656/04.jpg",
     "foto/bazos-197718656/05.jpg",
     "foto/bazos-197718656/06.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197718656/nahlad.jpg"
   },
   {
    "id": "bazos-197704655",
@@ -1788,7 +1813,8 @@
     "foto/bazos-197704655/05.jpg",
     "foto/bazos-197704655/06.jpg",
     "foto/bazos-197704655/07.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197704655/nahlad.jpg"
   },
   {
    "id": "bazos-197347409",
@@ -1860,7 +1886,8 @@
     "foto/bazos-197347409/09.jpg",
     "foto/bazos-197347409/10.jpg",
     "foto/bazos-197347409/11.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197347409/nahlad.jpg"
   },
   {
    "id": "bazos-197310667",
@@ -1933,7 +1960,8 @@
     "foto/bazos-197310667/04.jpg",
     "foto/bazos-197310667/05.jpg",
     "foto/bazos-197310667/06.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197310667/nahlad.jpg"
   },
   {
    "id": "bazos-197248739",
@@ -1998,7 +2026,8 @@
     "foto/bazos-197248739/01.jpg",
     "foto/bazos-197248739/02.jpg",
     "foto/bazos-197248739/03.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197248739/nahlad.jpg"
   },
   {
    "id": "bazos-197210010",
@@ -2062,7 +2091,8 @@
     "foto/bazos-197210010/06.jpg",
     "foto/bazos-197210010/07.jpg",
     "foto/bazos-197210010/08.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197210010/nahlad.jpg"
   },
   {
    "id": "bazos-197070650",
@@ -2138,7 +2168,8 @@
     "foto/bazos-197070650/04.jpg",
     "foto/bazos-197070650/05.jpg",
     "foto/bazos-197070650/06.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197070650/nahlad.jpg"
   },
   {
    "id": "bazos-198252076",
@@ -2214,7 +2245,8 @@
     "foto/bazos-198252076/03.jpg",
     "foto/bazos-198252076/04.jpg",
     "foto/bazos-198252076/05.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198252076/nahlad.jpg"
   },
   {
    "id": "bazos-198121496",
@@ -2265,7 +2297,8 @@
     "foto/bazos-198121496/02.jpg",
     "foto/bazos-198121496/03.jpg",
     "foto/bazos-198121496/04.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198121496/nahlad.jpg"
   },
   {
    "id": "bazos-197756000",
@@ -2330,7 +2363,8 @@
     "foto/bazos-197756000/01.jpg",
     "foto/bazos-197756000/02.jpg",
     "foto/bazos-197756000/03.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197756000/nahlad.jpg"
   },
   {
    "id": "bazos-197594106",
@@ -2396,7 +2430,8 @@
     "foto/bazos-197594106/03.jpg",
     "foto/bazos-197594106/04.jpg",
     "foto/bazos-197594106/05.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197594106/nahlad.jpg"
   },
   {
    "id": "bazos-197347969",
@@ -2460,7 +2495,8 @@
     "foto/bazos-197347969/02.jpg",
     "foto/bazos-197347969/03.jpg",
     "foto/bazos-197347969/04.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197347969/nahlad.jpg"
   },
   {
    "id": "bazos-198566925",
@@ -2525,7 +2561,8 @@
     "foto/bazos-198566925/01.jpg",
     "foto/bazos-198566925/02.jpg",
     "foto/bazos-198566925/03.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-198566925/nahlad.jpg"
   },
   {
    "id": "bazos-197500839",
@@ -2583,12 +2620,13 @@
    "nove": true,
    "foto_lokal": [
     "foto/bazos-197500839/01.jpg"
-   ]
+   ],
+   "nahlad": "foto/bazos-197500839/nahlad.jpg"
   }
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 53,
+  "trvanie_s": 35,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
