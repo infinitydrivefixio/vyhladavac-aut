@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T07:42:54+00:00",
+ "aktualizovane": "2026-12-19T07:46:40+00:00",
  "auta": [
   {
    "id": "autobazarsk-24329885",
@@ -2131,7 +2131,14 @@
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-197070650/01.jpg",
+    "foto/bazos-197070650/02.jpg",
+    "foto/bazos-197070650/03.jpg",
+    "foto/bazos-197070650/04.jpg",
+    "foto/bazos-197070650/05.jpg",
+    "foto/bazos-197070650/06.jpg"
+   ]
   },
   {
    "id": "bazos-198252076",
@@ -2201,7 +2208,13 @@
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-198252076/01.jpg",
+    "foto/bazos-198252076/02.jpg",
+    "foto/bazos-198252076/03.jpg",
+    "foto/bazos-198252076/04.jpg",
+    "foto/bazos-198252076/05.jpg"
+   ]
   },
   {
    "id": "bazos-198121496",
@@ -2247,7 +2260,12 @@
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-198121496/01.jpg",
+    "foto/bazos-198121496/02.jpg",
+    "foto/bazos-198121496/03.jpg",
+    "foto/bazos-198121496/04.jpg"
+   ]
   },
   {
    "id": "bazos-197756000",
@@ -2308,7 +2326,11 @@
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-197756000/01.jpg",
+    "foto/bazos-197756000/02.jpg",
+    "foto/bazos-197756000/03.jpg"
+   ]
   },
   {
    "id": "bazos-197594106",
@@ -2368,7 +2390,13 @@
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-197594106/01.jpg",
+    "foto/bazos-197594106/02.jpg",
+    "foto/bazos-197594106/03.jpg",
+    "foto/bazos-197594106/04.jpg",
+    "foto/bazos-197594106/05.jpg"
+   ]
   },
   {
    "id": "bazos-197347969",
@@ -2427,7 +2455,12 @@
    ],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-197347969/01.jpg",
+    "foto/bazos-197347969/02.jpg",
+    "foto/bazos-197347969/03.jpg",
+    "foto/bazos-197347969/04.jpg"
+   ]
   },
   {
    "id": "bazos-198566925",
@@ -2488,7 +2521,11 @@
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-198566925/01.jpg",
+    "foto/bazos-198566925/02.jpg",
+    "foto/bazos-198566925/03.jpg"
+   ]
   },
   {
    "id": "bazos-197500839",
@@ -2544,12 +2581,14 @@
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-19T06:51:03+00:00",
    "nove": true,
-   "foto_lokal": []
+   "foto_lokal": [
+    "foto/bazos-197500839/01.jpg"
+   ]
   }
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 129,
+  "trvanie_s": 53,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -2562,7 +2601,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 10,
+    "inzeraty": 17,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 4
    },
@@ -2579,23 +2618,25 @@
    "mimo Slovenska": 33,
    "nie je auto (diely/dopyt)": 23,
    "nie je auto (kategória pneumatiky)": 17,
+   "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
    "nechcený model (octavia)": 7,
-   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
+   "nechcený model (focus 1.6)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "nechcený model (v50)": 2,
-   "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
-   "nechcený model (astra 1.6)": 1
+   "nechcený model (astra 1.6)": 1,
+   "nie je LPG / hybrid / elektro": 1
   },
   "vyradene_inzeraty": [
    {
@@ -3839,6 +3880,62 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
+    "cena": 1500,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
+    "dovod": "nechcený model (focus 1.6)"
+   },
+   {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "nie je LPG / hybrid / elektro"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -3919,11 +4016,7 @@
     "dovod": "nechcený model (v50)"
    }
   ],
-  "chyby": [
-   "8 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
-  ],
+  "chyby": [],
   "nove_teraz": 0
  }
 }
