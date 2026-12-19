@@ -292,6 +292,8 @@ class Beh:
             self.chyby.append(f"{bez_fotiek} áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).")
 
         # ---------- upozornenia ----------
+        if self.upozornenia and notify.NTFY_TOPIC and not self.stav.get("ntfy_ok"):
+            self.stav["ntfy_ok"] = bool(notify.uvitanie(len(auta)))
         if self.upozornenia:
             if self.prvy_beh:
                 notify.prehlad(auta, 0)

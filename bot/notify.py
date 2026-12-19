@@ -49,6 +49,13 @@ def _telegram(text, obrazok=None):
         return False
 
 
+def uvitanie(pocet):
+    """Jednorazová správa, keď sa upozornenia prvýkrát zapnú."""
+    return _ntfy("Upozornenia fungujú ✅",
+                 f"Odteraz ti príde správa pri každom novom aute. Teraz je v appke {pocet} áut.",
+                 klik=_odkaz(), tagy=["car"], priorita=4)
+
+
 def popis_auta(a):
     riadky = [f"{a['cena']} € · {a.get('miesto') or 'miesto neuvedené'}"
               + (f" · {a['km_od_ba']} km od BA" if a.get("km_od_ba") is not None else "")]
