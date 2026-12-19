@@ -1,7 +1,7 @@
 """Prezerač Facebook Marketplace pre Filipovu appku na autá.
 
 Beží na starom notebooku doma. V prehliadači, ktorý je prihlásený do Facebooku
-(samostatný účet), každých ~30 minút prezrie Marketplace, nové autá stručne
+, každých ~30 minút prezrie Marketplace, nové autá stručne
 predfiltruje a pošle do databázy (tabuľka muse_auta). Odtiaľ ich Claude
 skontroluje podľa pravidiel a bot ich dá do appky.
 
@@ -31,9 +31,6 @@ LADENIE = os.path.join(ZLOZKA, "ladenie")
 
 DB_URL = "https://zcrjhndywjwldvcoaqwc.supabase.co/rest/v1/muse_auta"
 DB_KLUC = "sb_publishable_1UdICa-IEVWro70xmQY7nw_zAFzwKI4"   # verejný kľúč (ten istý ako vo formulári)
-
-UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
 PREDVOLENE = {
     "hladane": ["lpg", "plyn", "hybrid", "elektromobil", "elektro auto"],
@@ -130,9 +127,8 @@ def oriez(text, n):
 def spusti_prehliadac(p, viditelny=False):
     os.makedirs(PROFIL, exist_ok=True)
     return p.chromium.launch_persistent_context(
-        PROFIL, headless=not viditelny, locale="sk-SK", user_agent=UA,
+        PROFIL, headless=not viditelny, locale="sk-SK",
         viewport={"width": 1280, "height": 900}, timezone_id="Europe/Bratislava",
-        args=["--disable-blink-features=AutomationControlled"],
     )
 
 
@@ -347,7 +343,7 @@ def prihlasenie():
         ctx = spusti_prehliadac(p, viditelny=True)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         page.goto("https://www.facebook.com/login", wait_until="domcontentloaded")
-        print("\n>>> V otvorenom okne sa prihlás do Facebooku (samostatný účet).")
+        print("\n>>> V otvorenom okne sa prihlás do Facebooku.")
         print(">>> Potom otvor Marketplace, nastav polohu (napr. Banská Bystrica, okruh čo najväčší).")
         input(">>> Keď je hotovo, vráť sa sem a stlač Enter... ")
         ctx.close()
@@ -369,7 +365,7 @@ def main():
             log("chyba v kole:\n" + traceback.format_exc())
         n = nastavenia()
         cakanie = n["interval_min"] * 60 * random.uniform(0.8, 1.25)
-        # v noci (1:00–6:00) prezerá zriedkavejšie, aby to vyzeralo prirodzene
+        # v noci (1:00–6:00) pribúda málo inzerátov, prezerá zriedkavejšie
         if 1 <= datetime.now().hour < 6:
             cakanie *= 3
         time.sleep(cakanie)

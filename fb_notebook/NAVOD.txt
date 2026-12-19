@@ -8,15 +8,17 @@ PREZERAČ FACEBOOKU NA STAROM NOTEBOOKU – NÁVOD
 
 Čo treba pripraviť
   1. Notebook s Windows 10/11 (alebo Linux), 64-bit, aspoň 2 GB RAM, internet.
-  2. SAMOSTATNÝ Facebook účet (nie Filipov hlavný) – Facebook môže automatické
-     prezeranie občas obmedziť, nech to neodnesie hlavný účet.
+  2. Facebook účet, cez ktorý sa bude prezerať. Pozor: pravidlá Facebooku
+     automatické prezeranie nepovoľujú, takže Facebook môže tento účet
+     obmedziť alebo zablokovať. Prezerač ide pomaly (pár stránok za pol hodiny),
+     ale riziko ostáva – rozhodni sa, ktorý účet na to použiješ.
 
 Inštalácia na Windows (raz, ~10 minút)
   1. Stiahni zložku fb_notebook (ZIP) a rozbaľ ju napr. do C:\fb_notebook
      (nie do Stiahnuté/Downloads ani na plochu s OneDrive).
   2. Dvakrát klikni na instaluj.bat.
      - Ak napíše, že nainštaloval Python, zatvor okno a klikni na instaluj.bat znova.
-  3. Otvorí sa okno prehliadača: prihlás sa do Facebooku (samostatný účet).
+  3. Otvorí sa okno prehliadača: prihlás sa do Facebooku.
      Potom choď na Marketplace a vľavo nastav polohu, napr. Banská Bystrica,
      a okruh čo najväčší (aby to pokrylo celé Slovensko).
      Vráť sa do čierneho okna a stlač Enter.
