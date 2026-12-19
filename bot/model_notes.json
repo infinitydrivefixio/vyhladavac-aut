@@ -243,14 +243,12 @@
  },
  {
   "vzor": "i30|cee.?d",
-  "model": "Hyundai i30 / Kia cee'd (okrem cee'd 1.6)",
+  "model": "Hyundai i30 / Kia cee'd",
   "vyhody": [
    "Dobrá výbava",
    "Spoľahlivé"
   ],
-  "nevyhody": [
-   "Pozor len pri verzii 1.6: je to ten istý motor ako Kia Ceed 1.6, ktorý máš v Nechcem"
-  ],
+  "nevyhody": [],
   "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
   "fora": "1.4 CVVT je najmenej problémový.",
   "lpg": "1.4 s LPG OK."
