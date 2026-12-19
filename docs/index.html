@@ -164,6 +164,11 @@ main{padding:14px 14px calc(96px + var(--safe-b))}
 .route-lbl strong{color:var(--ink);font-size:16px}
 .route-km{font-family:var(--round);font-weight:800;font-size:20px;color:var(--ink)}
 
+.mot .mrow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 12px;border-radius:12px;margin:0 -12px}
+.mot .mrow+.mrow{border-top:.5px solid var(--line)}
+.mot .mrow small{grid-column:1/-1;color:var(--ink2);font-size:13px}
+.mot .mrow.on{background:var(--green-soft, rgba(11,138,78,.10))}
+.mot .mrow.on em{color:var(--green);font-style:normal;font-weight:700}
 .infobtn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--surface);border-radius:var(--r-group);padding:13px 16px;margin:14px 0 0}
 .infobtn .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;flex:none}
 .infobtn .ic svg{width:20px;height:20px}
@@ -582,8 +587,9 @@ function openDetail(id, push){
   const rc = {zelena:"var(--d-zelena)", zlta:"var(--d-zlta)", oranzova:"var(--d-oranzova)", cervena:"var(--d-cervena)"}[a.farba] || "var(--d-seda)";
   const fill = a.km_od_ba != null ? Math.min(100, Math.max(6, a.km_od_ba / 520 * 100)) : 0;
   const m = a.model || {};
-  const vyhody = [...(a.vyhody_inzerat||[]), ...(m.vyhody||[])];
-  const nevyhody = [...(a.nevyhody_inzerat||[]), ...(m.nevyhody||[])];
+  const vyhody = a.vyhody_inzerat || [];
+  const nevyhody = a.nevyhody_inzerat || [];
+  const vs = a.vseobecne || null;
   const pohl = a.pohlavie === "žena" ? "žena" : a.pohlavie === "muž" ? "muž" : a.pohlavie === "firma" ? "firma / autobazár" : null;
   const kontakt = `
     <div class="kv"><span>Meno</span><span>${esc(a.predajca || "neuvedené")}</span></div>
@@ -611,7 +617,7 @@ function openDetail(id, push){
 
       <button class="infobtn" id="infobtn">
         <span class="ic" style="background:var(--green)">${ICON.book}</span>
-        <span class="grow"><b>Informácie o aute</b><small>${m.model ? esc(m.model) + (m.aktualizovane ? ", aktualizované " + esc(m.aktualizovane) : "") : "Pripravujem – doplnia sa automaticky"}</small></span>${CHEV}
+        <span class="grow"><b>Všeobecné informácie o aute</b><small>${vs ? esc(vs.nazov) + " · motory, generácia" : m.model ? esc(m.model) : "Pripravujem – doplnia sa automaticky"}</small></span>${CHEV}
       </button>
 
       <div class="specs">
@@ -620,12 +626,10 @@ function openDetail(id, push){
       </div>
       <div class="chips">${zav.length ? zav.map(z => `<span class="chip">${esc(z)}</span>`).join("") : '<span class="chip ok">V inzeráte nie sú uvedené chyby</span>'}</div>
 
-      <h3 class="sec">Informácie</h3>
+      <h3 class="sec">Z inzerátu</h3>
       <div class="group">
-        ${acc("#1FA55B","plus","Výhody", list(vyhody))}
-        ${acc("#DF4436","minus","Nevýhody", list(nevyhody))}
-        ${acc("#3C7DD9","gear","Rovnaké a podobné diely", m.diely ? `<p>${esc(m.diely)}</p>` : '<p class="muted">Pre tento model zatiaľ nemám poznámky.</p>')}
-        ${acc("#8E5BD6","chat","Čo hovoria majitelia", `${m.fora ? `<p>${esc(m.fora)}</p>` : '<p class="muted">Zatiaľ bez poznámok z fór.</p>'}${m.lpg ? `<p><b>LPG:</b> ${esc(m.lpg)}</p>` : ""}`)}
+        ${acc("#1FA55B","plus","Plusy tohto auta", list(vyhody))}
+        ${acc("#DF4436","minus","Mínusy tohto auta", list(nevyhody))}
         ${acc("#E58A1F","person","Kontakt", kontakt)}
       </div>
 
@@ -663,21 +667,47 @@ function closeDetail(fromPop){
 function blk(color, icon, title, inner){ return `<div class="block"><h3><span class="ic" style="background:${color}">${ICON[icon]}</span>${title}</h3>${inner}</div>`; }
 function openInfo(a){
   const m = a.model || {};
-  const body = m.model ? `
-    ${m.prehlad ? `<div class="block"><p>${esc(m.prehlad)}</p></div>` : ""}
-    ${blk("#1FA55B","plus","Výhody", list(m.vyhody))}
-    ${blk("#DF4436","minus","Nevýhody", list(m.nevyhody))}
-    ${m.poruchy && m.poruchy.length ? blk("#E58A1F","warn","Časté poruchy – na čo sa pozrieť", list(m.poruchy)) : ""}
-    ${m.lpg ? blk("#0B8A4E","fuel","LPG", `<p>${esc(m.lpg)}</p>`) : ""}
-    ${blk("#3C7DD9","gear","Rovnaké a podobné diely", m.diely ? `<p>${esc(m.diely)}</p>` : '<p class="muted">Zatiaľ bez poznámok.</p>')}
-    ${blk("#8E5BD6","chat","Čo hovoria majitelia na fórach", m.fora ? `<p>${esc(m.fora)}</p>` : '<p class="muted">Zatiaľ bez poznámok z fór.</p>')}
-    ${m.zdroje && m.zdroje.length ? `<div class="block src"><h3 style="font-size:15px">Zdroje</h3>${m.zdroje.map(z => `<p><a href="${esc(z.url || z)}" target="_blank" rel="noopener">${esc(z.nazov || z.url || z)}</a></p>`).join("")}</div>` : ""}`
-    : `<div class="block"><p>K tomuto modelu ešte nemám uložené informácie. Bot ich každý deň dohľadáva na fórach a doplní ich sem automaticky.</p></div>`;
+  const v = a.vseobecne || null;
+  // pri spoločných poznámkach (napr. „Micra / Note / Almera“) vynechaj riadky o iných modeloch
+  const ine = [];
+  if (m.model && v){
+    const meno = norm(v.nazov);
+    m.model.split("/").map(x => x.trim().split(/\s+/).slice(-1)[0]).forEach(w => { const n = norm(w).replace(/[^a-z0-9']/g, ""); if (n.length > 1 && !meno.includes(n)) ine.push(n); });
+  }
+  const moje = arr => (arr || []).filter(x => !ine.some(w => new RegExp("(^|[^a-z0-9])" + w + "([^a-z0-9]|$)").test(norm(x))));
+  const txt = t => t && !ine.some(w => new RegExp("(^|[^a-z0-9])" + w + "([^a-z0-9]|$)").test(norm(t))) ? t : (t && !ine.length ? t : null);
+  let html = "";
+  if (v){
+    html += `<div class="block"><h3><span class="ic" style="background:var(--green)">${ICON.book}</span>Toto auto</h3>
+      <div class="kv"><span>Model</span><span>${esc(v.nazov)}</span></div>
+      <div class="kv"><span>Generácia</span><span>${esc(v.generacia)}</span></div>
+      ${v.karoseria ? `<div class="kv"><span>Karoséria</span><span>${esc(v.karoseria)}</span></div>` : ""}
+      <div class="kv"><span>Motor</span><span>${v.motor ? esc(v.motor) : "v inzeráte neuvedený"}</span></div>
+      <p class="muted" style="margin-top:8px">Určené: ${esc(v.urcenie)}</p>
+      ${v.poznamka ? `<p style="margin-top:6px">${esc(v.poznamka)}</p>` : ""}</div>`;
+    html += blk("#3C7DD9","gear","Benzínové motory tejto generácie", `<div class="mot">${v.benzin.map(x => `
+      <div class="mrow${x.tento ? " on" : ""}"><b>${esc(x.motor)}</b><span>${x.kw} kW · ≈${x.ps} k</span>
+      <small>${[x.kod ? "kód " + esc(x.kod) : "", x.rozvody ? "rozvody: " + esc(x.rozvody) : "", x.pozn ? esc(x.pozn) : ""].filter(Boolean).join(" · ")}${x.tento ? ` <em>${v.motor_isty ? "← toto auto" : "← môže byť toto"}</em>` : ""}</small></div>`).join("")}</div>
+      ${v.nafta && v.nafta !== "—" ? `<p class="muted" style="margin-top:8px">Naftové: ${esc(v.nafta)}</p>` : ""}`);
+    if (v.podobne || m.diely) html += blk("#6E7F76","gear","Rovnaké a podobné diely", `${v.podobne ? `<p>${esc(v.podobne)}</p>` : ""}${txt(m.diely) ? `<p>${esc(txt(m.diely))}</p>` : ""}`);
+  }
+  if (m.model){
+    if (m.prehlad && txt(m.prehlad)) html += `<div class="block"><p>${esc(m.prehlad)}</p></div>`;
+    if (moje(m.vyhody).length) html += blk("#1FA55B","plus","Výhody modelu", list(moje(m.vyhody)));
+    if (moje(m.nevyhody).length) html += blk("#DF4436","minus","Nevýhody modelu", list(moje(m.nevyhody)));
+    if (moje(m.poruchy).length) html += blk("#E58A1F","warn","Časté poruchy – na čo sa pozrieť", list(moje(m.poruchy)));
+    if (txt(m.lpg)) html += blk("#0B8A4E","fuel","LPG", `<p>${esc(txt(m.lpg))}</p>`);
+    if (!v && m.diely) html += blk("#3C7DD9","gear","Rovnaké a podobné diely", `<p>${esc(m.diely)}</p>`);
+    html += blk("#8E5BD6","chat","Čo hovoria majitelia na fórach", txt(m.fora) ? `<p>${esc(txt(m.fora))}</p>` : '<p class="muted">Zatiaľ bez poznámok z fór – doplnia sa automaticky.</p>');
+  }
+  const zdroje = [...((v && v.zdroje) || []), ...(m.zdroje || [])];
+  if (zdroje.length) html += `<div class="block src"><h3 style="font-size:15px">Zdroje</h3>${zdroje.map(z => `<p><a href="${esc(z.url || z)}" target="_blank" rel="noopener">${esc(z.nazov || z.url || z)}</a></p>`).join("")}</div>`;
+  if (!html) html = `<div class="block"><p>K tomuto autu ešte nemám všeobecné informácie. Doplnia sa automaticky.</p></div>`;
   $("#mi-body").innerHTML = `<div>
     <div class="mi-top"><button class="glass" id="mi-back" style="background:var(--surface2);color:var(--ink);box-shadow:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Späť</button></div>
-    <h2>${esc(m.model || a.nazov)}</h2>
-    <div class="sub">${m.aktualizovane ? "Informácie aktualizované " + esc(m.aktualizovane) : "Informácie o modeli"}</div>
-    ${body}</div>`;
+    <h2>${esc(v ? v.nazov : (m.model || a.nazov))}</h2>
+    <div class="sub">Všeobecné informácie – nie sú z inzerátu</div>
+    ${html}</div>`;
   $("#mi-back").addEventListener("click", () => { $("#mi").classList.remove("open"); $("#mi").setAttribute("aria-hidden","true"); });
   $("#mi").scrollTop = 0; $("#mi").classList.add("open"); $("#mi").setAttribute("aria-hidden","false");
 }

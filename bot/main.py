@@ -156,6 +156,7 @@ class Beh:
                       filters.nechcem(a["nazov"], a.get("popis", "")),
                       filters.nechcem(zaciatok) if genericky else None,
                       filters.zly_typ(a["nazov"] + (" " + zaciatok if genericky else ""), a.get("karoseria")),
+                      filters.kombi_v_popise(zaciatok),
                       filters.splatkova_cena(text, a.get("rok")),
                       filters.nie_lpg(text)):
             if dovod:

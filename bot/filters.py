@@ -57,6 +57,17 @@ def zly_typ(nazov, karoseria=None):
     return None
 
 
+_KOMBI_POPIS = re.compile(r"(?<![a-z])(kombi|combi|comby|kombik|kombiku|caravan|touring|variant)(?![a-z])")
+
+
+def kombi_v_popise(zaciatok):
+    """Kombi spomenuté hneď na začiatku popisu („Ford focus mk2 comby“), aj keď v názve nie je."""
+    t = bez_diakritiky(zaciatok or "")
+    if _KOMBI_POPIS.search(t) and not re.search(r"(nie je|nie|ani) (kombi|combi)", t):
+        return "veľké auto / SUV / kombi / dodávka"
+    return None
+
+
 def splatkova_cena(text, rok):
     t = bez_diakritiky(text)
     if any(v.search(t) for v in _SPLATKY):

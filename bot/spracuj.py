@@ -31,6 +31,93 @@ def poznamky_modelov():
     return _NOTES
 
 
+_GEN = None
+_AUTA_INFO = None
+_DIR = os.path.dirname(__file__)
+
+
+def _nacitaj(nazov, prazdne):
+    try:
+        with open(os.path.join(_DIR, nazov), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return prazdne
+
+
+def generacie():
+    global _GEN, _AUTA_INFO
+    if _GEN is None:
+        _GEN = _nacitaj("generacie.json", [])
+        _AUTA_INFO = _nacitaj("auta_info.json", {})
+    return _GEN, _AUTA_INFO
+
+
+def _objem_kw(motor):
+    m = re.search(r"([0-4]\.\d)", motor or "")
+    k = re.search(r"(\d{2,3}) kW", motor or "")
+    return (float(m.group(1)) if m else None), (int(k.group(1)) if k else None)
+
+
+def vseobecne_info(a):
+    """Všeobecné informácie o modeli/generácii – oddelene od údajov z inzerátu."""
+    gens, info = generacie()
+    rucne = info.get(a.get("id"), {})
+    gen = None
+    if rucne.get("generacia"):
+        gen = next((g for g in gens if g["id"] == rucne["generacia"]), None)
+    if gen is None:
+        t = bez_diakritiky(f"{a.get('nazov', '')} {(a.get('popis') or '')[:200]}")
+        kand = [g for g in gens if re.search(g["vzor"], t) and not (g.get("nevzor") and re.search(g["nevzor"], t))]
+        if a.get("rok"):
+            kand = [g for g in kand if g["rok_od"] <= a["rok"] <= g["rok_do"]]
+        if len(kand) == 1:
+            gen = kand[0]
+    if gen is None:
+        return None
+    objem, kw = _objem_kw(a.get("motor"))
+    motory = [dict(x) for x in gen["benzin"]]
+    zhoda = []
+    def obj(x):
+        mm = re.search(r"([0-9]\.[0-9])", x["motor"])
+        return float(mm.group(1)) if mm else None
+    if not objem and kw:
+        zhoda = [x for x in motory if abs(x["kw"] - kw) <= 2]
+    if objem:
+        rovnaky = [x for x in motory if obj(x) is not None and abs(obj(x) - objem) < 0.06]
+        if kw:
+            zhoda = [x for x in rovnaky if abs(x["kw"] - kw) <= 2]
+        if not zhoda and len(rovnaky) == 1:
+            zhoda = rovnaky
+        if not zhoda and not kw:
+            zhoda = rovnaky
+    # „1.4 MPI“ / „16V“ / „HTP“ v inzeráte zúži výber
+    txt = bez_diakritiky(f"{a.get('nazov', '')} {a.get('popis') or ''}")
+    for slovo in ("mpi", "16v", "htp", "8v", "12v", "tsi", "twinport"):
+        if len(zhoda) > 1 and re.search(rf"(?<![a-z0-9]){slovo}(?![a-z0-9])", txt):
+            uzsie = [x for x in zhoda if slovo in x["motor"].lower()]
+            if uzsie:
+                zhoda = uzsie
+    for x in zhoda:
+        x["tento"] = True
+    if len(zhoda) == 1:
+        z = zhoda[0]
+        motor_text = f"{z['motor']} – {z['kw']} kW (≈ {z['ps']} k)" + (f", kód {z['kod']}" if z.get("kod") else "")
+        isty = True
+    elif zhoda:
+        motor_text = "Jeden z týchto: " + ", ".join(f"{z['motor']} {z['kw']} kW" for z in zhoda)
+        isty = False
+    else:
+        motor_text = None
+        isty = False
+    return {
+        "id": gen["id"], "nazov": gen["nazov"], "generacia": gen["generacia"], "karoseria": gen.get("karoseria"),
+        "benzin": motory, "nafta": gen.get("nafta"), "podobne": gen.get("podobne"), "zdroje": gen.get("zdroje", []),
+        "motor": motor_text, "motor_isty": isty,
+        "urcenie": rucne.get("urcenie") or ("podľa názvu a roku z inzerátu" if a.get("rok") else "podľa názvu z inzerátu"),
+        "poznamka": rucne.get("poznamka"),
+    }
+
+
 def najdi_model(nazov, popis=""):
     t = bez_diakritiky(nazov)
     for n in poznamky_modelov():
@@ -80,6 +167,8 @@ def obohat(a, geokoder=None):
     m = najdi_model(a.get("nazov", ""), a.get("popis", ""))
     a["model"] = {k: m.get(k) for k in ("model", "prehlad", "vyhody", "nevyhody", "poruchy", "diely", "fora", "lpg",
                                         "zdroje", "aktualizovane") if m and m.get(k)} if m else None
+
+    a["vseobecne"] = vseobecne_info(a)
 
     # výhody a nevýhody tohto konkrétneho inzerátu
     plus, minus = [], []
