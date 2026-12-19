@@ -47,15 +47,32 @@
   "model": "Škoda Roomster",
   "vyhody": [
    "Priestranná, ale malá",
-   "Diely spoločné s Fabiou II"
+   "Diely spoločné s Fabiou II",
+   "Variabilné zadné sedadlá VarioFlex a veľký kufor",
+   "Podvozok sa opravuje lacno a ľahko"
   ],
   "nevyhody": [
    "1.2 HTP slabý s reťazou",
-   "Väčšia spotreba ako Fabia"
+   "Väčšia spotreba ako Fabia",
+   "1.4 16V je ťahavý až vo vyšších otáčkach, reálne okolo 7 l/100 km",
+   "Citlivý na bočný vietor, len 5-stupňové prevodovky"
   ],
   "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
-  "fora": "Majitelia chvália priestor; najlepšia voľba je 1.4 16V alebo 1.6 16V.",
-  "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily."
+  "fora": "Autojournal v teste ojazdenky chváli priestor, ovládanie a ľahké opravy podvozku; z benzínov je 1.4 16V lepšia voľba ako 3-valec 1.2 HTP, ktorému vyčítajú spoľahlivosť.",
+  "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily.",
+  "poruchy": [
+   "1.4 16V: rozvodový remeň meniť zhruba každých 90 000 km, ideálne aj s vodnou pumpou",
+   "1.4 16V: občas cievky a nerovnomerný chod – väčšinou to vyriešil update softvéru",
+   "Opotrebované silentbloky predných ramien, klepajúce tyčky stabilizátora, vôľa v uložení zadnej nápravy",
+   "Korózia zadného dielu výfuku"
+  ],
+  "zdroje": [
+   {
+    "nazov": "autojournal.cz – Test ojetiny Škoda Roomster",
+    "url": "https://www.autojournal.cz/test-ojetiny-skoda-roomster/"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "felicia",
@@ -92,15 +109,40 @@
   "model": "Volkswagen Polo (9N / 6R)",
   "vyhody": [
    "Kvalitné spracovanie",
-   "Diely zhodné s Fabiou a Ibizou – lacné"
+   "Diely zhodné s Fabiou a Ibizou – lacné",
+   "Veľa kusov na trhu a dobrá dostupnosť servisu",
+   "GTI 1.8 T (110 kW) je vzácna a žiadaná verzia"
   ],
   "nevyhody": [
    "1.2 3-valec – reťaz",
-   "1.4 16V môže brať olej"
+   "1.4 16V môže brať olej",
+   "Pred faceliftom (2005) mäkký podvozok",
+   "GTI 1.8 T reálne míňa okolo 10 l/100 km"
   ],
   "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
-  "fora": "Fóra odporúčajú 1.4 16V s overenou spotrebou oleja; 1.2 len so servisnou históriou reťaze.",
-  "lpg": "1.4 16V s LPG bežne; kontrola ventilov."
+  "fora": "České weby o 1.2 HTP: šesťventil je najrizikovejší, lepší je 12V; motor beží horúco, preto servisy radia meniť olej častejšie a pýtať sa na výmenu reťaze. Poľské testy odporúčajú skôr 1.4 a za 3-valec dávajú mínus. Nemecké rady: po facelifte (2005) je tuhší podvozok, GTI je vzácne a drží cenu.",
+  "lpg": "1.4 16V s LPG bežne; kontrola ventilov.",
+  "poruchy": [
+   "1.2 HTP: naťahovanie rozvodovej reťaze, hrkot po studenom štarte – pri preskočení hrozí stret ventilov s piestami",
+   "1.2 HTP 6V (40 kW): prepálené výfukové ventily (nestabilný voľnobeh) – rizikovejší ako 12V (47 kW)",
+   "1.2 HTP: občas cievky, zanesená škrtiaca klapka a EGR",
+   "Predné zavesenie – najčastejšia typická porucha podľa nemeckých kupných rád"
+  ],
+  "zdroje": [
+   {
+    "nazov": "autotrip.cz – Motor 1.2 HTP: prečo má zlú povesť",
+    "url": "https://autotrip.cz/?p=54206"
+   },
+   {
+    "nazov": "auto-swiat.pl – Używany Volkswagen Polo IV (2001–09)",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-polo-iv-2001-09-nasza-ocena/0cjv57p"
+   },
+   {
+    "nazov": "autoscout24.de – Gebrauchtwagen-Kaufberater VW Polo (2001–2009)",
+    "url": "https://www.autoscout24.de/informieren/testberichte/volkswagen/polo/gebrauchtwagen-kaufberater-vw-polo-2001-2009/"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "golf",
@@ -166,30 +208,75 @@
   "model": "Opel Corsa C / D",
   "vyhody": [
    "Veľa áut na trhu, lacné diely",
-   "Nízka spotreba, LPG častá úprava"
+   "Nízka spotreba, LPG častá úprava",
+   "Karoséria Corsy D dobre odoláva hrdzi (12-ročná záruka proti prehrdzaveniu)"
   ],
   "nevyhody": [
    "1.2/1.4 Twinport: EGR ventil a rozvodová reťaz",
-   "Easytronic (polo-automat) robí problémy"
+   "Easytronic (polo-automat) robí problémy",
+   "Motory majú sklon brať olej",
+   "Kvalita manuálnej prevodovky je priemerná – hlučné ložiská"
   ],
   "diely": "Corsa D zdieľa platformu s Fiat Grande Punto / Punto Evo; Corsa C s Opel Meriva A a Combo C.",
-  "fora": "Na fórach sa veľa rieši rozvodová reťaz a hrkot pri štarte (Z12XEP/Z14XEP); vyhnúť sa Easytronicu.",
-  "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok."
+  "fora": "Nemecký test ojazdenky Corsy D chváli nenáročnú a odolnú konštrukciu, ale upozorňuje na reťaze a spotrebu oleja; ruské skúsenosti radia vyhnúť sa Easytronicu a počítať s výmenou termostatu.",
+  "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok.",
+  "poruchy": [
+   "1.2 16V: natiahnutá rozvodová reťaz (hrkot po studenom štarte) – podľa servisov sa objavuje okolo 80 000–120 000 km",
+   "Termostat – kúrenie slabo hreje, motor nedosiahne teplotu",
+   "Zanesená škrtiaca klapka / EGR – nerovnomerný voľnobeh",
+   "Ložiská manuálnej prevodovky, hlučnosť v niektorých rýchlostiach",
+   "Elektrický posilňovač riadenia, motorčeky okien, centrálne zamykanie, prasknuté pružiny"
+  ],
+  "zdroje": [
+   {
+    "nazov": "autobild.de – Opel Corsa D Gebrauchtwagen-Test",
+    "url": "https://www.autobild.de/artikel/opel-corsa-d-gebrauchtwagen-test-4560512.html"
+   },
+   {
+    "nazov": "zr.ru – Opel Corsa D (2007–2014): poruchy",
+    "url": "https://www.zr.ru/content/articles/931750-opel-corsa-d-2007-2014-neispravnosti/"
+   },
+   {
+    "nazov": "autodoc.co.uk – Problems with the Opel Corsa D",
+    "url": "https://www.autodoc.co.uk/info/problems-with-the-opel-corsa-d"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "meriva",
   "model": "Opel Meriva A",
   "vyhody": [
    "Priestranná, vysoké sedenie",
-   "Technika z Corsy C – lacné diely"
+   "Technika z Corsy C – lacné diely",
+   "Podľa TÜV patrila medzi spoľahlivejšie autá svojho veku"
   ],
   "nevyhody": [
    "1.6 16V / 1.8: termostat, cievky",
-   "Easytronic problémový"
+   "Easytronic problémový",
+   "Vŕzgajúce plasty, predné sedadlá bez bočného vedenia"
   ],
   "diely": "Postavená na Opel Corsa C – veľa dielov spoločných.",
-  "fora": "1.4 Twinport s LPG je najčastejšia kombinácia; kontrolovať reťaz.",
-  "lpg": "Bežné, bez väčších problémov."
+  "fora": "Auto.cz chváli Merivu A za spoľahlivosť a priestor; nemecké rady pri 1.4 Twinport zdôrazňujú stav reťaze a pri Easytronicu rýchle opotrebenie spojky v meste.",
+  "lpg": "Bežné, bez väčších problémov.",
+  "poruchy": [
+   "1.4 Twinport: rozvodová reťaz sa naťahuje pri zanedbanej výmene oleja a krátkych jazdách – hrkot po studenom štarte je varovanie",
+   "Presakujúci snímač tlaku oleja – olej môže vzlínať po kábli až do riadiacej jednotky",
+   "Cievky zapaľovania (nerovnomerný chod, strata výkonu)",
+   "Presakujúca vodná pumpa pri 16V motoroch",
+   "Hrdza na hranách dverí, porucha centrálneho zamykania, prerušené káble v piatych dverách"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Opel Meriva (2003–): Spoľahlivý priestor",
+    "url": "https://www.auto.cz/opel-meriva-2003-dosud-spolehlivy-prostor-1804"
+   },
+   {
+    "nazov": "gebrauchtwagenberater.de – Opel Meriva A Probleme",
+    "url": "https://gebrauchtwagenberater.de/opel-meriva-a-probleme/"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "astra",
@@ -805,5 +892,48 @@
   "diely": "Diely lacno cez ruských/poľských predajcov.",
   "fora": "Spoliehať sa skôr na vlastné opravy.",
   "lpg": "S LPG bežne."
+ },
+ {
+  "vzor": "volvo\\W*s ?80|(?<![a-z0-9])s80(?![0-9])",
+  "model": "Volvo S80 I",
+  "vyhody": [
+   "Priestranný a pohodlný sedan, prehľadné ovládanie",
+   "Dobrá ochrana proti hrdzi (TÜV ju hodnotil veľmi dobre)",
+   "T6: silný 6-valec biturbo 200 kW"
+  ],
+  "nevyhody": [
+   "T6 má len 4-stupňový automat GM, ktorý na tento výkon nestačí – časté opravy",
+   "Drahšie diely a údržba, treba dobrého mechanika na Volvo",
+   "Veľa kusov v zlom technickom stave"
+  ],
+  "poruchy": [
+   "T6: automat GM 4T65E – menič, diferenciál, natiahnutá reťaz v prevodovke, prehrievanie",
+   "T6 2.9: variátory vačiek presakujú olej, rozvodový remeň nemusí vydržať predpísaný interval (pri pretrhnutí sa ohnú ventily)",
+   "Prehrievanie motora – zanesený chladič, slabý ventilátor a jeho riadiaca jednotka",
+   "Zadná viacprvková náprava (veľa silentblokov), uloženia stabilizátora, koncovky tyčí",
+   "Modul ABS – studené spoje, elektronika sedadiel a palubná elektronika"
+  ],
+  "diely": "Platforma P2 – veľa dielov spoločných s Volvo S60 I, V70 II a XC90 I (T6 2.9 je aj v XC90).",
+  "fora": "Auto Świat dáva S80 I hodnotenie 3+ a odporúča skôr 2.4 alebo 2.5T; ruské skúsenosti označujú T6 za jedinú vyslovene zlú voľbu kvôli automatu a nákladom na údržbu. Nemecký Auto Bild chváli priestor a ochranu proti hrdzi, ale sťažuje sa na opotrebenie interiéru a drahé diely.",
+  "lpg": "Z výroby existovala len 2.4 Bi-Fuel (103 kW). Pri T6 s dodatočným LPG nemám overené skúsenosti – dôležitý je stav montáže a nádrže (v tomto inzeráte treba nádrž meniť).",
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Używany Volvo S80 I (1998–2006)",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volvo-s80-i-1998-2006-tak-ale-potrzebny-dobry-mechanik/r6kwmst"
+   },
+   {
+    "nazov": "autobild.de – Volvo S80 (ab 1998)",
+    "url": "https://www.autobild.de/artikel/volvo-s80-ab-1998--43321.html"
+   },
+   {
+    "nazov": "kolesa.ru – Volvo S80 I s nájazdom: podvozok, prevodovky, motory",
+    "url": "https://www.kolesa.ru/article/volvo-s80-i-s-probegom-22-saylentbloka-zadney-podveski-i-opasnaya-turboshesterka"
+   },
+   {
+    "nazov": "mymotorlist.com – motor Volvo B6294T",
+    "url": "https://mymotorlist.com/engines/volvo/b6294t/"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  }
 ]

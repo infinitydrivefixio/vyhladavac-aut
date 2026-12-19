@@ -35,7 +35,7 @@
  "bazos-198567857": {
   "generacia": "skoda-fabia-1",
   "urcenie": "podľa fotiek – Fabia I sedan (budíky a karoséria 1. generácie)",
-  "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW) – výkon over v TP."
+  "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW, od 2006 aj 59 kW) – výkon over v TP."
  },
  "bazos-198390695": {
   "generacia": "skoda-fabia-1",
@@ -111,5 +111,15 @@
   "generacia": "mercedes-a-w168",
   "urcenie": "podľa fotiek – Mercedes A 1. generácie (W168): bok karosérie, trojuholníkové okienko pri zrkadle, rovné dvere bez prelisu",
   "poznamka": "V inzeráte je „A 1.5“, ale motor 1.5 W168 nemal (A150 je až nová A-trieda W169 od roku 2004). Na fotkách je len bok auta, no tvar zodpovedá W168 – motor bude A140 1.4 (60 kW) alebo A160 1.6 (75 kW). Over v TP; rok v inzeráte nie je."
+ },
+ "bazos-198672402": {
+  "generacia": "skoda-fabia-1",
+  "urcenie": "podľa fotiek – Fabia I sedan (6Y): štvordverová karoséria s kufrom, zadné svetlá a nápis FABIA na veku kufra 1. generácie",
+  "poznamka": "Rok v inzeráte chýba (sedan sa vyrábal približne 2000–2007) a z fotiek sa nedá isto povedať, či je pred faceliftom alebo po ňom. „1.4i“ môže byť 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW, od 2006 aj 59 kW) – výkon a kód motora over v TP. Predajca píše, že LPG nie je zapísané v TP."
+ },
+ "bazos-198670351": {
+  "generacia": "volvo-s80-1",
+  "urcenie": "z inzerátu (S80 T6, 2.9 biturbo, Geartronic) a fotky – sedan S80 1. generácie",
+  "poznamka": "Rok v inzeráte chýba. T6 s objemom 2.9 (B6294T, 200 kW) sa vyrábal približne 2001–2006; staršie T6 (1998–2001) mali 2.8 biturbo B6284T s rovnakým výkonom – ktorý motor auto naozaj má, over v TP. Z jednej fotky zboku sa nedá isto určiť, či je pred faceliftom (2003) alebo po ňom."
  }
 }

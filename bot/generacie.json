@@ -481,6 +481,14 @@
    },
    {
     "motor": "1.4 16V",
+    "kw": 59,
+    "ps": 80,
+    "kod": "BUD",
+    "rozvody": "remeň",
+    "pozn": "od 2006 (po facelifte)"
+   },
+   {
+    "motor": "1.4 16V",
     "kw": 74,
     "ps": 101,
     "kod": "AUB / BBZ",
@@ -499,6 +507,14 @@
    {
     "nazov": "auto-data.net – technické údaje",
     "url": "https://www.auto-data.net/"
+   },
+   {
+    "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+   },
+   {
+    "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+    "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
    }
   ]
  },
@@ -1000,6 +1016,120 @@
    {
     "nazov": "auto-data.net – technické údaje",
     "url": "https://www.auto-data.net/"
+   }
+  ]
+ },
+ {
+  "id": "volvo-s80-1",
+  "vzor": "volvo\\W*s ?80|(?<![a-z0-9])s80(?![0-9])",
+  "rok_od": 1998,
+  "rok_do": 2006,
+  "nazov": "Volvo S80 I (TS/184)",
+  "generacia": "1. generácia, 1998–2006 (facelift 2003)",
+  "karoseria": "sedan",
+  "benzin": [
+   {
+    "motor": "2.0 T 20V",
+    "kw": 120,
+    "ps": 163,
+    "kod": "B5204T4"
+   },
+   {
+    "motor": "2.0 T 20V",
+    "kw": 132,
+    "ps": 180,
+    "kod": "B5204T5"
+   },
+   {
+    "motor": "2.0 T5 20V",
+    "kw": 166,
+    "ps": 226,
+    "kod": "B5204T3"
+   },
+   {
+    "motor": "2.4 20V",
+    "kw": 103,
+    "ps": 140,
+    "kod": "B5244S2",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.4 20V",
+    "kw": 125,
+    "ps": 170,
+    "kod": "B5244S",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.4 Bi-Fuel (LPG z výroby)",
+    "kw": 103,
+    "ps": 140,
+    "kod": "B5244SG",
+    "pozn": "od 2001"
+   },
+   {
+    "motor": "2.4 T 20V",
+    "kw": 147,
+    "ps": 200,
+    "kod": "B5244T3"
+   },
+   {
+    "motor": "2.5 T 20V",
+    "kw": 154,
+    "ps": 209,
+    "kod": "B5254T2",
+    "pozn": "od 2003 (po facelifte)"
+   },
+   {
+    "motor": "2.9 24V",
+    "kw": 144,
+    "ps": 196,
+    "kod": "B6294S2"
+   },
+   {
+    "motor": "2.9 24V",
+    "kw": 147,
+    "ps": 200,
+    "kod": "B6294S"
+   },
+   {
+    "motor": "2.8 T6 biturbo",
+    "kw": 200,
+    "ps": 272,
+    "kod": "B6284T",
+    "pozn": "1998–2001, len automat"
+   },
+   {
+    "motor": "2.9 T6 biturbo",
+    "kw": 200,
+    "ps": 272,
+    "kod": "B6294T",
+    "rozvody": "remeň",
+    "pozn": "2001–2006, len automat"
+   }
+  ],
+  "nafta": "2.4 D / D5 (5-valec Volvo), do 2001 aj 2.5 TDI od Audi",
+  "podobne": "Platforma P2 – spoločné diely s Volvo S60 I, V70 II a XC70/XC90 I (motory 2.4/2.5T a T6 2.9 aj v XC90).",
+  "zdroje": [
+   {
+    "nazov": "cesomot.cz – motorizácie Volvo S80 I (184)",
+    "url": "https://www.cesomot.cz/nahradni-motorove-dily-na-osobni-auta/volvo/s80-i-184-1998"
+   },
+   {
+    "nazov": "auto-data.net – Volvo S80 2.8 T6 (B6284T)",
+    "url": "https://www.auto-data.net/en/volvo-s80-2.8-24v-t6-272hp-9379"
+   },
+   {
+    "nazov": "autodata1.com – Volvo S80 facelift 2003 2.9 T6 (B6294T, 200 kW)",
+    "url": "https://www.autodata1.com/en/car/volvo/s80/s80-facelift-2003-29-t6-24v-272-hp-automatic/m:amp"
+   },
+   {
+    "nazov": "mymotorlist.com – motor Volvo B6294T",
+    "url": "https://mymotorlist.com/engines/volvo/b6294t/"
+   },
+   {
+    "nazov": "matthewsvolvosite.com – S80 (T6 2.8 / 2.9)",
+    "url": "https://www.matthewsvolvosite.com/s80/"
    }
   ]
  }
