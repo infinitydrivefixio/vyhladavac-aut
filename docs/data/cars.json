@@ -1,0 +1,353 @@
+{
+ "ukazka": true,
+ "aktualizovane": "2026-12-19T06:31:48+00:00",
+ "auta": [
+  {
+   "id": "bazos-198555919",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198555919/.php",
+   "nazov": "Škoda Felicia 1.3 MPI - LPG",
+   "cena": 900,
+   "miesto": "Prešov",
+   "psc": "080 05",
+   "lat": 48.9984,
+   "lon": 21.2339,
+   "predajca": "Marek",
+   "popis": "TK: 28. 08. 2027\nEK: 18. 09. 2027\nNajazdených kilometrov: 195 000 km\nRok výroby: 1997\nNáhon: predný\nVýkon: 50 kW\nPrevodovka: 5-stupňová\nPočet dverí: 5\nKaroséria: hatchback\nPalivo: benzín + LPG",
+   "fotky": [
+    "ukazka/198555919.jpg"
+   ],
+   "telefon": "skrytý – zobrazí sa v inzeráte",
+   "prvy_krat": "2026-12-19T05:31:48+00:00",
+   "datum": "19.12.2026",
+   "nove": true,
+   "rok": 1997,
+   "km": 195000,
+   "motor": "1.3, 50 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "08/2027",
+   "ek": "09/2027",
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "skoda felicia",
+   "km_od_ba": 405,
+   "farba": "oranzova",
+   "model": {
+    "model": "Škoda Felicia",
+    "vyhody": [
+     "Veľmi lacná na údržbu",
+     "Jednoduchá technika, opraví sa aj doma",
+     "1.3 MPI s LPG bežne jazdí"
+    ],
+    "nevyhody": [
+     "Starý dizajn a slabá bezpečnosť",
+     "Korózia je takmer istá",
+     "Slabý motor"
+    ],
+    "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
+    "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
+    "lpg": "Bežne s LPG, bez problémov."
+   },
+   "vyhody_inzerat": [
+    "Platná STK (08/2027)"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 405 km cesta"
+   ]
+  },
+  {
+   "id": "bazos-198523934",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198523934/.php",
+   "nazov": "Škoda Fabia 1 hatchback 1.4MPI + LPG",
+   "cena": 850,
+   "miesto": "Považská Bystrica",
+   "psc": "017 01",
+   "lat": 49.1153,
+   "lon": 18.4482,
+   "predajca": "Jana Kováčová",
+   "popis": "Predám päťdverovú Škodu Fabia v striebornej farbe. Fábiu som kúpil mame na zdokonalenie v jazdení pred cca 5 rokmi. Auto dostalo vždy čo bolo treba. Na LPG lacné vozenie – cca 6–7 €/100 km. Cena prispôsobená stavu. STK/EK 10/2027.",
+   "fotky": [
+    "ukazka/198523934.jpg"
+   ],
+   "telefon": "skrytý – zobrazí sa v inzeráte",
+   "prvy_krat": "2026-12-19T03:31:48+00:00",
+   "datum": "19.12.2026",
+   "nove": true,
+   "rok": null,
+   "km": null,
+   "motor": "1.4",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "10/2027",
+   "ek": "10/2027",
+   "zavady": [],
+   "pohlavie": "žena",
+   "model_kluc": "skoda fabia",
+   "km_od_ba": 185,
+   "farba": "zlta",
+   "model": {
+    "model": "Škoda Fabia I / II",
+    "vyhody": [
+     "Lacné a dostupné diely všade na Slovensku",
+     "Jednoduchá oprava, pozná ju každý servis",
+     "1.4 MPI 8V znáša LPG veľmi dobre"
+    ],
+    "nevyhody": [
+     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
+     "1.4 16V (BBY/BUD) môže papať olej",
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+    ],
+    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
+    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+   },
+   "vyhody_inzerat": [
+    "Platná STK (10/2027)"
+   ],
+   "nevyhody_inzerat": []
+  },
+  {
+   "id": "bazos-198354386",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198354386/.php",
+   "nazov": "Opel Meriva 1.4 Benzin-LPG",
+   "cena": 1599,
+   "miesto": "Poprad",
+   "psc": "058 01",
+   "lat": 49.055223,
+   "lon": 20.297928,
+   "predajca": "AUTOPP",
+   "popis": "Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou. Praktické a priestranné 5-miestne auto.\nRok výroby: 11/2005\nNajazdené: 207 490 km\nObjem motora: 1364 cm³\nPrevodovka: manuálna\nManuálna klimatizácia, zadné parkovacie senzory",
+   "fotky": [
+    "ukazka/198354386-1.jpg",
+    "ukazka/198354386-2.jpg"
+   ],
+   "telefon": "skrytý – zobrazí sa v inzeráte",
+   "prvy_krat": "2026-12-18T04:31:48+00:00",
+   "datum": "18.12.2026",
+   "nove": false,
+   "rok": 2005,
+   "km": 207490,
+   "motor": "1.4, 66 kW",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "opel meriva",
+   "km_od_ba": 325,
+   "farba": "oranzova",
+   "model": {
+    "model": "Opel Meriva A",
+    "vyhody": [
+     "Priestranná, vysoké sedenie",
+     "Technika z Corsy C – lacné diely"
+    ],
+    "nevyhody": [
+     "1.6 16V / 1.8: termostat, cievky",
+     "Easytronic problémový"
+    ],
+    "diely": "Postavená na Opel Corsa C – veľa dielov spoločných.",
+    "fora": "1.4 Twinport s LPG je najčastejšia kombinácia; kontrolovať reťaz.",
+    "lpg": "Bežné, bez väčších problémov."
+   },
+   "vyhody_inzerat": [
+    "Nová LPG nádrž",
+    "Klimatizácia"
+   ],
+   "nevyhody_inzerat": []
+  },
+  {
+   "id": "bazos-198484017",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198484017/.php",
+   "nazov": "Skoda Fabia 1.4 LPG",
+   "cena": 799,
+   "miesto": "Žilina",
+   "psc": "013 11",
+   "lat": 49.2231,
+   "lon": 18.7394,
+   "predajca": "Peter",
+   "popis": "Predám Škoda Fabia 1,4 LPG, r.v. 2001, STK do 8.2027, 334000 km, v zachovalom stave, el. servo, centrál, bez hrdze, plne pojazdná, LPG oficiálne zapísané v TP, napriek kilometrom ide perfektne, pred cca pol rokom robená GO motora a montované nové LPG.",
+   "fotky": [
+    "ukazka/198484017.jpg"
+   ],
+   "telefon": "skrytý – zobrazí sa v inzeráte",
+   "prvy_krat": "2026-12-17T04:31:48+00:00",
+   "datum": "17.12.2026",
+   "nove": false,
+   "rok": 2001,
+   "km": 334000,
+   "motor": "1.4",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "08/2027",
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "skoda fabia",
+   "km_od_ba": 215,
+   "farba": "zlta",
+   "model": {
+    "model": "Škoda Fabia I / II",
+    "vyhody": [
+     "Lacné a dostupné diely všade na Slovensku",
+     "Jednoduchá oprava, pozná ju každý servis",
+     "1.4 MPI 8V znáša LPG veľmi dobre"
+    ],
+    "nevyhody": [
+     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
+     "1.4 16V (BBY/BUD) môže papať olej",
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+    ],
+    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
+    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+   },
+   "vyhody_inzerat": [
+    "Platná STK (08/2027)",
+    "LPG zapísané v technickom preukaze"
+   ],
+   "nevyhody_inzerat": [
+    "Veľa najazdené (334 000 km)"
+   ]
+  },
+  {
+   "id": "bazos-198453339",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198453339/.php",
+   "nazov": "Škoda Fabia 1.2 HTP LPG",
+   "cena": 1300,
+   "miesto": "Prešov",
+   "psc": "082 12",
+   "lat": 48.99,
+   "lon": 21.25,
+   "predajca": "Lucia",
+   "popis": "Predám Škodu Fabiu 1.2 HTP LPG rok 2008, 197000 km, el. okná, klíma, centrál, lacné vozenie, STK platné do 07/27, nové brzdy, zadné tlmiče.",
+   "fotky": [
+    "ukazka/198453339.jpg"
+   ],
+   "telefon": "skrytý – zobrazí sa v inzeráte",
+   "prvy_krat": "2026-12-16T08:31:48+00:00",
+   "datum": "16.12.2026",
+   "nove": false,
+   "rok": 2008,
+   "km": 197000,
+   "motor": "1.2",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "07/2027",
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "žena",
+   "model_kluc": "skoda fabia",
+   "km_od_ba": 410,
+   "farba": "oranzova",
+   "model": {
+    "model": "Škoda Fabia I / II",
+    "vyhody": [
+     "Lacné a dostupné diely všade na Slovensku",
+     "Jednoduchá oprava, pozná ju každý servis",
+     "1.4 MPI 8V znáša LPG veľmi dobre"
+    ],
+    "nevyhody": [
+     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
+     "1.4 16V (BBY/BUD) môže papať olej",
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+    ],
+    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
+    "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+   },
+   "vyhody_inzerat": [
+    "Platná STK (07/2027)",
+    "Klimatizácia"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 410 km cesta"
+   ]
+  },
+  {
+   "id": "bazos-198456760",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198456760/.php",
+   "nazov": "Citroën C5 1.8 16V + LPG",
+   "cena": 750,
+   "miesto": "Levice",
+   "psc": "936 01",
+   "lat": 48.2163,
+   "lon": 18.6075,
+   "predajca": "Ján Novák",
+   "popis": "Predám Citroën C5 1.8 16V benzín + LPG. Auto je pojazdné a vhodné ako lacné auto na každý deň, do práce alebo ako druhé auto.\nMotor: 1.8 16V benzín + LPG\nPrevodovka: manuál\nKaroséria: sedan",
+   "fotky": [
+    "ukazka/198456760.jpg"
+   ],
+   "telefon": "skrytý – zobrazí sa v inzeráte",
+   "prvy_krat": "2026-12-16T03:31:48+00:00",
+   "datum": "16.12.2026",
+   "nove": false,
+   "rok": null,
+   "km": null,
+   "motor": "1.8",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "citro n",
+   "km_od_ba": 145,
+   "farba": "zelena",
+   "model": {
+    "model": "Citroën C5",
+    "vyhody": [
+     "Veľmi pohodlné auto s veľkým kufrom",
+     "1.8 16V a 2.0 16V s LPG bežne jazdia"
+    ],
+    "nevyhody": [
+     "Hydraktívny podvozok – drahšie opravy guľôčok a čerpadla",
+     "Elektronika (BSI modul)"
+    ],
+    "diely": "Motory 1.8/2.0 16V sú spoločné s Peugeot 406/407 a Citroën Xsara/C4.",
+    "fora": "Fóra radia skontrolovať podvozok (či auto po naštartovaní nastúpi do výšky) a únik oleja LDS.",
+    "lpg": "1.8/2.0 16V vhodné."
+   },
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": []
+  }
+ ],
+ "report": {
+  "rezim": "ukážka",
+  "stiahnute_stranky": 0,
+  "chyby": [],
+  "zdroje": [
+   {
+    "nazov": "Bazoš.sk",
+    "ok": true,
+    "najdene": 6,
+    "poznamka": "6 hľadaných výrazov"
+   },
+   {
+    "nazov": "Autobazar.sk",
+    "ok": true,
+    "najdene": 0,
+    "poznamka": "LPG + benzín"
+   },
+   {
+    "nazov": "Autobazar.eu",
+    "ok": true,
+    "najdene": 0,
+    "poznamka": "LPG, hybrid, elektro"
+   }
+  ],
+  "vyradene": {
+   "nechcený model (octavia)": 14,
+   "veľké auto / SUV / kombi / dodávka": 22,
+   "nie je auto (diely/dopyt)": 31,
+   "mimo Slovenska": 40
+  }
+ }
+}

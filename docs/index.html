@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3F6F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1511" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Autá">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<title>Autá na plyn</title>
+<style>
+:root{
+  --bg:#F3F6F3; --surface:#FFFFFF; --surface2:#E8EEEA; --ink:#13201A; --ink2:#55645C; --ink3:#8A978F;
+  --line:rgba(19,32,26,.09); --green:#0B8A4E; --green-deep:#066B3B; --green-soft:#DDF1E5;
+  --d-zelena:#1FA55B; --d-zlta:#E8B71E; --d-oranzova:#EF8424; --d-cervena:#DF4436; --d-seda:#A3ADA7;
+  --warn:#B4441E; --warn-soft:#FBE9E1;
+  --r-photo:22px; --r-card:26px; --r-pill:999px; --r-group:16px;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  --round: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif;
+  --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px);
+  --blur: saturate(180%) blur(20px);
+  --bar: rgba(243,246,243,.78);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D1511; --surface:#16211B; --surface2:#1F2C25; --ink:#EEF4F0; --ink2:#A7B5AD; --ink3:#71807A;
+    --line:rgba(238,244,240,.09); --green:#2DBE74; --green-deep:#5AD796; --green-soft:#16382A;
+    --warn:#FF9D78; --warn-soft:#3A2119; --bar: rgba(13,21,17,.76);
+  }
+  .glass{background:rgba(30,42,36,.72)!important;color:#EEF4F0!important}
+  .btn.primary{color:#04210F!important}
+  .badge-new{color:#04210F!important}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.35;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{min-height:100dvh;overscroll-behavior-y:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+a{color:inherit}
+img{display:block}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px;border-radius:10px}
+.hidden{display:none!important}
+
+/* ---------- hlavička ---------- */
+.top{position:sticky;top:0;z-index:20;padding:calc(var(--safe-t) + 8px) 20px 10px;
+  background:var(--bar);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  border-bottom:.5px solid transparent;transition:border-color .2s}
+.top.scrolled{border-bottom-color:var(--line)}
+.top-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.title{font-family:var(--round);font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1.05;margin:6px 0 2px}
+.sub{color:var(--ink2);font-size:15px}
+.sub b{color:var(--green);font-weight:600}
+.round-btn{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--surface2);flex:none}
+.round-btn svg{width:20px;height:20px}
+
+.seg{display:flex;background:var(--surface2);border-radius:11px;padding:2px;margin-top:12px;position:relative}
+.seg button{flex:1;padding:7px 4px;font-size:14px;font-weight:600;border-radius:9px;color:var(--ink2);position:relative;z-index:1;transition:color .2s}
+.seg button[aria-pressed="true"]{color:var(--ink)}
+.seg .thumb{position:absolute;top:2px;bottom:2px;border-radius:9px;background:var(--surface);
+  box-shadow:0 1px 3px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04);transition:transform .32s cubic-bezier(.3,.9,.3,1),width .32s}
+
+/* ---------- zoznam ---------- */
+main{padding:14px 14px calc(96px + var(--safe-b))}
+.banner{display:flex;gap:12px;align-items:center;background:var(--green-soft);color:var(--green-deep);
+  border-radius:18px;padding:12px 14px;margin:0 2px 14px;font-size:15px;font-weight:500}
+.banner .pulse{width:10px;height:10px;border-radius:50%;background:var(--green);flex:none;box-shadow:0 0 0 0 var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(11,138,78,.45)}70%{box-shadow:0 0 0 10px rgba(11,138,78,0)}100%{box-shadow:0 0 0 0 rgba(11,138,78,0)}}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+@media (min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}main{max-width:1000px;margin:0 auto}}
+.card{text-align:left;display:block;width:100%;align-self:start}
+.ph{position:relative;aspect-ratio:4/3;border-radius:var(--r-photo);overflow:hidden;background:var(--surface2)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:active .ph img{transform:scale(.97)}
+.badge-new{position:absolute;left:8px;top:8px;background:var(--green);color:#fff;font-size:12px;font-weight:700;
+  padding:4px 9px;border-radius:var(--r-pill);letter-spacing:.01em}
+.badge-warn{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.62);color:#fff;font-size:11.5px;font-weight:600;
+  padding:4px 8px;border-radius:var(--r-pill);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.price{font-family:var(--round);font-weight:800;font-size:22px;letter-spacing:-.01em;margin:9px 2px 1px}
+.name{font-size:15px;font-weight:600;margin:0 2px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.where{display:flex;align-items:center;gap:6px;margin:5px 2px 0;color:var(--ink2);font-size:13.5px}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.dot.zelena{background:var(--d-zelena)}.dot.zlta{background:var(--d-zlta)}.dot.oranzova{background:var(--d-oranzova)}.dot.cervena{background:var(--d-cervena)}.dot.seda{background:var(--d-seda)}
+.where .km{margin-left:auto;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.city{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.empty{text-align:center;padding:70px 24px;color:var(--ink2)}
+.empty h2{font-family:var(--round);color:var(--ink);font-size:22px;margin:14px 0 6px}
+
+/* ---------- spodná lišta ---------- */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:space-around;
+  padding:8px 10px calc(6px + var(--safe-b));background:var(--bar);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  border-top:.5px solid var(--line)}
+.tabs button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--ink3);min-width:78px;position:relative}
+.tabs button svg{width:26px;height:26px}
+.tabs button[aria-current="page"]{color:var(--green)}
+.tabs .count{position:absolute;top:-3px;left:calc(50% + 6px);background:var(--d-cervena);color:#fff;font-size:11px;min-width:18px;height:18px;
+  border-radius:9px;display:grid;place-items:center;padding:0 5px}
+
+/* ---------- detail ---------- */
+.detail{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;
+  transform:translateX(100%);transition:transform .42s cubic-bezier(.2,.9,.25,1);overscroll-behavior:contain}
+.detail.open{transform:none}
+.d-nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:calc(var(--safe-t) + 8px) 14px 8px;pointer-events:none}
+.d-nav > *{pointer-events:auto}
+.glass{height:40px;min-width:40px;border-radius:20px;display:inline-flex;align-items:center;gap:4px;padding:0 12px 0 8px;
+  background:rgba(255,255,255,.72);color:#13201A;font-weight:600;font-size:15px;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.glass.icon{padding:0;justify-content:center}
+.glass svg{width:22px;height:22px}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;max-height:62vh;background:#000}
+.gallery::-webkit-scrollbar{display:none}
+.gallery img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center}
+.g-wrap{position:relative}
+.g-count{position:absolute;right:14px;bottom:30px;background:rgba(0,0,0,.55);color:#fff;font-size:12.5px;font-weight:600;padding:4px 9px;border-radius:var(--r-pill);font-variant-numeric:tabular-nums}
+.sheet{position:relative;margin-top:-18px;background:var(--bg);border-radius:var(--r-card) var(--r-card) 0 0;padding:22px 18px calc(110px + var(--safe-b))}
+@media (min-width:700px){.sheet{max-width:720px;margin-left:auto;margin-right:auto}}
+.d-title{font-size:22px;font-weight:700;letter-spacing:-.01em;line-height:1.2;margin:0}
+.d-price{font-family:var(--round);font-weight:800;font-size:40px;letter-spacing:-.02em;color:var(--green);margin:6px 0 0;line-height:1.05}
+.d-src{color:var(--ink3);font-size:13.5px;margin-top:4px}
+
+/* trasa z BA */
+.route{margin:20px 0 6px;background:var(--surface);border-radius:var(--r-group);padding:16px 16px 14px}
+.route-line{position:relative;height:30px;margin:0 6px}
+.route-line::before{content:"";position:absolute;left:0;right:0;top:14px;height:3px;border-radius:2px;
+  background:repeating-linear-gradient(90deg,var(--ink3) 0 6px,transparent 6px 11px);opacity:.55}
+.route-line .fill{position:absolute;left:0;top:14px;height:3px;border-radius:2px;background:var(--rc,var(--green))}
+.route-line .a,.route-line .b{position:absolute;top:8px;width:15px;height:15px;border-radius:50%;background:var(--surface);border:3px solid var(--ink)}
+.route-line .a{left:-6px}
+.route-line .b{border-color:var(--rc,var(--green));background:var(--rc,var(--green))}
+.route-lbl{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--ink2)}
+.route-lbl strong{color:var(--ink);font-size:16px}
+.route-km{font-family:var(--round);font-weight:800;font-size:20px;color:var(--ink)}
+
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-radius:var(--r-group);overflow:hidden;margin:14px 0}
+.spec{background:var(--surface);padding:12px 12px 11px;min-height:66px}
+.spec span{display:block;color:var(--ink3);font-size:12.5px}
+.spec b{display:block;font-size:15.5px;font-weight:600;margin-top:3px}
+.spec b.na{color:var(--ink3);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 16px}
+.chip{font-size:13.5px;font-weight:600;padding:6px 11px;border-radius:var(--r-pill);background:var(--warn-soft);color:var(--warn)}
+.chip.ok{background:var(--green-soft);color:var(--green-deep)}
+h3.sec{font-size:20px;font-weight:700;margin:26px 2px 10px;letter-spacing:-.01em}
+.desc{background:var(--surface);border-radius:var(--r-group);padding:14px 16px;font-size:15.5px;line-height:1.5;white-space:pre-line;color:var(--ink)}
+.desc.clamp{max-height:9.5em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent)}
+.more{color:var(--green);font-weight:600;font-size:15px;padding:10px 2px}
+
+/* iOS zoznam s rozbaľovaním */
+.group{background:var(--surface);border-radius:var(--r-group);overflow:hidden}
+.acc + .acc{border-top:.5px solid var(--line)}
+.acc summary{list-style:none;display:flex;align-items:center;gap:12px;padding:13px 16px;font-weight:500;cursor:pointer}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;flex:none}
+.acc summary .ic svg{width:18px;height:18px}
+.acc summary .chev{margin-left:auto;color:var(--ink3);transition:transform .25s}
+.acc[open] summary .chev{transform:rotate(90deg)}
+.acc .body{padding:0 16px 14px 58px;color:var(--ink);font-size:15px;line-height:1.5}
+.acc .body ul{margin:0;padding-left:18px}
+.acc .body li{margin:3px 0}
+.acc .body p{margin:4px 0}
+.acc .body .muted{color:var(--ink2)}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:5px 0}
+.kv span:first-child{color:var(--ink2)}
+.kv span:last-child{text-align:right;font-weight:500}
+
+.note{width:100%;min-height:84px;border:0;border-radius:var(--r-group);background:var(--surface);color:var(--ink);
+  font:inherit;font-size:15.5px;padding:13px 16px;resize:vertical}
+.note::placeholder{color:var(--ink3)}
+
+.actions{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;gap:10px;padding:10px 16px calc(10px + var(--safe-b));
+  background:var(--bar);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border-top:.5px solid var(--line)}
+.btn{flex:1;height:50px;border-radius:14px;font-weight:600;font-size:16.5px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn.primary{background:var(--green);color:#fff}
+.btn.primary:active{background:var(--green-deep)}
+.btn.ghost{background:var(--surface2);color:var(--ink);flex:0 0 auto;padding:0 18px}
+
+/* akčné menu */
+.scrim{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.32);opacity:0;transition:opacity .25s;pointer-events:none}
+.scrim.on{opacity:1;pointer-events:auto}
+.asheet{position:fixed;left:8px;right:8px;bottom:calc(8px + var(--safe-b));z-index:81;transform:translateY(120%);transition:transform .35s cubic-bezier(.2,.9,.25,1)}
+.asheet.on{transform:none}
+.asheet .grp{background:var(--surface);border-radius:14px;overflow:hidden;margin-bottom:8px}
+.asheet .grp p{margin:0;padding:13px 16px;text-align:center;color:var(--ink2);font-size:13px;border-bottom:.5px solid var(--line)}
+.asheet .grp button{display:block;width:100%;padding:16px;font-size:18px;color:var(--green);text-align:center}
+.asheet .grp button + button{border-top:.5px solid var(--line)}
+.asheet .grp button.red{color:var(--d-cervena)}
+.asheet .grp button.bold{font-weight:600}
+
+.toast{position:fixed;left:50%;bottom:calc(100px + var(--safe-b));z-index:90;transform:translate(-50%,20px);opacity:0;
+  background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:var(--r-pill);font-weight:600;font-size:15px;transition:all .3s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* nastavenia / report */
+.page{padding:14px 16px calc(100px + var(--safe-b))}
+@media (min-width:700px){.page{max-width:720px;margin:0 auto}}
+.page .group{margin-bottom:8px}
+.row{display:flex;align-items:center;gap:12px;padding:13px 16px;min-height:50px}
+.row + .row{border-top:.5px solid var(--line)}
+.row .grow{flex:1;min-width:0}
+.row small{display:block;color:var(--ink2);font-size:13.5px}
+.row .del{color:var(--d-cervena);font-weight:600;font-size:15px}
+.foot{color:var(--ink2);font-size:13.5px;padding:6px 16px 18px;line-height:1.45}
+.hdr{color:var(--ink2);font-size:13.5px;padding:18px 16px 7px}
+.st-ok{color:var(--d-zelena);font-weight:600}.st-bad{color:var(--d-cervena);font-weight:600}
+.copybtn{color:var(--green);font-weight:600;padding:13px 16px;width:100%;text-align:left}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ===== ZOZNAM ===== -->
+<section id="v-list">
+  <header class="top" id="top">
+    <div class="top-row">
+      <div>
+        <h1 class="title">Autá na plyn</h1>
+        <div class="sub" id="sub">Načítavam…</div>
+      </div>
+      <button class="round-btn" id="refresh" aria-label="Obnoviť">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
+      </button>
+    </div>
+    <div class="seg" role="group" aria-label="Zoradiť">
+      <span class="thumb" id="thumb"></span>
+      <button data-sort="nove" aria-pressed="true">Najnovšie</button>
+      <button data-sort="cena" aria-pressed="false">Najlacnejšie</button>
+      <button data-sort="km" aria-pressed="false">Najbližšie</button>
+    </div>
+  </header>
+  <main>
+    <div class="banner hidden" id="banner"><span class="pulse"></span><span id="banner-t"></span></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty hidden" id="empty">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h-1a1 1 0 0 1-1-1v-4l2-5h11l3 5h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></svg>
+      <h2 id="empty-h">Zatiaľ žiadne autá</h2>
+      <p id="empty-p">Bot hľadá každých 30 minút. Nové autá sa tu objavia samé a príde ti upozornenie.</p>
+    </div>
+  </main>
+</section>
+
+<!-- ===== NASTAVENIA ===== -->
+<section id="v-set" class="hidden">
+  <header class="top"><h1 class="title">Ladenie</h1><div class="sub">Čo nechceš vidieť</div></header>
+  <div class="page">
+    <div class="hdr">Modely, ktoré nechceš</div>
+    <div class="group" id="set-models"></div>
+    <div class="foot">Pridáš ich v detaile auta cez „Nechcem“. Aby ich bot prestal posielať aj v upozorneniach, pošli zoznam Claudovi.</div>
+    <div class="hdr">Skryté autá</div>
+    <div class="group" id="set-cars"></div>
+    <div class="hdr">Tvoje poznámky</div>
+    <div class="group" id="set-notes"></div>
+    <div class="group" style="margin-top:22px"><button class="copybtn" id="copy-prefs">Skopírovať všetko pre Clauda</button></div>
+    <div class="foot">Skopíruje zoznam nechcených modelov, skrytých áut a poznámok. Vlož ho do chatu s Claudom a on upraví bota.</div>
+  </div>
+</section>
+
+<!-- ===== REPORT ===== -->
+<section id="v-rep" class="hidden">
+  <header class="top"><h1 class="title">Report hľadania</h1><div class="sub" id="rep-sub"></div></header>
+  <div class="page" id="rep"></div>
+</section>
+
+<nav class="tabs" aria-label="Sekcie">
+  <button data-tab="list" aria-current="page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h-1a1 1 0 0 1-1-1v-4l2-5h11l3 5h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1"/><path d="M9 17h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 12h14"/></svg>
+    Autá<span class="count hidden" id="tab-count"></span>
+  </button>
+  <button data-tab="set">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+    Ladenie
+  </button>
+  <button data-tab="rep">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 2h3v14H5V6h3z"/><path d="M9 12l2 2 4-4"/></svg>
+    Report
+  </button>
+</nav>
+
+<!-- ===== DETAIL ===== -->
+<article class="detail" id="detail" aria-hidden="true">
+  <div class="d-nav">
+    <button class="glass" id="back" aria-label="Späť na autá">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Autá
+    </button>
+    <button class="glass icon" id="share" aria-label="Zdieľať">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>
+    </button>
+  </div>
+  <div id="d-body"></div>
+  <div class="actions">
+    <button class="btn ghost" id="nope">Nechcem</button>
+    <a class="btn primary" id="open" target="_blank" rel="noopener">Otvoriť inzerát</a>
+  </div>
+</article>
+
+<div class="scrim" id="scrim"></div>
+<div class="asheet" id="asheet" role="dialog" aria-modal="true">
+  <div class="grp">
+    <p id="as-t"></p>
+    <button class="red" id="as-car">Skryť toto auto</button>
+    <button class="red" id="as-model"></button>
+  </div>
+  <div class="grp"><button class="bold" id="as-cancel">Zrušiť</button></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+let DATA = {auta: [], report: null, aktualizovane: null};
+let sort = store.get("sort", "nove");
+let hiddenCars = store.get("hiddenCars", {});       // id -> {nazov, kedy}
+let hiddenModels = store.get("hiddenModels", []);   // ["opel meriva", ...]
+let notes = store.get("notes", {});                 // id -> {text, nazov}
+const lastVisit = store.get("lastVisit", null);
+let current = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eur = n => n == null ? "Dohodou" : n.toLocaleString("sk-SK").replace(/\u00a0/g," ") + " €";
+const kmF = n => n == null ? "" : n.toLocaleString("sk-SK").replace(/\u00a0/g," ") + " km";
+const modelKey = a => (a.model_kluc || a.nazov.split(/\s+/).slice(0,2).join(" ")).toLowerCase();
+const isNew = a => lastVisit ? (a.prvy_krat && a.prvy_krat > lastVisit) : !!a.nove;
+const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#D6E2DA"/><g fill="none" stroke="#9DB2A5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M110 200h-14a10 10 0 0 1-10-10v-40l20-50h150l30 50h14a10 10 0 0 1 10 10v30a10 10 0 0 1-10 10h-10"/><circle cx="140" cy="200" r="20"/><circle cx="260" cy="200" r="20"/></g></svg>');
+
+function visible(){
+  return DATA.auta.filter(a => !hiddenCars[a.id] && !hiddenModels.some(m => (a.nazov + " " + (a.model_kluc||"")).toLowerCase().includes(m)));
+}
+function sorted(list){
+  const l = list.slice();
+  if (sort === "cena") l.sort((a,b) => (a.cena ?? 1e9) - (b.cena ?? 1e9));
+  else if (sort === "km") l.sort((a,b) => (a.km_od_ba ?? 1e9) - (b.km_od_ba ?? 1e9));
+  else l.sort((a,b) => String(b.prvy_krat||"").localeCompare(String(a.prvy_krat||"")));
+  return l;
+}
+function img(src, alt, eager){
+  return `<img src="${esc(src || PLACEHOLDER)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${eager ? "" : 'loading="lazy"'} onerror="this.onerror=null;this.src='${PLACEHOLDER}'">`;
+}
+function ago(iso){
+  if (!iso) return "";
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 2) return "pred chvíľou";
+  if (m < 60) return `pred ${m} min`;
+  const h = Math.round(m / 60);
+  if (h < 24) return `pred ${h} h`;
+  return new Date(iso).toLocaleDateString("sk-SK", {day:"numeric", month:"numeric"});
+}
+
+/* ---------- zoznam ---------- */
+function renderList(){
+  const list = sorted(visible());
+  const nove = list.filter(isNew).length;
+  $("#sub").innerHTML = DATA.aktualizovane
+    ? (nove ? `<b>${nove} ${nove === 1 ? "nové" : nove < 5 ? "nové" : "nových"}</b> z ${list.length} áut` : `${list.length} áut, aktualizované ${ago(DATA.aktualizovane)}`)
+    : "Čakám na prvé hľadanie";
+  const tc = $("#tab-count");
+  tc.textContent = nove; tc.classList.toggle("hidden", !nove);
+  if (DATA.ukazka){ $("#banner").classList.remove("hidden"); $("#banner-t").textContent = "Ukážka – skutočné autá sa načítajú po prvom spustení bota."; }
+  $("#empty").classList.toggle("hidden", list.length > 0);
+  $("#grid").innerHTML = list.map(a => `
+    <button class="card" data-id="${esc(a.id)}">
+      <div class="ph">${img(a.fotky && a.fotky[0], a.nazov)}
+        ${isNew(a) ? '<span class="badge-new">Nové</span>' : ""}
+        ${a.zavady && a.zavady.includes("nepojazdné") ? '<span class="badge-warn">Nepojazdné</span>' : ""}
+      </div>
+      <div class="price">${eur(a.cena)}</div>
+      <div class="name">${esc(a.nazov)}</div>
+      <div class="where"><span class="dot ${esc(a.farba||"seda")}"></span><span class="city">${esc(a.miesto || "neuvedené")}</span><span class="km">${a.km_od_ba != null ? a.km_od_ba + " km" : ""}</span></div>
+    </button>`).join("");
+}
+function setSort(s){
+  sort = s; store.set("sort", s);
+  document.querySelectorAll(".seg button").forEach((b,i) => {
+    const on = b.dataset.sort === s; b.setAttribute("aria-pressed", on);
+    if (on){ const t = $("#thumb"); t.style.width = b.offsetWidth + "px"; t.style.transform = `translateX(${b.offsetLeft - 2}px)`; }
+  });
+  renderList();
+}
+
+/* ---------- detail ---------- */
+const ICON = {
+  plus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  minus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/></svg>',
+  gear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>',
+  person:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
+  chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>',
+  fuel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/><path d="M7 8h4"/></svg>'
+};
+const CHEV = '<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+function acc(color, icon, title, body, open){
+  return `<details class="acc"${open ? " open" : ""}><summary><span class="ic" style="background:${color}">${ICON[icon]}</span>${title}${CHEV}</summary><div class="body">${body}</div></details>`;
+}
+function list(items){ return items && items.length ? `<ul>${items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : '<p class="muted">Neuvedené.</p>'; }
+function spec(label, v){ return `<div class="spec"><span>${label}</span><b class="${v ? "" : "na"}">${v ? esc(v) : "neuvedené"}</b></div>`; }
+
+function openDetail(id, push){
+  const a = DATA.auta.find(x => x.id === id);
+  if (!a) return;
+  current = a;
+  if (push !== false) history.pushState({id}, "", "#auto/" + encodeURIComponent(id));
+  const fotky = (a.fotky && a.fotky.length) ? a.fotky : [null];
+  const rc = {zelena:"var(--d-zelena)", zlta:"var(--d-zlta)", oranzova:"var(--d-oranzova)", cervena:"var(--d-cervena)"}[a.farba] || "var(--d-seda)";
+  const fill = a.km_od_ba != null ? Math.min(100, Math.max(6, a.km_od_ba / 520 * 100)) : 0;
+  const m = a.model || {};
+  const vyhody = [...(a.vyhody_inzerat||[]), ...(m.vyhody||[])];
+  const nevyhody = [...(a.nevyhody_inzerat||[]), ...(m.nevyhody||[])];
+  const pohl = a.pohlavie === "žena" ? "žena" : a.pohlavie === "muž" ? "muž" : a.pohlavie === "firma" ? "firma / autobazár" : null;
+  const kontakt = `
+    <div class="kv"><span>Meno</span><span>${esc(a.predajca || "neuvedené")}</span></div>
+    <div class="kv"><span>Predáva</span><span>${pohl ? esc(pohl) + (a.pohlavie !== "firma" ? " (odhad podľa mena)" : "") : "neuvedené"}</span></div>
+    <div class="kv"><span>Telefón</span><span>${a.telefon && /\d{3}/.test(a.telefon) ? `<a href="tel:${esc(a.telefon.replace(/\s/g,""))}">${esc(a.telefon)}</a>` : esc(a.telefon || "v inzeráte")}</span></div>
+    <div class="kv"><span>Zdroj</span><span>${esc(a.zdroj)}</span></div>`;
+  const zav = a.zavady || [];
+  $("#d-body").innerHTML = `
+    <div class="g-wrap">
+      <div class="gallery" id="gal">${fotky.map((f,i) => img(f, a.nazov + " – fotka " + (i+1), i === 0)).join("")}</div>
+      ${fotky.length > 1 ? `<span class="g-count" id="gcount">1 / ${fotky.length}</span>` : ""}
+    </div>
+    <div class="sheet">
+      <h2 class="d-title">${esc(a.nazov)}</h2>
+      <div class="d-price">${eur(a.cena)}</div>
+      <div class="d-src">${esc(a.zdroj)}${a.datum ? ", pridané " + esc(a.datum) : ""}</div>
+
+      <div class="route" style="--rc:${rc}">
+        <div class="route-lbl"><strong>Bratislava</strong><strong>${esc(a.miesto || "neuvedené")}</strong></div>
+        <div class="route-line"><span class="fill" style="width:${fill}%"></span><span class="a"></span><span class="b" style="left:calc(${fill}% - 9px)"></span></div>
+        <div class="route-lbl"><span>tvoja základňa</span><span class="route-km">${a.km_od_ba != null ? "cca " + a.km_od_ba + " km" : "vzdialenosť neznáma"}</span></div>
+      </div>
+
+      <div class="specs">
+        ${spec("Rok", a.rok)}${spec("Najazdené", a.km ? kmF(a.km) : null)}${spec("Pohon", a.pohon)}
+        ${spec("Motor", a.motor)}${spec("Prevodovka", a.prevodovka)}${spec("STK / EK", (a.stk || a.ek) ? `${a.stk || "?"} / ${a.ek || "?"}` : null)}
+      </div>
+      <div class="chips">${zav.length ? zav.map(z => `<span class="chip">${esc(z)}</span>`).join("") : '<span class="chip ok">V inzeráte nie sú uvedené chyby</span>'}</div>
+
+      <h3 class="sec">Informácie</h3>
+      <div class="group">
+        ${acc("#1FA55B","plus","Výhody", list(vyhody))}
+        ${acc("#DF4436","minus","Nevýhody", list(nevyhody))}
+        ${acc("#3C7DD9","gear","Rovnaké a podobné diely", m.diely ? `<p>${esc(m.diely)}</p>` : '<p class="muted">Pre tento model zatiaľ nemám poznámky.</p>')}
+        ${acc("#8E5BD6","chat","Čo hovoria majitelia", `${m.fora ? `<p>${esc(m.fora)}</p>` : '<p class="muted">Zatiaľ bez poznámok z fór.</p>'}${m.lpg ? `<p><b>LPG:</b> ${esc(m.lpg)}</p>` : ""}`)}
+        ${acc("#E58A1F","person","Kontakt", kontakt)}
+      </div>
+
+      <h3 class="sec">Popis z inzerátu</h3>
+      <div class="desc clamp" id="desc">${esc(a.popis || "Predajca nepridal popis.")}</div>
+      <button class="more" id="more">Zobraziť celý popis</button>
+
+      <h3 class="sec">Moja poznámka</h3>
+      <textarea class="note" id="note" placeholder="Napr. volať po 17:00, pýtať sa na spojku…">${esc((notes[a.id]||{}).text || "")}</textarea>
+    </div>`;
+  $("#open").href = a.url;
+  const gal = $("#gal"), gc = $("#gcount");
+  if (gc) gal.addEventListener("scroll", () => { gc.textContent = `${Math.round(gal.scrollLeft / gal.clientWidth) + 1} / ${fotky.length}`; }, {passive:true});
+  $("#more").addEventListener("click", e => { const d = $("#desc"); d.classList.toggle("clamp"); e.target.textContent = d.classList.contains("clamp") ? "Zobraziť celý popis" : "Skryť popis"; });
+  $("#note").addEventListener("input", e => {
+    const t = e.target.value.trim();
+    if (t) notes[a.id] = {text: t, nazov: a.nazov, url: a.url}; else delete notes[a.id];
+    store.set("notes", notes);
+  });
+  const d = $("#detail");
+  d.scrollTop = 0; d.classList.add("open"); d.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+function closeDetail(fromPop){
+  $("#detail").classList.remove("open"); $("#detail").setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+  current = null;
+  if (!fromPop && location.hash.startsWith("#auto/")) history.back();
+  renderList();
+}
+
+/* ---------- akčné menu „Nechcem“ ---------- */
+function sheet(on){ $("#scrim").classList.toggle("on", on); $("#asheet").classList.toggle("on", on); }
+function toast(t){ const el = $("#toast"); el.textContent = t; el.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("on"), 1900); }
+$("#nope").addEventListener("click", () => {
+  if (!current) return;
+  const mk = modelKey(current);
+  $("#as-t").textContent = "Toto auto sa ti prestane zobrazovať.";
+  $("#as-model").textContent = `Nechcem žiadny ${mk.replace(/\b\w/g, c => c.toUpperCase())}`;
+  sheet(true);
+});
+$("#as-car").addEventListener("click", () => {
+  hiddenCars[current.id] = {nazov: current.nazov, kedy: new Date().toISOString()}; store.set("hiddenCars", hiddenCars);
+  sheet(false); closeDetail(); toast("Auto je skryté");
+});
+$("#as-model").addEventListener("click", () => {
+  const mk = modelKey(current);
+  if (!hiddenModels.includes(mk)) hiddenModels.push(mk); store.set("hiddenModels", hiddenModels);
+  sheet(false); closeDetail(); toast("Model je skrytý");
+});
+$("#as-cancel").addEventListener("click", () => sheet(false));
+$("#scrim").addEventListener("click", () => sheet(false));
+$("#share").addEventListener("click", async () => {
+  if (!current) return;
+  const data = {title: current.nazov, text: `${current.nazov} – ${eur(current.cena)}, ${current.miesto || ""}`, url: current.url};
+  try{ if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(current.url); toast("Odkaz skopírovaný"); } }catch(e){}
+});
+
+/* ---------- ladenie ---------- */
+function renderSet(){
+  const sm = $("#set-models");
+  sm.innerHTML = hiddenModels.length ? hiddenModels.map((m,i) => `<div class="row"><div class="grow">${esc(m.replace(/\b\w/g, c => c.toUpperCase()))}</div><button class="del" data-m="${i}">Vrátiť</button></div>`).join("")
+    : '<div class="row"><div class="grow" style="color:var(--ink2)">Zatiaľ nič</div></div>';
+  const ids = Object.keys(hiddenCars);
+  $("#set-cars").innerHTML = ids.length ? ids.map(id => `<div class="row"><div class="grow">${esc(hiddenCars[id].nazov)}</div><button class="del" data-c="${esc(id)}">Vrátiť</button></div>`).join("")
+    : '<div class="row"><div class="grow" style="color:var(--ink2)">Zatiaľ nič</div></div>';
+  const nids = Object.keys(notes);
+  $("#set-notes").innerHTML = nids.length ? nids.map(id => `<div class="row"><div class="grow">${esc(notes[id].nazov)}<small>${esc(notes[id].text)}</small></div></div>`).join("")
+    : '<div class="row"><div class="grow" style="color:var(--ink2)">Zatiaľ žiadne poznámky</div></div>';
+}
+document.addEventListener("click", e => {
+  const m = e.target.closest("[data-m]"), c = e.target.closest("[data-c]");
+  if (m){ hiddenModels.splice(+m.dataset.m, 1); store.set("hiddenModels", hiddenModels); renderSet(); toast("Model je späť"); }
+  if (c){ delete hiddenCars[c.dataset.c]; store.set("hiddenCars", hiddenCars); renderSet(); toast("Auto je späť"); }
+});
+$("#copy-prefs").addEventListener("click", async () => {
+  const lines = ["Ladenie bota na autá:"];
+  if (hiddenModels.length) lines.push("Nechcem modely: " + hiddenModels.join(", "));
+  const ids = Object.keys(hiddenCars);
+  if (ids.length) lines.push("Skryté autá: " + ids.map(id => hiddenCars[id].nazov).join("; "));
+  Object.keys(notes).forEach(id => lines.push(`Poznámka – ${notes[id].nazov}: ${notes[id].text}`));
+  if (lines.length === 1) lines.push("(zatiaľ nič)");
+  try{ await navigator.clipboard.writeText(lines.join("\n")); toast("Skopírované – vlož to Claudovi"); }
+  catch(e){ prompt("Skopíruj tento text:", lines.join("\n")); }
+});
+
+/* ---------- report ---------- */
+function renderRep(){
+  const r = DATA.report;
+  $("#rep-sub").textContent = DATA.aktualizovane ? "Posledné hľadanie " + ago(DATA.aktualizovane) : "Bot ešte nebežal";
+  if (!r){ $("#rep").innerHTML = '<div class="foot">Report sa zobrazí po prvom spustení bota.</div>'; return; }
+  const zdroje = (r.zdroje||[]).map(z => `<div class="row"><div class="grow">${esc(z.nazov)}<small>${esc(z.poznamka || "")}</small></div><span class="${z.ok ? "st-ok" : "st-bad"}">${z.ok ? z.najdene + " áut" : "Chyba"}</span></div>`).join("");
+  const vyradene = Object.entries(r.vyradene || {}).sort((a,b) => b[1]-a[1]).map(([k,v]) => `<div class="row"><div class="grow">${esc(k)}</div><span>${v}</span></div>`).join("");
+  $("#rep").innerHTML = `
+    <div class="hdr">Prehľadané zdroje</div><div class="group">${zdroje}</div>
+    <div class="hdr">Čo bot vyradil a prečo</div><div class="group">${vyradene || '<div class="row">Nič</div>'}</div>
+    <div class="hdr">Čo sa nepodarilo</div><div class="group">${(r.chyby||[]).length ? r.chyby.map(c => `<div class="row"><div class="grow" style="font-size:14.5px">${esc(c)}</div></div>`).join("") : '<div class="row"><span class="st-ok">Všetko prebehlo bez chýb</span></div>'}</div>
+    <div class="hdr">Nedá sa prehľadať automaticky</div>
+    <div class="group"><div class="row"><div class="grow">Facebook Marketplace a skupiny<small>Facebook vyžaduje prihlásenie a botov blokuje – tieto treba pozrieť ručne.</small></div></div></div>
+    <div class="foot">Stránok stiahnutých: ${r.stiahnute_stranky ?? "?"}. Režim: ${esc(r.rezim || "")}.</div>`;
+}
+
+/* ---------- navigácia ---------- */
+function tab(name){
+  ["list","set","rep"].forEach(n => $("#v-" + n).classList.toggle("hidden", n !== name));
+  document.querySelectorAll(".tabs button").forEach(b => b.dataset.tab === name ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  if (name === "set") renderSet();
+  if (name === "rep") renderRep();
+  if (name === "list") setSort(sort);
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => tab(b.dataset.tab)));
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => setSort(b.dataset.sort)));
+$("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openDetail(c.dataset.id); });
+$("#back").addEventListener("click", () => closeDetail());
+window.addEventListener("popstate", () => {
+  const m = location.hash.match(/^#auto\/(.+)$/);
+  if (m) openDetail(decodeURIComponent(m[1]), false); else if (current) closeDetail(true);
+});
+window.addEventListener("scroll", () => document.querySelectorAll(".top").forEach(t => t.classList.toggle("scrolled", scrollY > 4)), {passive:true});
+window.addEventListener("resize", () => setSort(sort));
+$("#refresh").addEventListener("click", () => load(true));
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(false); });
+
+async function load(manual){
+  try{
+    const r = await fetch("data/cars.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    DATA = await r.json();
+    if (manual) toast("Aktualizované");
+  }catch(e){
+    if (manual) toast("Nepodarilo sa načítať – skús znova");
+  }
+  setSort(sort);
+  const m = location.hash.match(/^#auto\/(.+)$/);
+  if (m && !current) openDetail(decodeURIComponent(m[1]), false);
+}
+window.addEventListener("pagehide", () => store.set("lastVisit", new Date().toISOString()));
+load(false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,666 @@
+[
+ {
+  "vzor": "fabia",
+  "model": "Škoda Fabia I / II",
+  "vyhody": [
+   "Lacné a dostupné diely všade na Slovensku",
+   "Jednoduchá oprava, pozná ju každý servis",
+   "1.4 MPI 8V znáša LPG veľmi dobre"
+  ],
+  "nevyhody": [
+   "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
+   "1.4 16V (BBY/BUD) môže papať olej",
+   "Staršie kusy: hrdza na prahoch a lemoch blatníkov"
+  ],
+  "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
+  "fora": "Na fórach sa odporúča hlavne 1.4 MPI (8V) – s LPG ide roky bez problémov. Pri 1.2 HTP sa často rieši natiahnutá reťaz a nerovnomerný chod.",
+  "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov."
+ },
+ {
+  "vzor": "roomster",
+  "model": "Škoda Roomster",
+  "vyhody": [
+   "Priestranná, ale malá",
+   "Diely spoločné s Fabiou II"
+  ],
+  "nevyhody": [
+   "1.2 HTP slabý s reťazou",
+   "Väčšia spotreba ako Fabia"
+  ],
+  "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
+  "fora": "Majitelia chvália priestor; najlepšia voľba je 1.4 16V alebo 1.6 16V.",
+  "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily."
+ },
+ {
+  "vzor": "felicia",
+  "model": "Škoda Felicia",
+  "vyhody": [
+   "Veľmi lacná na údržbu",
+   "Jednoduchá technika, opraví sa aj doma",
+   "1.3 MPI s LPG bežne jazdí"
+  ],
+  "nevyhody": [
+   "Starý dizajn a slabá bezpečnosť",
+   "Korózia je takmer istá",
+   "Slabý motor"
+  ],
+  "diely": "Diely všade a lacno; motor 1.3 MPI je zo Škody Favorit.",
+  "fora": "Spoľahlivé ako „traktor“, ale treba pozrieť hrdzu na spodku a prahoch.",
+  "lpg": "Bežne s LPG, bez problémov."
+ },
+ {
+  "vzor": "rapid",
+  "model": "Škoda Rapid",
+  "vyhody": [
+   "Moderné auto, veľký kufor"
+  ],
+  "nevyhody": [
+   "Pod 2 000 € väčšinou veľmi vysoké km alebo poškodené"
+  ],
+  "diely": "Spoločné so Seat Toledo IV a čiastočne s VW Polo 6R / Fabiou II.",
+  "fora": "Pri tejto cene byť opatrný – skontrolovať pôvod a km.",
+  "lpg": "1.2 TSI / 1.4 TSI s priamym vstrekom nie sú ideálne na LPG."
+ },
+ {
+  "vzor": "polo",
+  "model": "Volkswagen Polo (9N / 6R)",
+  "vyhody": [
+   "Kvalitné spracovanie",
+   "Diely zhodné s Fabiou a Ibizou – lacné"
+  ],
+  "nevyhody": [
+   "1.2 3-valec – reťaz",
+   "1.4 16V môže brať olej"
+  ],
+  "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
+  "fora": "Fóra odporúčajú 1.4 16V s overenou spotrebou oleja; 1.2 len so servisnou históriou reťaze.",
+  "lpg": "1.4 16V s LPG bežne; kontrola ventilov."
+ },
+ {
+  "vzor": "golf",
+  "model": "Volkswagen Golf IV / V",
+  "vyhody": [
+   "Diely všade",
+   "1.6 8V (AKL/AEE/BFQ) je na LPG výborný"
+  ],
+  "nevyhody": [
+   "Pri tejto cene vysoké km",
+   "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné"
+  ],
+  "diely": "Golf IV = Bora, Octavia I, Seat Leon I/Toledo II, Audi A3 8L. Golf V = Octavia II, Leon II, Audi A3 8P.",
+  "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky).",
+  "lpg": "8V motory ideálne; FSI radšej nie."
+ },
+ {
+  "vzor": "bora|jetta",
+  "model": "Volkswagen Bora / Jetta",
+  "vyhody": [
+   "Sedan s veľkým kufrom",
+   "Rovnaká technika ako Golf IV"
+  ],
+  "nevyhody": [
+   "Vysoké km",
+   "Elektrika dverí a okien"
+  ],
+  "diely": "Takmer všetko so VW Golf IV / Škoda Octavia I / Seat Toledo II.",
+  "fora": "Majitelia chvália 1.6 8V s LPG – lacná prevádzka.",
+  "lpg": "1.6 8V ideálne."
+ },
+ {
+  "vzor": "ibiza|cordoba|toledo",
+  "model": "Seat Ibiza / Cordoba / Toledo",
+  "vyhody": [
+   "Lacné diely (koncern VW)",
+   "Športovejší vzhľad"
+  ],
+  "nevyhody": [
+   "Plasty v interiéri vŕzgajú",
+   "1.2 3-valec – reťaz"
+  ],
+  "diely": "Ibiza 6L/Cordoba = Škoda Fabia I/II, VW Polo 9N. Toledo II = Golf IV / Octavia I.",
+  "fora": "Najlepšia voľba je 1.4 16V alebo 1.6 8V.",
+  "lpg": "1.4/1.6 s LPG funguje dobre."
+ },
+ {
+  "vzor": "leon",
+  "model": "Seat Leon (okrem 1.6)",
+  "vyhody": [
+   "Diely z koncernu VW",
+   "Dobre sa jazdí"
+  ],
+  "nevyhody": [
+   "Vyššie km pri tejto cene"
+  ],
+  "diely": "Leon I = Golf IV / Octavia I, Leon II = Golf V / Octavia II.",
+  "fora": "Pozor na FSI motory a DSG pri vysokých km.",
+  "lpg": "1.4 16V / 2.0 8V OK, FSI nie."
+ },
+ {
+  "vzor": "corsa",
+  "model": "Opel Corsa C / D",
+  "vyhody": [
+   "Veľa áut na trhu, lacné diely",
+   "Nízka spotreba, LPG častá úprava"
+  ],
+  "nevyhody": [
+   "1.2/1.4 Twinport: EGR ventil a rozvodová reťaz",
+   "Easytronic (polo-automat) robí problémy"
+  ],
+  "diely": "Corsa D zdieľa platformu s Fiat Grande Punto / Punto Evo; Corsa C s Opel Meriva A a Combo C.",
+  "fora": "Na fórach sa veľa rieši rozvodová reťaz a hrkot pri štarte (Z12XEP/Z14XEP); vyhnúť sa Easytronicu.",
+  "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok."
+ },
+ {
+  "vzor": "meriva",
+  "model": "Opel Meriva A",
+  "vyhody": [
+   "Priestranná, vysoké sedenie",
+   "Technika z Corsy C – lacné diely"
+  ],
+  "nevyhody": [
+   "1.6 16V / 1.8: termostat, cievky",
+   "Easytronic problémový"
+  ],
+  "diely": "Postavená na Opel Corsa C – veľa dielov spoločných.",
+  "fora": "1.4 Twinport s LPG je najčastejšia kombinácia; kontrolovať reťaz.",
+  "lpg": "Bežné, bez väčších problémov."
+ },
+ {
+  "vzor": "astra",
+  "model": "Opel Astra G / H (okrem 1.6)",
+  "vyhody": [
+   "Lacné diely",
+   "1.4 a 1.8 s LPG bežné"
+  ],
+  "nevyhody": [
+   "1.8 Z18XER: termostat, olejový chladič, presakovanie",
+   "Korózia pri Astra G"
+  ],
+  "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
+  "fora": "Fóra: Astra H 1.8 + LPG je obľúbená, pozrieť únik oleja pri chladiči.",
+  "lpg": "1.4/1.8 OK."
+ },
+ {
+  "vzor": "vectra",
+  "model": "Opel Vectra B / C",
+  "vyhody": [
+   "Veľké a pohodlné auto za málo peňazí",
+   "1.8 a 2.2 s LPG časté"
+  ],
+  "nevyhody": [
+   "Elektronika (Vectra C)",
+   "Vyššia spotreba ako malé autá"
+  ],
+  "diely": "Vectra C = Opel Signum, Saab 9-3 (čiastočne).",
+  "fora": "Majitelia odporúčajú 1.8 benzín; pozor na hrdzu pri Vectre B.",
+  "lpg": "1.8 16V s LPG veľmi časté."
+ },
+ {
+  "vzor": "ix20|venga",
+  "model": "Hyundai ix20 / Kia Venga",
+  "vyhody": [
+   "Spoľahlivé, priestranné na malé auto",
+   "1.4 benzín s LPG funguje dobre",
+   "Kia/Hyundai majú dobrú povesť"
+  ],
+  "nevyhody": [
+   "Hlučnejšie na diaľnici",
+   "Pri tejto cene vyššie km"
+  ],
+  "diely": "Hyundai ix20 a Kia Venga sú dvojčatá – diely sú rovnaké; motor 1.4 Gamma je aj v Hyundai i20 a Kia Rio.",
+  "fora": "Na fórach chvália spoľahlivosť; spomína sa hlučná reťaz pri vysokých km.",
+  "lpg": "1.4 Gamma s LPG OK, odporúča sa nastavenie ventilov."
+ },
+ {
+  "vzor": "i10|picanto",
+  "model": "Hyundai i10 / Kia Picanto",
+  "vyhody": [
+   "Veľmi nízka spotreba",
+   "Lacné na údržbu"
+  ],
+  "nevyhody": [
+   "Malé a slabé na diaľnicu",
+   "Malý kufor"
+  ],
+  "diely": "Hyundai i10 a Kia Picanto zdieľajú motory (1.0/1.1/1.2).",
+  "fora": "Ideálne mestské auto; s LPG málo časté, ale funguje.",
+  "lpg": "Funguje, zmenší sa kufor."
+ },
+ {
+  "vzor": "i20|getz|accent|\\brio\\b",
+  "model": "Hyundai i20 / Getz / Accent, Kia Rio",
+  "vyhody": [
+   "Spoľahlivé motory",
+   "Lacné diely"
+  ],
+  "nevyhody": [
+   "Getz/Accent: korózia prahov a podbehov",
+   "Slabšia výbava"
+  ],
+  "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 zdieľa motory s ix20/Venga.",
+  "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný.",
+  "lpg": "Bežne s LPG bez problémov."
+ },
+ {
+  "vzor": "i30|cee.?d",
+  "model": "Hyundai i30 / Kia cee'd (okrem cee'd 1.6)",
+  "vyhody": [
+   "Dobrá výbava",
+   "Spoľahlivé"
+  ],
+  "nevyhody": [
+   "i30 1.6 je ten istý motor ako Kia Ceed 1.6, ktorý si nechcel"
+  ],
+  "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
+  "fora": "1.4 CVVT je najmenej problémový.",
+  "lpg": "1.4 s LPG OK."
+ },
+ {
+  "vzor": "elantra|lantra|matrix",
+  "model": "Hyundai Elantra / Matrix",
+  "vyhody": [
+   "Lacné",
+   "Spoľahlivé benzínové motory"
+  ],
+  "nevyhody": [
+   "Staršie – korózia",
+   "Vyššia spotreba"
+  ],
+  "diely": "Motory spoločné s Kia Cerato.",
+  "fora": "Málo problémov, hlavne vek a hrdza.",
+  "lpg": "Bežne s LPG."
+ },
+ {
+  "vzor": "aveo|kalos",
+  "model": "Chevrolet Aveo / Daewoo Kalos",
+  "vyhody": [
+   "Veľmi lacné diely",
+   "Často už s LPG z výroby/od predajcu"
+  ],
+  "nevyhody": [
+   "Slabšia kvalita materiálov",
+   "1.4 16V: rozvody a tesnenie hlavy",
+   "Korózia"
+  ],
+  "diely": "Chevrolet Aveo T200/T250 = Daewoo Kalos; motory podobné ako Lacetti.",
+  "fora": "Lacné na prevádzku, ale rozvodový remeň meniť načas (pri pretrhnutí ničí motor).",
+  "lpg": "Bežné, ide dobre."
+ },
+ {
+  "vzor": "lacetti|nubira|cruze",
+  "model": "Chevrolet Lacetti / Cruze, Daewoo Nubira",
+  "vyhody": [
+   "Veľké auto za málo peňazí",
+   "LPG veľmi časté"
+  ],
+  "nevyhody": [
+   "Cruze 1.6/1.8: termostat a únik chladiacej kvapaliny",
+   "Lacetti: slabšia kvalita"
+  ],
+  "diely": "Lacetti = Daewoo Nubira III; Cruze zdieľa platformu s Opel Astra J.",
+  "fora": "Cruze 1.8 + LPG sa bežne používa v taxi – odolné, ak sa servisuje.",
+  "lpg": "Veľmi vhodné."
+ },
+ {
+  "vzor": "spark|matiz",
+  "model": "Chevrolet Spark / Daewoo Matiz",
+  "vyhody": [
+   "Najlacnejšie na prevádzku",
+   "Jednoduché"
+  ],
+  "nevyhody": [
+   "Malé, slabé, nízka bezpečnosť",
+   "Korózia"
+  ],
+  "diely": "Spark (M200) je nástupca Matizu – veľa dielov zhodných.",
+  "fora": "Do mesta OK, na diaľnicu nie.",
+  "lpg": "S LPG funguje."
+ },
+ {
+  "vzor": "lanos",
+  "model": "Daewoo Lanos",
+  "vyhody": [
+   "Veľmi lacné diely",
+   "Jednoduchý motor 1.5 8V – LPG bez problémov"
+  ],
+  "nevyhody": [
+   "Zastaralé",
+   "Korózia a slabá bezpečnosť"
+  ],
+  "diely": "Motor 1.5 8V z Opel/GM rodiny – diely ľahko zohnať.",
+  "fora": "„Lacné a nezničiteľné“, ale treba rátať s hrdzou.",
+  "lpg": "Ideálne."
+ },
+ {
+  "vzor": "fiesta|fusion",
+  "model": "Ford Fiesta / Fusion",
+  "vyhody": [
+   "Dobre sa jazdí",
+   "Lacné diely",
+   "1.25/1.4 Duratec s LPG OK"
+  ],
+  "nevyhody": [
+   "Korózia (podbehy, prahy)",
+   "Fiesta Mk6 1.25: cievky a termostat"
+  ],
+  "diely": "Fiesta Mk5 = Ford Fusion = Mazda 2 (DY) – rovnaká platforma a čiastočne motory.",
+  "fora": "Najčastejšie problémy: hrdza a spojka; motory 1.25/1.4 sú v pohode.",
+  "lpg": "1.25/1.4 Duratec bez problémov."
+ },
+ {
+  "vzor": "focus",
+  "model": "Ford Focus (okrem 1.6)",
+  "vyhody": [
+   "Výborne sa jazdí",
+   "Diely lacné"
+  ],
+  "nevyhody": [
+   "Korózia pri Mk1",
+   "1.8/2.0 vyššia spotreba"
+  ],
+  "diely": "Focus Mk2 = Mazda 3 (BK) = Volvo S40 (platforma C1).",
+  "fora": "Mk2 1.8 Duratec + LPG je obľúbené spojenie.",
+  "lpg": "1.8/2.0 Duratec vhodné."
+ },
+ {
+  "vzor": "mondeo",
+  "model": "Ford Mondeo",
+  "vyhody": [
+   "Veľké a pohodlné",
+   "2.0 Duratec s LPG odolný"
+  ],
+  "nevyhody": [
+   "Väčšie auto, vyššia spotreba",
+   "Korózia Mk3"
+  ],
+  "diely": "Mondeo Mk3 zdieľa motory s Mazda 6 (2.0/1.8 Duratec).",
+  "fora": "Spoľahlivé, ak nie je hrdzavé.",
+  "lpg": "Vhodné."
+ },
+ {
+  "vzor": "punto|grande punto",
+  "model": "Fiat Punto / Grande Punto",
+  "vyhody": [
+   "Lacné diely",
+   "1.2 8V FIRE je veľmi odolný",
+   "Fiat mal aj LPG z výroby"
+  ],
+  "nevyhody": [
+   "Elektrika",
+   "Slabšia kvalita interiéru"
+  ],
+  "diely": "Grande Punto / Punto Evo = Opel Corsa D (platforma SCCS); motor 1.2/1.4 FIRE je aj v Paande, 500, Doble.",
+  "fora": "1.2 a 1.4 8V FIRE chvália; 1.4 16V je citlivejší.",
+  "lpg": "Výborné, FIRE motory LPG znášajú dobre."
+ },
+ {
+  "vzor": "panda|seicento|\\b500\\b",
+  "model": "Fiat Panda / Seicento / 500",
+  "vyhody": [
+   "Veľmi lacné na prevádzku",
+   "Malé do mesta"
+  ],
+  "nevyhody": [
+   "Slabé na diaľnicu",
+   "Korózia pri starších kusoch"
+  ],
+  "diely": "Panda II = Fiat 500 (2007) = Ford Ka (2008) – spoločná platforma a 1.2 FIRE.",
+  "fora": "1.1/1.2 FIRE spoľahlivé, problémy hlavne s elektrikou.",
+  "lpg": "S LPG bežne."
+ },
+ {
+  "vzor": "bravo|stilo|albea|linea|siena",
+  "model": "Fiat Bravo / Stilo / Albea / Linea",
+  "vyhody": [
+   "Veľa auta za málo peňazí",
+   "Lacné diely"
+  ],
+  "nevyhody": [
+   "Elektronika",
+   "Nižšia zostatková hodnota"
+  ],
+  "diely": "Motory 1.4 FIRE / 1.6 16V spoločné s ďalšími Fiatmi; Linea zdieľa techniku s Grande Punto.",
+  "fora": "Albea a Linea 1.4 + LPG sa často používajú na prácu – lacné.",
+  "lpg": "Vhodné."
+ },
+ {
+  "vzor": "206|207|306|307|308",
+  "model": "Peugeot 206 / 207 / 307 / 308",
+  "vyhody": [
+   "Pohodlný podvozok",
+   "1.4 8V a 1.6 8V (TU) odolné"
+  ],
+  "nevyhody": [
+   "207/308 1.4/1.6 VTi (motor Prince): reťaz a spotreba oleja",
+   "Elektrika"
+  ],
+  "diely": "Motory TU (1.1/1.4/1.6) sú rovnaké ako v Citroën C2/C3/Xsara; 307 = Citroën C4 (podvozok).",
+  "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú.",
+  "lpg": "TU motory áno, VTi radšej nie."
+ },
+ {
+  "vzor": "\\bc1\\b|\\b107\\b|aygo",
+  "model": "Citroën C1 / Peugeot 107 / Toyota Aygo",
+  "vyhody": [
+   "Veľmi nízka spotreba",
+   "Spoľahlivý 1.0 motor od Toyoty"
+  ],
+  "nevyhody": [
+   "Veľmi malé",
+   "Slabá izolácia hluku"
+  ],
+  "diely": "Všetky tri sú to isté auto – diely zhodné.",
+  "fora": "Spoľahlivé; s LPG málo časté (motor je aj tak úsporný).",
+  "lpg": "Toyota 1.0 je citlivá na ventily – LPG len s dobrou montážou."
+ },
+ {
+  "vzor": "\\bc2\\b|\\bc3\\b|xsara|\\bc4\\b",
+  "model": "Citroën C2 / C3 / Xsara / C4",
+  "vyhody": [
+   "Pohodlné",
+   "Lacné diely (PSA)"
+  ],
+  "nevyhody": [
+   "Elektrika",
+   "C4 1.6 je vysoká spotreba (vyradené)"
+  ],
+  "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307.",
+  "fora": "C3 1.4 + LPG je lacné auto na každý deň.",
+  "lpg": "1.4 8V ideálne."
+ },
+ {
+  "vzor": "\\bc5\\b",
+  "model": "Citroën C5",
+  "vyhody": [
+   "Veľmi pohodlné auto s veľkým kufrom",
+   "1.8 16V a 2.0 16V s LPG bežne jazdia"
+  ],
+  "nevyhody": [
+   "Hydraktívny podvozok – drahšie opravy guľôčok a čerpadla",
+   "Elektronika (BSI modul)"
+  ],
+  "diely": "Motory 1.8/2.0 16V sú spoločné s Peugeot 406/407 a Citroën Xsara/C4.",
+  "fora": "Fóra radia skontrolovať podvozok (či auto po naštartovaní nastúpi do výšky) a únik oleja LDS.",
+  "lpg": "1.8/2.0 16V vhodné."
+ },
+ {
+  "vzor": "yaris",
+  "model": "Toyota Yaris",
+  "vyhody": [
+   "Jedno z najspoľahlivejších malých áut",
+   "Nízka spotreba"
+  ],
+  "nevyhody": [
+   "Toyota motory sú citlivé na LPG (ventily)",
+   "Drahšie diely ako Škoda"
+  ],
+  "diely": "Yaris 1.0 (1KR) je rovnaký motor ako Aygo / C1 / 107.",
+  "fora": "Fóra: s LPG len s kvalitnou súpravou a mazaním ventilov (Flashlube); inak spoľahlivé roky.",
+  "lpg": "Pozor na ventily – pýtať sa na servis LPG."
+ },
+ {
+  "vzor": "corolla|auris",
+  "model": "Toyota Corolla / Auris",
+  "vyhody": [
+   "Veľmi spoľahlivé",
+   "Dobre držia hodnotu"
+  ],
+  "nevyhody": [
+   "1.4/1.6 VVT-i citlivé na LPG",
+   "Corolla 1.8 (1ZZ) môže brať olej"
+  ],
+  "diely": "Corolla E12 a Auris zdieľajú motory 1.4/1.6 VVT-i.",
+  "fora": "Spoľahlivé; pri LPG sa odporúča častejšie nastavovať ventily.",
+  "lpg": "Áno, ale s dobrou údržbou."
+ },
+ {
+  "vzor": "prius|auris hybrid|yaris hybrid",
+  "model": "Toyota Prius / hybrid",
+  "vyhody": [
+   "Hybrid – veľmi nízka spotreba v meste",
+   "Mimoriadne spoľahlivá technika (taxi)"
+  ],
+  "nevyhody": [
+   "Pri tejto cene vysoké km – hrozí výmena hybridnej batérie",
+   "Slabá dynamika"
+  ],
+  "diely": "Prius II, Auris HSD a Yaris hybrid zdieľajú hybridný systém (HSD).",
+  "fora": "Taxikári chvália nízke náklady; batéria sa dá repasovať lacnejšie ako nová.",
+  "lpg": "Niektoré Priusy majú aj LPG – výborná kombinácia na rozvoz."
+ },
+ {
+  "vzor": "civic|jazz|insight|\\bcity\\b",
+  "model": "Honda Civic / Jazz / Insight",
+  "vyhody": [
+   "Veľmi spoľahlivé motory",
+   "Jazz: obrovský priestor na malé auto"
+  ],
+  "nevyhody": [
+   "Honda motory sú citlivé na LPG (ventily)",
+   "Hybrid IMA: batéria starne"
+  ],
+  "diely": "Jazz a City zdieľajú motory 1.2/1.4 i-DSI.",
+  "fora": "Pri LPG pravidelne nastavovať ventily, inak bez problémov.",
+  "lpg": "Áno, s častejšou kontrolou ventilov."
+ },
+ {
+  "vzor": "mazda ?2|mazda ?3|\\bmazda\\b",
+  "model": "Mazda 2 / 3",
+  "vyhody": [
+   "Dobre sa jazdí",
+   "Spoľahlivé benzínové motory"
+  ],
+  "nevyhody": [
+   "Mazda 3 (BK): silná korózia zadných blatníkov",
+   "Drahšie diely"
+  ],
+  "diely": "Mazda 2 (DY) = Ford Fiesta Mk5 / Fusion; Mazda 3 (BK) = Ford Focus Mk2.",
+  "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné.",
+  "lpg": "Vhodné."
+ },
+ {
+  "vzor": "swift|ignis|sx4|baleno|liana",
+  "model": "Suzuki Swift / Ignis / SX4",
+  "vyhody": [
+   "Spoľahlivé a jednoduché",
+   "Nízka spotreba"
+  ],
+  "nevyhody": [
+   "Malý kufor (Swift)",
+   "Hlučné na diaľnici"
+  ],
+  "diely": "Suzuki SX4 = Fiat Sedici.",
+  "fora": "Swift 1.3 má povesť bezproblémového auta.",
+  "lpg": "Bežne s LPG."
+ },
+ {
+  "vzor": "colt|lancer",
+  "model": "Mitsubishi Colt / Lancer",
+  "vyhody": [
+   "Spoľahlivé",
+   "Colt prekvapí priestorom"
+  ],
+  "nevyhody": [
+   "Drahšie diely",
+   "Korózia pri staršom Lanceri"
+  ],
+  "diely": "Colt (Z30) = Smart ForFour (W454).",
+  "fora": "Colt 1.3 s LPG – spokojní majitelia.",
+  "lpg": "Vhodné."
+ },
+ {
+  "vzor": "micra|almera|note|primera",
+  "model": "Nissan Micra / Note / Almera",
+  "vyhody": [
+   "Spoľahlivé motory",
+   "Micra – ideálna do mesta"
+  ],
+  "nevyhody": [
+   "Micra K12 1.2: rozvodová reťaz",
+   "Korózia"
+  ],
+  "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
+  "fora": "Rieši sa reťaz pri 1.2 – počúvať hrkot pri štarte.",
+  "lpg": "Bežne s LPG."
+ },
+ {
+  "vzor": "alfa|147|156|mito",
+  "model": "Alfa Romeo 147 / 156",
+  "vyhody": [
+   "Pekný dizajn",
+   "Dobre sa jazdí"
+  ],
+  "nevyhody": [
+   "Drahé opravy",
+   "Elektrika a variátor (1.6 TS)"
+  ],
+  "diely": "Motory 1.6 TS / 2.0 TS sú v 147 aj 156.",
+  "fora": "Fóra varujú pred drahou údržbou – len so servisnou históriou.",
+  "lpg": "TS motory s LPG jazdia, ale servis je drahší."
+ },
+ {
+  "vzor": "a-?trieda|a ?1[4-9]0|a ?2[01]0|\\bmercedes\\b",
+  "model": "Mercedes-Benz A-trieda",
+  "vyhody": [
+   "Malé auto s vysokým sedením",
+   "Bezpečnosť"
+  ],
+  "nevyhody": [
+   "Drahšie diely",
+   "W168: problémy so spojkou a motorom 1.4/1.6"
+  ],
+  "diely": "Diely len z Mercedesu – drahšie.",
+  "fora": "W169 je lepšia ako W168; pozor na hrdzu na dverách.",
+  "lpg": "Áno, ale montáž zložitejšia."
+ },
+ {
+  "vzor": "audi|a2\\b|a3\\b",
+  "model": "Audi A2 / A3 (okrem 1.6)",
+  "vyhody": [
+   "Kvalitné spracovanie",
+   "Diely z koncernu VW"
+  ],
+  "nevyhody": [
+   "Drahšie ako Škoda/VW",
+   "Vysoké km pri tejto cene"
+  ],
+  "diely": "A3 8L = Golf IV / Octavia I; A3 8P = Golf V.",
+  "fora": "Kupovať len so servisnou históriou.",
+  "lpg": "8V motory áno, FSI nie."
+ },
+ {
+  "vzor": "lada|samara|niva|kalina|granta",
+  "model": "Lada",
+  "vyhody": [
+   "Jednoduchá oprava",
+   "Lacné diely"
+  ],
+  "nevyhody": [
+   "Slabá kvalita a bezpečnosť",
+   "Korózia"
+  ],
+  "diely": "Diely lacno cez ruských/poľských predajcov.",
+  "fora": "Spoliehať sa skôr na vlastné opravy.",
+  "lpg": "S LPG bežne."
+ }
+]

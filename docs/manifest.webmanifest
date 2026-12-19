@@ -1,0 +1,16 @@
+{
+  "name": "Autá na plyn",
+  "short_name": "Autá",
+  "description": "Lacné autá na LPG, hybrid a elektro do 2 000 € – Bazoš, Autobazar.sk, Autobazar.eu",
+  "lang": "sk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F6F3",
+  "theme_color": "#0B8A4E",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
