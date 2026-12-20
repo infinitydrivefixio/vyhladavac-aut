@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-20T15:49:01+00:00",
+ "aktualizovane": "2026-12-20T19:51:17+00:00",
  "auta": [
   {
    "id": "bazos-198694603",
@@ -101,8 +101,7 @@
     "foto/bazos-198694603/07.jpg"
    ],
    "nahlad": "foto/bazos-198694603/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198694603/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198685494",
@@ -4396,21 +4395,21 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 140,
-  "stiahnute_stranky": 67,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 42,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 184,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 24
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 16,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -4430,23 +4429,22 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 37,
+   "veľké auto / SUV / kombi / dodávka": 36,
    "mimo Slovenska": 32,
-   "nie je auto (diely/dopyt)": 25,
+   "nie je auto (diely/dopyt)": 26,
    "nie je auto (kategória pneumatiky)": 17,
-   "nechcený model (octavia)": 9,
-   "nechcený model (renault)": 8,
+   "nechcený model (octavia)": 8,
    "bez ceny / dohodou": 8,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
-   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nie je auto (kategória tuning)": 3,
    "nechcený model (clk)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
+   "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
    "nechcený model (vaz)": 1,
@@ -4460,7 +4458,7 @@
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
    "nie je auto (kategória nahradnidily)": 1,
-   "nechcený model (focus 1.6)": 1
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -4520,19 +4518,19 @@
     "dovod": "mimo Slovenska"
    },
    {
+    "nazov": "Ford focus 1.6 LPG",
+    "cena": 900,
+    "miesto": "Trebišov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198698251/ford-focus-16-lpg.php",
+    "dovod": "nechcený model (focus 1.6)"
+   },
+   {
     "nazov": "Predam oktaviu 1.6 lpg 2009",
     "cena": 1550,
     "miesto": "Žilina",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198694437/predam-oktaviu-16-lpg-2009.php",
-    "dovod": "nechcený model (octavia)"
-   },
-   {
-    "nazov": "Škoda octavia LPG",
-    "cena": 1300,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198690908/skoda-octavia-lpg.php",
     "dovod": "nechcený model (octavia)"
    },
    {
@@ -5192,20 +5190,20 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
-    "nazov": "ŠKODA Karoq - 2.0 TDi EVO - DSG - STYLE - 103.721KM (218962)",
-    "cena": 1999,
-    "miesto": "Martin",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198348300/skoda-karoq-20-tdi-evo-dsg-style-103721km-218962.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
     "nazov": "VW Passat Variant 2.0 TDi - 4x4 - DSG - HIGHLINE (117601)",
     "cena": 1399,
     "miesto": "Martin",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198347923/vw-passat-variant-20-tdi-4x4-dsg-highline-117601.php",
     "dovod": "nechcený model (passat)"
+   },
+   {
+    "nazov": "INVERTOR MENIČ Nabijačka id E-208 PEUGEOT CORSA F 9839383180",
+    "cena": 700,
+    "miesto": "Poprad",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198700426/invertor-menic-hybrid-e-208-peugeot-corsa-f-9839383180.php",
+    "dovod": "nie je auto (diely/dopyt)"
    },
    {
     "nazov": "ŠKODA Octavia IV - RS - 2.0 TDi - DSG - 146.836KM (107709)",
@@ -5784,62 +5782,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
-    "cena": 1500,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
-    "dovod": "nechcený model (focus 1.6)"
-   },
-   {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -5921,9 +5863,11 @@
    }
   ],
   "chyby": [
-   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam)."
+   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "Volvo S60 2.4i 103kw rv:2001"
   ]
