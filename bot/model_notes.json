@@ -339,15 +339,34 @@
   "vyhody": [
    "Spoľahlivé, priestranné na malé auto",
    "1.4 benzín s LPG funguje dobre",
-   "Kia/Hyundai majú dobrú povesť"
+   "Kia/Hyundai majú dobrú povesť",
+   "Vysoký posed, ľahko sa nastupuje a je z neho dobrý výhľad",
+   "Benzíny 1.4 a 1.6 CVVT majú trvanlivú rozvodovú reťaz",
+   "Ojazdené kusy dobre držia cenu"
   ],
   "nevyhody": [
    "Hlučnejšie na diaľnici",
-   "Pri tejto cene vyššie km"
+   "Pri tejto cene vyššie km",
+   "Zadná náprava je nepokojná na priečnych nerovnostiach v zákrute",
+   "Motor potrebuje vyššie otáčky, na diaľnici je hlučnejší"
   ],
   "diely": "Hyundai ix20 a Kia Venga sú dvojčatá – diely sú rovnaké; motor 1.4 Gamma je aj v Hyundai i20 a Kia Rio.",
-  "fora": "Na fórach chvália spoľahlivosť; spomína sa hlučná reťaz pri vysokých km.",
-  "lpg": "1.4 Gamma s LPG OK, odporúča sa nastavenie ventilov."
+  "fora": "Na fórach chvália spoľahlivosť; spomína sa hlučná reťaz pri vysokých km. Auto.cz v teste ojazdenky radí kúpiť benzín 1.4 alebo 1.6 CVVT – sú spoľahlivé a majú reťaz; nafty sa do mesta nehodia kvôli filtru pevných častíc. Predajcovia hovoria, že hrdzavé zadné strmene majú hlavne autá, ktoré nechodili do autorizovaného servisu.",
+  "lpg": "1.4 Gamma s LPG OK, odporúča sa nastavenie ventilov.",
+  "poruchy": [
+   "1.4 CVVT: vôľa ventilov sa nastavuje výmenou celých zdvíhadiel (servis ju kontroluje po 90 000 km) – keď sa to zanedbá, motor je pri vysokom nájazde hlučný",
+   "Autá do roku 2013: chybný prestavovač časovania sacieho vačkového hriadeľa, prejavuje sa kolísaním voľnobehu",
+   "Zhrdzavené a zatuhnuté zadné brzdové strmene – potom nedrží ručná brzda (Hyundai má opravnú sadu)",
+   "Kontrolka ručnej brzdy kvôli chybnému spínaču brzdových svetiel (bola na to zvolávacia akcia)",
+   "Hlučné opotrebované tyčky prednej nápravy, hlučný posilňovač riadenia, povrchová hrdza na podvozku"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Ojetý Hyundai ix20 (2010–2019): Žádané auto, které drží cenu",
+    "url": "https://www.auto.cz/ojety-hyundai-ix20-2010-2019-zadane-auto-ktere-drzi-cenu-137177"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "i10|picanto",
@@ -411,16 +430,43 @@
   "model": "Chevrolet Aveo / Daewoo Kalos",
   "vyhody": [
    "Veľmi lacné diely",
-   "Často už s LPG z výroby/od predajcu"
+   "Často už s LPG z výroby/od predajcu",
+   "Jednoduchá konštrukcia, motory bežne vydržia 200–250 tisíc km",
+   "Pohodlné sedadlá a slušná výbava"
   ],
   "nevyhody": [
    "Slabšia kvalita materiálov",
    "1.4 16V: rozvody a tesnenie hlavy",
-   "Korózia"
+   "Korózia",
+   "Slabá pasívna bezpečnosť (EuroNCAP 2 hviezdičky v roku 2006), často bez ESP",
+   "Malý kufor (hatchback okolo 220 l), mäkký podvozok",
+   "Brzdy na hranici – kotúče sa často krivia"
   ],
   "diely": "Chevrolet Aveo T200/T250 = Daewoo Kalos; motory podobné ako Lacetti.",
-  "fora": "Lacné na prevádzku, ale rozvodový remeň meniť načas (pri pretrhnutí ničí motor).",
-  "lpg": "Bežné, ide dobre."
+  "fora": "Lacné na prevádzku, ale rozvodový remeň meniť načas (pri pretrhnutí ničí motor). Poľské portály (autocentrum.pl) odporúčajú 1.4 – 1.2 je slabý; majitelia uvádzajú spotrebu okolo 6,5–7 l a s LPG vysoké nájazdy. Ruské recenzie upozorňujú na všadeprítomné úniky oleja a nutnosť čistiť sanie a EGR.",
+  "lpg": "Bežné, ide dobre. Chevrolet dodával aj LPG z výroby a majitelia s ním najazdia veľa.",
+  "poruchy": [
+   "1.4 16V: presakujúci olej spod plastového veka ventilov do jamiek sviečok – ničí drahé zapaľovacie cievky",
+   "1.4 16V (staršie motory F14D3): zle nastavená vôľa ventilov vo vodítkach, ventily zostanú visieť a prepália sa – bola na to zvolávacia akcia – overiť, či sa na aute robila",
+   "Ventil EGR, škrtiaca klapka a klapky v sacom potrubí sa zanášajú – motor nejde naplno, nepravidelný voľnobeh",
+   "Praskajúce hadice chladenia, expanzná nádobka a termostat (v zime slabo kúri)",
+   "Opotrebované spojky, presakujúce tlmiče, hrdza na piatych dverách, parujúce sa svetlá"
+  ],
+  "zdroje": [
+   {
+    "nazov": "autocentrum.pl – Czy warto kupić: używany Chevrolet Aveo (2002–2011)",
+    "url": "https://www.autocentrum.pl/publikacje/testy-aut-uzywanych/czy-warto-kupic-uzywany-chevrolet-aveo-od-2002-do-2011/"
+   },
+   {
+    "nazov": "kolesa.ru – Chevrolet Aveo T200-250 s probegom (motory)",
+    "url": "https://www.kolesa.ru/article/chevrolet-aveo-t200-250-s-probegom-avtomat-luchshe-mehaniki-i-motory-s-nemetskimi-kornyami"
+   },
+   {
+    "nazov": "auto.cz – TEST Chevrolet Aveo 1,4 LT (2008)",
+    "url": "https://www.auto.cz/test-chevrolet-aveo-1-4-lt-chytra-horakyne-1816"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "lacetti|nubira|cruze",
@@ -519,15 +565,37 @@
   "vyhody": [
    "Lacné diely",
    "1.2 8V FIRE je veľmi odolný",
-   "Fiat mal aj LPG z výroby"
+   "Fiat mal aj LPG z výroby",
+   "Punto II: jednoduchá konštrukcia, opraví ho každý mechanik",
+   "Punto II: dobrá ochrana karosérie proti hrdzi – hrdza na karosérii zvyčajne znamená nehodu"
   ],
   "nevyhody": [
    "Elektrika",
-   "Slabšia kvalita interiéru"
+   "Slabšia kvalita interiéru",
+   "Punto II 1.2 8V (44 kW): v meste v pohode, na diaľnici slabý",
+   "Slabšia predná náprava"
   ],
   "diely": "Grande Punto / Punto Evo = Opel Corsa D (platforma SCCS); motor 1.2/1.4 FIRE je aj v Paande, 500, Doble.",
-  "fora": "1.2 a 1.4 8V FIRE chvália; 1.4 16V je citlivejší.",
-  "lpg": "Výborné, FIRE motory LPG znášajú dobre."
+  "fora": "1.2 a 1.4 8V FIRE chvália; 1.4 16V je citlivejší. Auto Świat hodnotí Punto II ako lacné a trvanlivé, s chybami hlavne v elektronike; 1.2 8V aj 16V sú jednoduché a dlhoveké. Pri kúpe skúsiť tlačidlo City, spojku a prevodovku.",
+  "lpg": "Výborné, FIRE motory LPG znášajú dobre.",
+  "poruchy": [
+   "Punto II: riadiaca jednotka motora (najmä autá pred 2003) – často stačí opraviť zapaľovací modul vo vnútri, nie meniť celú jednotku",
+   "Posilňovač Dualdrive: prestane fungovať režim City (snímač uhla volantu / elektronika)",
+   "Alternátor: praská kryt a po prejazde kaluží ho zničí voda",
+   "Predná náprava: guľové čapy, silentbloky ramien, tyčky a gumy stabilizátora; zadné tlmiče nevydržia dlho",
+   "Spojka niekedy odíde skoro, vodné čerpadlo; hrdzavie výfuk (koncový tlmič) a ramená stieračov"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Fiat Punto II: elektryka może spłatać figla",
+    "url": "https://www.auto-swiat.pl/uzywane/fiat-punto-ii-elektryka-moze-splatac-figla/wdw1m62"
+   },
+   {
+    "nazov": "auto-swiat.pl – Fiat Punto II: niedrogo i kropka",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/fiat-punto-ii-niedrogo-i-kropka/n13ysbm"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "panda|seicento|\\b500\\b",
@@ -564,15 +632,31 @@
   "model": "Peugeot 206 / 207 / 307 / 308",
   "vyhody": [
    "Pohodlný podvozok",
-   "1.4 8V a 1.6 8V (TU) odolné"
+   "1.4 8V a 1.6 8V (TU) odolné",
+   "307: priestranný interiér a pohodlné sedadlá",
+   "307: karoséria dobre odoláva hrdzi, ak nebola po nehode"
   ],
   "nevyhody": [
    "207/308 1.4/1.6 VTi (motor Prince): reťaz a spotreba oleja",
-   "Elektrika"
+   "Elektrika",
+   "307: ojazdené kusy rýchlo strácajú cenu"
   ],
   "diely": "Motory TU (1.1/1.4/1.6) sú rovnaké ako v Citroën C2/C3/Xsara; 307 = Citroën C4 (podvozok).",
-  "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú.",
-  "lpg": "TU motory áno, VTi radšej nie."
+  "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily).",
+  "lpg": "TU motory áno, VTi radšej nie.",
+  "poruchy": [
+   "307 1.6 16V (80 kW): visiace ventily – motor vynecháva za studena, oprava stojí veľa",
+   "307 1.4 16V (66 kW): môže sa predčasne opotrebovať a brať olej",
+   "307: slabé uloženie náprav a skoro hučiace ložiská kolies",
+   "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Bazar: Peugeot 307 – Pýcha předešla pád",
+    "url": "https://www.auto.cz/bazar-peugeot-307-pycha-predesla-pad-62300"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "\\bc1\\b|\\b107\\b|aygo",
@@ -594,15 +678,36 @@
   "model": "Citroën C2 / C3 / Xsara / C4",
   "vyhody": [
    "Pohodlné",
-   "Lacné diely (PSA)"
+   "Lacné diely (PSA)",
+   "C3 I: priestranná na malé auto, kufor okolo 305 l",
+   "C3 I: karoséria bez väčších problémov s hrdzou"
   ],
   "nevyhody": [
    "Elektrika",
-   "C4 1.6 je vysoká spotreba (vyradené)"
+   "C4 1.6 je vysoká spotreba (vyradené)",
+   "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
+   "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave"
   ],
   "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307.",
-  "fora": "C3 1.4 + LPG je lacné auto na každý deň.",
-  "lpg": "1.4 8V ideálne."
+  "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť.",
+  "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše.",
+  "poruchy": [
+   "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
+   "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
+   "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
+   "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Używany Citroën C3: ryzyko w granicach normy",
+    "url": "https://www.auto-swiat.pl/uzywane/uzywany-citroen-c3-ryzyko-w-granicach-normy/gt3crfk"
+   },
+   {
+    "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
+    "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "\\bc5\\b",
