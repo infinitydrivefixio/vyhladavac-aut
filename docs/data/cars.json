@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-20T19:51:17+00:00",
+ "aktualizovane": "2026-12-20T22:01:28+00:00",
  "auta": [
   {
    "id": "bazos-198694603",
@@ -50,23 +50,30 @@
      "Pohodlné",
      "Lacné diely (PSA)",
      "C3 I: priestranná na malé auto, kufor okolo 305 l",
-     "C3 I: karoséria bez väčších problémov s hrdzou"
+     "C3 I: karoséria bez väčších problémov s hrdzou",
+     "Grand C4 Picasso I: veľmi pohodlné, praktický interiér, 7 miest a veľa odkladacích priestorov"
     ],
     "nevyhody": [
      "Elektrika",
      "C4 1.6 je vysoká spotreba (vyradené)",
      "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
-     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave"
+     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave",
+     "Grand C4 Picasso I: Auto Świat mu dáva slabé hodnotenie – veľa porúch a drahé opravy, plasty v interiéri zle starnú",
+     "Grand C4 Picasso I 1.8 16V: môže míňať olej (až okolo 1 l na 1 000 km), rýchlejšie odchádzajú sviečky, lambda sondy a katalyzátor"
     ],
     "poruchy": [
      "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
      "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
      "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
-     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí"
+     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí",
+     "Grand C4 Picasso I: hrdzavejúce prahy, korodujúce zadné brzdy (strmene)",
+     "Grand C4 Picasso I: elektronika – jednotky BSI a BSM (BSM často zatečie spod čelného skla), modul ABS/ESP",
+     "Grand C4 Picasso I: pneumatické zadné odpruženie (hlavne výbava Exclusive) – snímače výšky, mechy, kompresor",
+     "Grand C4 Picasso I: robotizovaná prevodovka EGS – trhanie od cca 100 000 km, treba kalibráciu, inak skôr odíde spojka; radšej manuál"
     ],
-    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307.",
-    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť.",
-    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše.",
+    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307. Grand C4 Picasso 1.8 16V (EW7A) má motor spoločný s Peugeot 407 a Citroën C5 II.",
+    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť. Grand C4 Picasso I: Auto Świat chváli pohodlie a priestor, ale upozorňuje na elektroniku, prahy a robotizovanú prevodovku; mechanik opisuje 1.8 16V ako relatívne jednoduchý motor, ktorý ale môže brať olej.",
+    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše. Grand C4 Picasso I 1.8 16V: majitelia na autocentrum.pl hlásia bezproblémovú jazdu na LPG (Stag, Stella Polare, BRC); pri motore s remeňom a spotrebou oleja sleduj stav motora.",
     "zdroje": [
      {
       "nazov": "auto-swiat.pl – Używany Citroën C3: ryzyko w granicach normy",
@@ -75,11 +82,130 @@
      {
       "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
       "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Citroën C4 Picasso I / Grand C4 Picasso I: za wygodę trzeba płacić",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-citroen-c4-picasso-igrand-c4-picasso-i-za-wygode-trzeba-placic/m1qb43s"
+     },
+     {
+      "nazov": "auto-swiat.pl – Citroën C4 Picasso (2006–13): niektoré motory radšej vynechať",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/citroen-c4-picasso-2006-13-niektore-silniki-lepiej-sobie-darowac/mde4k6v"
+     },
+     {
+      "nazov": "autocentrum.pl – názory na LPG v C4 Picasso",
+      "url": "https://www.autocentrum.pl/opinie-lpg/citroen/c4-picasso/"
      }
     ],
-    "aktualizovane": "2026-12-20"
+    "aktualizovane": "2026-12-21"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "citroen-grand-c4-picasso-1",
+    "nazov": "Citroën Grand C4 Picasso I",
+    "generacia": "1. generácia, 2006–2013 (facelift 2010)",
+    "karoseria": "MPV, 7 miest",
+    "benzin": [
+     {
+      "motor": "1.8 16V",
+      "kw": 92,
+      "ps": 125,
+      "kod": "EW7A (6FY)",
+      "rozvody": "remeň",
+      "pozn": "pred faceliftom, približne 2006–2009",
+      "tento": true
+     },
+     {
+      "motor": "2.0 16V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "EW10A (RFJ)",
+      "rozvody": "remeň",
+      "pozn": "pred faceliftom"
+     },
+     {
+      "motor": "1.6 VTi 16V",
+      "kw": 88,
+      "ps": 120,
+      "kod": "EP6 (5FW)",
+      "rozvody": "reťaz",
+      "pozn": "od 2008"
+     },
+     {
+      "motor": "1.6 THP 16V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "EP6DT (5FT)",
+      "rozvody": "reťaz",
+      "pozn": "automat, 2008–2010"
+     },
+     {
+      "motor": "1.6 THP 16V",
+      "kw": 110,
+      "ps": 150,
+      "kod": "EP6DT (5FX)",
+      "rozvody": "reťaz",
+      "pozn": "robotizovaná EGS, 2008–2010"
+     },
+     {
+      "motor": "1.6 THP 16V",
+      "kw": 115,
+      "ps": 156,
+      "kod": "EP6CDT (5FV)",
+      "pozn": "po facelifte, 2010–2013"
+     }
+    ],
+    "nafta": "1.6 HDi (109 k), 2.0 HDi (136 a 150 k); po facelifte aj 1.6 e-HDi (112 k)",
+    "podobne": "Rovnaká technika ako 5-miestny C4 Picasso I a Citroën C4 I. Motor 1.8 16V EW7A aj v Peugeot 407 a Citroën C5 II; 2.0 16V EW10A aj v Citroën C4, C5 a Peugeot 307.",
+    "zdroje": [
+     {
+      "nazov": "autohled.cz – Citroën Grand C4 Picasso 1. generácia (verzie a kW)",
+      "url": "https://www.autohled.cz/wiki/citroen/grand-c4-picasso/1generation-2006/"
+     },
+     {
+      "nazov": "auto-data.net – Grand C4 Picasso 1.8i 16V 125 k (EW7A)",
+      "url": "https://auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-1.8i-16v-125hp-27719"
+     },
+     {
+      "nazov": "auto-data.net – Grand C4 Picasso 2.0i 16V 140 k (EW10A) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-2.0i-16v-140hp-egs-27743"
+     },
+     {
+      "nazov": "auto-data.net – Grand C4 Picasso 1.6 THP 150 k (EP6DT)",
+      "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-1.6-thp-150hp-egs-27685"
+     },
+     {
+      "nazov": "auto-data.net – Grand C4 Picasso 1.6 THP 140 k automat (EP6DT)",
+      "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-1.6-thp-140hp-automatic-27933"
+     },
+     {
+      "nazov": "auto-data.net – Grand C4 Picasso facelift 1.6 THP 156 k (EP6CDT)",
+      "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-ii-2010-1.6-thp-156hp-egs-18244"
+     },
+     {
+      "nazov": "carsart.net – Grand C4 Picasso 1.6 VTi 120 k (EP6)",
+      "url": "https://carsart.net/ar/cars/citroen/c4/i-grand-picasso-phase-i-2006/1600cc-vti-120hp"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EW7A (rozvodový remeň)",
+      "url": "https://mymotorlist.com/engines/peugeot/ew7a/"
+     },
+     {
+      "nazov": "Bunnings – sada rozvodov pre EW10A (C4 Picasso)",
+      "url": "https://www.bunnings.com.au/timing-belt-kit-water-pump-for-citroen-c4-c5-peugeot-307-2-0l-ew10a_p1069545"
+     },
+     {
+      "nazov": "enginescope.gr – motor PSA EP6/EP6DT (rozvodová reťaz THP)",
+      "url": "https://enginescope.gr/engine/psa-ep6/?lang=en"
+     },
+     {
+      "nazov": "araclo.com – EP6 1.6 VTi, časté poruchy (reťaz)",
+      "url": "https://www.araclo.com/motorlar/ep6-1-6vti/kronik-sorunlar"
+     }
+    ],
+    "motor": "1.8 16V – 92 kW (≈ 125 k), kód EW7A (6FY)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Grand C4 Picasso, 1.8, 92 kW, rok 2007, 7 miest) a fotky – 1. generácia pred faceliftom",
+    "poznamka": "1.8 16V 92 kW je motor EW7A. Má rozvodový remeň – pri 319 500 km si over, kedy bol naposledy menený. LPG je dorobené (nádrž do 5/2031), značku a typ LPG zariadenia inzerát neuvádza."
+   },
    "vyhody_inzerat": [
     "Platná STK (07/2027)",
     "LPG nádrž platná do 2031"
@@ -310,8 +436,156 @@
    "model_kluc": "volvo s60",
    "km_od_ba": 75,
    "farba": "zelena",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Volvo S60 I",
+    "vyhody": [
+     "Veľmi dobrá ochrana proti hrdzi – aj staré kusy bývajú bez povrchovej korózie",
+     "Kvalitné spracovanie, pohodlné sedadlá, dobrá pasívna bezpečnosť",
+     "Pokojný a kultivovaný 5-valec 2.4, podľa Otomoto má z benzínov najlepšiu povesť",
+     "Lacné na kúpu za pevné auto"
+    ],
+    "nevyhody": [
+     "Vzadu málo miesta na nohy, malý otvor kufra",
+     "Vyššia spotreba ako pri menších autách",
+     "Drahšia údržba v značkovom servise, treba mechanika, čo pozná Volvo",
+     "Väčšina inzerátov má veľmi vysoký nájazd"
+    ],
+    "poruchy": [
+     "2.4 bez turba (do modelového roku 2004): elektronická škrtiaca klapka – nestabilné voľnobehy a trhanie, oprava čistením alebo výmenou",
+     "Zanesené odvetranie kľukovej skrine (PCV) – motor sa potí olejom a tlačí ho cez tesnenia",
+     "2.4 pri vysokom nájazde (nad 250 000 km): spotreba oleja – zapečené piestne krúžky, opotrebované tesnenia ventilov",
+     "Presakujúci variátor vačky na 2.4 – olej kvapká na rebrovaný remeň, ten sa môže roztrhnúť a dostať pod rozvodový remeň",
+     "Chladenie: slabé chladiče, ventilátor a jeho riadiaca jednotka – prehriatie môže poškodiť hlavu",
+     "Zadná viacprvková náprava – veľa silentblokov, korózia uchytení zadnej nápravnice",
+     "Modul ABS/ESP – praskajúce spoje (hláška „Anti-skid“), občas štartér a odpájajúce sa spoje v budíkoch",
+     "Automat Aisin sa prehrieva a trhá pri radení – olej meniť často; 5-stupňový manuál je spoľahlivejší",
+     "Dvojhmotný zotrvačník vydrží približne 200 000–250 000 km"
+    ],
+    "diely": "Platforma P2 – veľa dielov spoločných s Volvo V70 II, S80 I a XC70; motor 2.4 je aj vo V70 II a S80 I.",
+    "fora": "Auto.cz ho opisuje ako jedno z posledných „pravých švédskych“ Volvo s odolnými 5-valcami a dobrou ochranou proti hrdzi; slabinou je skôr opotrebenie (náprava, zotrvačník, automat) a vek. Otomoto odporúča z benzínov práve atmosférický 2.4. Ruské skúsenosti (Kolesa.ru) pri 2.4 upozorňujú hlavne na škrtiacu klapku, odvetranie kľukovej skrine a chladenie.",
+    "lpg": "Podľa Otomoto väčšina benzínových motorov S60 ide na LPG bez sťažností, niektoré kusy mali LPG z výroby (Bi-Fuel, 103 kW). Otomoto upozorňuje, že ventily nemajú hydraulické vymedzovanie vôle, takže pri LPG treba kontrolovať a nastavovať vôľu ventilov.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Ojeté Volvo S60 (1. generace): Pravý Švéd",
+      "url": "https://www.auto.cz/ojete-volvo-s60-1-generace-pravy-sved-149615"
+     },
+     {
+      "nazov": "auto.cz – Volvo S60 (2000–2009): malý, luxusní, spolehlivý",
+      "url": "https://www.auto.cz/volvo-s60-2000-2009-maly-luxusni-spolehlivy-1449"
+     },
+     {
+      "nazov": "otomoto.pl – Używane Volvo S60 I: opinie, usterki, jaki silnik",
+      "url": "https://www.otomoto.pl/news/uzywane-volvo-s60"
+     },
+     {
+      "nazov": "kolesa.ru – Volvo S60 I s nájazdom: náprava, automat, motory",
+      "url": "https://www.kolesa.ru/article/volvo-s60-i-s-probegom-zolotaya-zadnyaya-podveska-goryachie-akp-i-treshchiny-v-bloke"
+     }
+    ],
+    "aktualizovane": "2026-12-21"
+   },
+   "vseobecne": {
+    "id": "volvo-s60-1",
+    "nazov": "Volvo S60 I",
+    "generacia": "1. generácia, 2000–2009 (facelift 2004, modelový rok 2005)",
+    "karoseria": "sedan",
+    "benzin": [
+     {
+      "motor": "2.0 T 20V",
+      "kw": 132,
+      "ps": 180,
+      "kod": "B5204T5",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.4 20V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "B5244S2",
+      "rozvody": "remeň",
+      "pozn": "rovnaký výkon mala aj verzia 2.4 Bi-Fuel s LPG alebo CNG z výroby (iný kód motora)",
+      "tento": true
+     },
+     {
+      "motor": "2.4 20V",
+      "kw": 125,
+      "ps": 170,
+      "kod": "B5244S",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.4 T 20V",
+      "kw": 147,
+      "ps": 200,
+      "kod": "B5244T3",
+      "rozvody": "remeň",
+      "pozn": "pred faceliftom"
+     },
+     {
+      "motor": "2.5 T 20V",
+      "kw": 154,
+      "ps": 210,
+      "kod": "B5254T2",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.3 T5 20V",
+      "kw": 184,
+      "ps": 250,
+      "kod": "B5234T3",
+      "rozvody": "remeň",
+      "pozn": "pred faceliftom"
+     },
+     {
+      "motor": "2.4 T5 20V",
+      "kw": 191,
+      "ps": 260,
+      "kod": "B5244T5",
+      "rozvody": "remeň",
+      "pozn": "po facelifte"
+     },
+     {
+      "motor": "2.5 T R 20V",
+      "kw": 221,
+      "ps": 300,
+      "kod": "B5254T4",
+      "rozvody": "remeň",
+      "pozn": "S60 R, len pohon 4x4"
+     }
+    ],
+    "nafta": "2.4 D a 2.4 D5 (5-valec Volvo)",
+    "podobne": "Platforma P2 – spoločné diely s Volvo V70 II, S80 I a XC70; motory 2.4 (B5244S/S2) aj vo V70 II a S80 I.",
+    "zdroje": [
+     {
+      "nazov": "australiancar.reviews – Volvo 5-valcové benzínové motory (kódy, kW, roky, rozvodový remeň)",
+      "url": "https://www.australiancar.reviews/?p=52501"
+     },
+     {
+      "nazov": "auto-data.net – Volvo S60 2.4 20V 140 k (B5244S2)",
+      "url": "https://www.auto-data.net/en/volvo-s60-2.4-20v-140hp-9217"
+     },
+     {
+      "nazov": "auto-data.net – Volvo S60 2.4i 20V 170 k (B5244S)",
+      "url": "https://www.auto-data.net/en/volvo-s60-2.4i-20v-170hp-9222"
+     },
+     {
+      "nazov": "auto-data.net – Volvo S60 2.4i T5 260 k (B5244T5) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/volvo-s60-2.4i-t5-20v-260hp-9223"
+     },
+     {
+      "nazov": "media.volvocars.com – Volvo 60-series (2000–2009)",
+      "url": "https://media.volvocars.com/global/en-gb/heritagemodels/volvo-s60-gen-1/227042"
+     },
+     {
+      "nazov": "motor1.com – Volvo S60: novinky pre modelový rok 2005 (facelift)",
+      "url": "https://de.motor1.com/news/172668/volvo-s60-v70-und-xc70-neuheiten-im-modelljahr-2005/"
+     }
+    ],
+    "motor": "2.4 20V – 103 kW (≈ 140 k), kód B5244S2",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (S60, 2.4i 103 kW, rok 2001) a fotky – sedan S60 1. generácie pred faceliftom (svetlá a nárazník bez chrómových líšt)",
+    "poznamka": "103 kW zodpovedá motoru 2.4 20V B5244S2. Slová „4x4 lpg ofrooad“ sú na konci inzerátu len ako slová pre vyhľadávanie – či auto naozaj má LPG, inzerát nepíše, over u predajcu a v TP. Rovnaký výkon mala aj verzia Bi-Fuel s LPG z výroby."
+   },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
    ],
@@ -3598,23 +3872,30 @@
      "Pohodlné",
      "Lacné diely (PSA)",
      "C3 I: priestranná na malé auto, kufor okolo 305 l",
-     "C3 I: karoséria bez väčších problémov s hrdzou"
+     "C3 I: karoséria bez väčších problémov s hrdzou",
+     "Grand C4 Picasso I: veľmi pohodlné, praktický interiér, 7 miest a veľa odkladacích priestorov"
     ],
     "nevyhody": [
      "Elektrika",
      "C4 1.6 je vysoká spotreba (vyradené)",
      "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
-     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave"
+     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave",
+     "Grand C4 Picasso I: Auto Świat mu dáva slabé hodnotenie – veľa porúch a drahé opravy, plasty v interiéri zle starnú",
+     "Grand C4 Picasso I 1.8 16V: môže míňať olej (až okolo 1 l na 1 000 km), rýchlejšie odchádzajú sviečky, lambda sondy a katalyzátor"
     ],
     "poruchy": [
      "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
      "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
      "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
-     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí"
+     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí",
+     "Grand C4 Picasso I: hrdzavejúce prahy, korodujúce zadné brzdy (strmene)",
+     "Grand C4 Picasso I: elektronika – jednotky BSI a BSM (BSM často zatečie spod čelného skla), modul ABS/ESP",
+     "Grand C4 Picasso I: pneumatické zadné odpruženie (hlavne výbava Exclusive) – snímače výšky, mechy, kompresor",
+     "Grand C4 Picasso I: robotizovaná prevodovka EGS – trhanie od cca 100 000 km, treba kalibráciu, inak skôr odíde spojka; radšej manuál"
     ],
-    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307.",
-    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť.",
-    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše.",
+    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307. Grand C4 Picasso 1.8 16V (EW7A) má motor spoločný s Peugeot 407 a Citroën C5 II.",
+    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť. Grand C4 Picasso I: Auto Świat chváli pohodlie a priestor, ale upozorňuje na elektroniku, prahy a robotizovanú prevodovku; mechanik opisuje 1.8 16V ako relatívne jednoduchý motor, ktorý ale môže brať olej.",
+    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše. Grand C4 Picasso I 1.8 16V: majitelia na autocentrum.pl hlásia bezproblémovú jazdu na LPG (Stag, Stella Polare, BRC); pri motore s remeňom a spotrebou oleja sleduj stav motora.",
     "zdroje": [
      {
       "nazov": "auto-swiat.pl – Używany Citroën C3: ryzyko w granicach normy",
@@ -3623,9 +3904,21 @@
      {
       "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
       "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Citroën C4 Picasso I / Grand C4 Picasso I: za wygodę trzeba płacić",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-citroen-c4-picasso-igrand-c4-picasso-i-za-wygode-trzeba-placic/m1qb43s"
+     },
+     {
+      "nazov": "auto-swiat.pl – Citroën C4 Picasso (2006–13): niektoré motory radšej vynechať",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/citroen-c4-picasso-2006-13-niektore-silniki-lepiej-sobie-darowac/mde4k6v"
+     },
+     {
+      "nazov": "autocentrum.pl – názory na LPG v C4 Picasso",
+      "url": "https://www.autocentrum.pl/opinie-lpg/citroen/c4-picasso/"
      }
     ],
-    "aktualizovane": "2026-12-20"
+    "aktualizovane": "2026-12-21"
    },
    "vseobecne": {
     "id": "citroen-c3-1",
@@ -4396,7 +4689,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 42,
+  "trvanie_s": 38,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -4409,7 +4702,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 16,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -4434,17 +4727,19 @@
    "nie je auto (diely/dopyt)": 26,
    "nie je auto (kategória pneumatiky)": 17,
    "nechcený model (octavia)": 8,
+   "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
-   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
+   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nie je auto (kategória tuning)": 3,
+   "nechcený model (focus 1.6)": 2,
    "nechcený model (clk)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
-   "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
    "nechcený model (vaz)": 1,
@@ -4457,8 +4752,7 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nie je auto (kategória nahradnidily)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -5782,6 +6076,62 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
+    "cena": 1500,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
+    "dovod": "nechcený model (focus 1.6)"
+   },
+   {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -5863,13 +6213,9 @@
    }
   ],
   "chyby": [
-   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam)."
   ],
   "nove_teraz": 0,
-  "modely_bez_info": [
-   "Volvo S60 2.4i 103kw rv:2001"
-  ]
+  "modely_bez_info": []
  }
 }
