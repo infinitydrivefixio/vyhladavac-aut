@@ -1132,5 +1132,211 @@
     "url": "https://www.matthewsvolvosite.com/s80/"
    }
   ]
+ },
+ {
+  "id": "volvo-s60-1",
+  "vzor": "volvo\\W*s ?60|(?<![a-z0-9])s60(?![0-9])",
+  "rok_od": 2000,
+  "rok_do": 2009,
+  "nazov": "Volvo S60 I",
+  "generacia": "1. generácia, 2000–2009 (facelift 2004, modelový rok 2005)",
+  "karoseria": "sedan",
+  "benzin": [
+   {
+    "motor": "2.0 T 20V",
+    "kw": 132,
+    "ps": 180,
+    "kod": "B5204T5",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.4 20V",
+    "kw": 103,
+    "ps": 140,
+    "kod": "B5244S2",
+    "rozvody": "remeň",
+    "pozn": "rovnaký výkon mala aj verzia 2.4 Bi-Fuel s LPG alebo CNG z výroby (iný kód motora)"
+   },
+   {
+    "motor": "2.4 20V",
+    "kw": 125,
+    "ps": 170,
+    "kod": "B5244S",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.4 T 20V",
+    "kw": 147,
+    "ps": 200,
+    "kod": "B5244T3",
+    "rozvody": "remeň",
+    "pozn": "pred faceliftom"
+   },
+   {
+    "motor": "2.5 T 20V",
+    "kw": 154,
+    "ps": 210,
+    "kod": "B5254T2",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.3 T5 20V",
+    "kw": 184,
+    "ps": 250,
+    "kod": "B5234T3",
+    "rozvody": "remeň",
+    "pozn": "pred faceliftom"
+   },
+   {
+    "motor": "2.4 T5 20V",
+    "kw": 191,
+    "ps": 260,
+    "kod": "B5244T5",
+    "rozvody": "remeň",
+    "pozn": "po facelifte"
+   },
+   {
+    "motor": "2.5 T R 20V",
+    "kw": 221,
+    "ps": 300,
+    "kod": "B5254T4",
+    "rozvody": "remeň",
+    "pozn": "S60 R, len pohon 4x4"
+   }
+  ],
+  "nafta": "2.4 D a 2.4 D5 (5-valec Volvo)",
+  "podobne": "Platforma P2 – spoločné diely s Volvo V70 II, S80 I a XC70; motory 2.4 (B5244S/S2) aj vo V70 II a S80 I.",
+  "zdroje": [
+   {
+    "nazov": "australiancar.reviews – Volvo 5-valcové benzínové motory (kódy, kW, roky, rozvodový remeň)",
+    "url": "https://www.australiancar.reviews/?p=52501"
+   },
+   {
+    "nazov": "auto-data.net – Volvo S60 2.4 20V 140 k (B5244S2)",
+    "url": "https://www.auto-data.net/en/volvo-s60-2.4-20v-140hp-9217"
+   },
+   {
+    "nazov": "auto-data.net – Volvo S60 2.4i 20V 170 k (B5244S)",
+    "url": "https://www.auto-data.net/en/volvo-s60-2.4i-20v-170hp-9222"
+   },
+   {
+    "nazov": "auto-data.net – Volvo S60 2.4i T5 260 k (B5244T5) a zoznam motorov",
+    "url": "https://www.auto-data.net/en/volvo-s60-2.4i-t5-20v-260hp-9223"
+   },
+   {
+    "nazov": "media.volvocars.com – Volvo 60-series (2000–2009)",
+    "url": "https://media.volvocars.com/global/en-gb/heritagemodels/volvo-s60-gen-1/227042"
+   },
+   {
+    "nazov": "motor1.com – Volvo S60: novinky pre modelový rok 2005 (facelift)",
+    "url": "https://de.motor1.com/news/172668/volvo-s60-v70-und-xc70-neuheiten-im-modelljahr-2005/"
+   }
+  ]
+ },
+ {
+  "id": "citroen-grand-c4-picasso-1",
+  "vzor": "c4\\W*grand\\W*picasso|grand\\W*c4\\W*picasso",
+  "rok_od": 2006,
+  "rok_do": 2013,
+  "nazov": "Citroën Grand C4 Picasso I",
+  "generacia": "1. generácia, 2006–2013 (facelift 2010)",
+  "karoseria": "MPV, 7 miest",
+  "benzin": [
+   {
+    "motor": "1.8 16V",
+    "kw": 92,
+    "ps": 125,
+    "kod": "EW7A (6FY)",
+    "rozvody": "remeň",
+    "pozn": "pred faceliftom, približne 2006–2009"
+   },
+   {
+    "motor": "2.0 16V",
+    "kw": 103,
+    "ps": 140,
+    "kod": "EW10A (RFJ)",
+    "rozvody": "remeň",
+    "pozn": "pred faceliftom"
+   },
+   {
+    "motor": "1.6 VTi 16V",
+    "kw": 88,
+    "ps": 120,
+    "kod": "EP6 (5FW)",
+    "rozvody": "reťaz",
+    "pozn": "od 2008"
+   },
+   {
+    "motor": "1.6 THP 16V",
+    "kw": 103,
+    "ps": 140,
+    "kod": "EP6DT (5FT)",
+    "rozvody": "reťaz",
+    "pozn": "automat, 2008–2010"
+   },
+   {
+    "motor": "1.6 THP 16V",
+    "kw": 110,
+    "ps": 150,
+    "kod": "EP6DT (5FX)",
+    "rozvody": "reťaz",
+    "pozn": "robotizovaná EGS, 2008–2010"
+   },
+   {
+    "motor": "1.6 THP 16V",
+    "kw": 115,
+    "ps": 156,
+    "kod": "EP6CDT (5FV)",
+    "pozn": "po facelifte, 2010–2013"
+   }
+  ],
+  "nafta": "1.6 HDi (109 k), 2.0 HDi (136 a 150 k); po facelifte aj 1.6 e-HDi (112 k)",
+  "podobne": "Rovnaká technika ako 5-miestny C4 Picasso I a Citroën C4 I. Motor 1.8 16V EW7A aj v Peugeot 407 a Citroën C5 II; 2.0 16V EW10A aj v Citroën C4, C5 a Peugeot 307.",
+  "zdroje": [
+   {
+    "nazov": "autohled.cz – Citroën Grand C4 Picasso 1. generácia (verzie a kW)",
+    "url": "https://www.autohled.cz/wiki/citroen/grand-c4-picasso/1generation-2006/"
+   },
+   {
+    "nazov": "auto-data.net – Grand C4 Picasso 1.8i 16V 125 k (EW7A)",
+    "url": "https://auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-1.8i-16v-125hp-27719"
+   },
+   {
+    "nazov": "auto-data.net – Grand C4 Picasso 2.0i 16V 140 k (EW10A) a zoznam motorov",
+    "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-2.0i-16v-140hp-egs-27743"
+   },
+   {
+    "nazov": "auto-data.net – Grand C4 Picasso 1.6 THP 150 k (EP6DT)",
+    "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-1.6-thp-150hp-egs-27685"
+   },
+   {
+    "nazov": "auto-data.net – Grand C4 Picasso 1.6 THP 140 k automat (EP6DT)",
+    "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-i-2006-1.6-thp-140hp-automatic-27933"
+   },
+   {
+    "nazov": "auto-data.net – Grand C4 Picasso facelift 1.6 THP 156 k (EP6CDT)",
+    "url": "https://www.auto-data.net/en/citroen-c4-i-grand-picasso-phase-ii-2010-1.6-thp-156hp-egs-18244"
+   },
+   {
+    "nazov": "carsart.net – Grand C4 Picasso 1.6 VTi 120 k (EP6)",
+    "url": "https://carsart.net/ar/cars/citroen/c4/i-grand-picasso-phase-i-2006/1600cc-vti-120hp"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EW7A (rozvodový remeň)",
+    "url": "https://mymotorlist.com/engines/peugeot/ew7a/"
+   },
+   {
+    "nazov": "Bunnings – sada rozvodov pre EW10A (C4 Picasso)",
+    "url": "https://www.bunnings.com.au/timing-belt-kit-water-pump-for-citroen-c4-c5-peugeot-307-2-0l-ew10a_p1069545"
+   },
+   {
+    "nazov": "enginescope.gr – motor PSA EP6/EP6DT (rozvodová reťaz THP)",
+    "url": "https://enginescope.gr/engine/psa-ep6/?lang=en"
+   },
+   {
+    "nazov": "araclo.com – EP6 1.6 VTi, časté poruchy (reťaz)",
+    "url": "https://www.araclo.com/motorlar/ep6-1-6vti/kronik-sorunlar"
+   }
+  ]
  }
 ]

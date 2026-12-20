@@ -121,5 +121,15 @@
   "generacia": "volvo-s80-1",
   "urcenie": "z inzerátu (S80 T6, 2.9 biturbo, Geartronic) a fotky – sedan S80 1. generácie",
   "poznamka": "Rok v inzeráte chýba. T6 s objemom 2.9 (B6294T, 200 kW) sa vyrábal približne 2001–2006; staršie T6 (1998–2001) mali 2.8 biturbo B6284T s rovnakým výkonom – ktorý motor auto naozaj má, over v TP. Z jednej fotky zboku sa nedá isto určiť, či je pred faceliftom (2003) alebo po ňom."
+ },
+ "bazos-198680975": {
+  "generacia": "volvo-s60-1",
+  "urcenie": "z inzerátu (S60, 2.4i 103 kW, rok 2001) a fotky – sedan S60 1. generácie pred faceliftom (svetlá a nárazník bez chrómových líšt)",
+  "poznamka": "103 kW zodpovedá motoru 2.4 20V B5244S2. Slová „4x4 lpg ofrooad“ sú na konci inzerátu len ako slová pre vyhľadávanie – či auto naozaj má LPG, inzerát nepíše, over u predajcu a v TP. Rovnaký výkon mala aj verzia Bi-Fuel s LPG z výroby."
+ },
+ "bazos-198694603": {
+  "generacia": "citroen-grand-c4-picasso-1",
+  "urcenie": "z inzerátu (Grand C4 Picasso, 1.8, 92 kW, rok 2007, 7 miest) a fotky – 1. generácia pred faceliftom",
+  "poznamka": "1.8 16V 92 kW je motor EW7A. Má rozvodový remeň – pri 319 500 km si over, kedy bol naposledy menený. LPG je dorobené (nádrž do 5/2031), značku a typ LPG zariadenia inzerát neuvádza."
  }
 }

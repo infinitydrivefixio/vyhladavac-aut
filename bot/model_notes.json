@@ -721,22 +721,29 @@
    "Pohodlné",
    "Lacné diely (PSA)",
    "C3 I: priestranná na malé auto, kufor okolo 305 l",
-   "C3 I: karoséria bez väčších problémov s hrdzou"
+   "C3 I: karoséria bez väčších problémov s hrdzou",
+   "Grand C4 Picasso I: veľmi pohodlné, praktický interiér, 7 miest a veľa odkladacích priestorov"
   ],
   "nevyhody": [
    "Elektrika",
    "C4 1.6 je vysoká spotreba (vyradené)",
    "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
-   "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave"
+   "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave",
+   "Grand C4 Picasso I: Auto Świat mu dáva slabé hodnotenie – veľa porúch a drahé opravy, plasty v interiéri zle starnú",
+   "Grand C4 Picasso I 1.8 16V: môže míňať olej (až okolo 1 l na 1 000 km), rýchlejšie odchádzajú sviečky, lambda sondy a katalyzátor"
   ],
-  "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307.",
-  "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť.",
-  "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše.",
+  "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307. Grand C4 Picasso 1.8 16V (EW7A) má motor spoločný s Peugeot 407 a Citroën C5 II.",
+  "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť. Grand C4 Picasso I: Auto Świat chváli pohodlie a priestor, ale upozorňuje na elektroniku, prahy a robotizovanú prevodovku; mechanik opisuje 1.8 16V ako relatívne jednoduchý motor, ktorý ale môže brať olej.",
+  "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše. Grand C4 Picasso I 1.8 16V: majitelia na autocentrum.pl hlásia bezproblémovú jazdu na LPG (Stag, Stella Polare, BRC); pri motore s remeňom a spotrebou oleja sleduj stav motora.",
   "poruchy": [
    "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
    "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
    "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
-   "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí"
+   "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí",
+   "Grand C4 Picasso I: hrdzavejúce prahy, korodujúce zadné brzdy (strmene)",
+   "Grand C4 Picasso I: elektronika – jednotky BSI a BSM (BSM často zatečie spod čelného skla), modul ABS/ESP",
+   "Grand C4 Picasso I: pneumatické zadné odpruženie (hlavne výbava Exclusive) – snímače výšky, mechy, kompresor",
+   "Grand C4 Picasso I: robotizovaná prevodovka EGS – trhanie od cca 100 000 km, treba kalibráciu, inak skôr odíde spojka; radšej manuál"
   ],
   "zdroje": [
    {
@@ -746,9 +753,21 @@
    {
     "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
     "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
+   },
+   {
+    "nazov": "auto-swiat.pl – Używany Citroën C4 Picasso I / Grand C4 Picasso I: za wygodę trzeba płacić",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-citroen-c4-picasso-igrand-c4-picasso-i-za-wygode-trzeba-placic/m1qb43s"
+   },
+   {
+    "nazov": "auto-swiat.pl – Citroën C4 Picasso (2006–13): niektoré motory radšej vynechať",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/citroen-c4-picasso-2006-13-niektore-silniki-lepiej-sobie-darowac/mde4k6v"
+   },
+   {
+    "nazov": "autocentrum.pl – názory na LPG v C4 Picasso",
+    "url": "https://www.autocentrum.pl/opinie-lpg/citroen/c4-picasso/"
    }
   ],
-  "aktualizovane": "2026-12-20"
+  "aktualizovane": "2026-12-21"
  },
  {
   "vzor": "\\bc5\\b",
@@ -1139,5 +1158,54 @@
    }
   ],
   "aktualizovane": "2026-12-20"
+ },
+ {
+  "vzor": "volvo\\W*s ?60|(?<![a-z0-9])s60(?![0-9])",
+  "model": "Volvo S60 I",
+  "vyhody": [
+   "Veľmi dobrá ochrana proti hrdzi – aj staré kusy bývajú bez povrchovej korózie",
+   "Kvalitné spracovanie, pohodlné sedadlá, dobrá pasívna bezpečnosť",
+   "Pokojný a kultivovaný 5-valec 2.4, podľa Otomoto má z benzínov najlepšiu povesť",
+   "Lacné na kúpu za pevné auto"
+  ],
+  "nevyhody": [
+   "Vzadu málo miesta na nohy, malý otvor kufra",
+   "Vyššia spotreba ako pri menších autách",
+   "Drahšia údržba v značkovom servise, treba mechanika, čo pozná Volvo",
+   "Väčšina inzerátov má veľmi vysoký nájazd"
+  ],
+  "poruchy": [
+   "2.4 bez turba (do modelového roku 2004): elektronická škrtiaca klapka – nestabilné voľnobehy a trhanie, oprava čistením alebo výmenou",
+   "Zanesené odvetranie kľukovej skrine (PCV) – motor sa potí olejom a tlačí ho cez tesnenia",
+   "2.4 pri vysokom nájazde (nad 250 000 km): spotreba oleja – zapečené piestne krúžky, opotrebované tesnenia ventilov",
+   "Presakujúci variátor vačky na 2.4 – olej kvapká na rebrovaný remeň, ten sa môže roztrhnúť a dostať pod rozvodový remeň",
+   "Chladenie: slabé chladiče, ventilátor a jeho riadiaca jednotka – prehriatie môže poškodiť hlavu",
+   "Zadná viacprvková náprava – veľa silentblokov, korózia uchytení zadnej nápravnice",
+   "Modul ABS/ESP – praskajúce spoje (hláška „Anti-skid“), občas štartér a odpájajúce sa spoje v budíkoch",
+   "Automat Aisin sa prehrieva a trhá pri radení – olej meniť často; 5-stupňový manuál je spoľahlivejší",
+   "Dvojhmotný zotrvačník vydrží približne 200 000–250 000 km"
+  ],
+  "diely": "Platforma P2 – veľa dielov spoločných s Volvo V70 II, S80 I a XC70; motor 2.4 je aj vo V70 II a S80 I.",
+  "fora": "Auto.cz ho opisuje ako jedno z posledných „pravých švédskych“ Volvo s odolnými 5-valcami a dobrou ochranou proti hrdzi; slabinou je skôr opotrebenie (náprava, zotrvačník, automat) a vek. Otomoto odporúča z benzínov práve atmosférický 2.4. Ruské skúsenosti (Kolesa.ru) pri 2.4 upozorňujú hlavne na škrtiacu klapku, odvetranie kľukovej skrine a chladenie.",
+  "lpg": "Podľa Otomoto väčšina benzínových motorov S60 ide na LPG bez sťažností, niektoré kusy mali LPG z výroby (Bi-Fuel, 103 kW). Otomoto upozorňuje, že ventily nemajú hydraulické vymedzovanie vôle, takže pri LPG treba kontrolovať a nastavovať vôľu ventilov.",
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Ojeté Volvo S60 (1. generace): Pravý Švéd",
+    "url": "https://www.auto.cz/ojete-volvo-s60-1-generace-pravy-sved-149615"
+   },
+   {
+    "nazov": "auto.cz – Volvo S60 (2000–2009): malý, luxusní, spolehlivý",
+    "url": "https://www.auto.cz/volvo-s60-2000-2009-maly-luxusni-spolehlivy-1449"
+   },
+   {
+    "nazov": "otomoto.pl – Używane Volvo S60 I: opinie, usterki, jaki silnik",
+    "url": "https://www.otomoto.pl/news/uzywane-volvo-s60"
+   },
+   {
+    "nazov": "kolesa.ru – Volvo S60 I s nájazdom: náprava, automat, motory",
+    "url": "https://www.kolesa.ru/article/volvo-s60-i-s-probegom-zolotaya-zadnyaya-podveska-goryachie-akp-i-treshchiny-v-bloke"
+   }
+  ],
+  "aktualizovane": "2026-12-21"
  }
 ]
