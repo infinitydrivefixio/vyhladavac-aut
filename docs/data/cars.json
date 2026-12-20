@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-20T05:49:49+00:00",
+ "aktualizovane": "2026-12-20T10:04:02+00:00",
  "auta": [
   {
    "id": "bazos-198672402",
@@ -181,7 +181,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-19T20:59:04+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198672402/01.jpg",
     "foto/bazos-198672402/02.jpg",
@@ -393,7 +393,7 @@
     "Prepadnutá STK/EK"
    ],
    "prvy_krat": "2026-12-19T20:59:04+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198670351/01.jpg"
    ],
@@ -4109,301 +4109,24 @@
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
    "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198569987",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198569987/predam-nissan-note-lpg.php",
-   "nazov": "Predam Nissan Note lpg",
-   "cena": 1300,
-   "miesto": "Banská Bystrica",
-   "psc": "974 05",
-   "popis_kratky": "Predam Nissam Note benzin + lpg , vsetko funkcne, nova spojka, karoseria obuchana ale auto funguje na 100%.\r\nCena 1300 euro",
-   "fotky": [
-    "https://www.bazos.sk/img/1/987/198569987.jpg",
-    "https://www.bazos.sk/img/2/987/198569987.jpg",
-    "https://www.bazos.sk/img/3/987/198569987.jpg",
-    "https://www.bazos.sk/img/4/987/198569987.jpg",
-    "https://www.bazos.sk/img/5/987/198569987.jpg",
-    "https://www.bazos.sk/img/6/987/198569987.jpg",
-    "https://www.bazos.sk/img/7/987/198569987.jpg",
-    "https://www.bazos.sk/img/8/987/198569987.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "nissan",
-   "popis": "Predam Nissam Note benzin + lpg, vsetko funkcne, nova spojka, karoseria obuchana ale auto funguje na 100%.\nCena 1300 euro",
-   "predajca": "Roland",
-   "lat": 48.720839,
-   "lon": 19.133034,
-   "videlo": 325,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:09+00:00",
-   "rok": null,
-   "km": null,
-   "motor": null,
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "nissan note",
-   "km_od_ba": 210,
-   "farba": "zlta",
-   "model": {
-    "model": "Nissan Micra / Note / Almera",
-    "vyhody": [
-     "Spoľahlivé motory",
-     "Micra – ideálna do mesta",
-     "Note: veľa miesta, zadné sedadlo sa posúva, veľký kufor na malé auto"
-    ],
-    "nevyhody": [
-     "Micra K12 1.2: rozvodová reťaz",
-     "Korózia",
-     "Micra K12: automat radšej nie – horšie jazdí a oprava je drahá",
-     "Note: 1.4 je slabší a pomerne smädný"
-    ],
-    "poruchy": [
-     "Micra K12: naťahuje sa rozvodová reťaz – hrkot po štarte, často po ~100 tis. km",
-     "Micra K12: elektrický posilňovač riadenia je v stĺpiku – nový je veľmi drahý, rieši sa použitým",
-     "Micra K12: spínacia skrinka sa môže zaseknúť v polohe štart a zničiť štartér",
-     "Micra K12: spínač piatych dverí, chyby airbagov, vlhké konektory svetiel",
-     "Micra K12: snímač polohy kľukového hriadeľa a lambda sonda; chýba ukazovateľ hladiny chladiacej kvapaliny – kontrolovať úniky",
-     "Note: 1.4 – naťahovanie reťaze (ťažké štartovanie, kontrolka motora), úniky oleja spod veka ventilov a vane",
-     "Note: horné ložiská predných tlmičov a gumy stabilizátora – klepanie; skorá hrdza na dieloch podvozku a výfuku",
-     "Note: zatekanie čelného skla, motorček stieračov, často prepálené žiarovky svetlometov"
-    ],
-    "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
-    "fora": "Poľské testy ojazdeniek ich hodnotia ako praktické autá, ktoré málokedy nechajú stáť, ale majú veľa drobných porúch. Najčastejšie sa rieši natiahnutá rozvodová reťaz – pri obhliadke počúvať hrkot hneď po štarte studeného motora.",
-    "lpg": "Bežne s LPG.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Nissan Micra K12",
-      "url": "https://www.auto-swiat.pl/uzywane/uzywany-nissan-micra-k12-nowoczesnosc-omal-jej-nie-popsula/sp8y7jg"
-     },
-     {
-      "nazov": "auto-swiat.pl – Nissan Micra K12: uroczy i praktyczny, ale z wadami",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-nissan-micra-k12-uroczy-i-praktyczny-ale-z-wadami/p6mkfgw"
-     },
-     {
-      "nazov": "auto-swiat.pl – Nissan Note: kapryśny, ale praktyczny",
-      "url": "https://www.auto-swiat.pl/uzywane/nissan-note-kaprysny-ale-praktyczny/8rshgjw"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "nissan-note-e11",
-    "nazov": "Nissan Note (E11)",
-    "generacia": "1. generácia (E11), 2006–2013",
-    "karoseria": "malé MPV",
-    "benzin": [
-     {
-      "motor": "1.4 16V",
-      "kw": 65,
-      "ps": 88,
-      "kod": "CR14DE",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 81,
-      "ps": 110,
-      "kod": "HR16DE",
-      "rozvody": "reťaz"
-     }
-    ],
-    "nafta": "1.5 dCi (Renault K9K) – 50, 63, 66 alebo 76 kW",
-    "podobne": "Nissan Micra K12 – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": null,
-    "motor_isty": false,
-    "urcenie": "podľa fotiek – Note 1. generácie (E11)",
-    "poznamka": "Rok ani motor v inzeráte nie sú. Mohol mať benzín 1.4 (65 kW) alebo 1.6 (81 kW) – opýtaj sa predajcu alebo pozri v TP."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198569987/01.jpg",
-    "foto/bazos-198569987/02.jpg",
-    "foto/bazos-198569987/03.jpg",
-    "foto/bazos-198569987/04.jpg",
-    "foto/bazos-198569987/05.jpg",
-    "foto/bazos-198569987/06.jpg",
-    "foto/bazos-198569987/07.jpg",
-    "foto/bazos-198569987/08.jpg"
-   ],
-   "nahlad": "foto/bazos-198569987/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198567857",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198567857/predam.php",
-   "nazov": "Predam",
-   "cena": 1150,
-   "miesto": "Kežmarok",
-   "psc": "059 01",
-   "popis_kratky": "Predam fafiu 1.4 lpg . Teraz robene, nova spojka,rozvody,ramena,olej.... nove zimne pneumatiky mam aj letne na dojaz vsetko vimenene po velkom servise sadnut a jadit lacne vozenie lpg STK do 5/2027",
-   "fotky": [
-    "https://www.bazos.sk/img/1/857/198567857.jpg",
-    "https://www.bazos.sk/img/2/857/198567857.jpg",
-    "https://www.bazos.sk/img/3/857/198567857.jpg",
-    "https://www.bazos.sk/img/4/857/198567857.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predam fafiu 1.4 LPG. Teraz robene, nova spojka,rozvody,ramena,olej.... nove zimne pneumatiky mam aj letne na dojaz vsetko vimenene po velkom servise sadnut a jadit lacne vozenie LPG STK do 5/2027",
-   "predajca": "L.",
-   "lat": 49.188539,
-   "lon": 20.455788,
-   "videlo": 234,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:11+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "05/2027",
-   "ek": null,
-   "zavady": [],
-   "pohlavie": null,
-   "model_kluc": "",
-   "km_od_ba": 350,
-   "farba": "oranzova",
-   "model": null,
-   "vseobecne": {
-    "id": "skoda-fabia-1",
-    "nazov": "Škoda Fabia I (6Y)",
-    "generacia": "1. generácia (6Y), 1999–2007",
-    "karoseria": "hatchback / sedan / combi",
-    "benzin": [
-     {
-      "motor": "1.0 MPI 8V",
-      "kw": 37,
-      "ps": 50
-     },
-     {
-      "motor": "1.2 HTP 6V",
-      "kw": 40,
-      "ps": 54,
-      "kod": "AWY / BMD",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 47,
-      "ps": 64,
-      "kod": "AZQ / BME",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 44,
-      "ps": 60,
-      "tento": true
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 50,
-      "ps": 68,
-      "tento": true
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 55,
-      "ps": 75,
-      "kod": "AUA / BBY",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 59,
-      "ps": 80,
-      "kod": "BUD",
-      "rozvody": "remeň",
-      "pozn": "od 2006 (po facelifte)",
-      "tento": true
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 74,
-      "ps": 101,
-      "kod": "AUB / BBZ",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "2.0 8V",
-      "kw": 85,
-      "ps": 116,
-      "kod": "AZL / BBX"
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
-    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     },
-     {
-      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
-      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
-     },
-     {
-      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
-      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
-     }
-    ],
-    "motor": "Jeden z týchto: 1.4 MPI 8V 44 kW, 1.4 MPI 8V 50 kW, 1.4 16V 55 kW, 1.4 16V 59 kW, 1.4 16V 74 kW",
-    "motor_isty": false,
-    "urcenie": "podľa fotiek – Fabia I sedan (budíky a karoséria 1. generácie)",
-    "poznamka": "V inzeráte je len 1.4. Fabia I 1.4 bola 1.4 MPI 8V (44 alebo 50 kW) alebo 1.4 16V (55 alebo 74 kW, od 2006 aj 59 kW) – výkon over v TP."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (05/2027)"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198567857/01.jpg",
-    "foto/bazos-198567857/02.jpg",
-    "foto/bazos-198567857/03.jpg",
-    "foto/bazos-198567857/04.jpg"
-   ],
-   "nahlad": "foto/bazos-198567857/nahlad.jpg",
-   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 41,
-  "stiahnute_stranky": 18,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 127,
+  "stiahnute_stranky": 67,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 183,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 24
+    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "najdene": 22
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 17,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -4427,19 +4150,17 @@
    "mimo Slovenska": 33,
    "nie je auto (diely/dopyt)": 24,
    "nie je auto (kategória pneumatiky)": 17,
-   "nechcený model (octavia)": 9,
-   "nechcený model (renault)": 8,
+   "nechcený model (octavia)": 8,
    "bez ceny / dohodou": 8,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nechcený model (clk)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -4453,7 +4174,7 @@
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
    "nie je auto (kategória nahradnidily)": 1,
-   "nechcený model (focus 1.6)": 1
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -4521,6 +4242,14 @@
     "dovod": "mimo Slovenska"
    },
    {
+    "nazov": "VYMENIM Renault Master alebo Opel Movano rv2005 NOVÁ STK a E",
+    "cena": 334,
+    "miesto": "Považská Bystrica",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198680808/vymenim-renault-master-alebo-opel-movano-rv2005-nova-stk-a-e.php",
+    "dovod": "nechcený model (renault)"
+   },
+   {
     "nazov": "Skoda Octavia 2  1.4 mpi 59kw benzin + LPG",
     "cena": 2000,
     "miesto": "Žilina",
@@ -4567,14 +4296,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198649324/octavia-benzin-lpg.php",
     "dovod": "nechcený model (octavia)"
-   },
-   {
-    "nazov": "VYMENIM Renault Master alebo Opel Movano rv2005 NOVÁ STK a E",
-    "cena": 345,
-    "miesto": "Považská Bystrica",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198626417/vymenim-renault-master-alebo-opel-movano-rv2005-nova-stk-a-e.php",
-    "dovod": "nechcený model (renault)"
    },
    {
     "nazov": "Motor 2,0 tdi 103kw Typ CBA dovoz kompletní",
@@ -4734,6 +4455,14 @@
     "miesto": "Rožňava",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198570438/ford-focus-20-benzin-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Mazda cx7",
+    "cena": 1999,
+    "miesto": "Liptovský Mikuláš",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198683608/mazda-cx7.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
@@ -4950,14 +4679,6 @@
     "miesto": "Martin",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197534262/lincoln-navigator-54.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Predám Peugeot 307 sw",
-    "cena": 890,
-    "miesto": "Poprad",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197403580/predam-peugeot-307-sw.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
@@ -5777,76 +5498,12 @@
     "dovod": "nechcený model (v50)"
    },
    {
-    "nazov": "Skoda Octavia 1.6Ambiente , LPG, Eko.zaplacen",
-    "cena": 1700,
-    "miesto": "BB kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28619402/skoda-octavia-1-6ambiente-lpg-eko-zaplacen/",
-    "dovod": "nechcený model (octavia)"
-   },
-   {
     "nazov": "Škoda Fabia Combi 1,2MPI 51kW LPG",
     "cena": 2000,
     "miesto": "TN kraj",
     "zdroj": "Autobazar.sk",
     "url": "https://www.autobazar.sk/28477283/skoda-fabia-combi-1-2mpi-51kw-lpg/",
     "dovod": "nechcený model (fabia combi)"
-   },
-   {
-    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
-    "cena": 1500,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
-    "dovod": "nechcený model (focus 1.6)"
-   },
-   {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
    },
    {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
@@ -5930,12 +5587,13 @@
    }
   ],
   "chyby": [
-   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam)."
+   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
   "nove_teraz": 0,
   "modely_bez_info": [
-   "Honda Accord 6g",
-   "Predam"
+   "Honda Accord 6g"
   ]
  }
 }
