@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T23:49:43+00:00",
+ "aktualizovane": "2026-12-20T04:00:46+00:00",
  "auta": [
   {
    "id": "bazos-198672402",
@@ -4285,7 +4285,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
+  "trvanie_s": 36,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
