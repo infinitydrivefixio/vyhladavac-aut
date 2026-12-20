@@ -1,6 +1,109 @@
 {
- "aktualizovane": "2026-12-20T13:50:08+00:00",
+ "aktualizovane": "2026-12-20T15:49:01+00:00",
  "auta": [
+  {
+   "id": "bazos-198694603",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198694603/citroen-c4-grand-picasso-18-lpg.php",
+   "nazov": "Citroen C4 Grand Picasso 1.8 + LPG",
+   "cena": 1599,
+   "miesto": "Veľký Krtíš",
+   "psc": "990 01",
+   "popis_kratky": "Citroen C4 Grand Picasso 1,8 + lpg , 92kW, r.2007, ťažné zariadenie, lpg nádrž do 5/2031, STK,EK do 7/2027, 319500km, sedem miestne, priestranné\nNedostatky : šupajuci sa lak na streche, mierna korozia ľ. podběhu, motor nechce zopnuť na plyn-pravdepodobne treba vymeniť splyňovač, na benzín bez problém ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/603/198694603.jpg",
+    "https://www.bazos.sk/img/2/603/198694603.jpg",
+    "https://www.bazos.sk/img/3/603/198694603.jpg",
+    "https://www.bazos.sk/img/4/603/198694603.jpg",
+    "https://www.bazos.sk/img/5/603/198694603.jpg",
+    "https://www.bazos.sk/img/6/603/198694603.jpg",
+    "https://www.bazos.sk/img/7/603/198694603.jpg"
+   ],
+   "datum": "20.12.2026",
+   "top": false,
+   "kategoria": "ostatni",
+   "popis": "Citroen C4 Grand Picasso 1,8 + LPG, 92kW, r.2007, ťažné zariadenie, LPG nádrž do 5/2031, STK,EK do 7/2027, 319500km, sedem miestne, priestranné\nNedostatky : šupajuci sa lak na streche, mierna korozia ľ. podběhu, motor nechce zopnuť na plyn-pravdepodobne treba vymeniť splyňovač, na benzín bez problémov, Prepis, prípadne splnomocnenie nutné. Stav a potrebné opravy sú zohľadnené v cene preto je cena pevná 1599€.",
+   "predajca": "Vladimír",
+   "lat": 48.206886,
+   "lon": 19.347868,
+   "videlo": 5,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-20T15:48:56+00:00",
+   "rok": 2007,
+   "km": 319500,
+   "motor": "1.8, 92 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "07/2027",
+   "ek": "07/2027",
+   "zavady": [
+    "hrdza / korózia",
+    "uvedené chyby (pozri popis)"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "citroen c4",
+   "km_od_ba": 215,
+   "farba": "zlta",
+   "model": {
+    "model": "Citroën C2 / C3 / Xsara / C4",
+    "vyhody": [
+     "Pohodlné",
+     "Lacné diely (PSA)",
+     "C3 I: priestranná na malé auto, kufor okolo 305 l",
+     "C3 I: karoséria bez väčších problémov s hrdzou"
+    ],
+    "nevyhody": [
+     "Elektrika",
+     "C4 1.6 je vysoká spotreba (vyradené)",
+     "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
+     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave"
+    ],
+    "poruchy": [
+     "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
+     "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
+     "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
+     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí"
+    ],
+    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307.",
+    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť.",
+    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Citroën C3: ryzyko w granicach normy",
+      "url": "https://www.auto-swiat.pl/uzywane/uzywany-citroen-c3-ryzyko-w-granicach-normy/gt3crfk"
+     },
+     {
+      "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
+      "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (07/2027)",
+    "LPG nádrž platná do 2031"
+   ],
+   "nevyhody_inzerat": [
+    "Veľa najazdené (319 500 km)",
+    "Hrdza / korózia",
+    "Uvedené chyby (pozri popis)"
+   ],
+   "prvy_krat": "2026-12-20T15:48:56+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198694603/01.jpg",
+    "foto/bazos-198694603/02.jpg",
+    "foto/bazos-198694603/03.jpg",
+    "foto/bazos-198694603/04.jpg",
+    "foto/bazos-198694603/05.jpg",
+    "foto/bazos-198694603/06.jpg",
+    "foto/bazos-198694603/07.jpg"
+   ],
+   "nahlad": "foto/bazos-198694603/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198694603/01.jpg"
+  },
   {
    "id": "bazos-198685494",
    "zdroj": "Bazoš.sk",
@@ -155,8 +258,7 @@
     "foto/bazos-198685494/06.jpg"
    ],
    "nahlad": "foto/bazos-198685494/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198685494/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198680975",
@@ -240,8 +342,7 @@
     "foto/bazos-198680975/18.jpg"
    ],
    "nahlad": "foto/bazos-198680975/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198680975/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198672402",
@@ -1632,163 +1733,6 @@
     "foto/bazos-198550125/09.jpg"
    ],
    "nahlad": "foto/bazos-198550125/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198591279",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198591279/nissan-micra-10-benzin-plus-lpg-rv-2005.php",
-   "nazov": "Nissan micra 1,0 benzin plus lpg rv 2005",
-   "cena": 1550,
-   "miesto": "Martin",
-   "psc": "038 61",
-   "popis_kratky": "92 000 km platna stk ek nove rozvody oleje brzdy pekny interier lpg zapidane v tp zimme a letne pneumatyky na dyskoch",
-   "fotky": [
-    "https://www.bazos.sk/img/1/279/198591279.jpg",
-    "https://www.bazos.sk/img/2/279/198591279.jpg",
-    "https://www.bazos.sk/img/3/279/198591279.jpg",
-    "https://www.bazos.sk/img/4/279/198591279.jpg",
-    "https://www.bazos.sk/img/5/279/198591279.jpg",
-    "https://www.bazos.sk/img/6/279/198591279.jpg",
-    "https://www.bazos.sk/img/7/279/198591279.jpg"
-   ],
-   "datum": "16.12.2026",
-   "top": false,
-   "kategoria": "nissan",
-   "popis": "92 000 km platna stk ek nove rozvody oleje brzdy pekny interier lpg zapidane v tp zimme a letne pneumatyky na dyskoch",
-   "predajca": "Juraj",
-   "lat": 49.113251,
-   "lon": 18.923052,
-   "videlo": 169,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:03+00:00",
-   "rok": 2005,
-   "km": 92000,
-   "motor": "1.0",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "nissan micra",
-   "km_od_ba": 220,
-   "farba": "zlta",
-   "model": {
-    "model": "Nissan Micra / Note / Almera",
-    "vyhody": [
-     "Spoľahlivé motory",
-     "Micra – ideálna do mesta",
-     "Note: veľa miesta, zadné sedadlo sa posúva, veľký kufor na malé auto"
-    ],
-    "nevyhody": [
-     "Micra K12 1.2: rozvodová reťaz",
-     "Korózia",
-     "Micra K12: automat radšej nie – horšie jazdí a oprava je drahá",
-     "Note: 1.4 je slabší a pomerne smädný"
-    ],
-    "poruchy": [
-     "Micra K12: naťahuje sa rozvodová reťaz – hrkot po štarte, často po ~100 tis. km",
-     "Micra K12: elektrický posilňovač riadenia je v stĺpiku – nový je veľmi drahý, rieši sa použitým",
-     "Micra K12: spínacia skrinka sa môže zaseknúť v polohe štart a zničiť štartér",
-     "Micra K12: spínač piatych dverí, chyby airbagov, vlhké konektory svetiel",
-     "Micra K12: snímač polohy kľukového hriadeľa a lambda sonda; chýba ukazovateľ hladiny chladiacej kvapaliny – kontrolovať úniky",
-     "Note: 1.4 – naťahovanie reťaze (ťažké štartovanie, kontrolka motora), úniky oleja spod veka ventilov a vane",
-     "Note: horné ložiská predných tlmičov a gumy stabilizátora – klepanie; skorá hrdza na dieloch podvozku a výfuku",
-     "Note: zatekanie čelného skla, motorček stieračov, často prepálené žiarovky svetlometov"
-    ],
-    "diely": "Micra K12 a Note E11 majú rovnakú platformu a motory 1.2/1.4/1.6.",
-    "fora": "Poľské testy ojazdeniek ich hodnotia ako praktické autá, ktoré málokedy nechajú stáť, ale majú veľa drobných porúch. Najčastejšie sa rieši natiahnutá rozvodová reťaz – pri obhliadke počúvať hrkot hneď po štarte studeného motora.",
-    "lpg": "Bežne s LPG.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Nissan Micra K12",
-      "url": "https://www.auto-swiat.pl/uzywane/uzywany-nissan-micra-k12-nowoczesnosc-omal-jej-nie-popsula/sp8y7jg"
-     },
-     {
-      "nazov": "auto-swiat.pl – Nissan Micra K12: uroczy i praktyczny, ale z wadami",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-nissan-micra-k12-uroczy-i-praktyczny-ale-z-wadami/p6mkfgw"
-     },
-     {
-      "nazov": "auto-swiat.pl – Nissan Note: kapryśny, ale praktyczny",
-      "url": "https://www.auto-swiat.pl/uzywane/nissan-note-kaprysny-ale-praktyczny/8rshgjw"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "nissan-micra-k12",
-    "nazov": "Nissan Micra (K12)",
-    "generacia": "3. generácia (K12), 2002–2010",
-    "karoseria": "hatchback",
-    "benzin": [
-     {
-      "motor": "1.0 16V",
-      "kw": 48,
-      "ps": 65,
-      "kod": "CR10DE",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.2 16V",
-      "kw": 48,
-      "ps": 65,
-      "kod": "CR12DE",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.2 16V",
-      "kw": 59,
-      "ps": 80,
-      "kod": "CR12DE",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 65,
-      "ps": 88,
-      "kod": "CR14DE",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.6 16V (160SR)",
-      "kw": 81,
-      "ps": 110,
-      "kod": "HR16DE",
-      "rozvody": "reťaz"
-     }
-    ],
-    "nafta": "1.5 dCi (Renault)",
-    "podobne": "Nissan Note E11 – rovnaká platforma a motory 1.4 / 1.6.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.0 16V – 48 kW (≈ 65 k), kód CR10DE",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (rok 2005, 1.0)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Na svoj vek menej km (92 000 km)",
-    "LPG zapísané v technickom preukaze"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198591279/01.jpg",
-    "foto/bazos-198591279/02.jpg",
-    "foto/bazos-198591279/03.jpg",
-    "foto/bazos-198591279/04.jpg",
-    "foto/bazos-198591279/05.jpg",
-    "foto/bazos-198591279/06.jpg",
-    "foto/bazos-198591279/07.jpg"
-   ],
-   "nahlad": "foto/bazos-198591279/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -4452,21 +4396,21 @@
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 51,
-  "stiahnute_stranky": 21,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 140,
+  "stiahnute_stranky": 67,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 184,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
+    "poznamka": "6 hľadaných výrazov, 62 strán",
     "najdene": 24
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 16,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -4486,20 +4430,22 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 38,
+   "veľké auto / SUV / kombi / dodávka": 37,
    "mimo Slovenska": 32,
    "nie je auto (diely/dopyt)": 25,
    "nie je auto (kategória pneumatiky)": 17,
-   "nechcený model (octavia)": 8,
+   "nechcený model (octavia)": 9,
+   "nechcený model (renault)": 8,
    "bez ceny / dohodou": 8,
-   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
+   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nie je auto (kategória tuning)": 3,
    "nechcený model (clk)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -4514,7 +4460,7 @@
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
    "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nechcený model (focus 1.6)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -4572,6 +4518,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198450188/motor-19-tdi-typ-arl-110kw-top-stav-komplet.php",
     "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Predam oktaviu 1.6 lpg 2009",
+    "cena": 1550,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198694437/predam-oktaviu-16-lpg-2009.php",
+    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Škoda octavia LPG",
@@ -4772,14 +4726,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198601361/lpg-renault-clio-3.php",
     "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Súrne predám Hyundai Santa Fe",
-    "cena": 2000,
-    "miesto": "Nové Zámky",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198592857/surne-predam-hyundai-santa-fe.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Mazda cx7",
@@ -5838,6 +5784,62 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
+    "cena": 1500,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
+    "dovod": "nechcený model (focus 1.6)"
+   },
+   {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -5919,11 +5921,9 @@
    }
   ],
   "chyby": [
-   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam)."
   ],
-  "nove_teraz": 2,
+  "nove_teraz": 1,
   "modely_bez_info": [
    "Volvo S60 2.4i 103kw rv:2001"
   ]

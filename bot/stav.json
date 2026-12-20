@@ -48,7 +48,8 @@
   "bazos-198672402": "2026-12-19T20:59:04+00:00",
   "bazos-198670351": "2026-12-19T20:59:04+00:00",
   "bazos-198685494": "2026-12-20T13:49:57+00:00",
-  "bazos-198680975": "2026-12-20T13:49:57+00:00"
+  "bazos-198680975": "2026-12-20T13:49:57+00:00",
+  "bazos-198694603": "2026-12-20T15:48:56+00:00"
  },
  "detaily": {
   "bazos-198354386": {
@@ -2132,16 +2133,39 @@
    "videlo": 93,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
    "stiahnute": "2026-12-20T13:49:57+00:00"
+  },
+  "bazos-198694603": {
+   "nazov": "Citroen C4 Grand Picasso 1.8 + LPG",
+   "kategoria": "ostatni",
+   "popis": "Citroen C4 Grand Picasso 1,8 + LPG, 92kW, r.2007, ťažné zariadenie, LPG nádrž do 5/2031, STK,EK do 7/2027, 319500km, sedem miestne, priestranné\nNedostatky : šupajuci sa lak na streche, mierna korozia ľ. podběhu, motor nechce zopnuť na plyn-pravdepodobne treba vymeniť splyňovač, na benzín bez problémov, Prepis, prípadne splnomocnenie nutné. Stav a potrebné opravy sú zohľadnené v cene preto je cena pevná 1599€.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/603/198694603.jpg",
+    "https://www.bazos.sk/img/2/603/198694603.jpg",
+    "https://www.bazos.sk/img/3/603/198694603.jpg",
+    "https://www.bazos.sk/img/4/603/198694603.jpg",
+    "https://www.bazos.sk/img/5/603/198694603.jpg",
+    "https://www.bazos.sk/img/6/603/198694603.jpg",
+    "https://www.bazos.sk/img/7/603/198694603.jpg"
+   ],
+   "predajca": "Vladimír",
+   "lat": 48.206886,
+   "lon": 19.347868,
+   "psc": "990 01",
+   "miesto": "Veľký Krtíš",
+   "cena": 1599,
+   "videlo": 5,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-20T15:48:56+00:00"
   }
  },
  "vyradene": {
   "bazos-198586810": [
    "cena je len záloha/splátka",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198529789": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198524337": [
    "veľké auto / SUV / kombi / dodávka",
@@ -2149,15 +2173,15 @@
   ],
   "bazos-198410618": [
    "nie je auto (kategória voziky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197665114": [
    "nie je auto (kategória karavany)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198650344": [
    "nie je auto (kategória tuning)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198646827": [
    "nie je auto (kategória pneumatiky)",
@@ -2165,19 +2189,19 @@
   ],
   "bazos-198624910": [
    "nie je auto (kategória tuning)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198575337": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198568389": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198563943": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198531647": [
    "nie je auto (kategória nahradnidily)",
@@ -2185,7 +2209,7 @@
   ],
   "bazos-198531646": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198463018": [
    "nie je auto (kategória tuning)",
@@ -2197,11 +2221,11 @@
   ],
   "bazos-198431877": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198109094": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198570240": [
    "nie je auto (kategória prislusenstvo)",
@@ -2209,31 +2233,31 @@
   ],
   "bazos-197163396": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197027417": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197027416": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-196967412": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198646145": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198632130": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198152963": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198615920": [
    "nie je auto (kategória pneumatiky)",
@@ -2241,11 +2265,11 @@
   ],
   "bazos-198562475": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198037479": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197891936": [
    "nie je auto (kategória pneumatiky)",
@@ -2253,51 +2277,51 @@
   ],
   "bazos-198420671": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198303373": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198256364": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198231956": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197853071": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197846410": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197775794": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197710122": [
    "nie je auto (kategória tuning)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197650636": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-197344774": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "autobazarsk-28189860": [
    "karoséria Combi",
-   "2026-12-20T05:49:49+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "autobazarsk-25976936": [
    "karoséria Combi",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198570438": [
    "veľké auto / SUV / kombi / dodávka",
@@ -2305,21 +2329,22 @@
   ],
   "bazos-197675545": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198683608": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-20T13:49:57+00:00"
+   "2026-12-20T15:48:56+00:00"
   ],
   "bazos-198688160": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-20T13:49:53+00:00"
+   "2026-12-20T15:48:56+00:00"
   ]
  },
  "prehlady": [
   "2026-12-19 13",
-  "2026-12-20 17"
+  "2026-12-20 17",
+  "2026-12-20 22"
  ],
- "posledny_prehlad": "2026-12-20T10:04:02+00:00",
+ "posledny_prehlad": "2026-12-20T15:49:01+00:00",
  "ntfy_ok": true
 }
