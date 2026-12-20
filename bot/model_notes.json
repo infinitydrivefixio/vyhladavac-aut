@@ -403,12 +403,53 @@
   "model": "Hyundai i30 / Kia cee'd",
   "vyhody": [
    "Dobrá výbava",
-   "Spoľahlivé"
+   "Spoľahlivé",
+   "1.4 CVVT (G4FA) má rozvodovú reťaz – žiadna pravidelná výmena remeňa",
+   "Diely podvozku (silentbloky, čapy ramien, tyčky stabilizátora) sú lacné a ľahko sa menia"
   ],
-  "nevyhody": [],
+  "nevyhody": [
+   "Podvozok: na nemeckej STK (TÜV) padá pre opotrebované uloženia náprav asi 7× častejšie ako priemerné auto",
+   "Ručná brzda a okolo 7 rokov aj brzdy a brzdové kotúče často neprejdú STK",
+   "Autá pred faceliftom (do 2009) mali slabší lak – odlupuje sa lak, lokálna hrdza na piatych dverách",
+   "1.4 je pri vyšších otáčkach hlučný a s plným autom slabší"
+  ],
   "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
-  "fora": "1.4 CVVT je najmenej problémový.",
-  "lpg": "1.4 s LPG OK."
+  "fora": "1.4 CVVT je najmenej problémový. Mechanik z autorizovaného servisu (Auto Świat) hovorí, že benzínové motory Gamma sú vydarené, ale citlivé na zanedbaný servis a lacný olej – radí meniť olej každých 15 tis. km, inak hrozí drahá oprava napínača reťaze. Auto Świat aj otomoto.pl píšu, že poruchy prvej generácie sú väčšinou drobné a lacné.",
+  "lpg": "1.4 s LPG OK. Motor 1.4 G4FA nemá hydraulické zdvíhadlá – na LPG treba pravidelne kontrolovať vôľu ventilov (autohints.com radí každých 40–50 tis. km), inak hrozí prepálenie ventilov. Na poľských fórach (elektroda.pl) chvália kvalitne namontované kity (napr. STAG); problémy bývajú hlavne pri zlej montáži.",
+  "poruchy": [
+   "Natiahnutá rozvodová reťaz alebo napínač – rachot po studenom štarte; ADAC hlási problémy s reťazou hlavne pri autách 2008–2009, mechanici to pripisujú zanedbaným výmenám oleja",
+   "Palivové čerpadlo (ADAC: hlavne 2009–2010), vybitá batéria, vlhké sviečky (2007–2010)",
+   "Silentbloky a čapy predných ramien, tyčky stabilizátora; po rokoch aj poloosi",
+   "Elektrické okná, zamŕzajúce rádio, presakujúce tesnenia dverí, matnejúce svetlomety",
+   "Občas presakovanie oleja medzi motorom a prevodovkou"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Kia cee'd I: Koreańczyk godny europejskim rywalom",
+    "url": "https://www.auto-swiat.pl/uzywane/kia-ceed-i-koreanczyk-godny-europejskim-rywalom/syfxp6r"
+   },
+   {
+    "nazov": "otomoto.pl – Kia Ceed I: bezawaryjne i oszczędne auto",
+    "url": "https://www.otomoto.pl/news/kia-ceed-i-bezawaryjne-i-oszczedne-auto"
+   },
+   {
+    "nazov": "web.de – Kia Ceed Gebrauchtwagencheck (TÜV, ADAC)",
+    "url": "https://web.de/magazine/auto/kia-ceed-gebrauchtwagencheck-32774508"
+   },
+   {
+    "nazov": "auto-swiat.pl – mechanik z ASO o motoroch Kia a Hyundai",
+    "url": "https://www.auto-swiat.pl/porady/wszystko-o-silniku/silniki-w-kiach-i-hyundaiach-sa-trwale-czy-sie-sypia-rozkrecilismy-je-do-ostatniej/bcb8k3k"
+   },
+   {
+    "nazov": "autohints.com – motor Hyundai G4FA 1.4",
+    "url": "https://www.autohints.com/hyundai-g4fa-14l-109hp-inline-4-cylinder-engine-6799"
+   },
+   {
+    "nazov": "elektroda.pl – fórum: LPG v Kia cee'd",
+    "url": "https://www.elektroda.pl/rtvforum/topic2783250.html"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
  },
  {
   "vzor": "elantra|lantra|matrix",
@@ -1037,6 +1078,64 @@
    {
     "nazov": "mymotorlist.com – motor Volvo B6294T",
     "url": "https://mymotorlist.com/engines/volvo/b6294t/"
+   }
+  ],
+  "aktualizovane": "2026-12-20"
+ },
+ {
+  "vzor": "honda\\W*accord|(?<![a-z])accord(?![a-z])",
+  "model": "Honda Accord VI",
+  "vyhody": [
+   "Benzínové 1.8 a 2.0 VTEC sú pri pravidelnom servise takmer bezporuchové (Auto Świat, denik.cz)",
+   "Automaty Honda majú hriadeľovú konštrukciu (nie planétovú) a pri čistom oleji vydržia 300 tis. km aj viac",
+   "Pohodlný podvozok, kvalitný interiér s mäkkými plastmi, priestor pre 4 dospelých",
+   "Na autocentrum.pl 91 % majiteľov by si ho kúpilo znova"
+  ],
+  "nevyhody": [
+   "Drahšie diely, hlavne originálny viacprvkový podvozok (neoriginálne čapy a silentbloky sú výrazne lacnejšie)",
+   "Benzínové motory nie sú úsporné",
+   "S nájazdom berú olej – hladinu treba kontrolovať často, nedostatok oleja škodí systému VTEC",
+   "Hrdza na typických miestach, hoci európske autá sú chránené lepšie ako japonské"
+  ],
+  "poruchy": [
+   "Hrdza: zadný ľavý blatník pri hrdle nádrže, prahy pod plastovými krytmi (môže prehrdzavieť až pod sedadlo), spoj podbehu s vežou tlmiča v motorovom priestore, zadné podbehy a spodky dverí, úchyty zadného nárazníka",
+   "Predné horné a dolné čapy ramien a gumy stabilizátora; majitelia upozorňujú, že dolný čap môže vypadnúť a na zdviháku bez zaťaženia sa vôľa neprejaví",
+   "Ložiská kolies a poloosi",
+   "Únik oleja: tesnenie solenoidu VTEC, vaňa, snímač tlaku oleja, odvetranie kľukovej skrine",
+   "Automat: jednosmerná spojka 1. stupňa, solenoidy, snímače otáčok, únik oleja – Auto Świat uvádza, že servis odporúčal meniť olej v automate už po 45 tis. km namiesto 60 tis. km",
+   "Drobnosti: elektricky vysúvacia anténa, ventilátor kúrenia, hrkajúce zámky dverí"
+  ],
+  "diely": "Rozvodový remeň – Auto Świat uvádza interval 120 tis. km; pri neznámej histórii vymeniť hneď. Diely pre 2.0 a 2.3 sú podľa majiteľov dostupnejšie ako pre V6. Neoriginálne diely podvozku (napr. SKF/SNR ložiská) sú lacnejšie a podľa kolesa.ru vydržia dobre.",
+  "fora": "Na autocentrum.pl má Accord VI hodnotenie 4,3/5 – majitelia chvália podvozok a málo vážnych porúch, sťažujú sa na kúrenie a vetranie, karosériu a náklady. Pri 2.0 píšu, že je pohodlný a pevný, ale na svižnú jazdu ho treba točiť nad 4000 ot./min. Denik.cz odporúča benzínové 1.8 a 2.0 a varuje pred naftou 2.0 TD (Rover) – hlučná a poruchová. Na tipcars.com majitelia Hond chvália automaty, spotreba vraj stúpne menej ako pri iných značkách.",
+  "lpg": "Motory F nemajú hydraulické zdvíhadlá – vôľu ventilov treba na LPG kontrolovať často; majitelia na autocentrum.pl uvádzajú nastavenie asi každých 15 tis. km. Auto Świat (2007) LPG na motor VTEC neodporúčal, no na tipcars.com majitelia Hond píšu, že s plynom problém nemajú. Dôležitá je kvalitná montáž, pravidelné nastavenie ventilov a častejšia výmena oleja.",
+  "zdroje": [
+   {
+    "nazov": "kolesa.ru – Honda Accord VI s nájazdom: motory a automaty",
+    "url": "https://www.kolesa.ru/article/honda-accord-vi-s-probegom-chem-horoshi-valnye-akp-i-pochemu-motory-vsegda-edyat-maslo"
+   },
+   {
+    "nazov": "kolesa.ru – Honda Accord VI s nájazdom: karoséria, podvozok, elektrika",
+    "url": "https://www.kolesa.ru/article/honda-accord-vi-s-probegom-uslovno-vechnaya-podveska-i-neudachnyj-eur"
+   },
+   {
+    "nazov": "auto-swiat.pl – Mocny akord (Accord VI)",
+    "url": "https://www.auto-swiat.pl/uzywane/mocny-akord/mnefp7t"
+   },
+   {
+    "nazov": "autocentrum.pl – Honda Accord VI: názory majiteľov",
+    "url": "https://www.autocentrum.pl/honda/accord/vi/"
+   },
+   {
+    "nazov": "denik.cz – Honda Accord (1998–2002) ako ojazdené auto",
+    "url": "https://www.denik.cz/moje_penize/honda_accord_20071105.html"
+   },
+   {
+    "nazov": "auto-swiat.pl – LPG v Honde Accord 2000",
+    "url": "https://www.auto-swiat.pl/porady/wszystko-o-lpg/instalacja-gazowa-do-honda-accord-2000/exxf6fy"
+   },
+   {
+    "nazov": "tipcars.com fórum – Honda Accord automat alebo manuál, LPG",
+    "url": "https://www.tipcars.com/forum/honda-accord/honda-accord-automat-nebo-manual-117509.html"
    }
   ],
   "aktualizovane": "2026-12-20"
