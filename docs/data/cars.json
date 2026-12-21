@@ -1,6 +1,268 @@
 {
- "aktualizovane": "2026-12-21T13:49:40+00:00",
+ "aktualizovane": "2026-12-21T19:42:38+00:00",
  "auta": [
+  {
+   "id": "bazos-198733647",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198733647/bmw-radu-5-e39-520i-1997-benzin-20-110-kw-a-lpg.php",
+   "nazov": "BMW radu 5 E39 520i, 1997, benzin 2.0 (110 kW) a LPG",
+   "cena": 1500,
+   "miesto": "Stropkov",
+   "psc": "091 01",
+   "popis_kratky": "Základné údaje:\n\n* Rok výroby: 1997\n* Motor: 2.0 benzín, 110 kW\n* Palivo: Benzín + lpg * Prevodovka: Manuálna\n* Najazdené: 334 000 km\n* STK/EK: platná do konca roka 2027\n* Lokalita: Stropkov\n\nTechnický stav:\n\nBMW je pojazdné, motor ide pekne, za studena štartuje bez problémov, nič neklepe. O auto bo ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/647/198733647.jpg",
+    "https://www.bazos.sk/img/2/647/198733647.jpg",
+    "https://www.bazos.sk/img/3/647/198733647.jpg",
+    "https://www.bazos.sk/img/4/647/198733647.jpg",
+    "https://www.bazos.sk/img/5/647/198733647.jpg",
+    "https://www.bazos.sk/img/6/647/198733647.jpg",
+    "https://www.bazos.sk/img/7/647/198733647.jpg",
+    "https://www.bazos.sk/img/8/647/198733647.jpg",
+    "https://www.bazos.sk/img/9/647/198733647.jpg",
+    "https://www.bazos.sk/img/10/647/198733647.jpg",
+    "https://www.bazos.sk/img/11/647/198733647.jpg"
+   ],
+   "datum": "21.12.2026",
+   "top": false,
+   "kategoria": "bmw",
+   "popis": "Základné údaje:\n* Rok výroby: 1997\n* Motor: 2.0 benzín, 110 kW\n* Palivo: Benzín + LPG\n* Prevodovka: Manuálna\n* Najazdené: 334 000 km\n* STK/EK: platná do konca roka 2027\n* Lokalita: Stropkov\nTechnický stav:\nBMW je pojazdné, motor ide pekne, za studena štartuje bez problémov, nič neklepe. O auto bolo priebežne starané.\nPodľa informácií od predchádzajúceho majiteľa boli menené:\n* Rozvody\n* Brzdy\n* Vodná pumpa\n* Tlmiče\nVýbava:\n* Kožený interiér, zachovalý vzhľadom na vek vozidla\n* 4× elektrické okná\n* Elektrické vyhrievanie zadného skla\n* LPG\n* Strešné okno\nStrešné okno sa momentálne neotvára, pravdepodobne bude potrebné pozrieť sa na elektriku.\nDôvod predaja: Kúpa nového auta.\nPri serióznom a rýchlom jednaní je dohoda na cene trocha možná\nV prípade záujmu ma kontaktujte telefonicky:\n0944 323 687",
+   "predajca": "Kristián",
+   "lat": 49.202619,
+   "lon": 21.651825,
+   "videlo": 4,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-21T19:42:29+00:00",
+   "rok": 1997,
+   "km": 334000,
+   "motor": "2.0, 110 kW",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": "2027",
+   "zavady": [
+    "problém s motorom"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "bmw radu",
+   "km_od_ba": 455,
+   "farba": "cervena",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [
+    "Veľa najazdené (334 000 km)",
+    "Ďaleko – cca 455 km cesta",
+    "Problém s motorom"
+   ],
+   "prvy_krat": "2026-12-21T19:42:31+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198733647/01.jpg",
+    "foto/bazos-198733647/02.jpg",
+    "foto/bazos-198733647/03.jpg",
+    "foto/bazos-198733647/04.jpg",
+    "foto/bazos-198733647/05.jpg",
+    "foto/bazos-198733647/06.jpg",
+    "foto/bazos-198733647/07.jpg",
+    "foto/bazos-198733647/08.jpg",
+    "foto/bazos-198733647/09.jpg",
+    "foto/bazos-198733647/10.jpg",
+    "foto/bazos-198733647/11.jpg"
+   ],
+   "nahlad": "foto/bazos-198733647/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198733647/01.jpg"
+  },
+  {
+   "id": "bazos-198731447",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198731447/predam-skoda-fabia-14-mpi-sedan-lpg.php",
+   "nazov": "Predám Škoda Fabia 1.4 mpi sedan LPG",
+   "cena": 500,
+   "miesto": "Žilina",
+   "psc": "013 13",
+   "popis_kratky": "Predám Škodu Fabia 1 sedan (2001) s motorom 1.4 MPI (50 kW) s lpg ( Lovato ), nájazd 420 000 km.\r\nNa aute je aktuálne iba poškodené tesnenie pod hlavou / hlava motora, inak plne funkčné.\r\nAlebo predám na náhradné diely.\r\n\r\n​O auto bolo priebežne starané, pred rokom bol robený veľky servis :\r\nNová Lp ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/447/198731447.jpg?t=1797876448",
+    "https://www.bazos.sk/img/2/447/198731447.jpg?t=1797876448",
+    "https://www.bazos.sk/img/3/447/198731447.jpg?t=1797876448",
+    "https://www.bazos.sk/img/4/447/198731447.jpg?t=1797876448",
+    "https://www.bazos.sk/img/5/447/198731447.jpg?t=1797876448"
+   ],
+   "datum": "21.12.2026",
+   "top": false,
+   "kategoria": "skoda",
+   "popis": "Predám Škodu Fabia 1 sedan (2001) s motorom 1.4 MPI (50 kW) s LPG ( Lovato ), nájazd 420 000 km.\nNa aute je aktuálne iba poškodené tesnenie pod hlavou / hlava motora, inak plne funkčné.\nAlebo predám na náhradné diely.\n​O auto bolo priebežne starané, pred rokom bol robený veľky servis :\nNová Lpg nádrž\nChladič\nKomplet riadenie\nRamená a čapy\nPredné a zadné tlmiče Bilstein B4\nPredné pružiny\nAlternátor\nKomplet predné a zadné brzdy TRW - strmene, kotuce, platnicky, pakne, bubny, valčeky...\nSpojka\nKomplet výfuk aj so spletencom\nNová stropnica\nAuto predávam z dôvodu nevyužívania ( kúpa novej Fábie )\nSTK a EK - 03/2027\n​Prepis / podmienky predaja:\n​uprednostním seriózne jednanie a rýchly odber,\n​pri predaji na diely / do šrotu riešime príslušný doklad o odhlásení, resp. prepis podľa dohody.\nKontakt : 0948436426",
+   "predajca": "Ján Hvizdák",
+   "lat": 49.125271,
+   "lon": 18.684853,
+   "videlo": 98,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-21T19:42:31+00:00",
+   "rok": 2001,
+   "km": 420000,
+   "motor": "1.4, 50 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "03/2027",
+   "ek": "03/2027",
+   "zavady": [
+    "dočasne vyradené / odhlásené"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "skoda fabia",
+   "km_od_ba": 205,
+   "farba": "zlta",
+   "model": {
+    "model": "Škoda Fabia I / II",
+    "vyhody": [
+     "Lacné a dostupné diely všade na Slovensku",
+     "Jednoduchá oprava, pozná ju každý servis",
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
+    ],
+    "nevyhody": [
+     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
+     "1.4 16V (BBY/BUD) môže papať olej",
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
+    ],
+    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
+   },
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68,
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
+     }
+    ],
+    "motor": "1.4 MPI 8V – 50 kW (≈ 68 k)",
+    "motor_isty": true,
+    "urcenie": "podľa názvu a roku z inzerátu",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (03/2027)",
+    "Nová LPG nádrž"
+   ],
+   "nevyhody_inzerat": [
+    "Veľa najazdené (420 000 km)",
+    "Dočasne vyradené / odhlásené"
+   ],
+   "prvy_krat": "2026-12-21T19:42:31+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198731447/01.jpg",
+    "foto/bazos-198731447/02.jpg",
+    "foto/bazos-198731447/03.jpg",
+    "foto/bazos-198731447/04.jpg",
+    "foto/bazos-198731447/05.jpg"
+   ],
+   "nahlad": "foto/bazos-198731447/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198731447/01.jpg"
+  },
   {
    "id": "bazos-198718017",
    "zdroj": "Bazoš.sk",
@@ -23,7 +285,6 @@
    "videlo": 57,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
    "stiahnute": "2026-12-21T13:49:33+00:00",
-   "aj_na": [],
    "rok": 2001,
    "km": 270000,
    "motor": "2.0",
@@ -216,7 +477,7 @@
    "cena": 899,
    "miesto": "Košice",
    "psc": "040 01",
-   "popis_kratky": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\r\n\r\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\r\nZákladné informácie:\r\nrok výroby: 2010\r\nNajazdené: 290 000 km\r\nPalivo: benz ...",
+   "popis_kratky": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\r\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\r\nZákladné informácie:\r\nrok výroby: 2010\r\nNajazdené: 290 000 km\r\nPalivo: benzín ...",
    "fotky": [
     "https://www.bazos.sk/img/1/027/198604027.jpg?t=1797852374",
     "https://www.bazos.sk/img/2/027/198604027.jpg?t=1797852374",
@@ -282,8 +543,7 @@
     "foto/bazos-198604027/07.jpg"
    ],
    "nahlad": "foto/bazos-198604027/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198604027/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198694603",
@@ -4973,7 +5233,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 51,
+  "trvanie_s": 45,
   "stiahnute_stranky": 20,
   "zdroje": [
    {
@@ -4981,7 +5241,7 @@
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 26
+    "najdene": 28
    },
    {
     "nazov": "Autobazar.sk",
@@ -5006,8 +5266,8 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 37,
-   "mimo Slovenska": 32,
+   "veľké auto / SUV / kombi / dodávka": 36,
+   "mimo Slovenska": 30,
    "nie je auto (diely/dopyt)": 25,
    "nie je auto (kategória pneumatiky)": 17,
    "nechcený model (octavia)": 8,
@@ -5020,6 +5280,7 @@
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nie je auto (kategória tuning)": 3,
+   "nechcený model (dacia)": 2,
    "nechcený model (focus 1.6)": 2,
    "nechcený model (clk)": 2,
    "karoséria Combi": 2,
@@ -5032,7 +5293,6 @@
    "nechcený model (golf 1.6)": 1,
    "nechcený model (astra 1.6)": 1,
    "nechcený model (mercedes c)": 1,
-   "nechcený model (dacia)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
@@ -5046,6 +5306,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198504609/skoda-kodiaq-15-tsi-lpg-dsg-style-122377km-402989.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Dacia Sandero 1.6 MPi LPG",
+    "cena": 1599,
+    "miesto": "Revúca",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198218284/dacia-sandero-16-mpi-lpg.php",
+    "dovod": "nechcený model (dacia)"
    },
    {
     "nazov": "Motor 1,2 44kw Typ: CGP top stav komplet",
@@ -5272,30 +5540,6 @@
     "dovod": "mimo Slovenska"
    },
    {
-    "nazov": "Motor 2,0 tdi TYP: CFF. Kompletní motor top",
-    "cena": 1625,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198296836/motor-20-tdi-typ-cff-kompletni-motor-top.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Citroen Berlingo 1.6i 16V 80kW LPG klima STK 11/2028 2007",
-    "cena": 1900,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198616602/citroen-berlingo-16i-16v-80kw-lpg-klima-stk-112028-2007.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Škoda Octavia lpg",
-    "cena": 1390,
-    "miesto": "Košice",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198616202/skoda-octavia-lpg.php",
-    "dovod": "nechcený model (octavia)"
-   },
-   {
     "nazov": "Mazda cx7",
     "cena": 1999,
     "miesto": "Liptovský Mikuláš",
@@ -5310,6 +5554,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198646794/ford-c-max-16benzinlpg.php",
     "dovod": "nechcený model (c-max)"
+   },
+   {
+    "nazov": "Škoda Octavia lpg",
+    "cena": 1390,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198616202/skoda-octavia-lpg.php",
+    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Nissan x-Trail T30 2.0 AT 103kw",
@@ -5549,14 +5801,6 @@
     "miesto": "Trebišov",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198162494/kia-sportage-4x4-lpg.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Škoda Superb 1.8 T Benzin+LPG",
-    "cena": 750,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198014890/skoda-superb-18-t-benzinlpg.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
@@ -5817,7 +6061,7 @@
    },
    {
     "nazov": "Predam 4ks pneumatiky na nakladne auto",
-    "cena": 500,
+    "cena": 480,
     "miesto": "Rožňava",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198646827/predam-zimne-pneumatiky-na-nakladne-auto.php",
@@ -6485,6 +6729,8 @@
    "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
   "nove_teraz": 2,
-  "modely_bez_info": []
+  "modely_bez_info": [
+   "BMW radu 5 E39 520i, 1997, benzin 2.0 (110 kW) a LPG"
+  ]
  }
 }
