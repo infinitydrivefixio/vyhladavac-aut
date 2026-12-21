@@ -774,15 +774,79 @@
   "model": "Citroën C5",
   "vyhody": [
    "Veľmi pohodlné auto s veľkým kufrom",
-   "1.8 16V a 2.0 16V s LPG bežne jazdia"
+   "1.8 16V a 2.0 16V s LPG bežne jazdia",
+   "Veľa miesta pre 5 ľudí, hydropneumatický podvozok výborne žehlí rozbité cesty",
+   "Dobrá ochrana karosérie proti hrdzi",
+   "Porucha pruženia podľa majiteľov neovplyvní brzdy ani riadenie – sú oddelené"
   ],
   "nevyhody": [
    "Hydraktívny podvozok – drahšie opravy guľôčok a čerpadla",
-   "Elektronika (BSI modul)"
+   "Elektronika (BSI modul)",
+   "Bez servisu, ktorý pozná Citroën a jeho hydrauliku, sa opravuje ťažko",
+   "2.0 16V (100 kW) je podľa Auto.cz hlučnejší a hrubší",
+   "Nepresné radenie manuálu, výfuk rád hrdzavie"
   ],
   "diely": "Motory 1.8/2.0 16V sú spoločné s Peugeot 406/407 a Citroën Xsara/C4.",
-  "fora": "Fóra radia skontrolovať podvozok (či auto po naštartovaní nastúpi do výšky) a únik oleja LDS.",
-  "lpg": "1.8/2.0 16V vhodné."
+  "fora": "Fóra radia skontrolovať podvozok (či auto po naštartovaní nastúpi do výšky) a únik oleja LDS. Majiteľ C5 z roku 2002 (2.0, 100 kW, LPG) na Cars.cz chváli podvozok, pohodlie, priestor a odolnosť proti hrdzi, ale spoľahlivosť hodnotí len 3/10 – hnevala ho elektronika a vynechávanie valcov. Iný majiteľ 2.0 s LPG na Tipcars píše o 215 000 km za šesť rokov bez veľkých problémov (menil rozvody, riadiacu jednotku a ventily LPG a kvapalinu podvozku); presný ročník neuvádza.",
+  "lpg": "1.8/2.0 16V vhodné. Platí pre 16V s nepriamym vstrekom; pri 2.0 HPi (priamy vstrek) je LPG problém – na fóre C5 Club sa nezhodli, či sa vôbec dá, podľa jedného len so špeciálnou sadou. Majiteľ C5 2.0 (100 kW, 2002) uvádza spotrebu 12 l LPG/100 km. Ventily 2.0 16V majú hydraulické vymedzovanie vôle, takže sa nenastavujú. Na C5 Clube riešil majiteľ 2.0 s LPG chod na tri valce a hlášku katalyzátora – podozrenie padlo na netesnosť LPG, zapaľovanie alebo znečistené vstrekovače, preto pri obhliadke skús studený štart.",
+  "poruchy": [
+   "Hydraulika (C5 I): gule strácajú dusík a podvozok stvrdne – vydržia približne do 150 000 km; čerpadlo približne do 200 000 km",
+   "Únik kvapaliny LDS – skontroluj spoje hadíc, predné tlmiče a hladinu. Patrí tam len LDS, nie staršia LHM (zmiešanie robí poruchy)",
+   "2.0 16V: zapaľovacie cievky – motor vynecháva valce",
+   "2.0 16V: znečistená škrtiaca klapka a ventil voľnobehu – kolísavé otáčky a zlý studený štart",
+   "1.8 a 2.0 16V: spotreba oleja a úniky (veko ventilov, zadné tesnenie kľukovej hriadele) – kontroluj hladinu",
+   "Predná náprava: čapy, silentbloky a tyčky stabilizátora; hučiace ložiská kolies",
+   "Ložiská zadnej nápravy – ich oprava býva drahšia, daj skontrolovať odborníkovi",
+   "Elektronika: palubný počítač, palivomer, centrálne zamykanie, okná, ventilátor kúrenia",
+   "2.0 HPi (priamy vstrek, 103 kW): citlivý na kvalitu benzínu, drahé vstrekovače a zle dostupné diely – radšej sa mu vyhnúť"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Citroën C5 (2000–2007): Pohodlí na pátou",
+    "url": "https://www.auto.cz/citroen-c5-2000-2007-pohodli-na-patou-1938"
+   },
+   {
+    "nazov": "denik.cz – Autoojetina Citroën C5",
+    "url": "https://www.denik.cz/auto/autoojetinacitroenc520090803/"
+   },
+   {
+    "nazov": "cars.cz – recenzia majiteľa C5 2.0 / 100 kW s LPG",
+    "url": "https://www.cars.cz/autorecenze/auta/Citroen/C5/Recenze-Citroen-C5-Dobre-auto-pro-profesionalni-a-1418289329052222.html"
+   },
+   {
+    "nazov": "c5club.cz – problém s motorom 2.0i 16V s LPG",
+    "url": "https://www.c5club.cz/diskuze/motor-prevodovka-vyfukovy-system/659238-problem-s-motorem-2-0i-16v-s-lpg/2/"
+   },
+   {
+    "nazov": "c5club.cz – LPG 1.8 16V vs. 2.0 16V",
+    "url": "https://www.c5club.cz/diskuze/ostatni-technicka-diskuze/2490025-lpg-1-8-16v-vs-2-0-16v/2/"
+   },
+   {
+    "nazov": "c5club.cz – LHM alebo LDS",
+    "url": "https://www.c5club.cz/diskuze/hydraulika-rizeni-brzdy/2366032-lhm-alebo-lds-lds!!!/"
+   },
+   {
+    "nazov": "tipcars.sk – fórum Citroën C5 ako ojazdené",
+    "url": "https://www.tipcars.sk/forum/citroen-c5/citroen-c5-jaka-je-druha-generace-jako-ojetina-117280.html"
+   },
+   {
+    "nazov": "peugeot-club.com – Citroën C5, otázky všetkého druhu",
+    "url": "https://www.peugeot-club.com/topic/96796-citroen-c5-dotazy-vseho-druhu/"
+   },
+   {
+    "nazov": "auto-swiat.pl – ojazdený Citroën C5",
+    "url": "https://www.auto-swiat.pl/uzywane/citroen-c5-kraweznikow-sie-nie-boi/b3yd7k4"
+   },
+   {
+    "nazov": "zr.ru – Citroën C5 I: poruchy a životnosť hydrauliky",
+    "url": "https://www.zr.ru/content/articles/598270-citroen-c5-podemnaya-sila/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EW10J4",
+    "url": "https://mymotorlist.com/engines/peugeot/ew10j4/"
+   }
+  ],
+  "aktualizovane": "2026-12-21"
  },
  {
   "vzor": "yaris",

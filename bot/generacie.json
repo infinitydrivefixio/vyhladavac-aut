@@ -1338,5 +1338,86 @@
     "url": "https://www.araclo.com/motorlar/ep6-1-6vti/kronik-sorunlar"
    }
   ]
+ },
+ {
+  "id": "citroen-c5-1",
+  "vzor": "(?<![a-z0-9])c5(?![0-9])",
+  "nevzor": "aircross|audi|(?<![a-z0-9])a6(?![0-9])",
+  "rok_od": 2000,
+  "rok_do": 2004,
+  "nazov": "Citroën C5 I (pred faceliftom)",
+  "generacia": "1. generácia pred faceliftom, 2000–2004 (facelift koncom roku 2004)",
+  "karoseria": "5-dverový liftback / kombi (Break)",
+  "benzin": [
+   {
+    "motor": "1.8 16V",
+    "kw": 85,
+    "ps": 116,
+    "kod": "EW7J4 (6FZ)",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.0 16V",
+    "kw": 100,
+    "ps": 136,
+    "kod": "EW10J4 (RFN)",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.0 HPi 16V",
+    "kw": 103,
+    "ps": 140,
+    "kod": "EW10D (RLZ)",
+    "rozvody": "remeň",
+    "pozn": "priamy vstrek benzínu, koniec výroby približne 2002–2003"
+   },
+   {
+    "motor": "3.0 V6 24V",
+    "kw": 152,
+    "ps": 207,
+    "kod": "ES9J4S (XFX)",
+    "rozvody": "remeň"
+   }
+  ],
+  "nafta": "2.0 HDi (90, 109 a 110 k), 2.2 HDi (136 k)",
+  "podobne": "Nástupca Citroënu Xantia. Motor 2.0 16V (EW10J4) aj v Peugeot 206, 307, 406 a 407 a v Citroën Xsara, Xsara Picasso a C4.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – C5 I 2.0 16V 136 k (RFN) a zoznam motorov",
+    "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-2.0i-16v-136hp-15303"
+   },
+   {
+    "nazov": "auto-data.net – C5 I 1.8 16V 116 k (6FZ)",
+    "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-1.8i-16v-116hp-15301"
+   },
+   {
+    "nazov": "auto-data.net – C5 I 2.0 HPi 140 k (RLZ)",
+    "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-2.0-hpi-140hp-15316"
+   },
+   {
+    "nazov": "auto-data.net – C5 I 3.0 V6 207 k (XFX)",
+    "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-3.0i-v6-207hp-15310"
+   },
+   {
+    "nazov": "auto.cz – Citroën C5 (2000–2007): výkony v kW a facelift",
+    "url": "https://www.auto.cz/citroen-c5-2000-2007-pohodli-na-patou-1938"
+   },
+   {
+    "nazov": "wikipedia – Citroën C5 (karosérie, výkony)",
+    "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C5"
+   },
+   {
+    "nazov": "cararac.com – rozvodové remene C5 podľa kódu motora",
+    "url": "https://cararac.com/timing-belts/citroen/c5.html"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EW10J4 (remeň, v ktorých autách je)",
+    "url": "https://mymotorlist.com/engines/peugeot/ew10j4/"
+   },
+   {
+    "nazov": "auto-swiat.pl – ojazdený Citroën C5 (motory, koniec HPi)",
+    "url": "https://www.auto-swiat.pl/uzywane/citroen-c5-kraweznikow-sie-nie-boi/b3yd7k4"
+   }
+  ]
  }
 ]
