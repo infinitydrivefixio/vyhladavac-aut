@@ -388,15 +388,45 @@
   "model": "Hyundai i20 / Getz / Accent, Kia Rio",
   "vyhody": [
    "Spoľahlivé motory",
-   "Lacné diely"
+   "Lacné diely",
+   "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
+   "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
+   "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP"
   ],
   "nevyhody": [
    "Getz/Accent: korózia prahov a podbehov",
-   "Slabšia výbava"
+   "Slabšia výbava",
+   "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
+   "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie"
   ],
-  "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 zdieľa motory s ix20/Venga.",
-  "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný.",
-  "lpg": "Bežne s LPG bez problémov."
+  "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio.",
+  "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
+  "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
+  "poruchy": [
+   "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
+   "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
+   "i20: motorčeky stieračov a sťahovačky okien",
+   "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Używany Hyundai i20: niezłe auto, ale koroduje",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+   },
+   {
+    "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+    "url": "https://www.auto.cz/test-hyundai-i20-1987"
+   },
+   {
+    "nazov": "autocentrum.pl – opinie LPG Hyundai i20",
+    "url": "https://www.autocentrum.pl/opinie-lpg/hyundai/i20/"
+   },
+   {
+    "nazov": "autohled.cz – Hyundai i20 1. generácia",
+    "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+   }
+  ],
+  "aktualizovane": "2026-12-22"
  },
  {
   "vzor": "i30|cee.?d",
@@ -1271,5 +1301,60 @@
    }
   ],
   "aktualizovane": "2026-12-21"
+ },
+ {
+  "vzor": "(?<![a-z0-9])e39(?![0-9])",
+  "model": "BMW radu 5 E39",
+  "vyhody": [
+   "Radový šesťvalec 2.0 (M52) je tichý a kultivovaný, rozvody reťazou",
+   "Pohodlné a stabilné auto na diaľnicu",
+   "Nehavarovaná karoséria podľa auto.cz takmer nehrdzavie",
+   "Radové šesťvalce E39 znášajú LPG dobre"
+  ],
+  "nevyhody": [
+   "2.0 je na veľké auto slabší – majitelia na fórach ho považujú za málo pružný",
+   "Spotreba benzínu okolo 9–11 l/100 km",
+   "Veľa kusov je po nehode, s nejasnou históriou a veľmi vysokým nájazdom",
+   "Drahšia údržba – veľa dielov na starých kusoch je opotrebovaných"
+  ],
+  "poruchy": [
+   "Chladenie: termostat a jeho plastové teleso, chladič, viskospojka ventilátora, expanzná nádobka; pôvodné M52 mali vodnú pumpu s plastovým obežným kolesom – prehriatie môže poškodiť hliníkový motor",
+   "M52 do jesene 1998: valce s povrchom Nikasil – pri palive s vyšším obsahom síry opotrebenie valcov, spotreba oleja a pokles kompresie",
+   "Hydraulické zdvíhadlá potrebujú kvalitný olej a dodržané intervaly",
+   "Podvozok: predné ramená a čapy vŕzgajú a opotrebujú sa, uloženie zadnej nápravnice treba meniť každých pár rokov; hliníkové diely nemajú rady výtlky",
+   "Upchatý odtok vody pod ľavým peľovým filtrom (pri posilňovači bŕzd) môže pustiť vodu do sania a zničiť motor",
+   "Elektrika: displeje budíkov strácajú pixely, kontrolka airbagu (konektor v sedadle spolujazdca), matnúce svetlomety",
+   "Korózia: brzdové trubky nad nádržou, okolie hrdla nádrže a kapota"
+  ],
+  "diely": "M52B20 je aj v BMW 320i E36; motory a veľa dielov chladenia sú spoločné s radom 3 E36/E46. Na podvozok sa odporúčajú zosilnené ramená (Meyle, Lemförder).",
+  "fora": "Na tipcars fóre majitelia chvália komfort, ale 2.0 neodporúčajú pre malú pružnosť – radšej 2.5 alebo 2.8. Auto.cz považuje M52 za spoľahlivý, no kusy bývajú veľmi najazdené a podvozok málokedy v poriadku; autocentrum.pl varuje pred zlými cestami kvôli hliníkovému podvozku.",
+  "lpg": "Podľa autocentrum.pl radové šesťvalce LPG znášajú dobre a majitelia E39 hlásia aj 100 000+ km na plyn bez problémov (recenzie sú hlavne pre 2.2 a 2.8, pre 2.0 M52 som konkrétne skúsenosti nenašiel). Dôležitý je dobrý stav motora a kvalitná sekvenčná montáž.",
+  "zdroje": [
+   {
+    "nazov": "auto.cz – BMW 5 E39 (1995–2003): Malá revoluce v Mnichově",
+    "url": "https://www.auto.cz/bmw-5-e39-1995-2003-mala-revoluce-v-mnichove-80928"
+   },
+   {
+    "nazov": "auto.cz – Ojeté šestiválce BMW M52TU a M54",
+    "url": "https://www.auto.cz/ojete-sestivalce-bmw-m52tu-a-m54-jsou-tim-nejlepsim-od-bmw-128925"
+   },
+   {
+    "nazov": "autocentrum.pl – BMW 5 E39 poradnik kupującego",
+    "url": "https://www.autocentrum.pl/publikacje/porady/bmw-serii-5-e39-1995-2004-poradnik-kupujacego/"
+   },
+   {
+    "nazov": "autocentrum.pl – opinie LPG BMW serii 5",
+    "url": "https://www.autocentrum.pl/opinie-lpg/bmw/seria-5/"
+   },
+   {
+    "nazov": "Honest John Classics – BMW 5 E39 buying guide",
+    "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
+   },
+   {
+    "nazov": "tipcars.com fórum – BMW rady 5 E39",
+    "url": "https://www.tipcars.com/forum/bmw-rada-5/bmw-rady-5-e39-36291.html"
+   }
+  ],
+  "aktualizovane": "2026-12-22"
  }
 ]

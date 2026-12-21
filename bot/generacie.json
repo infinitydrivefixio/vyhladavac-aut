@@ -1419,5 +1419,172 @@
     "url": "https://www.auto-swiat.pl/uzywane/citroen-c5-kraweznikow-sie-nie-boi/b3yd7k4"
    }
   ]
+ },
+ {
+  "id": "bmw-5-e39",
+  "vzor": "(?<![a-z0-9])e39(?![0-9])|bmw\\W+(rad[a-z]*\\W+)?5(?![0-9])|bmw\\W+5[0-9]{2}i",
+  "nevzor": "(?<![a-z0-9])(e12|e28|e34|e60|e61|f10|f11|g30)(?![0-9])",
+  "rok_od": 1995,
+  "rok_do": 2004,
+  "nazov": "BMW radu 5 (E39)",
+  "generacia": "1995–2004 (facelift 2000; sedan do 2003, Touring do 2004)",
+  "karoseria": "sedan, kombi (Touring)",
+  "benzin": [
+   {
+    "motor": "2.0 R6 (520i)",
+    "kw": 110,
+    "ps": 150,
+    "kod": "M52B20 (od jesene 1998 M52TU)",
+    "rozvody": "reťaz",
+    "pozn": "do faceliftu 2000; M52 do jesene 1998 mal valce s povrchom Nikasil, M52TU liatinové vložky a dvojitý VANOS"
+   },
+   {
+    "motor": "2.2 R6 (520i)",
+    "kw": 125,
+    "ps": 170,
+    "kod": "M54B22",
+    "rozvody": "reťaz",
+    "pozn": "po facelifte (od 2000)"
+   },
+   {
+    "motor": "2.5 R6 (523i)",
+    "kw": 125,
+    "ps": 170,
+    "kod": "M52B25 (od jesene 1998 M52TU)",
+    "rozvody": "reťaz",
+    "pozn": "do faceliftu 2000"
+   },
+   {
+    "motor": "2.5 R6 (525i)",
+    "kw": 141,
+    "ps": 192,
+    "kod": "M54B25",
+    "rozvody": "reťaz",
+    "pozn": "po facelifte (od 2000)"
+   },
+   {
+    "motor": "2.8 R6 (528i)",
+    "kw": 142,
+    "ps": 193,
+    "kod": "M52B28 (od jesene 1998 M52TU)",
+    "rozvody": "reťaz",
+    "pozn": "do faceliftu 2000"
+   },
+   {
+    "motor": "3.0 R6 (530i)",
+    "kw": 170,
+    "ps": 231,
+    "kod": "M54B30",
+    "rozvody": "reťaz",
+    "pozn": "po facelifte (od 2000)"
+   },
+   {
+    "motor": "3.5 V8 (535i)",
+    "kw": 180,
+    "ps": 245,
+    "kod": "M62",
+    "pozn": "existovala aj verzia s 235 k"
+   },
+   {
+    "motor": "4.4 V8 (540i)",
+    "kw": 210,
+    "ps": 286,
+    "kod": "M62B44"
+   },
+   {
+    "motor": "4.9 V8 (M5)",
+    "kw": 294,
+    "ps": 400,
+    "kod": "S62B50",
+    "pozn": "1998–2003"
+   }
+  ],
+  "nafta": "525tds, 520d, 530d",
+  "podobne": "Motor M52B20 bol aj v BMW 320i E36; šesťvalce M52/M54 a veľa dielov chladenia a rozvodov sú spoločné s BMW radu 3 E36/E46.",
+  "zdroje": [
+   {
+    "nazov": "Wikipedia – BMW 5 Series (E39)",
+    "url": "https://en.wikipedia.org/wiki/BMW_E39"
+   },
+   {
+    "nazov": "auto-data.net – BMW 5 E39 520i 150 k (M52B20)",
+    "url": "https://www.auto-data.net/en/bmw-5-series-e39-520i-150hp-9630"
+   },
+   {
+    "nazov": "engine-specs.net – BMW M52B20",
+    "url": "https://www.engine-specs.net/bmw/m52b20.html"
+   },
+   {
+    "nazov": "auto.cz – Ojeté šestiválce BMW M52TU a M54",
+    "url": "https://www.auto.cz/ojete-sestivalce-bmw-m52tu-a-m54-jsou-tim-nejlepsim-od-bmw-128925"
+   },
+   {
+    "nazov": "unixnerd.co.uk – BMW M50/M52/M54 (rozvody reťazou)",
+    "url": "https://www.unixnerd.co.uk/m50.html"
+   },
+   {
+    "nazov": "autocentrum.pl – BMW 5 E39 poradnik kupującego",
+    "url": "https://www.autocentrum.pl/publikacje/porady/bmw-serii-5-e39-1995-2004-poradnik-kupujacego/"
+   }
+  ]
+ },
+ {
+  "id": "hyundai-i20-pb",
+  "vzor": "(?<![a-z0-9])i20(?![0-9])|hyundai\\W+i ?20(?![0-9])",
+  "nevzor": "ix ?20|i20 active",
+  "rok_od": 2008,
+  "rok_do": 2012,
+  "nazov": "Hyundai i20 (PB) pred faceliftom",
+  "generacia": "1. generácia, 2008–2012 (facelift 2012, výroba do 2014)",
+  "karoseria": "hatchback 3- a 5-dverový",
+  "benzin": [
+   {
+    "motor": "1.2 Kappa (1248 cm³)",
+    "kw": 57,
+    "ps": 78,
+    "kod": "G4LA",
+    "rozvody": "reťaz",
+    "pozn": "aj verzia s LPG z výroby (na plyn 54 kW); po facelifte 63 kW"
+   },
+   {
+    "motor": "1.4 CVVT",
+    "kw": 74,
+    "ps": 100,
+    "kod": "G4FA",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "1.6 CVVT",
+    "kw": 93,
+    "ps": 126,
+    "kod": "G4FC",
+    "rozvody": "reťaz",
+    "pozn": "len pred faceliftom, zriedkavý"
+   }
+  ],
+  "nafta": "1.4 CRDi, 1.6 CRDi",
+  "podobne": "Motor 1.2 G4LA je aj v Hyundai i10 a Kia Picanto/Rio; 1.4 a 1.6 Gamma sú aj v Hyundai ix20 / Kia Venga.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Hyundai i20 I (PB) 1.2 78 k (G4LA)",
+    "url": "https://www.auto-data.net/en/hyundai-i20-i-pb-1.2-78hp-13926"
+   },
+   {
+    "nazov": "autohled.cz – Hyundai i20 1. generácia (motory a výkony)",
+    "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+   },
+   {
+    "nazov": "auto-swiat.pl – Używany Hyundai i20 (PB)",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+   },
+   {
+    "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC)",
+    "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
+   },
+   {
+    "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+    "url": "https://www.auto.cz/test-hyundai-i20-1987"
+   }
+  ]
  }
 ]

@@ -136,5 +136,15 @@
   "generacia": "citroen-c5-1",
   "urcenie": "z inzerátu (Citroën C5, rok 2001, 2.0 benzín) – inzerát nemá fotky",
   "poznamka": "Neisté: výkon ani kód motora v inzeráte nie sú. C5 z roku 2001 mala 2.0 16V (100 kW, kód RFN) alebo 2.0 HPi s priamym vstrekom (103 kW, kód RLZ). Pravdepodobnejší je 100 kW, lebo inzerát píše o sekvenčnom LPG, ktoré sa bežne dáva na motor s nepriamym vstrekom – over v TP. Karoséria (liftback alebo kombi) sa bez fotiek nedá určiť, vypýtaj si fotky."
+ },
+ "bazos-198733647": {
+  "generacia": "bmw-5-e39",
+  "urcenie": "z inzerátu (E39 520i, rok 1997, 2.0 110 kW) a fotky – sedan pred faceliftom",
+  "poznamka": "Rok 1997 znamená pôvodný M52B20 (na M52TU sa prešlo na jeseň 1998). M52 mal valce s povrchom Nikasil – pri 334 000 km over kompresiu a spotrebu oleja. Rozvody sú reťazou; „menené rozvody“ z inzerátu si nechaj vysvetliť (reťaz, napínač?)."
+ },
+ "bazos-198604027": {
+  "generacia": "hyundai-i20-pb",
+  "urcenie": "z inzerátu (rok 2010, 1.2) a fotky – i20 1. generácie (PB) pred faceliftom",
+  "poznamka": "Výkon v inzeráte nie je; 1.2 mal pred faceliftom 57 kW (78 k) – over v TP. Či je LPG z výroby alebo dodatočné, sa z inzerátu nedá zistiť."
  }
 }
