@@ -49,7 +49,8 @@
   "bazos-198670351": "2026-12-19T20:59:04+00:00",
   "bazos-198685494": "2026-12-20T13:49:57+00:00",
   "bazos-198680975": "2026-12-20T13:49:57+00:00",
-  "bazos-198694603": "2026-12-20T15:48:56+00:00"
+  "bazos-198694603": "2026-12-20T15:48:56+00:00",
+  "bazos-198714895": "2026-12-21T09:34:02+00:00"
  },
  "detaily": {
   "bazos-198354386": {
@@ -2156,16 +2157,52 @@
    "videlo": 5,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
    "stiahnute": "2026-12-20T15:48:56+00:00"
+  },
+  "bazos-198714895": {
+   "nazov": "C5 lpg 2.0",
+   "kategoria": "citroen",
+   "popis": "Predám Citroën C5 2.0 benzín + LPG (2001)\nPredám pohodlné a priestranné vozidlo Citroën C5, rok výroby 2001, so spoľahlivým motorom 2.0 a namontovaným sekvenčným LPG zariadením. Plynový systém je riadne zapísaný a certifikovaný (atestovaný) až do roku 2034, čo zaručuje veľmi úspornú prevádzku na dlhé roky bez ďalších starostí.\nZákladné údaje:\n• Značka a model: Citroën C5\n• Rok výroby: 2001\n• Motor: 2.0 (benzín + sekvenčné LPG)\n• Platnosť atestu LPG: do roku 2034\n• Najazdené km: 270 000 km\n• Prevodovka: manuálna\nAuto ponúka komfortnú jazdu a veľký vnútorný priestor, ideálne na každodenné dochádzanie aj dlhšie trasy. Obhliadka a skúšobná jazda sú možné po dohode.\nCena: 1 500 € (pri serióznom jednaní možná dohoda)\nLokalita: Nové Zámky\nKontakt: 0951 261 985",
+   "fotky": [],
+   "predajca": "dragan",
+   "lat": 47.995809,
+   "lon": 18.176923,
+   "psc": "940 02",
+   "miesto": "Nové Zámky",
+   "cena": 1500,
+   "videlo": 45,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-21T09:34:01+00:00"
+  },
+  "bazos-198706472": {
+   "nazov": "Michelin e-Primacy 205/55 R19 97V",
+   "kategoria": "pneumatiky",
+   "popis": "Predám sadu 4 ks prémiových letných pneumatík Michelin e-Primacy v rozmerovom a rýchlostnom indexe 205/55 R19 97V.Pneumatiky sú v stave nových, jazdené minimálne – zhodené z nového vozidla po najazdení len 800 km z dôvodu prechodu na celoročné pneumatiky. Sú úplne bez poškodení, bez defektov a rovnomerne zjazdené (plný stav nového dezénu).Model e-Primacy vyniká extrémnou úsporou paliva/energie, nízkou hlučnosťou a je navrhnutý pre moderné spaľovacie, hybridné aj elektrické autá ako su napríkla Peugeot 408, Citroën C5 X či novú Škodu Octavia a podobné.Špecifikácia a parametre:Značka a model: Michelin e-PrimacyRozmer: 205/55 R19 97V (97 = nosnosť 730 kg/pneu, V = rýchlosť do 240 km/h)Sezóna: LetnéRok výroby (DOT): 2226 (vyrobené v 22. týždni roku 2026 – úplne čerstvá, mäkká zmes)Počet najazdených km: 800 kmVýška dezénu: Plný dezén novej pneumatikyCena:320 € za celú sadu 4 ks (cena novej sady v eshopoch sa pohybuje okolo 600 - 650 €). Pri rýchlom a serióznom jednaní možná drobná dohoda na cene. Predaj len vcelku (celá sada 4 ks).",
+   "fotky": [
+    "https://www.bazos.sk/img/1/472/198706472.jpg",
+    "https://www.bazos.sk/img/2/472/198706472.jpg",
+    "https://www.bazos.sk/img/3/472/198706472.jpg",
+    "https://www.bazos.sk/img/4/472/198706472.jpg",
+    "https://www.bazos.sk/img/5/472/198706472.jpg"
+   ],
+   "predajca": "Radovan",
+   "lat": 48.378038,
+   "lon": 17.586816,
+   "psc": "917 01",
+   "miesto": "Trnava",
+   "cena": 320,
+   "videlo": 23,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-21T09:34:02+00:00"
   }
  },
  "vyradene": {
   "bazos-198586810": [
    "cena je len záloha/splátka",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:01+00:00"
   ],
   "bazos-198529789": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:01+00:00"
   ],
   "bazos-198524337": [
    "veľké auto / SUV / kombi / dodávka",
@@ -2173,15 +2210,15 @@
   ],
   "bazos-198410618": [
    "nie je auto (kategória voziky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:01+00:00"
   ],
   "bazos-197665114": [
    "nie je auto (kategória karavany)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:01+00:00"
   ],
   "bazos-198650344": [
    "nie je auto (kategória tuning)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198646827": [
    "nie je auto (kategória pneumatiky)",
@@ -2189,19 +2226,19 @@
   ],
   "bazos-198624910": [
    "nie je auto (kategória tuning)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198575337": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198568389": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198563943": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198531647": [
    "nie je auto (kategória nahradnidily)",
@@ -2209,7 +2246,7 @@
   ],
   "bazos-198531646": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198463018": [
    "nie je auto (kategória tuning)",
@@ -2221,7 +2258,7 @@
   ],
   "bazos-198431877": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198109094": [
    "nie je auto (kategória pneumatiky)",
@@ -2233,31 +2270,31 @@
   ],
   "bazos-197163396": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197027417": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197027416": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-196967412": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198646145": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198632130": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198152963": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198615920": [
    "nie je auto (kategória pneumatiky)",
@@ -2265,11 +2302,11 @@
   ],
   "bazos-198562475": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198037479": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197891936": [
    "nie je auto (kategória pneumatiky)",
@@ -2277,51 +2314,51 @@
   ],
   "bazos-198420671": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198303373": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198256364": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198231956": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197853071": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197846410": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197775794": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197710122": [
    "nie je auto (kategória tuning)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197650636": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-197344774": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "autobazarsk-28189860": [
    "karoséria Combi",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "autobazarsk-25976936": [
    "karoséria Combi",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:02+00:00"
   ],
   "bazos-198570438": [
    "veľké auto / SUV / kombi / dodávka",
@@ -2329,15 +2366,19 @@
   ],
   "bazos-197675545": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:01+00:00"
   ],
   "bazos-198683608": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:01+00:00"
   ],
   "bazos-198688160": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-21T02:30:16+00:00"
+   "2026-12-21T09:34:01+00:00"
+  ],
+  "bazos-198706472": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-21T09:34:02+00:00"
   ]
  },
  "prehlady": [

@@ -1,6 +1,66 @@
 {
- "aktualizovane": "2026-12-21T02:30:16+00:00",
+ "aktualizovane": "2026-12-21T09:34:04+00:00",
  "auta": [
+  {
+   "id": "bazos-198714895",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198714895/c5-lpg-20.php",
+   "nazov": "C5 lpg 2.0",
+   "cena": 1500,
+   "miesto": "Nové Zámky",
+   "psc": "940 02",
+   "popis_kratky": "Predám Citroën C5 2.0 benzín + lpg (2001)\nPredám pohodlné a priestranné vozidlo Citroën C5, rok výroby 2001, so spoľahlivým motorom 2.0 a namontovaným sekvenčným lpg zariadením. Plynový systém je riadne zapísaný a certifikovaný (atestovaný) až do roku 2034, čo zaručuje veľmi úspornú prevádzku na dlh ...",
+   "fotky": [
+    "https://www.bazos.sk/obrazky/empty.gif"
+   ],
+   "datum": "21.12.2026",
+   "top": false,
+   "kategoria": "citroen",
+   "popis": "Predám Citroën C5 2.0 benzín + LPG (2001)\nPredám pohodlné a priestranné vozidlo Citroën C5, rok výroby 2001, so spoľahlivým motorom 2.0 a namontovaným sekvenčným LPG zariadením. Plynový systém je riadne zapísaný a certifikovaný (atestovaný) až do roku 2034, čo zaručuje veľmi úspornú prevádzku na dlhé roky bez ďalších starostí.\nZákladné údaje:\n• Značka a model: Citroën C5\n• Rok výroby: 2001\n• Motor: 2.0 (benzín + sekvenčné LPG)\n• Platnosť atestu LPG: do roku 2034\n• Najazdené km: 270 000 km\n• Prevodovka: manuálna\nAuto ponúka komfortnú jazdu a veľký vnútorný priestor, ideálne na každodenné dochádzanie aj dlhšie trasy. Obhliadka a skúšobná jazda sú možné po dohode.\nCena: 1 500 € (pri serióznom jednaní možná dohoda)\nLokalita: Nové Zámky\nKontakt: 0951 261 985",
+   "predajca": "dragan",
+   "lat": 47.995809,
+   "lon": 18.176923,
+   "videlo": 45,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-21T09:34:01+00:00",
+   "rok": 2001,
+   "km": 270000,
+   "motor": "2.0",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "c5 2",
+   "km_od_ba": 105,
+   "farba": "zelena",
+   "model": {
+    "model": "Citroën C5",
+    "vyhody": [
+     "Veľmi pohodlné auto s veľkým kufrom",
+     "1.8 16V a 2.0 16V s LPG bežne jazdia"
+    ],
+    "nevyhody": [
+     "Hydraktívny podvozok – drahšie opravy guľôčok a čerpadla",
+     "Elektronika (BSI modul)"
+    ],
+    "diely": "Motory 1.8/2.0 16V sú spoločné s Peugeot 406/407 a Citroën Xsara/C4.",
+    "fora": "Fóra radia skontrolovať podvozok (či auto po naštartovaní nastúpi do výšky) a únik oleja LDS.",
+    "lpg": "1.8/2.0 16V vhodné."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "LPG zapísané v technickom preukaze",
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-21T09:34:02+00:00",
+   "nove": true,
+   "foto_lokal": [],
+   "nahlad": null,
+   "foto_auta_v_inzerate": false
+  },
   {
    "id": "bazos-198694603",
    "zdroj": "Bazoš.sk",
@@ -216,7 +276,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-20T15:48:56+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198694603/01.jpg",
     "foto/bazos-198694603/02.jpg",
@@ -4689,15 +4749,15 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 41,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 45,
+  "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 24
+    "najdene": 25
    },
    {
     "nazov": "Autobazar.sk",
@@ -4722,12 +4782,12 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 36,
+   "veľké auto / SUV / kombi / dodávka": 37,
    "mimo Slovenska": 32,
-   "nie je auto (diely/dopyt)": 26,
+   "nie je auto (diely/dopyt)": 25,
    "nie je auto (kategória pneumatiky)": 17,
    "nechcený model (octavia)": 8,
-   "nechcený model (renault)": 8,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "bez ceny / dohodou": 7,
    "karoséria SUV": 4,
@@ -5012,14 +5072,6 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
-    "nazov": "LPG renault  CLIO 3",
-    "cena": 800,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198601361/lpg-renault-clio-3.php",
-    "dovod": "nechcený model (renault)"
-   },
-   {
     "nazov": "Mazda cx7",
     "cena": 1999,
     "miesto": "Liptovský Mikuláš",
@@ -5141,7 +5193,7 @@
    },
    {
     "nazov": "Mazda 6 GY",
-    "cena": 1000,
+    "cena": 800,
     "miesto": "Partizánske",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198012081/mazda-6-gy.php",
@@ -5484,6 +5536,22 @@
     "dovod": "nechcený model (passat)"
    },
    {
+    "nazov": "BMW 750i / Activehybrid 7 OEM kompletný výfuk od zvodov",
+    "cena": 1599,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198713088/bmw-750i-activehybrid-7-oem-kompletny-vyfuk-od-zvodov.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Michelin e-Primacy 205/55 R19 97V",
+    "cena": 320,
+    "miesto": "Trnava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198706472/michelin-e-primacy-20555-r19-97v.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
     "nazov": "INVERTOR MENIČ Nabijačka id E-208 PEUGEOT CORSA F 9839383180",
     "cena": 700,
     "miesto": "Poprad",
@@ -5724,20 +5792,12 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Nova letní sada Ford Ranger + vw Amarok 6x139,7",
-    "cena": 1000,
-    "miesto": "Čadca",
+    "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
+    "cena": 699,
+    "miesto": "Námestovo",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198109094/nova-letni-sada-ford-ranger-vw-amarok-6x1397.php",
+    "url": "https://auto.bazos.sk/inzerat/198632130/zimna-sada-vw-id4-id5-vw-loen-5x112-r19-q4-enyaq.php",
     "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
-    "nazov": "18\" 5x114,3 7x18 ET35 Toyota Disky + Pneumatiky + Snímače",
-    "cena": 1000,
-    "miesto": "Dolný Kubín",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198320770/18-5x1143-7x18-et35-toyota-disky-pneumatiky-snimace.php",
-    "dovod": "nie je auto (diely/dopyt)"
    },
    {
     "nazov": "EV nabijacka elektromobil 230V/400V Škoda Universal Charger",
@@ -5785,14 +5845,6 @@
     "miesto": "Košice-okolie",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198646145/letne-pneu-hankook-ventus-s1-evo3-ev-25545-r20-23550-r20.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
-    "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
-    "cena": 699,
-    "miesto": "Námestovo",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198632130/zimna-sada-vw-id4-id5-vw-loen-5x112-r19-q4-enyaq.php",
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
@@ -6205,9 +6257,10 @@
    }
   ],
   "chyby": [
-   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam)."
+   "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
+   "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 1,
   "modely_bez_info": []
  }
 }
