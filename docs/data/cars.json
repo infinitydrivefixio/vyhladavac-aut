@@ -1,10 +1,10 @@
 {
- "aktualizovane": "2026-12-21T09:34:04+00:00",
+ "aktualizovane": "2026-12-21T13:49:40+00:00",
  "auta": [
   {
-   "id": "bazos-198714895",
+   "id": "bazos-198718017",
    "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198714895/c5-lpg-20.php",
+   "url": "https://auto.bazos.sk/inzerat/198718017/c5-lpg-20.php",
    "nazov": "C5 lpg 2.0",
    "cena": 1500,
    "miesto": "Nové Zámky",
@@ -20,9 +20,10 @@
    "predajca": "dragan",
    "lat": 47.995809,
    "lon": 18.176923,
-   "videlo": 45,
+   "videlo": 57,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-21T09:34:01+00:00",
+   "stiahnute": "2026-12-21T13:49:33+00:00",
+   "aj_na": [],
    "rok": 2001,
    "km": 270000,
    "motor": "2.0",
@@ -39,27 +40,250 @@
     "model": "Citroën C5",
     "vyhody": [
      "Veľmi pohodlné auto s veľkým kufrom",
-     "1.8 16V a 2.0 16V s LPG bežne jazdia"
+     "1.8 16V a 2.0 16V s LPG bežne jazdia",
+     "Veľa miesta pre 5 ľudí, hydropneumatický podvozok výborne žehlí rozbité cesty",
+     "Dobrá ochrana karosérie proti hrdzi",
+     "Porucha pruženia podľa majiteľov neovplyvní brzdy ani riadenie – sú oddelené"
     ],
     "nevyhody": [
      "Hydraktívny podvozok – drahšie opravy guľôčok a čerpadla",
-     "Elektronika (BSI modul)"
+     "Elektronika (BSI modul)",
+     "Bez servisu, ktorý pozná Citroën a jeho hydrauliku, sa opravuje ťažko",
+     "2.0 16V (100 kW) je podľa Auto.cz hlučnejší a hrubší",
+     "Nepresné radenie manuálu, výfuk rád hrdzavie"
+    ],
+    "poruchy": [
+     "Hydraulika (C5 I): gule strácajú dusík a podvozok stvrdne – vydržia približne do 150 000 km; čerpadlo približne do 200 000 km",
+     "Únik kvapaliny LDS – skontroluj spoje hadíc, predné tlmiče a hladinu. Patrí tam len LDS, nie staršia LHM (zmiešanie robí poruchy)",
+     "2.0 16V: zapaľovacie cievky – motor vynecháva valce",
+     "2.0 16V: znečistená škrtiaca klapka a ventil voľnobehu – kolísavé otáčky a zlý studený štart",
+     "1.8 a 2.0 16V: spotreba oleja a úniky (veko ventilov, zadné tesnenie kľukovej hriadele) – kontroluj hladinu",
+     "Predná náprava: čapy, silentbloky a tyčky stabilizátora; hučiace ložiská kolies",
+     "Ložiská zadnej nápravy – ich oprava býva drahšia, daj skontrolovať odborníkovi",
+     "Elektronika: palubný počítač, palivomer, centrálne zamykanie, okná, ventilátor kúrenia",
+     "2.0 HPi (priamy vstrek, 103 kW): citlivý na kvalitu benzínu, drahé vstrekovače a zle dostupné diely – radšej sa mu vyhnúť"
     ],
     "diely": "Motory 1.8/2.0 16V sú spoločné s Peugeot 406/407 a Citroën Xsara/C4.",
-    "fora": "Fóra radia skontrolovať podvozok (či auto po naštartovaní nastúpi do výšky) a únik oleja LDS.",
-    "lpg": "1.8/2.0 16V vhodné."
+    "fora": "Fóra radia skontrolovať podvozok (či auto po naštartovaní nastúpi do výšky) a únik oleja LDS. Majiteľ C5 z roku 2002 (2.0, 100 kW, LPG) na Cars.cz chváli podvozok, pohodlie, priestor a odolnosť proti hrdzi, ale spoľahlivosť hodnotí len 3/10 – hnevala ho elektronika a vynechávanie valcov. Iný majiteľ 2.0 s LPG na Tipcars píše o 215 000 km za šesť rokov bez veľkých problémov (menil rozvody, riadiacu jednotku a ventily LPG a kvapalinu podvozku); presný ročník neuvádza.",
+    "lpg": "1.8/2.0 16V vhodné. Platí pre 16V s nepriamym vstrekom; pri 2.0 HPi (priamy vstrek) je LPG problém – na fóre C5 Club sa nezhodli, či sa vôbec dá, podľa jedného len so špeciálnou sadou. Majiteľ C5 2.0 (100 kW, 2002) uvádza spotrebu 12 l LPG/100 km. Ventily 2.0 16V majú hydraulické vymedzovanie vôle, takže sa nenastavujú. Na C5 Clube riešil majiteľ 2.0 s LPG chod na tri valce a hlášku katalyzátora – podozrenie padlo na netesnosť LPG, zapaľovanie alebo znečistené vstrekovače, preto pri obhliadke skús studený štart.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Citroën C5 (2000–2007): Pohodlí na pátou",
+      "url": "https://www.auto.cz/citroen-c5-2000-2007-pohodli-na-patou-1938"
+     },
+     {
+      "nazov": "denik.cz – Autoojetina Citroën C5",
+      "url": "https://www.denik.cz/auto/autoojetinacitroenc520090803/"
+     },
+     {
+      "nazov": "cars.cz – recenzia majiteľa C5 2.0 / 100 kW s LPG",
+      "url": "https://www.cars.cz/autorecenze/auta/Citroen/C5/Recenze-Citroen-C5-Dobre-auto-pro-profesionalni-a-1418289329052222.html"
+     },
+     {
+      "nazov": "c5club.cz – problém s motorom 2.0i 16V s LPG",
+      "url": "https://www.c5club.cz/diskuze/motor-prevodovka-vyfukovy-system/659238-problem-s-motorem-2-0i-16v-s-lpg/2/"
+     },
+     {
+      "nazov": "c5club.cz – LPG 1.8 16V vs. 2.0 16V",
+      "url": "https://www.c5club.cz/diskuze/ostatni-technicka-diskuze/2490025-lpg-1-8-16v-vs-2-0-16v/2/"
+     },
+     {
+      "nazov": "c5club.cz – LHM alebo LDS",
+      "url": "https://www.c5club.cz/diskuze/hydraulika-rizeni-brzdy/2366032-lhm-alebo-lds-lds!!!/"
+     },
+     {
+      "nazov": "tipcars.sk – fórum Citroën C5 ako ojazdené",
+      "url": "https://www.tipcars.sk/forum/citroen-c5/citroen-c5-jaka-je-druha-generace-jako-ojetina-117280.html"
+     },
+     {
+      "nazov": "peugeot-club.com – Citroën C5, otázky všetkého druhu",
+      "url": "https://www.peugeot-club.com/topic/96796-citroen-c5-dotazy-vseho-druhu/"
+     },
+     {
+      "nazov": "auto-swiat.pl – ojazdený Citroën C5",
+      "url": "https://www.auto-swiat.pl/uzywane/citroen-c5-kraweznikow-sie-nie-boi/b3yd7k4"
+     },
+     {
+      "nazov": "zr.ru – Citroën C5 I: poruchy a životnosť hydrauliky",
+      "url": "https://www.zr.ru/content/articles/598270-citroen-c5-podemnaya-sila/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EW10J4",
+      "url": "https://mymotorlist.com/engines/peugeot/ew10j4/"
+     }
+    ],
+    "aktualizovane": "2026-12-21"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "citroen-c5-1",
+    "nazov": "Citroën C5 I (pred faceliftom)",
+    "generacia": "1. generácia pred faceliftom, 2000–2004 (facelift koncom roku 2004)",
+    "karoseria": "5-dverový liftback / kombi (Break)",
+    "benzin": [
+     {
+      "motor": "1.8 16V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "EW7J4 (6FZ)",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 16V",
+      "kw": 100,
+      "ps": 136,
+      "kod": "EW10J4 (RFN)",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.0 HPi 16V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "EW10D (RLZ)",
+      "rozvody": "remeň",
+      "pozn": "priamy vstrek benzínu, koniec výroby približne 2002–2003",
+      "tento": true
+     },
+     {
+      "motor": "3.0 V6 24V",
+      "kw": 152,
+      "ps": 207,
+      "kod": "ES9J4S (XFX)",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "2.0 HDi (90, 109 a 110 k), 2.2 HDi (136 k)",
+    "podobne": "Nástupca Citroënu Xantia. Motor 2.0 16V (EW10J4) aj v Peugeot 206, 307, 406 a 407 a v Citroën Xsara, Xsara Picasso a C4.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – C5 I 2.0 16V 136 k (RFN) a zoznam motorov",
+      "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-2.0i-16v-136hp-15303"
+     },
+     {
+      "nazov": "auto-data.net – C5 I 1.8 16V 116 k (6FZ)",
+      "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-1.8i-16v-116hp-15301"
+     },
+     {
+      "nazov": "auto-data.net – C5 I 2.0 HPi 140 k (RLZ)",
+      "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-2.0-hpi-140hp-15316"
+     },
+     {
+      "nazov": "auto-data.net – C5 I 3.0 V6 207 k (XFX)",
+      "url": "https://www.auto-data.net/pl/citroen-c5-i-phase-i-2000-3.0i-v6-207hp-15310"
+     },
+     {
+      "nazov": "auto.cz – Citroën C5 (2000–2007): výkony v kW a facelift",
+      "url": "https://www.auto.cz/citroen-c5-2000-2007-pohodli-na-patou-1938"
+     },
+     {
+      "nazov": "wikipedia – Citroën C5 (karosérie, výkony)",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C5"
+     },
+     {
+      "nazov": "cararac.com – rozvodové remene C5 podľa kódu motora",
+      "url": "https://cararac.com/timing-belts/citroen/c5.html"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EW10J4 (remeň, v ktorých autách je)",
+      "url": "https://mymotorlist.com/engines/peugeot/ew10j4/"
+     },
+     {
+      "nazov": "auto-swiat.pl – ojazdený Citroën C5 (motory, koniec HPi)",
+      "url": "https://www.auto-swiat.pl/uzywane/citroen-c5-kraweznikow-sie-nie-boi/b3yd7k4"
+     }
+    ],
+    "motor": "Jeden z týchto: 2.0 16V 100 kW, 2.0 HPi 16V 103 kW",
+    "motor_isty": false,
+    "urcenie": "podľa názvu a roku z inzerátu",
+    "poznamka": null
+   },
    "vyhody_inzerat": [
     "LPG zapísané v technickom preukaze",
     "Blízko Bratislavy"
    ],
    "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-21T09:34:02+00:00",
+   "prvy_krat": "2026-12-21T13:49:34+00:00",
    "nove": true,
    "foto_lokal": [],
    "nahlad": null,
    "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-198604027",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198604027/hyundai-i20-12i-benzin-55kw.php",
+   "nazov": "Hyundai i20 1.2i benzín + LPG",
+   "cena": 899,
+   "miesto": "Košice",
+   "psc": "040 01",
+   "popis_kratky": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\r\n\r\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\r\nZákladné informácie:\r\nrok výroby: 2010\r\nNajazdené: 290 000 km\r\nPalivo: benz ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/2/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/3/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/4/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/5/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/6/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/7/027/198604027.jpg?t=1797852374"
+   ],
+   "datum": "17.12.2026",
+   "top": false,
+   "kategoria": "hyundai",
+   "popis": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\nZákladné informácie:\nrok výroby: 2010\nNajazdené: 290 000 km\nPalivo: benzín + plyn\nSTK/EK platná do 06/2027\nÚsporná a spoľahlivá motorizácia\nVýbava:\nPosilňovač riadenia\nElektrické okná\nManuálna klimatizácia\nCentrálne zamykanie na diaľkové ovládanie\nCertifikované tónované fólie\nAuto je vhodné na každodenné jazdenie, ideálne aj ako nenáročné a úsporné vozidlo do mesta.\nviac info na tč: 0940 369 797\nKošice-železniky",
+   "predajca": "i20",
+   "lat": 48.722396,
+   "lon": 21.251593,
+   "videlo": 694,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-21T13:49:34+00:00",
+   "rok": 2010,
+   "km": 290000,
+   "motor": "1.2",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": "06/2027",
+   "ek": "06/2027",
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "hyundai i20",
+   "km_od_ba": 400,
+   "farba": "oranzova",
+   "model": {
+    "model": "Hyundai i20 / Getz / Accent, Kia Rio",
+    "vyhody": [
+     "Spoľahlivé motory",
+     "Lacné diely"
+    ],
+    "nevyhody": [
+     "Getz/Accent: korózia prahov a podbehov",
+     "Slabšia výbava"
+    ],
+    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 zdieľa motory s ix20/Venga.",
+    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný.",
+    "lpg": "Bežne s LPG bez problémov."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (06/2027)",
+    "Klimatizácia"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 400 km cesta"
+   ],
+   "prvy_krat": "2026-12-21T13:49:34+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198604027/01.jpg",
+    "foto/bazos-198604027/02.jpg",
+    "foto/bazos-198604027/03.jpg",
+    "foto/bazos-198604027/04.jpg",
+    "foto/bazos-198604027/05.jpg",
+    "foto/bazos-198604027/06.jpg",
+    "foto/bazos-198604027/07.jpg"
+   ],
+   "nahlad": "foto/bazos-198604027/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198604027/01.jpg"
   },
   {
    "id": "bazos-198694603",
@@ -4749,7 +4973,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 45,
+  "trvanie_s": 51,
   "stiahnute_stranky": 20,
   "zdroje": [
    {
@@ -4757,7 +4981,7 @@
     "ok": true,
     "inzeraty": 183,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 25
+    "najdene": 26
    },
    {
     "nazov": "Autobazar.sk",
@@ -4870,6 +5094,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198450188/motor-19-tdi-typ-arl-110kw-top-stav-komplet.php",
     "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Audi A6 C5 2.4 V6 Quattro Lpg A/T",
+    "cena": 699,
+    "miesto": "Prešov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198723869/audi-a6-c5-24-v6-quattro-lpg-at.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Ford focus 1.6 LPG",
@@ -5062,14 +5294,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198616202/skoda-octavia-lpg.php",
     "dovod": "nechcený model (octavia)"
-   },
-   {
-    "nazov": "KIA sportage 2.0l benzín 104kw benzín LPG",
-    "cena": 1999,
-    "miesto": "Veľký Krtíš",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198604437/kia-sportage-20l-benzin-104kw-benzin-lpg.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Mazda cx7",
@@ -6260,7 +6484,7 @@
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
    "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 2,
   "modely_bez_info": []
  }
 }
