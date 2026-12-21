@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-21T19:42:38+00:00",
+ "aktualizovane": "2026-12-21T21:56:23+00:00",
  "auta": [
   {
    "id": "bazos-198733647",
@@ -47,8 +47,169 @@
    "model_kluc": "bmw radu",
    "km_od_ba": 455,
    "farba": "cervena",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "BMW radu 5 E39",
+    "vyhody": [
+     "Radový šesťvalec 2.0 (M52) je tichý a kultivovaný, rozvody reťazou",
+     "Pohodlné a stabilné auto na diaľnicu",
+     "Nehavarovaná karoséria podľa auto.cz takmer nehrdzavie",
+     "Radové šesťvalce E39 znášajú LPG dobre"
+    ],
+    "nevyhody": [
+     "2.0 je na veľké auto slabší – majitelia na fórach ho považujú za málo pružný",
+     "Spotreba benzínu okolo 9–11 l/100 km",
+     "Veľa kusov je po nehode, s nejasnou históriou a veľmi vysokým nájazdom",
+     "Drahšia údržba – veľa dielov na starých kusoch je opotrebovaných"
+    ],
+    "poruchy": [
+     "Chladenie: termostat a jeho plastové teleso, chladič, viskospojka ventilátora, expanzná nádobka; pôvodné M52 mali vodnú pumpu s plastovým obežným kolesom – prehriatie môže poškodiť hliníkový motor",
+     "M52 do jesene 1998: valce s povrchom Nikasil – pri palive s vyšším obsahom síry opotrebenie valcov, spotreba oleja a pokles kompresie",
+     "Hydraulické zdvíhadlá potrebujú kvalitný olej a dodržané intervaly",
+     "Podvozok: predné ramená a čapy vŕzgajú a opotrebujú sa, uloženie zadnej nápravnice treba meniť každých pár rokov; hliníkové diely nemajú rady výtlky",
+     "Upchatý odtok vody pod ľavým peľovým filtrom (pri posilňovači bŕzd) môže pustiť vodu do sania a zničiť motor",
+     "Elektrika: displeje budíkov strácajú pixely, kontrolka airbagu (konektor v sedadle spolujazdca), matnúce svetlomety",
+     "Korózia: brzdové trubky nad nádržou, okolie hrdla nádrže a kapota"
+    ],
+    "diely": "M52B20 je aj v BMW 320i E36; motory a veľa dielov chladenia sú spoločné s radom 3 E36/E46. Na podvozok sa odporúčajú zosilnené ramená (Meyle, Lemförder).",
+    "fora": "Na tipcars fóre majitelia chvália komfort, ale 2.0 neodporúčajú pre malú pružnosť – radšej 2.5 alebo 2.8. Auto.cz považuje M52 za spoľahlivý, no kusy bývajú veľmi najazdené a podvozok málokedy v poriadku; autocentrum.pl varuje pred zlými cestami kvôli hliníkovému podvozku.",
+    "lpg": "Podľa autocentrum.pl radové šesťvalce LPG znášajú dobre a majitelia E39 hlásia aj 100 000+ km na plyn bez problémov (recenzie sú hlavne pre 2.2 a 2.8, pre 2.0 M52 som konkrétne skúsenosti nenašiel). Dôležitý je dobrý stav motora a kvalitná sekvenčná montáž.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – BMW 5 E39 (1995–2003): Malá revoluce v Mnichově",
+      "url": "https://www.auto.cz/bmw-5-e39-1995-2003-mala-revoluce-v-mnichove-80928"
+     },
+     {
+      "nazov": "auto.cz – Ojeté šestiválce BMW M52TU a M54",
+      "url": "https://www.auto.cz/ojete-sestivalce-bmw-m52tu-a-m54-jsou-tim-nejlepsim-od-bmw-128925"
+     },
+     {
+      "nazov": "autocentrum.pl – BMW 5 E39 poradnik kupującego",
+      "url": "https://www.autocentrum.pl/publikacje/porady/bmw-serii-5-e39-1995-2004-poradnik-kupujacego/"
+     },
+     {
+      "nazov": "autocentrum.pl – opinie LPG BMW serii 5",
+      "url": "https://www.autocentrum.pl/opinie-lpg/bmw/seria-5/"
+     },
+     {
+      "nazov": "Honest John Classics – BMW 5 E39 buying guide",
+      "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
+     },
+     {
+      "nazov": "tipcars.com fórum – BMW rady 5 E39",
+      "url": "https://www.tipcars.com/forum/bmw-rada-5/bmw-rady-5-e39-36291.html"
+     }
+    ],
+    "aktualizovane": "2026-12-22"
+   },
+   "vseobecne": {
+    "id": "bmw-5-e39",
+    "nazov": "BMW radu 5 (E39)",
+    "generacia": "1995–2004 (facelift 2000; sedan do 2003, Touring do 2004)",
+    "karoseria": "sedan, kombi (Touring)",
+    "benzin": [
+     {
+      "motor": "2.0 R6 (520i)",
+      "kw": 110,
+      "ps": 150,
+      "kod": "M52B20 (od jesene 1998 M52TU)",
+      "rozvody": "reťaz",
+      "pozn": "do faceliftu 2000; M52 do jesene 1998 mal valce s povrchom Nikasil, M52TU liatinové vložky a dvojitý VANOS",
+      "tento": true
+     },
+     {
+      "motor": "2.2 R6 (520i)",
+      "kw": 125,
+      "ps": 170,
+      "kod": "M54B22",
+      "rozvody": "reťaz",
+      "pozn": "po facelifte (od 2000)"
+     },
+     {
+      "motor": "2.5 R6 (523i)",
+      "kw": 125,
+      "ps": 170,
+      "kod": "M52B25 (od jesene 1998 M52TU)",
+      "rozvody": "reťaz",
+      "pozn": "do faceliftu 2000"
+     },
+     {
+      "motor": "2.5 R6 (525i)",
+      "kw": 141,
+      "ps": 192,
+      "kod": "M54B25",
+      "rozvody": "reťaz",
+      "pozn": "po facelifte (od 2000)"
+     },
+     {
+      "motor": "2.8 R6 (528i)",
+      "kw": 142,
+      "ps": 193,
+      "kod": "M52B28 (od jesene 1998 M52TU)",
+      "rozvody": "reťaz",
+      "pozn": "do faceliftu 2000"
+     },
+     {
+      "motor": "3.0 R6 (530i)",
+      "kw": 170,
+      "ps": 231,
+      "kod": "M54B30",
+      "rozvody": "reťaz",
+      "pozn": "po facelifte (od 2000)"
+     },
+     {
+      "motor": "3.5 V8 (535i)",
+      "kw": 180,
+      "ps": 245,
+      "kod": "M62",
+      "pozn": "existovala aj verzia s 235 k"
+     },
+     {
+      "motor": "4.4 V8 (540i)",
+      "kw": 210,
+      "ps": 286,
+      "kod": "M62B44"
+     },
+     {
+      "motor": "4.9 V8 (M5)",
+      "kw": 294,
+      "ps": 400,
+      "kod": "S62B50",
+      "pozn": "1998–2003"
+     }
+    ],
+    "nafta": "525tds, 520d, 530d",
+    "podobne": "Motor M52B20 bol aj v BMW 320i E36; šesťvalce M52/M54 a veľa dielov chladenia a rozvodov sú spoločné s BMW radu 3 E36/E46.",
+    "zdroje": [
+     {
+      "nazov": "Wikipedia – BMW 5 Series (E39)",
+      "url": "https://en.wikipedia.org/wiki/BMW_E39"
+     },
+     {
+      "nazov": "auto-data.net – BMW 5 E39 520i 150 k (M52B20)",
+      "url": "https://www.auto-data.net/en/bmw-5-series-e39-520i-150hp-9630"
+     },
+     {
+      "nazov": "engine-specs.net – BMW M52B20",
+      "url": "https://www.engine-specs.net/bmw/m52b20.html"
+     },
+     {
+      "nazov": "auto.cz – Ojeté šestiválce BMW M52TU a M54",
+      "url": "https://www.auto.cz/ojete-sestivalce-bmw-m52tu-a-m54-jsou-tim-nejlepsim-od-bmw-128925"
+     },
+     {
+      "nazov": "unixnerd.co.uk – BMW M50/M52/M54 (rozvody reťazou)",
+      "url": "https://www.unixnerd.co.uk/m50.html"
+     },
+     {
+      "nazov": "autocentrum.pl – BMW 5 E39 poradnik kupującego",
+      "url": "https://www.autocentrum.pl/publikacje/porady/bmw-serii-5-e39-1995-2004-poradnik-kupujacego/"
+     }
+    ],
+    "motor": "2.0 R6 (520i) – 110 kW (≈ 150 k), kód M52B20 (od jesene 1998 M52TU)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (E39 520i, rok 1997, 2.0 110 kW) a fotky – sedan pred faceliftom",
+    "poznamka": "Rok 1997 znamená pôvodný M52B20 (na M52TU sa prešlo na jeseň 1998). M52 mal valce s povrchom Nikasil – pri 334 000 km over kompresiu a spotrebu oleja. Rozvody sú reťazou; „menené rozvody“ z inzerátu si nechaj vysvetliť (reťaz, napínač?)."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
     "Veľa najazdené (334 000 km)",
@@ -71,8 +232,7 @@
     "foto/bazos-198733647/11.jpg"
    ],
    "nahlad": "foto/bazos-198733647/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198733647/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198731447",
@@ -260,8 +420,7 @@
     "foto/bazos-198731447/05.jpg"
    ],
    "nahlad": "foto/bazos-198731447/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198731447/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198718017",
@@ -513,17 +672,106 @@
     "model": "Hyundai i20 / Getz / Accent, Kia Rio",
     "vyhody": [
      "Spoľahlivé motory",
-     "Lacné diely"
+     "Lacné diely",
+     "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
+     "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
+     "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP"
     ],
     "nevyhody": [
      "Getz/Accent: korózia prahov a podbehov",
-     "Slabšia výbava"
+     "Slabšia výbava",
+     "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
+     "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie"
     ],
-    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 zdieľa motory s ix20/Venga.",
-    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný.",
-    "lpg": "Bežne s LPG bez problémov."
+    "poruchy": [
+     "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
+     "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
+     "i20: motorčeky stieračov a sťahovačky okien",
+     "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče"
+    ],
+    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio.",
+    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
+    "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Hyundai i20: niezłe auto, ale koroduje",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+     },
+     {
+      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+      "url": "https://www.auto.cz/test-hyundai-i20-1987"
+     },
+     {
+      "nazov": "autocentrum.pl – opinie LPG Hyundai i20",
+      "url": "https://www.autocentrum.pl/opinie-lpg/hyundai/i20/"
+     },
+     {
+      "nazov": "autohled.cz – Hyundai i20 1. generácia",
+      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+     }
+    ],
+    "aktualizovane": "2026-12-22"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "hyundai-i20-pb",
+    "nazov": "Hyundai i20 (PB) pred faceliftom",
+    "generacia": "1. generácia, 2008–2012 (facelift 2012, výroba do 2014)",
+    "karoseria": "hatchback 3- a 5-dverový",
+    "benzin": [
+     {
+      "motor": "1.2 Kappa (1248 cm³)",
+      "kw": 57,
+      "ps": 78,
+      "kod": "G4LA",
+      "rozvody": "reťaz",
+      "pozn": "aj verzia s LPG z výroby (na plyn 54 kW); po facelifte 63 kW",
+      "tento": true
+     },
+     {
+      "motor": "1.4 CVVT",
+      "kw": 74,
+      "ps": 100,
+      "kod": "G4FA",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 CVVT",
+      "kw": 93,
+      "ps": 126,
+      "kod": "G4FC",
+      "rozvody": "reťaz",
+      "pozn": "len pred faceliftom, zriedkavý"
+     }
+    ],
+    "nafta": "1.4 CRDi, 1.6 CRDi",
+    "podobne": "Motor 1.2 G4LA je aj v Hyundai i10 a Kia Picanto/Rio; 1.4 a 1.6 Gamma sú aj v Hyundai ix20 / Kia Venga.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Hyundai i20 I (PB) 1.2 78 k (G4LA)",
+      "url": "https://www.auto-data.net/en/hyundai-i20-i-pb-1.2-78hp-13926"
+     },
+     {
+      "nazov": "autohled.cz – Hyundai i20 1. generácia (motory a výkony)",
+      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Hyundai i20 (PB)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+     },
+     {
+      "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC)",
+      "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
+     },
+     {
+      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+      "url": "https://www.auto.cz/test-hyundai-i20-1987"
+     }
+    ],
+    "motor": "1.2 Kappa (1248 cm³) – 57 kW (≈ 78 k), kód G4LA",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2010, 1.2) a fotky – i20 1. generácie (PB) pred faceliftom",
+    "poznamka": "Výkon v inzeráte nie je; 1.2 mal pred faceliftom 57 kW (78 k) – over v TP. Či je LPG z výroby alebo dodatočné, sa z inzerátu nedá zistiť."
+   },
    "vyhody_inzerat": [
     "Platná STK (06/2027)",
     "Klimatizácia"
@@ -5233,8 +5481,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 45,
-  "stiahnute_stranky": 20,
+  "trvanie_s": 37,
+  "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -5246,7 +5494,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 16,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -5268,23 +5516,21 @@
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 36,
    "mimo Slovenska": 30,
-   "nie je auto (diely/dopyt)": 25,
+   "nie je auto (diely/dopyt)": 24,
    "nie je auto (kategória pneumatiky)": 17,
    "nechcený model (octavia)": 8,
-   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
    "bez ceny / dohodou": 7,
-   "karoséria SUV": 4,
+   "nechcený model (renault)": 6,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
    "nie je auto (kategória tuning)": 3,
    "nechcený model (dacia)": 2,
-   "nechcený model (focus 1.6)": 2,
    "nechcený model (clk)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
+   "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
    "nechcený model (vaz)": 1,
@@ -5296,7 +5542,9 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1
+   "nie je auto (kategória nahradnidily)": 1,
+   "nie je auto (kategória nahradnidilyuzitkova)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -5701,7 +5949,7 @@
    },
    {
     "nazov": "Predám Citroën C4 1,6 benzín+lpg 88kw",
-    "cena": 900,
+    "cena": 800,
     "miesto": "Michalovce",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197931612/predam-citroen-c4-16-benzinlpg-88kw.php",
@@ -6004,6 +6252,14 @@
     "dovod": "nechcený model (passat)"
    },
    {
+    "nazov": "Suv michelin crossclimate 2 celoročne pneumatiky 235/60 r18",
+    "cena": 425,
+    "miesto": "Piešťany",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198735918/suv-michelin-crossclimate-2-celorocne-pneumatiky-23560-r18.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
     "nazov": "BMW 750i / Activehybrid 7 OEM kompletný výfuk od zvodov",
     "cena": 1599,
     "miesto": "Košice",
@@ -6130,14 +6386,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198583927/vw-tiguan-ii-20-tdi-4x4-dsg-r-line-webasto-358685.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Suv celoročne pneumatiky 235/60 r18 michelin CrossClimate 2",
-    "cena": 425,
-    "miesto": "Piešťany",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198583217/suv-celorocne-pneumatiky-23560-r18-michelin-crossclimate-2.php",
-    "dovod": "nie je auto (diely/dopyt)"
    },
    {
     "nazov": "Pirelli Scorpion 235/50 R20 Elect Seal Inside",
@@ -6532,20 +6780,20 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Nabíjačka automobilová MOREK 11kW 3.8\" LCD, WiFi, LAN, RFID",
-    "cena": 350,
-    "miesto": "Zvolen",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197349788/nabijacka-automobilova-morek-11kw-38-lcd-wifi-lan-rfid.php",
-    "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
     "nazov": "Letné pneu Elroq, Enyaq",
     "cena": 300,
     "miesto": "Malacky",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197344774/letne-pneu-elroq-enyaq.php",
     "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Predam zimne kolesa BARUM Polaris6 R16 na Alu diskoch DEZENT",
+    "cena": 300,
+    "miesto": "Šaľa",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197338445/predam-zimne-kolesa-na-alu-diskoch.php",
+    "dovod": "nie je auto (kategória nahradnidilyuzitkova)"
    },
    {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
@@ -6586,62 +6834,6 @@
     "zdroj": "Autobazar.sk",
     "url": "https://www.autobazar.sk/28477283/skoda-fabia-combi-1-2mpi-51kw-lpg/",
     "dovod": "nechcený model (fabia combi)"
-   },
-   {
-    "nazov": "Ford Focus 1.6 16V LPG, nová STK",
-    "cena": 1500,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28473107/ford-focus-1-6-16v-lpg-nova-stk/",
-    "dovod": "nechcený model (focus 1.6)"
-   },
-   {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
    },
    {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
@@ -6726,11 +6918,11 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
-   "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 2,
-  "modely_bez_info": [
-   "BMW radu 5 E39 520i, 1997, benzin 2.0 (110 kW) a LPG"
-  ]
+  "nove_teraz": 0,
+  "modely_bez_info": []
  }
 }
