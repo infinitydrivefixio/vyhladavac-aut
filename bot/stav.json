@@ -56,7 +56,9 @@
   "bazos-198733647": "2026-12-21T19:42:31+00:00",
   "bazos-198731447": "2026-12-21T19:42:31+00:00",
   "bazos-198743601": "2026-12-22T08:44:31+00:00",
-  "bazos-198741541": "2026-12-22T08:44:31+00:00"
+  "bazos-198741541": "2026-12-22T08:44:31+00:00",
+  "bazos-198748123": "2026-12-22T13:56:38+00:00",
+  "bazos-198750831": "2026-12-22T13:56:38+00:00"
  },
  "detaily": {
   "bazos-198354386": {
@@ -2388,16 +2390,121 @@
    "videlo": 52,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
    "stiahnute": "2026-12-22T08:44:31+00:00"
+  },
+  "bazos-198748123": {
+   "nazov": "Fabia2 1.2i lpg",
+   "kategoria": "skoda",
+   "popis": "Predám Škodu Fabiu2 1.2i LPG.r.v.2010.platnost nádrže 2030.dovoz.motor začal ísť na bielo.mechanika ok.mensia korozia.vybava:centrál cd.el.okna.klima.bud na diely alebo opravu.viac info po tel.Len volať",
+   "fotky": [
+    "https://www.bazos.sk/img/1/123/198748123.jpg?t=1797932733",
+    "https://www.bazos.sk/img/2/123/198748123.jpg?t=1797932733",
+    "https://www.bazos.sk/img/3/123/198748123.jpg?t=1797932733",
+    "https://www.bazos.sk/img/4/123/198748123.jpg?t=1797932733",
+    "https://www.bazos.sk/img/5/123/198748123.jpg?t=1797932733",
+    "https://www.bazos.sk/img/6/123/198748123.jpg?t=1797932733",
+    "https://www.bazos.sk/img/7/123/198748123.jpg?t=1797932733",
+    "https://www.bazos.sk/img/8/123/198748123.jpg?t=1797932733"
+   ],
+   "predajca": "Fabia2",
+   "lat": 49.481045,
+   "lon": 18.79204,
+   "psc": "023 12",
+   "miesto": "Čadca",
+   "cena": 500,
+   "videlo": 86,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-22T13:56:33+00:00"
+  },
+  "bazos-198750831": {
+   "nazov": "BMW E46 320D 110kw",
+   "kategoria": "bmw",
+   "popis": "Predám spoľahlivé BMW E46 320d s overeným dieselovým motorom 110 kW (M47N) a manuálnou prevodovkou. Auto je vhodné na každodenné dochádzanie aj dlhšie trasy.\n• Rok výroby: 2003\n• Nájazd: 430 xxx km\n• Prevodovka: manuál\n• STK/EK: 29.09.2027\nVýbava: klimatizácia, elektrické okná, centrálne zamykanie, palubný počítač.\nStav: Pravidelne menený olej a filtre v aute je momentálne hybridná turbína. Vzhľadom na vek a kilometre má kozmetické nedostatky.\nViac info tel. č.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/831/198750831.jpg?t=1797937912",
+    "https://www.bazos.sk/img/2/831/198750831.jpg?t=1797937912",
+    "https://www.bazos.sk/img/3/831/198750831.jpg?t=1797937912",
+    "https://www.bazos.sk/img/4/831/198750831.jpg?t=1797937912"
+   ],
+   "predajca": "Sebastián",
+   "lat": 48.806356,
+   "lon": 19.643888,
+   "psc": "977 01",
+   "miesto": "Brezno",
+   "cena": 1950,
+   "videlo": 106,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-22T13:56:35+00:00"
+  },
+  "bazos-198751786": {
+   "nazov": "O.Z. Racing Ultraleggera 5x114,3 R20",
+   "kategoria": "pneumatiky",
+   "popis": "Prodám letní sadu alu kola, disky, ráfky, originální litou sadu, elektrony originální disky od výrobce OZ Racing vrcholný model Ultraleggera v rozměrech:\n5x114,3\nR20 8.5J\nET35 středová díra 67mm\nPneumatiky\nPirelli Pzero\n245/35/20 4mm / na sezonu\nDisky jsou rovné, nejsou svařované.\nV minulosti neodborně lakované na černou, původní barva stříbrná.\nMohu zařídit typový list.\nVizualizace na Váš vůz zdarma.\nOsobní odběr Vsetín, Brno, Dubnica n. V.\nMožné zaslat kurýrem po celé ČR (500kč-1000kč)\nSedí na:\nMazda CX-5, CX-7 a CX-9, Honda CR-V, Toyota RAV4 a Highlander, Hyundai Santa Fe, Tucson a ix35, Kia Sorento a Sportage, Nissan Qashqai, X-Trail a Murano, Mitsubishi Outlander, Lexus RX a NX, Infiniti FX, QX50 a QX70, Renault Koleos, Kadjar a Austral nebo starší Jeep Compass a Cherokee. V případě použití nižšího profilu pneumatik lze tato kola obout i na velké sedany, kombi a elektromobily jako Tesla Model 3 a Model Y, Mazda 6, Toyota Camry, Honda Accord, Nissan 350Z a 370Z, Lexus GS, ES a LS, Hyundai i40 a Genesis, Kia Optima a Stinger, Renault Talisman, Espace V a Laguna III, nebo Ford Mustang",
+   "fotky": [
+    "https://www.bazos.sk/img/1/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/2/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/3/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/4/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/5/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/6/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/7/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/8/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/9/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/10/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/11/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/12/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/13/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/14/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/15/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/16/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/17/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/18/786/198751786.jpg?t=1797939850",
+    "https://www.bazos.sk/img/19/786/198751786.jpg?t=1797939850"
+   ],
+   "predajca": "RimSpec.eu",
+   "lat": 48.958299,
+   "lon": 18.168941,
+   "psc": "018 41",
+   "miesto": "Ilava",
+   "cena": 1300,
+   "videlo": 61,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-22T13:56:37+00:00"
+  },
+  "bazos-198749205": {
+   "nazov": "BRIDGESTONE TURANZA 6 235/55 R19 LETNÉ",
+   "kategoria": "pneumatiky",
+   "popis": "▶️PREDÁM 4KS LETNÝCH PNEUMATÍK ZNAČKY BRIDGESTONE TURANZA 6\n▶️4 KS\n▶️LETNÉ\n▶️BRIDGESTONE TURANZA 6 XL\n▶️VHODNÉ NA ELEKTROMOBIL\n▶️ROZMER 235/55 R19\n▶️2X DOT 1126, 2X DOT 0325\n▶️DEZÉN 6-6,5 MM\n▶️NEPOŠKODENÉ\n▶️POVODNÁ CENA CEZ 600 EUR\n❎INTERNÉ ČÍSLO 23\nLEN VOLAŤ ☎️0902 321 023 ☎️",
+   "fotky": [
+    "https://www.bazos.sk/img/1/205/198749205.jpg",
+    "https://www.bazos.sk/img/2/205/198749205.jpg",
+    "https://www.bazos.sk/img/3/205/198749205.jpg",
+    "https://www.bazos.sk/img/4/205/198749205.jpg",
+    "https://www.bazos.sk/img/5/205/198749205.jpg",
+    "https://www.bazos.sk/img/6/205/198749205.jpg",
+    "https://www.bazos.sk/img/7/205/198749205.jpg",
+    "https://www.bazos.sk/img/8/205/198749205.jpg",
+    "https://www.bazos.sk/img/9/205/198749205.jpg",
+    "https://www.bazos.sk/img/10/205/198749205.jpg"
+   ],
+   "predajca": "Car Well 0902 321 023",
+   "lat": 48.219292,
+   "lon": 18.601148,
+   "psc": "934 01",
+   "miesto": "Levice",
+   "cena": 400,
+   "videlo": 25,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-22T13:56:38+00:00"
   }
  },
  "vyradene": {
   "bazos-198586810": [
    "cena je len záloha/splátka",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:33+00:00"
   ],
   "bazos-198529789": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:33+00:00"
   ],
   "bazos-198524337": [
    "veľké auto / SUV / kombi / dodávka",
@@ -2405,15 +2512,15 @@
   ],
   "bazos-198410618": [
    "nie je auto (kategória voziky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:33+00:00"
   ],
   "bazos-197665114": [
    "nie je auto (kategória karavany)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:33+00:00"
   ],
   "bazos-198650344": [
    "nie je auto (kategória tuning)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198646827": [
    "nie je auto (kategória pneumatiky)",
@@ -2421,19 +2528,19 @@
   ],
   "bazos-198624910": [
    "nie je auto (kategória tuning)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198575337": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198568389": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198563943": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198531647": [
    "nie je auto (kategória nahradnidily)",
@@ -2441,7 +2548,7 @@
   ],
   "bazos-198531646": [
    "nie je auto (kategória nahradnidily)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198463018": [
    "nie je auto (kategória tuning)",
@@ -2453,7 +2560,7 @@
   ],
   "bazos-198431877": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198109094": [
    "nie je auto (kategória pneumatiky)",
@@ -2465,27 +2572,27 @@
   ],
   "bazos-197163396": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197027417": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197027416": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-196967412": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-198646145": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-198632130": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-198152963": [
    "nie je auto (kategória pneumatiky)",
@@ -2497,11 +2604,11 @@
   ],
   "bazos-198562475": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-198037479": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197891936": [
    "nie je auto (kategória pneumatiky)",
@@ -2509,15 +2616,15 @@
   ],
   "bazos-198420671": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-198303373": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-198256364": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-198231956": [
    "nie je auto (kategória pneumatiky)",
@@ -2525,27 +2632,27 @@
   ],
   "bazos-197853071": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197846410": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197775794": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197710122": [
    "nie je auto (kategória tuning)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197650636": [
    "nie je auto (kategória prislusenstvo)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-197344774": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "autobazarsk-28189860": [
    "karoséria Combi",
@@ -2553,7 +2660,7 @@
   ],
   "autobazarsk-25976936": [
    "karoséria Combi",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
   ],
   "bazos-198570438": [
    "veľké auto / SUV / kombi / dodávka",
@@ -2561,19 +2668,19 @@
   ],
   "bazos-197675545": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:33+00:00"
   ],
   "bazos-198683608": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:33+00:00"
   ],
   "bazos-198688160": [
    "veľké auto / SUV / kombi / dodávka",
-   "2026-12-22T08:44:29+00:00"
+   "2026-12-22T13:56:33+00:00"
   ],
   "bazos-198706472": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:35+00:00"
   ],
   "bazos-197338445": [
    "nie je auto (kategória nahradnidilyuzitkova)",
@@ -2581,7 +2688,15 @@
   ],
   "bazos-198738257": [
    "nie je auto (kategória pneumatiky)",
-   "2026-12-22T08:44:31+00:00"
+   "2026-12-22T13:56:38+00:00"
+  ],
+  "bazos-198751786": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-22T13:56:37+00:00"
+  ],
+  "bazos-198749205": [
+   "nie je auto (kategória pneumatiky)",
+   "2026-12-22T13:56:38+00:00"
   ]
  },
  "prehlady": [
