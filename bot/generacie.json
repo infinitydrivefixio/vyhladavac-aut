@@ -1760,5 +1760,92 @@
     "url": "https://mymotorlist.com/engines/volkswagen/ea153/aet/"
    }
   ]
+ },
+ {
+  "id": "bmw-3-e46-fl",
+  "vzor": "(?<![a-z0-9])e46(?![0-9])|bmw\\W+(rad[a-z]*\\W+)?3(?![0-9])|bmw\\W+3[1-3][0-9](i|d|xi|xd)?(?![0-9a-z])",
+  "nevzor": "(?<![a-z0-9])(e21|e30|e36|e90|e91|e92|e93|f30|f31|g20|g21)(?![0-9])|compact|coupe|kupe|cabrio|kabrio|(?<![a-z0-9])3[1-3][0-9](ci|cd|ti|td)(?![a-z0-9])|(?<![a-z0-9])m3(?![a-z0-9])",
+  "rok_od": 2001,
+  "rok_do": 2005,
+  "nazov": "BMW radu 3 (E46) po facelifte",
+  "generacia": "facelift sedanu a Touringu 09/2001, výroba do 2005 (autá z 2001 môžu byť ešte pred faceliftom)",
+  "karoseria": "sedan, kombi (Touring); Compact, kupé a kabriolet majú vlastné verzie",
+  "benzin": [
+   {
+    "motor": "1.8 (316i) N42",
+    "kw": 85,
+    "ps": 116,
+    "kod": "N42B18",
+    "rozvody": "reťaz",
+    "pozn": "2001–2004, Valvetronic"
+   },
+   {
+    "motor": "1.8 (316i) N46",
+    "kw": 85,
+    "ps": 116,
+    "kod": "N46B18",
+    "rozvody": "reťaz",
+    "pozn": "2004–2005, nástupca N42B18"
+   },
+   {
+    "motor": "2.0 (318i)",
+    "kw": 105,
+    "ps": 143,
+    "kod": "N42B20",
+    "rozvody": "reťaz",
+    "pozn": "2001–2004, Valvetronic; v posledných rokoch výroby ho nahradil N46B20 – ten som pri E46 sedane/Touringu s istotou neoveril, over v TP"
+   },
+   {
+    "motor": "2.2 R6 (320i)",
+    "kw": 125,
+    "ps": 170,
+    "kod": "M54B22",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "2.5 R6 (325i)",
+    "kw": 141,
+    "ps": 192,
+    "kod": "M54B25",
+    "rozvody": "reťaz",
+    "pozn": "aj 325xi s pohonom 4x4"
+   },
+   {
+    "motor": "3.0 R6 (330i)",
+    "kw": 170,
+    "ps": 231,
+    "kod": "M54B30",
+    "rozvody": "reťaz",
+    "pozn": "aj 330xi s pohonom 4x4"
+   }
+  ],
+  "nafta": "318d (85 kW), 320d M47TU (110 kW / 150 k, 2001–2005), 330d (135 kW, od 2003 M57TU 150 kW)",
+  "podobne": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW radu 5 E39 po facelifte (520i/525i/530i). Väčšina dielov je spoločná aj s E46 pred faceliftom.",
+  "zdroje": [
+   {
+    "nazov": "Wikipedia (handwiki) – BMW 3 Series (E46): motory a roky výroby",
+    "url": "https://handwiki.org/wiki/Engineering:BMW_3_Series_(E46)"
+   },
+   {
+    "nazov": "auto-data.net – BMW 3 Touring (E46, facelift 2001) 320d 150 k",
+    "url": "https://www.auto-data.net/en/bmw-3-series-touring-e46-facelift-2001-320d-150hp-10010"
+   },
+   {
+    "nazov": "BMW Group Classic – 318i Touring (E46): N42, 105 kW",
+    "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1017-1.bmw-318i-touring-e46.html"
+   },
+   {
+    "nazov": "Wikiwand – BMW N42 (N42B18 / N42B20 v E46)",
+    "url": "https://www.wikiwand.com/en/articles/BMW_N42"
+   },
+   {
+    "nazov": "Wikiwand – BMW N46 (N46B18 85 kW, 2004)",
+    "url": "https://wikiwand.com/en/articles/BMW_N46"
+   },
+   {
+    "nazov": "auto.cz – Ojeté BMW E46 Compact: motory N42/N46/M54/M47, všetky s reťazou",
+    "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
+   }
+  ]
  }
 ]

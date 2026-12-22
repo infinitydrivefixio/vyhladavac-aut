@@ -1433,5 +1433,66 @@
    }
   ],
   "aktualizovane": "2026-12-22"
+ },
+ {
+  "vzor": "(?<![a-z0-9])e46(?![0-9])",
+  "model": "BMW radu 3 E46",
+  "vyhody": [
+   "Výborné jazdné vlastnosti, pohon zadných kolies",
+   "Šesťvalce M54 (320i/325i/330i) sú kultivované a pružné",
+   "318i 2.0 (143 k) majitelia na fórach odporúčajú ako najrozumnejší štvorvalec – okolo 7,5 l benzínu",
+   "320d (110 kW) je úsporný, okolo 6 l nafty",
+   "Veľa dielov a servisov, Compact a predfaceliftové E46 majú väčšinu dielov rovnakú"
+  ],
+  "nevyhody": [
+   "Diely a práca sú drahšie ako pri Škode či VW, štvorvalec N42 je zle prístupný",
+   "Plastové diely chladenia (nádržka, príruby, vodná pumpa) vydržia zhruba 100 tis. km",
+   "Štvorvalce N42/N46 majú slabšie rozvody – reťaz môže potrebovať opravu aj okolo 100 tis. km",
+   "Hrdza na lemoch zadných blatníkov a na prahoch",
+   "Veľa kusov má veľmi vysoký nájazd a nejasnú históriu – overiť rok výroby podľa VIN"
+  ],
+  "poruchy": [
+   "Praskanie úchytov zadnej nápravnice v podlahe kufra – klepanie vzadu pri rozjazde a brzdení; pozrieť zospodu, či sa už zvárali alebo spevňovali",
+   "N42/N46 (316i/318i): reťaz, napínač a vodiace lišty (chrastenie pár sekúnd po studenom štarte), krokový motorček Valvetronicu, úniky oleja (veko ventilov, filter a chladič oleja) a vákua",
+   "M54 (320i/325i/330i): VANOS (slabší ťah, chrčanie za studena), upchaté odvetranie kľukovej skrine – spotreba alebo únik oleja, chrastiaca klapka DISA v sání",
+   "320d M47: vírivé klapky v sání – pri starších verziách sa môžu odlomiť a zničiť motor (dajú sa vymontovať); ďalej turbo a vstrekovače",
+   "Chladenie: nádržka, chladič, vodná pumpa, hadice, na starších kusoch viskospojka ventilátora",
+   "Predná náprava: guľové čapy a silentbloky ramien",
+   "Elektrika: kontrolka airbagu (snímač obsadenia sedadla spolujazdca), regulátor ventilátora kúrenia, centrálne zamykanie, plastové úchyty sťahovačiek okien"
+  ],
+  "diely": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW 5 E39 po facelifte. Väčšina podvozku a karosérie je spoločná s E46 pred faceliftom.",
+  "fora": "Na českom fóre tipcars majitelia 318i 2.0 píšu o spotrebe 7–8 l, spoľahlivom chode pri výmene oleja každých 10 tis. km a skôr drobných únikoch oleja a vody; radia občas motor vytočiť a sviečky meniť skôr (cca 60 tis. km). Šesťvalce chvália za kultivovanosť. Auto.cz radí meniť olej častejšie, ako ukazuje palubný počítač, kvôli reťazi. Cebia radí pozrieť auto na zdviháku a porovnať rok výroby z VIN s inzerátom.",
+  "lpg": "Na českom fóre majitelia píšu, že šesťvalec s LPG problém nemá, len na plyne míňa viac a najlepšie ide na benzín. Pri štvorvalcoch N42/N46 s Valvetronicom treba skúsenú dielňu – na poľskom fóre elektroda sa po prestavbe riešia chybové hlásenia zmesi, väčšinou kvôli zlej montáži alebo nastaveniu. Chcieť doklad o montáži a platnú revíziu nádrže.",
+  "zdroje": [
+   {
+    "nazov": "Cebia – průvodce BMW E46 (závady, na čo sa pozrieť)",
+    "url": "https://www.cebia.cz/pruvodce/bmw-e46"
+   },
+   {
+    "nazov": "auto.cz – Ojeté BMW E46 Compact (2000–2004)",
+    "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
+   },
+   {
+    "nazov": "autohled.cz – BMW řada 3 E46",
+    "url": "https://www.autohled.cz/wiki/bmw/3er-reihe/e46-1998/"
+   },
+   {
+    "nazov": "tipcars.com fórum – štvorvalec 318i do E46",
+    "url": "https://www.tipcars.com/forum/bmw-rada-3/doporucime-ctyrvalec-318i-do-rady-e46-84489.html"
+   },
+   {
+    "nazov": "tipcars.com fórum – výber motora E46",
+    "url": "https://www.tipcars.com/forum/bmw-rada-3/bmw-e46-vyber-motoru-100849.html"
+   },
+   {
+    "nazov": "elektroda.com – LPG na motore N46 Valvetronic (chyby po prestavbe)",
+    "url": "https://www.elektroda.com/rtvforum/topic3390070.html"
+   },
+   {
+    "nazov": "unixnerd.co.uk – BMW E46 problems and common faults",
+    "url": "https://www.unixnerd.co.uk/e46problems.html"
+   }
+  ],
+  "aktualizovane": "2026-12-23"
  }
 ]
