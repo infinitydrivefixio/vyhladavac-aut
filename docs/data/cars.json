@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-22T13:56:44+00:00",
+ "aktualizovane": "2026-12-22T16:32:43+00:00",
  "auta": [
   {
    "id": "bazos-198748123",
@@ -182,8 +182,7 @@
     "foto/bazos-198748123/08.jpg"
    ],
    "nahlad": "foto/bazos-198748123/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198748123/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198750831",
@@ -240,8 +239,7 @@
     "foto/bazos-198750831/04.jpg"
    ],
    "nahlad": "foto/bazos-198750831/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198750831/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198743601",
@@ -5970,8 +5968,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 47,
-  "stiahnute_stranky": 22,
+  "trvanie_s": 42,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -6003,8 +6001,8 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 35,
-   "mimo Slovenska": 31,
+   "veľké auto / SUV / kombi / dodávka": 34,
+   "mimo Slovenska": 32,
    "nie je auto (diely/dopyt)": 23,
    "nie je auto (kategória pneumatiky)": 18,
    "nechcený model (octavia)": 8,
@@ -6100,6 +6098,14 @@
     "dovod": "mimo Slovenska"
    },
    {
+    "nazov": "Škoda Octavia LPG",
+    "cena": 1300,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198757516/skoda-octavia-lpg.php",
+    "dovod": "nechcený model (octavia)"
+   },
+   {
     "nazov": "Citroen Berlingo 1.6i 16V 80kW LPG klima STK 11/2028 2007",
     "cena": 1900,
     "miesto": "Česká republika",
@@ -6138,14 +6144,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198698251/ford-focus-16-lpg.php",
     "dovod": "nechcený model (focus 1.6)"
-   },
-   {
-    "nazov": "Predam oktaviu 1.6 lpg 2009",
-    "cena": 1550,
-    "miesto": "Žilina",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198694437/predam-oktaviu-16-lpg-2009.php",
-    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Ford Focus 2.0 benzín LPG",
@@ -6500,14 +6498,6 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
-    "nazov": "Lincoln navigator 5.4",
-    "cena": 1200,
-    "miesto": "Martin",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197534262/lincoln-navigator-54.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
     "nazov": "Mercedes ML 320 benzín+LPG",
     "cena": 1700,
     "miesto": "Česká republika",
@@ -6722,6 +6712,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198347923/vw-passat-variant-20-tdi-4x4-dsg-highline-117601.php",
     "dovod": "nechcený model (passat)"
+   },
+   {
+    "nazov": "CITROËN C3, 2014, 222 tis. km",
+    "cena": 1230,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198755702/citroen-c3-2014-222-tis-km.php",
+    "dovod": "mimo Slovenska"
    },
    {
     "nazov": "Suv michelin crossclimate 2 celoročne pneumatiky 235/60 r18",
@@ -6964,14 +6962,6 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Walbox BMW 22Kw",
-    "cena": 420,
-    "miesto": "Žilina",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198431877/walbox-bmw-22kw.php",
-    "dovod": "nie je auto (kategória prislusenstvo)"
-   },
-   {
     "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
     "cena": 699,
     "miesto": "Námestovo",
@@ -7082,6 +7072,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197891936/letne-pneumatiky-bridgestone-23550-r20.php",
     "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Walbox BMW 22Kw",
+    "cena": 420,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198431877/walbox-bmw-22kw.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
    },
    {
     "nazov": "Kumho Ecsta PS71 EV 275/50 R20 113V XL, 4ks, 700 km",
@@ -7394,7 +7392,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 2,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "BMW E46 320D 110kw"
   ]
