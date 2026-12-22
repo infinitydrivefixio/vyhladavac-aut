@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-21T21:56:23+00:00",
+ "aktualizovane": "2026-12-22T02:01:23+00:00",
  "auta": [
   {
    "id": "bazos-198733647",
@@ -623,7 +623,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-21T13:49:34+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [],
    "nahlad": null,
    "foto_auta_v_inzerate": false
@@ -780,7 +780,7 @@
     "Ďaleko – cca 400 km cesta"
    ],
    "prvy_krat": "2026-12-21T13:49:34+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198604027/01.jpg",
     "foto/bazos-198604027/02.jpg",
@@ -1809,139 +1809,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-197433237",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197433237/mercedes-a-15-plyn-benzin.php",
-   "nazov": "Mercedes A 1.5 plyn benzín",
-   "cena": 800,
-   "miesto": "Liptovský Mikuláš",
-   "psc": "032 23",
-   "popis_kratky": "Predám súper autíčko na plyn treba urobiť STK a môže sa jazdiť \r\nAkurát boli dvere buchnute tak sa menili druhé motor tam je druhý nové rozvody sú tam aj oleje a brzdy nové",
-   "fotky": [
-    "https://www.bazos.sk/img/1/237/197433237.jpg",
-    "https://www.bazos.sk/img/2/237/197433237.jpg"
-   ],
-   "datum": "12.11.2026",
-   "top": false,
-   "kategoria": "mercedes",
-   "popis": "Predám súper autíčko na plyn treba urobiť STK a môže sa jazdiť\nAkurát boli dvere buchnute tak sa menili druhé motor tam je druhý nové rozvody sú tam aj oleje a brzdy nové",
-   "predajca": "Maroš",
-   "lat": 49.145716,
-   "lon": 19.514088,
-   "videlo": 608,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T11:15:32+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.5",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "mercedes a",
-   "km_od_ba": 265,
-   "farba": "zlta",
-   "model": {
-    "model": "Mercedes-Benz A-trieda",
-    "vyhody": [
-     "Malé auto s vysokým sedením",
-     "Bezpečnosť",
-     "W168: variabilný interiér – zadné sedadlá sa dajú sklopiť, posunúť aj vybrať",
-     "Dobrý výhľad a ľahké parkovanie"
-    ],
-    "nevyhody": [
-     "Drahšie diely",
-     "W168: problémy so spojkou a motorom 1.4/1.6",
-     "W168: tvrdý podvozok a citlivosť na bočný vietor"
-    ],
-    "poruchy": [
-     "W168: výmena spojky je drahá – musí sa spustiť motor s prevodovkou",
-     "W168: poloautomatická spojka (bez pedálu) často robí problémy",
-     "W168: hrkot rozvodovej reťaze alebo napínača – meniť oboje",
-     "W168: merač hmotnosti vzduchu – podľa dielenského postupu sa mení aj riadiaca jednotka, drahé",
-     "W168: klepanie prednej nápravy (uloženie stabilizátora, guľové čapy), pozrieť ramená a ložiská kolies",
-     "W168: centrálne zamykanie, imobilizér, riadiace jednotky; nepresný ukazovateľ paliva",
-     "W168: porucha ventilátora chladiča sa ľahko prehliadne – hrozí prehriatie motora",
-     "W168: mäkký lak – kamienky na kapote a prednej časti a potom hrdza; lamelové strešné okno zateká; staršie brzdové hadice"
-    ],
-    "diely": "Diely len z Mercedesu – drahšie.",
-    "fora": "Nemecké a české poradne odporúčajú hlavne A140 s úplnou servisnou históriou a manuálom; benzíny sa kazia menej ako naftové CDI. Veľa W168 sa predáva so zamlčanými chybami, preto pred kúpou dôkladná obhliadka. Majitelia chvália jednoduché opravy doma a dostupné diely.",
-    "lpg": "Áno, ale montáž zložitejšia.",
-    "zdroje": [
-     {
-      "nazov": "auto.cz – Mercedes-Benz A (1997–2004): německá bonsaj",
-      "url": "https://www.auto.cz/mercedes-benz-a-1997-2004-nemecka-bonsaj-1297"
-     },
-     {
-      "nazov": "AutoScout24 – Gebrauchtwagen-Kaufberater Mercedes A-Klasse W168",
-      "url": "https://www.autoscout24.de/informieren/testberichte/mercedes-benz/180/gebrauchtwagen-kaufberater-mercedes-a-klasse-w168-1997-2004/"
-     },
-     {
-      "nazov": "zwischengas.com – znovuobjavenie W168",
-      "url": "https://www.zwischengas.com/en/blog/2025/09/20/Zwischen-Restwagen-und-Kultobjekt-die-Wiederentdeckung-des-W168-A-Klasse-.html"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "mercedes-a-w168",
-    "nazov": "Mercedes-Benz A (W168)",
-    "generacia": "1. generácia (W168), 1997–2004",
-    "karoseria": "malé MPV / hatchback",
-    "benzin": [
-     {
-      "motor": "A140 1.4",
-      "kw": 60,
-      "ps": 82,
-      "kod": "M166.940",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "A160 1.6",
-      "kw": 75,
-      "ps": 102,
-      "kod": "M166.960",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "A190 1.9",
-      "kw": 92,
-      "ps": 125,
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "A210 2.1",
-      "kw": 103,
-      "ps": 140
-     }
-    ],
-    "nafta": "A160 CDI, A170 CDI",
-    "podobne": "Vaneo (W414) má rovnaké motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": null,
-    "motor_isty": false,
-    "urcenie": "podľa fotiek – Mercedes A 1. generácie (W168): bok karosérie, trojuholníkové okienko pri zrkadle, rovné dvere bez prelisu",
-    "poznamka": "V inzeráte je „A 1.5“, ale motor 1.5 W168 nemal (A150 je až nová A-trieda W169 od roku 2004). Na fotkách je len bok auta, no tvar zodpovedá W168 – motor bude A140 1.4 (60 kW) alebo A160 1.6 (75 kW). Over v TP; rok v inzeráte nie je."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T11:15:32+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197433237/01.jpg",
-    "foto/bazos-197433237/02.jpg"
-   ],
-   "nahlad": "foto/bazos-197433237/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "autobazareu-Amlpz0fuqrZ",
    "zdroj": "Autobazar.eu",
    "url": "https://www.autobazar.eu/detail/skoda-roomster-pojazdne-14-16v-2009-lpg-plusbenzin-212-tkm-63-kw-m5-diely-v-cene/Amlpz0fuqrZ/",
@@ -2508,7 +2375,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "21.12.2026",
+   "datum": "22.12.2026",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -2676,7 +2543,7 @@
     "https://www.bazos.sk/img/8/125/198550125.jpg?t=1797348852",
     "https://www.bazos.sk/img/9/125/198550125.jpg?t=1797348852"
    ],
-   "datum": "21.12.2026",
+   "datum": "22.12.2026",
    "top": true,
    "kategoria": "peugeot",
    "popis": "Predám PEUGEOT 307, r.v.2005, 235 000 km, objem valcov 1587 cm3 , výkon 80 kW,\nPäťrýchlostná prevodovka, benzín + LPG, TK+EK 12/2027. K autu sú zimné plášte na oceľových diskoch a letné na hliníkových. Auto je nepojazdné, má poškodenú riadiacu jednotku. Karoséria AB Hatchback 5dv, farba šedá metalíza.",
@@ -5480,16 +5347,16 @@
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 37,
-  "stiahnute_stranky": 19,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 119,
+  "stiahnute_stranky": 66,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 183,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 28
+    "inzeraty": 182,
+    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "najdene": 27
    },
    {
     "nazov": "Autobazar.sk",
@@ -5520,8 +5387,8 @@
    "nie je auto (kategória pneumatiky)": 17,
    "nechcený model (octavia)": 8,
    "nie je auto (kategória prislusenstvo)": 7,
-   "bez ceny / dohodou": 7,
    "nechcený model (renault)": 6,
+   "bez ceny / dohodou": 6,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "cena je len záloha/splátka": 3,
@@ -6193,14 +6060,6 @@
     "miesto": "Košice-okolie",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197789645/kupim.php",
-    "dovod": "bez ceny / dohodou"
-   },
-   {
-    "nazov": "Predám Fiat Seicento",
-    "cena": null,
-    "miesto": "Prievidza",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/196755661/predam-fiat-seicento.php",
     "dovod": "bez ceny / dohodou"
    },
    {
