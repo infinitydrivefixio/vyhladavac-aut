@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-22T21:50:41+00:00",
+ "aktualizovane": "2026-12-22T22:01:16+00:00",
  "auta": [
   {
    "id": "bazos-198759852",
@@ -91,8 +91,7 @@
     "foto/bazos-198759852/01.jpg"
    ],
    "nahlad": "foto/bazos-198759852/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198759852/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198758666",
@@ -325,8 +324,7 @@
     "foto/bazos-198758666/11.jpg"
    ],
    "nahlad": "foto/bazos-198758666/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198758666/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198748123",
@@ -548,8 +546,153 @@
    "model_kluc": "bmw e46",
    "km_od_ba": 255,
    "farba": "zlta",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "BMW radu 3 E46",
+    "vyhody": [
+     "Výborné jazdné vlastnosti, pohon zadných kolies",
+     "Šesťvalce M54 (320i/325i/330i) sú kultivované a pružné",
+     "318i 2.0 (143 k) majitelia na fórach odporúčajú ako najrozumnejší štvorvalec – okolo 7,5 l benzínu",
+     "320d (110 kW) je úsporný, okolo 6 l nafty",
+     "Veľa dielov a servisov, Compact a predfaceliftové E46 majú väčšinu dielov rovnakú"
+    ],
+    "nevyhody": [
+     "Diely a práca sú drahšie ako pri Škode či VW, štvorvalec N42 je zle prístupný",
+     "Plastové diely chladenia (nádržka, príruby, vodná pumpa) vydržia zhruba 100 tis. km",
+     "Štvorvalce N42/N46 majú slabšie rozvody – reťaz môže potrebovať opravu aj okolo 100 tis. km",
+     "Hrdza na lemoch zadných blatníkov a na prahoch",
+     "Veľa kusov má veľmi vysoký nájazd a nejasnú históriu – overiť rok výroby podľa VIN"
+    ],
+    "poruchy": [
+     "Praskanie úchytov zadnej nápravnice v podlahe kufra – klepanie vzadu pri rozjazde a brzdení; pozrieť zospodu, či sa už zvárali alebo spevňovali",
+     "N42/N46 (316i/318i): reťaz, napínač a vodiace lišty (chrastenie pár sekúnd po studenom štarte), krokový motorček Valvetronicu, úniky oleja (veko ventilov, filter a chladič oleja) a vákua",
+     "M54 (320i/325i/330i): VANOS (slabší ťah, chrčanie za studena), upchaté odvetranie kľukovej skrine – spotreba alebo únik oleja, chrastiaca klapka DISA v sání",
+     "320d M47: vírivé klapky v sání – pri starších verziách sa môžu odlomiť a zničiť motor (dajú sa vymontovať); ďalej turbo a vstrekovače",
+     "Chladenie: nádržka, chladič, vodná pumpa, hadice, na starších kusoch viskospojka ventilátora",
+     "Predná náprava: guľové čapy a silentbloky ramien",
+     "Elektrika: kontrolka airbagu (snímač obsadenia sedadla spolujazdca), regulátor ventilátora kúrenia, centrálne zamykanie, plastové úchyty sťahovačiek okien"
+    ],
+    "diely": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW 5 E39 po facelifte. Väčšina podvozku a karosérie je spoločná s E46 pred faceliftom.",
+    "fora": "Na českom fóre tipcars majitelia 318i 2.0 píšu o spotrebe 7–8 l, spoľahlivom chode pri výmene oleja každých 10 tis. km a skôr drobných únikoch oleja a vody; radia občas motor vytočiť a sviečky meniť skôr (cca 60 tis. km). Šesťvalce chvália za kultivovanosť. Auto.cz radí meniť olej častejšie, ako ukazuje palubný počítač, kvôli reťazi. Cebia radí pozrieť auto na zdviháku a porovnať rok výroby z VIN s inzerátom.",
+    "lpg": "Na českom fóre majitelia píšu, že šesťvalec s LPG problém nemá, len na plyne míňa viac a najlepšie ide na benzín. Pri štvorvalcoch N42/N46 s Valvetronicom treba skúsenú dielňu – na poľskom fóre elektroda sa po prestavbe riešia chybové hlásenia zmesi, väčšinou kvôli zlej montáži alebo nastaveniu. Chcieť doklad o montáži a platnú revíziu nádrže.",
+    "zdroje": [
+     {
+      "nazov": "Cebia – průvodce BMW E46 (závady, na čo sa pozrieť)",
+      "url": "https://www.cebia.cz/pruvodce/bmw-e46"
+     },
+     {
+      "nazov": "auto.cz – Ojeté BMW E46 Compact (2000–2004)",
+      "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
+     },
+     {
+      "nazov": "autohled.cz – BMW řada 3 E46",
+      "url": "https://www.autohled.cz/wiki/bmw/3er-reihe/e46-1998/"
+     },
+     {
+      "nazov": "tipcars.com fórum – štvorvalec 318i do E46",
+      "url": "https://www.tipcars.com/forum/bmw-rada-3/doporucime-ctyrvalec-318i-do-rady-e46-84489.html"
+     },
+     {
+      "nazov": "tipcars.com fórum – výber motora E46",
+      "url": "https://www.tipcars.com/forum/bmw-rada-3/bmw-e46-vyber-motoru-100849.html"
+     },
+     {
+      "nazov": "elektroda.com – LPG na motore N46 Valvetronic (chyby po prestavbe)",
+      "url": "https://www.elektroda.com/rtvforum/topic3390070.html"
+     },
+     {
+      "nazov": "unixnerd.co.uk – BMW E46 problems and common faults",
+      "url": "https://www.unixnerd.co.uk/e46problems.html"
+     }
+    ],
+    "aktualizovane": "2026-12-23"
+   },
+   "vseobecne": {
+    "id": "bmw-3-e46-fl",
+    "nazov": "BMW radu 3 (E46) po facelifte",
+    "generacia": "facelift sedanu a Touringu 09/2001, výroba do 2005 (autá z 2001 môžu byť ešte pred faceliftom)",
+    "karoseria": "sedan, kombi (Touring); Compact, kupé a kabriolet majú vlastné verzie",
+    "benzin": [
+     {
+      "motor": "1.8 (316i) N42",
+      "kw": 85,
+      "ps": 116,
+      "kod": "N42B18",
+      "rozvody": "reťaz",
+      "pozn": "2001–2004, Valvetronic"
+     },
+     {
+      "motor": "1.8 (316i) N46",
+      "kw": 85,
+      "ps": 116,
+      "kod": "N46B18",
+      "rozvody": "reťaz",
+      "pozn": "2004–2005, nástupca N42B18"
+     },
+     {
+      "motor": "2.0 (318i)",
+      "kw": 105,
+      "ps": 143,
+      "kod": "N42B20",
+      "rozvody": "reťaz",
+      "pozn": "2001–2004, Valvetronic; v posledných rokoch výroby ho nahradil N46B20 – ten som pri E46 sedane/Touringu s istotou neoveril, over v TP"
+     },
+     {
+      "motor": "2.2 R6 (320i)",
+      "kw": 125,
+      "ps": 170,
+      "kod": "M54B22",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "2.5 R6 (325i)",
+      "kw": 141,
+      "ps": 192,
+      "kod": "M54B25",
+      "rozvody": "reťaz",
+      "pozn": "aj 325xi s pohonom 4x4"
+     },
+     {
+      "motor": "3.0 R6 (330i)",
+      "kw": 170,
+      "ps": 231,
+      "kod": "M54B30",
+      "rozvody": "reťaz",
+      "pozn": "aj 330xi s pohonom 4x4"
+     }
+    ],
+    "nafta": "318d (85 kW), 320d M47TU (110 kW / 150 k, 2001–2005), 330d (135 kW, od 2003 M57TU 150 kW)",
+    "podobne": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW radu 5 E39 po facelifte (520i/525i/530i). Väčšina dielov je spoločná aj s E46 pred faceliftom.",
+    "zdroje": [
+     {
+      "nazov": "Wikipedia (handwiki) – BMW 3 Series (E46): motory a roky výroby",
+      "url": "https://handwiki.org/wiki/Engineering:BMW_3_Series_(E46)"
+     },
+     {
+      "nazov": "auto-data.net – BMW 3 Touring (E46, facelift 2001) 320d 150 k",
+      "url": "https://www.auto-data.net/en/bmw-3-series-touring-e46-facelift-2001-320d-150hp-10010"
+     },
+     {
+      "nazov": "BMW Group Classic – 318i Touring (E46): N42, 105 kW",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1017-1.bmw-318i-touring-e46.html"
+     },
+     {
+      "nazov": "Wikiwand – BMW N42 (N42B18 / N42B20 v E46)",
+      "url": "https://www.wikiwand.com/en/articles/BMW_N42"
+     },
+     {
+      "nazov": "Wikiwand – BMW N46 (N46B18 85 kW, 2004)",
+      "url": "https://wikiwand.com/en/articles/BMW_N46"
+     },
+     {
+      "nazov": "auto.cz – Ojeté BMW E46 Compact: motory N42/N46/M54/M47, všetky s reťazou",
+      "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "z inzerátu (E46 320d, 110 kW, M47N, rok 2003) a fotky – E46 Touring (kombi). Predok je upravený (neoriginálne svetlá s krúžkami, športový nárazník), takže facelift sa z fotiek nedá spoľahlivo potvrdiť; sedí však rok 2003 a 110 kW, ktoré mal 320d až od faceliftu 2001.",
+    "poznamka": "Pozor: je to NAFTA – 2.0 diesel M47TU (M47D20TU) 110 kW / 150 k, nie benzín ani hybrid. „Hybridná turbína“ v inzeráte znamená upravené turbo, nie hybridný pohon. Je to kombi (Touring). Zoznam benzínových motorov nižšie je len pre porovnanie. Pri 430 tis. km pozrieť vírivé klapky v sání, turbo, úchyty zadnej nápravy a chladenie."
+   },
    "vyhody_inzerat": [
     "Platná STK (09/2027)",
     "Klimatizácia"
@@ -6295,8 +6438,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 45,
-  "stiahnute_stranky": 21,
+  "trvanie_s": 40,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -7750,9 +7893,7 @@
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
    "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 2,
-  "modely_bez_info": [
-   "BMW E46 320D 110kw"
-  ]
+  "nove_teraz": 0,
+  "modely_bez_info": []
  }
 }
