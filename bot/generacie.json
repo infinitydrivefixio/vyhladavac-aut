@@ -48,7 +48,7 @@
     "kw": 77,
     "ps": 105,
     "kod": "BTS / CFNA",
-    "rozvody": "remeň"
+    "rozvody": "reťaz"
    }
   ],
   "nafta": "1.4 TDI, 1.9 TDI, 1.6 TDI",
@@ -57,6 +57,10 @@
    {
     "nazov": "auto-data.net – technické údaje",
     "url": "https://www.auto-data.net/"
+   },
+   {
+    "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
+    "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
    }
   ]
  },
@@ -567,7 +571,7 @@
     "kw": 77,
     "ps": 105,
     "kod": "BTS / CFNA",
-    "rozvody": "remeň"
+    "rozvody": "reťaz"
    },
    {
     "motor": "1.4 TSI RS",
@@ -582,6 +586,10 @@
    {
     "nazov": "auto-data.net – technické údaje",
     "url": "https://www.auto-data.net/"
+   },
+   {
+    "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
+    "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
    }
   ]
  },
@@ -770,7 +778,7 @@
     "kw": 77,
     "ps": 105,
     "kod": "BTS",
-    "rozvody": "remeň"
+    "rozvody": "reťaz"
    },
    {
     "motor": "1.8 T GTI",
@@ -787,6 +795,10 @@
    {
     "nazov": "auto-data.net – technické údaje",
     "url": "https://www.auto-data.net/"
+   },
+   {
+    "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
+    "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
    }
   ]
  },
@@ -1584,6 +1596,168 @@
    {
     "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
     "url": "https://www.auto.cz/test-hyundai-i20-1987"
+   }
+  ]
+ },
+ {
+  "id": "seat-cordoba-6l",
+  "vzor": "cordoba",
+  "nevzor": "vario",
+  "rok_od": 2002,
+  "rok_do": 2009,
+  "nazov": "Seat Cordoba II (6L)",
+  "generacia": "2. generácia, 2002–2009 (v Európe bez faceliftu)",
+  "karoseria": "sedan",
+  "benzin": [
+   {
+    "motor": "1.2 12V",
+    "kw": 47,
+    "ps": 64,
+    "kod": "AZQ / BME",
+    "rozvody": "reťaz",
+    "pozn": "3-valec, do 2006"
+   },
+   {
+    "motor": "1.2 12V",
+    "kw": 51,
+    "ps": 70,
+    "rozvody": "reťaz",
+    "pozn": "3-valec, od 2006"
+   },
+   {
+    "motor": "1.4 16V",
+    "kw": 55,
+    "ps": 75,
+    "kod": "BBY / BKY",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.4 16V",
+    "kw": 63,
+    "ps": 86,
+    "kod": "BXW",
+    "rozvody": "remeň",
+    "pozn": "od 2006"
+   },
+   {
+    "motor": "1.4 16V",
+    "kw": 74,
+    "ps": 100,
+    "kod": "BBZ",
+    "rozvody": "remeň",
+    "pozn": "podľa auto.cz sklon k veľkej spotrebe oleja"
+   },
+   {
+    "motor": "1.6 16V",
+    "kw": 77,
+    "ps": 105,
+    "kod": "BTS",
+    "rozvody": "reťaz",
+    "pozn": "od 2006"
+   },
+   {
+    "motor": "2.0",
+    "kw": 85,
+    "ps": 115
+   }
+  ],
+  "nafta": "1.4 TDI (3-valec), 1.9 SDI, 1.9 TDI",
+  "podobne": "Technicky rovnaký ako Seat Ibiza 6L (hatchback). Motory a väčšina podvozku sú spoločné so Škodou Fabia I/II a VW Polo 9N (platforma PQ24).",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Cordoba II 1.4 16V 75 k (BBY/BKY)",
+    "url": "https://www.auto-data.net/en/seat-cordoba-ii-1.4-16v-75hp-13411"
+   },
+   {
+    "nazov": "auto-data.net – Cordoba II 1.4 16V 100 k (BBZ)",
+    "url": "https://auto-data.net/en/seat-cordoba-ii-1.4-16v-100hp-13410"
+   },
+   {
+    "nazov": "auto-data.net – Cordoba II 1.2 12V 64 k (AZQ/BME)",
+    "url": "https://www.auto-data.net/en/seat-cordoba-ii-1.2-12v-64hp-13409"
+   },
+   {
+    "nazov": "ultimatespecs.com – Seat Cordoba II, všetky verzie",
+    "url": "https://www.ultimatespecs.com/car-specs/Seat/M315/Cordoba-II"
+   },
+   {
+    "nazov": "cochesconcadena.com – Seat Cordoba: reťaz alebo remeň",
+    "url": "https://cochesconcadena.com/en/seat/cordoba/"
+   },
+   {
+    "nazov": "Wikipedia – SEAT Córdoba (2. generácia, facelift len v Mexiku)",
+    "url": "https://www.wikiwand.com/en/articles/SEAT_Cordoba"
+   },
+   {
+    "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
+    "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
+   }
+  ]
+ },
+ {
+  "id": "vw-t4",
+  "vzor": "(?<![a-z0-9])t4(?![a-z0-9])|transporter|caravelle|multivan",
+  "nevzor": "(?<![a-z0-9])t[356](?![a-z0-9])",
+  "rok_od": 1990,
+  "rok_do": 2003,
+  "nazov": "Volkswagen Transporter T4",
+  "generacia": "4. generácia, 1990–2003 (krátka predná časť; od 1996 aj dlhá)",
+  "karoseria": "dodávka / minibus (Transporter, Caravelle, Multivan), aj Syncro 4x4",
+  "benzin": [
+   {
+    "motor": "1.8",
+    "kw": 49,
+    "ps": 66,
+    "kod": "PD",
+    "pozn": "len do 1995"
+   },
+   {
+    "motor": "2.0",
+    "kw": 62,
+    "ps": 84,
+    "kod": "AAC"
+   },
+   {
+    "motor": "2.5 (5-valec)",
+    "kw": 81,
+    "ps": 110,
+    "kod": "AAF / ACU / AEN / AEU",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.5 (5-valec)",
+    "kw": 85,
+    "ps": 115,
+    "kod": "AET / APL / AVT",
+    "rozvody": "remeň",
+    "pozn": "od 1996"
+   },
+   {
+    "motor": "2.8 VR6",
+    "kw": 103,
+    "ps": 140,
+    "kod": "AES",
+    "pozn": "od 1996"
+   }
+  ],
+  "nafta": "1.9 D, 1.9 TD, 2.4 D, 2.5 TDI",
+  "podobne": "Caravelle, Multivan a California sú ten istý T4 s inou výbavou – karoséria a mechanika sú spoločné.",
+  "zdroje": [
+   {
+    "nazov": "mecatechnic.com – motorizácie VW Transporter T4",
+    "url": "https://www.mecatechnic.com/en-GB/b-volkswagen/m-transporter-t4/motorisations"
+   },
+   {
+    "nazov": "auto-data.net – Caravelle T4 2.5 110 k Syncro (AAF/ACU)",
+    "url": "https://www.auto-data.net/en/volkswagen-caravelle-t4-long-2.5-110hp-syncro-49341"
+   },
+   {
+    "nazov": "autohints.com – VW AAF/ACU 2.5 5-valec",
+    "url": "https://www.autohints.com/volkswagen-aaf-acu-25l-110hp-inline-5-cylinder-engine-15473"
+   },
+   {
+    "nazov": "mymotorlist.com – motor VW AET (2.5, 115 k)",
+    "url": "https://mymotorlist.com/engines/volkswagen/ea153/aet/"
    }
   ]
  }

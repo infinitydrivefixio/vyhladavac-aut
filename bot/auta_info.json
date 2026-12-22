@@ -161,5 +161,15 @@
   "generacia": "skoda-roomster-5j",
   "urcenie": "z inzerátu (Roomster, 2015, 1.2 51 kW) – na fotkách Roomster po facelifte (2010+), čo s rokom sedí",
   "poznamka": "51 kW pri 1.2 zodpovedá 3-valcu 1.2 HTP 12V (reťaz); 1.2 TSI mal 63 alebo 77 kW. Rok 2015 je úplný koniec výroby – presný kód motora over v TP."
+ },
+ "bazos-198741541": {
+  "generacia": "seat-cordoba-6l",
+  "urcenie": "podľa fotiek – Cordoba II (6L) sedan, 2002–2009 (maska, zadné svetlá a palubná doska 6L)",
+  "poznamka": "Rok v inzeráte nie je. Je tam len 1.4 – Cordoba 6L mala 1.4 16V s 55 kW (75 k), 63 kW (86 k, od 2006) alebo 74 kW (100 k). Presný výkon a rok over v TP. Všetky tieto 1.4 16V majú rozvodový remeň."
+ },
+ "bazos-198743601": {
+  "generacia": "vw-t4",
+  "urcenie": "z inzerátu (T4 Syncro, rok 1998, 2.5 benzín) a fotky – T4 s krátkou prednou časťou",
+  "poznamka": "2.5 benzín (5-valec) mal v T4 81 kW (110 k) alebo 85 kW (115 k) – ktorý, over v TP. Pozor: je to dodávka / 7-miestny minibus s pohonom 4x4 (Syncro), nie hatchback."
  }
 }

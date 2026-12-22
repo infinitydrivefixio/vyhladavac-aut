@@ -179,15 +179,49 @@
   "model": "Seat Ibiza / Cordoba / Toledo",
   "vyhody": [
    "Lacné diely (koncern VW)",
-   "Športovejší vzhľad"
+   "Športovejší vzhľad",
+   "Cordoba 6L má veľký kufor (485 l)",
+   "Presné radenie a dobré jazdné vlastnosti"
   ],
   "nevyhody": [
    "Plasty v interiéri vŕzgajú",
-   "1.2 3-valec – reťaz"
+   "1.2 3-valec – reťaz",
+   "Tvrdý podvozok – na výmoľoch a priečnych nerovnostiach búcha",
+   "1.4 16V môže brať olej, najviac silnejší 74 kW (100 k)",
+   "Elektro-hydraulický posilňovač riadenia – pri poruche drahšia oprava"
   ],
   "diely": "Ibiza 6L/Cordoba = Škoda Fabia I/II, VW Polo 9N. Toledo II = Golf IV / Octavia I.",
-  "fora": "Najlepšia voľba je 1.4 16V alebo 1.6 8V.",
-  "lpg": "1.4/1.6 s LPG funguje dobre."
+  "fora": "Najlepšia voľba je 1.4 16V alebo 1.6 8V. České testy ojazdeniek (auto.cz, denik.cz) za najlepší benzín považujú 1.4 16V 55 kW – tichý a úsporný (okolo 7 l). Silnejší 1.4 16V 74 kW kritizujú pre slabý ťah v nízkych otáčkach a pálenie oleja. Poľský auto-swiat dáva 1.4 prednosť pred 1.2, hlavný problém je spotreba oleja.",
+  "lpg": "1.4/1.6 s LPG funguje dobre. 1.4 16V má hydraulické vymedzovanie vôle ventilov, čo je podľa auto.cz pre LPG najvýhodnejšie. Pred kúpou skontrolovať spotrebu oleja a doklad o výmene rozvodov.",
+  "poruchy": [
+   "1.4 16V: spotreba oleja (opotrebované piestne krúžky) – pozrieť mierku a dym z výfuku, najčastejšie pri 74 kW",
+   "1.4 16V: zapaľovacie cievky – vynechávanie, zlý voľnobeh, horšie štartovanie",
+   "1.4 16V: opotrebované hydraulické zdvíhadlá ventilov (klepanie)",
+   "Čapy predného zavesenia, tyčky stabilizátora a silentbloky ramien",
+   "Zadné ložiská kolies",
+   "Pumpa elektro-hydraulického posilňovača riadenia",
+   "Praskajúce žiarovky H7, zarosené svetlomety",
+   "Hrdzavý výfuk, zasekávanie ručnej brzdy, mechanizmy sťahovania okien, falošná kontrolka airbagu"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Seat Ibiza III (2002–2009): Španělská baculka",
+    "url": "https://www.auto.cz/seat-ibiza-iii-2002-2009-spanelska-baculka-2056"
+   },
+   {
+    "nazov": "denik.cz – Ojetina: Seat Cordoba",
+    "url": "https://www.denik.cz/auto/auto_ojetina_seat_cordoba20090825.html"
+   },
+   {
+    "nazov": "auto-swiat.pl – Seat Ibiza: 1.2 czy 1.4?",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/seat-ibiza-ktory-silnik-wybrac-12-czy-14-wiekszy-silnik-to-mniejsze-ryzyko-opinie/kymqq45"
+   },
+   {
+    "nazov": "auto.cz – Přestavby vozidel na LPG: jaké motory jsou vhodné",
+    "url": "https://www.auto.cz/lpg-prestavba-vyhoda-nevyhoda-montaz-cena"
+   }
+  ],
+  "aktualizovane": "2026-12-22"
  },
  {
   "vzor": "leon",
@@ -1353,6 +1387,49 @@
    {
     "nazov": "tipcars.com fórum – BMW rady 5 E39",
     "url": "https://www.tipcars.com/forum/bmw-rada-5/bmw-rady-5-e39-36291.html"
+   }
+  ],
+  "aktualizovane": "2026-12-22"
+ },
+ {
+  "vzor": "(?<![a-z0-9])t4(?![a-z0-9])|transporter|caravelle|multivan",
+  "model": "Volkswagen Transporter T4",
+  "vyhody": [
+   "Veľký priestor – 7 až 9 miest alebo nákladný priestor",
+   "2.5 benzín (5-valec) má povesť veľmi spoľahlivého motora",
+   "Syncro = pohon všetkých kolies"
+  ],
+  "nevyhody": [
+   "Je to dodávka / minibus, nie malé osobné auto",
+   "2.5 benzín – majitelia sa sťažujú hlavne na vysokú spotrebu",
+   "Hrdza je najväčší nepriateľ modelu",
+   "Originálne karosárske diely sú drahé, lacné náhrady bývajú nekvalitné",
+   "Nad 120 km/h hlučný"
+  ],
+  "poruchy": [
+   "Hrdza: rám čelného skla, predné blatníky, spodky dverí, prahy, podlaha v priestore pre cestujúcich, zadné dvere",
+   "2.5 benzín: zapaľovanie (rozdeľovač, palec, cievka) – zlý chod a cukanie",
+   "2.5 benzín: zanesený stabilizátor voľnobehu – nestabilný voľnobeh alebo zhasínanie",
+   "Popraskané podtlakové hadičky, praskliny výfukového zberného potrubia",
+   "Opotrebované tesnenia driekov ventilov – modrastý dym po studenom štarte",
+   "Vôľa v tiahlach radenia; automat sa prehrieva pri ťahaní prívesu",
+   "Rozvodový remeň – zistiť, kedy sa menil"
+  ],
+  "diely": "Caravelle, Multivan a California sú ten istý T4 – karoséria a mechanika sú spoločné. Mechanické diely sa zoženú, karosárske sú drahšie.",
+  "fora": "Poľský auto-swiat: najväčší problém je hrdza a vysoké nájazdy (aj 500–700 tisíc km), servisná história často chýba. Na 2.5 benzín sa majitelia sťažujú hlavne na spotrebu, inak je to odolný motor.",
+  "lpg": "LPG je pri 2.5 benzíne bežné; pri dlhodobej jazde na plyn sa môžu zanášať vstrekovače.",
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Volkswagen T4 Multivan (youngtimer)",
+    "url": "https://www.auto-swiat.pl/klasyki/youngtimer/volkswagen-t4-multivan-nie-chce-sie-zestarzec/6321g5k"
+   },
+   {
+    "nazov": "autohints.com – VW AAF/ACU 2.5 5-valec: problémy",
+    "url": "https://www.autohints.com/volkswagen-aaf-acu-25l-110hp-inline-5-cylinder-engine-15473"
+   },
+   {
+    "nazov": "mymotorlist.com – motor VW AET (2.5, 115 k)",
+    "url": "https://mymotorlist.com/engines/volkswagen/ea153/aet/"
    }
   ],
   "aktualizovane": "2026-12-22"
