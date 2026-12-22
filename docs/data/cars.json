@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-22T02:01:23+00:00",
+ "aktualizovane": "2026-12-22T05:47:44+00:00",
  "auta": [
   {
    "id": "bazos-198733647",
@@ -399,8 +399,8 @@
     ],
     "motor": "1.4 MPI 8V – 50 kW (≈ 68 k)",
     "motor_isty": true,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (Fabia 1 sedan, 2001, 1.4 MPI 50 kW) – sedí aj s fotkami (Fabia I sedan, 1. generácia)",
+    "poznamka": "Motor 1.4 MPI 8V 50 kW predajca uvádza priamo; kód motora nie je v inzeráte – over v TP. Predajca píše o poškodenom tesnení pod hlavou / hlave motora."
    },
    "vyhody_inzerat": [
     "Platná STK (03/2027)",
@@ -614,8 +614,8 @@
     ],
     "motor": "Jeden z týchto: 2.0 16V 100 kW, 2.0 HPi 16V 103 kW",
     "motor_isty": false,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (Citroën C5, 2001, 2.0 benzín) – C5 I pred faceliftom",
+    "poznamka": "Výkon v inzeráte chýba a fotky nie sú stiahnuté: môže to byť 2.0 16V 100 kW (EW10J4) alebo 2.0 HPi 103 kW s priamym vstrekom (EW10D). Neisté – kód motora a výkon over v TP."
    },
    "vyhody_inzerat": [
     "LPG zapísané v technickom preukaze",
@@ -1153,8 +1153,8 @@
     ],
     "motor": "1.2 HTP 12V – 51 kW (≈ 69 k), kód BZG / CGPA",
     "motor_isty": true,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (Roomster, 2015, 1.2 51 kW) – na fotkách Roomster po facelifte (2010+), čo s rokom sedí",
+    "poznamka": "51 kW pri 1.2 zodpovedá 3-valcu 1.2 HTP 12V (reťaz); 1.2 TSI mal 63 alebo 77 kW. Rok 2015 je úplný koniec výroby – presný kód motora over v TP."
    },
    "vyhody_inzerat": [
     "Nová LPG nádrž"
@@ -5347,15 +5347,15 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 119,
-  "stiahnute_stranky": 66,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 43,
+  "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 182,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 27
    },
    {
@@ -6383,6 +6383,14 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
+    "nazov": "Zimná sada 5x112 R19 Audi Q4 E-tron 255/50/19 a 235/55/19",
+    "cena": 499,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198738257/zimna-sada-5x112-r19-audi-q4-e-tron-2555019-a-2355519.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
     "nazov": "Letná sada VW Loen 5x112 R20 VW ID.4 a ID.5 Dvojrozmer",
     "cena": 1499,
     "miesto": "Námestovo",
@@ -6420,14 +6428,6 @@
     "miesto": "Košice-okolie",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198646145/letne-pneu-hankook-ventus-s1-evo3-ev-25545-r20-23550-r20.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
-    "nazov": "Zimná sada 5x112 R19 Audi Q4 E-tron 255/50/19 a 235/55/19",
-    "cena": 499,
-    "miesto": "Námestovo",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198152963/zimna-sada-5x112-r19-audi-q4-e-tron-2555019-a-2355519.php",
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
