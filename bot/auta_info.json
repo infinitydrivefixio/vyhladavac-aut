@@ -146,5 +146,20 @@
   "generacia": "hyundai-i20-pb",
   "urcenie": "z inzerátu (rok 2010, 1.2) a fotky – i20 1. generácie (PB) pred faceliftom",
   "poznamka": "Výkon v inzeráte nie je; 1.2 mal pred faceliftom 57 kW (78 k) – over v TP. Či je LPG z výroby alebo dodatočné, sa z inzerátu nedá zistiť."
+ },
+ "bazos-198731447": {
+  "generacia": "skoda-fabia-1",
+  "urcenie": "z inzerátu (Fabia 1 sedan, 2001, 1.4 MPI 50 kW) – sedí aj s fotkami (Fabia I sedan, 1. generácia)",
+  "poznamka": "Motor 1.4 MPI 8V 50 kW predajca uvádza priamo; kód motora nie je v inzeráte – over v TP. Predajca píše o poškodenom tesnení pod hlavou / hlave motora."
+ },
+ "bazos-198718017": {
+  "generacia": "citroen-c5-1",
+  "urcenie": "z inzerátu (Citroën C5, 2001, 2.0 benzín) – C5 I pred faceliftom",
+  "poznamka": "Výkon v inzeráte chýba a fotky nie sú stiahnuté: môže to byť 2.0 16V 100 kW (EW10J4) alebo 2.0 HPi 103 kW s priamym vstrekom (EW10D). Neisté – kód motora a výkon over v TP."
+ },
+ "bazos-198685494": {
+  "generacia": "skoda-roomster-5j",
+  "urcenie": "z inzerátu (Roomster, 2015, 1.2 51 kW) – na fotkách Roomster po facelifte (2010+), čo s rokom sedí",
+  "poznamka": "51 kW pri 1.2 zodpovedá 3-valcu 1.2 HTP 12V (reťaz); 1.2 TSI mal 63 alebo 77 kW. Rok 2015 je úplný koniec výroby – presný kód motora over v TP."
  }
 }
