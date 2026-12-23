@@ -1,6 +1,289 @@
 {
- "aktualizovane": "2026-12-23T02:01:57+00:00",
+ "aktualizovane": "2026-12-23T08:41:45+00:00",
  "auta": [
+  {
+   "id": "bazos-198772803",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198772803/skoda-fabia-12-lpg-na-plyn.php",
+   "nazov": "Škoda Fabia 1.2 LPG-NA PLYN",
+   "cena": 1900,
+   "miesto": "Nové Zámky",
+   "psc": "940 02",
+   "popis_kratky": "Predám Škoda Fabia 1.2 HTP 40KW oficiálne na lpg r.v.2003 214867km VIN:TMBPW16Y633865655\r\n\r\nVÝBAVA:Airbag,central na dialkové,servo,radio,ťažné zariadenie, lpg PLNE FUNKČNÉ!!!\r\n\r\n✅️NOVÉ CELOROČNÉ PNEUMATIKY\r\n\r\n✅️NOVÉ PREDNÉ A ZADNÉ BRDY\r\n\r\n✅️NOVÁ RUČNÁ BRZDA\r\n\r\n✅️NOVÝ OLEJ A FITRE\r\n\r\nTK,EK:11/2027\r\n\r ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/803/198772803.jpg",
+    "https://www.bazos.sk/img/2/803/198772803.jpg",
+    "https://www.bazos.sk/img/3/803/198772803.jpg",
+    "https://www.bazos.sk/img/4/803/198772803.jpg",
+    "https://www.bazos.sk/img/5/803/198772803.jpg",
+    "https://www.bazos.sk/img/6/803/198772803.jpg",
+    "https://www.bazos.sk/img/7/803/198772803.jpg",
+    "https://www.bazos.sk/img/8/803/198772803.jpg",
+    "https://www.bazos.sk/img/9/803/198772803.jpg",
+    "https://www.bazos.sk/img/10/803/198772803.jpg",
+    "https://www.bazos.sk/img/11/803/198772803.jpg",
+    "https://www.bazos.sk/img/12/803/198772803.jpg",
+    "https://www.bazos.sk/img/13/803/198772803.jpg",
+    "https://www.bazos.sk/img/14/803/198772803.jpg",
+    "https://www.bazos.sk/img/15/803/198772803.jpg",
+    "https://www.bazos.sk/img/16/803/198772803.jpg",
+    "https://www.bazos.sk/img/17/803/198772803.jpg",
+    "https://www.bazos.sk/img/18/803/198772803.jpg",
+    "https://www.bazos.sk/img/19/803/198772803.jpg"
+   ],
+   "datum": "23.12.2026",
+   "top": false,
+   "kategoria": "skoda",
+   "popis": "Predám Škoda Fabia 1.2 HTP 40KW oficiálne na LPG r.v.2003 214867km VIN:TMBPW16Y633865655\nVÝBAVA:Airbag,central na dialkové,servo,radio,ťažné zariadenie,LPG PLNE FUNKČNÉ!!!\n✅️NOVÉ CELOROČNÉ PNEUMATIKY\n✅️NOVÉ PREDNÉ A ZADNÉ BRDY\n✅️NOVÁ RUČNÁ BRZDA\n✅️NOVÝ OLEJ A FITRE\nTK,EK:11/2027\nKontakt:0905274566",
+   "predajca": "Aktuálny inzerát",
+   "lat": 47.995809,
+   "lon": 18.176923,
+   "videlo": 25,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-23T08:41:30+00:00",
+   "aj_na": [],
+   "rok": 2003,
+   "km": 214867,
+   "motor": "1.2, 40 kW",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": "11/2027",
+   "ek": "11/2027",
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "skoda fabia",
+   "km_od_ba": 105,
+   "farba": "zelena",
+   "model": {
+    "model": "Škoda Fabia I / II",
+    "vyhody": [
+     "Lacné a dostupné diely všade na Slovensku",
+     "Jednoduchá oprava, pozná ju každý servis",
+     "1.4 MPI 8V znáša LPG veľmi dobre",
+     "Tuhá karoséria a dobré jazdné vlastnosti"
+    ],
+    "nevyhody": [
+     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
+     "1.4 16V (BBY/BUD) môže papať olej",
+     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
+     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
+    ],
+    "poruchy": [
+     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
+     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
+     "1.4 16V (74 kW): vyššia spotreba oleja",
+     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
+     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
+     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
+     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
+    ],
+    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
+    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
+    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
+      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
+     },
+     {
+      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
+      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
+   },
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
+     }
+    ],
+    "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
+    "motor_isty": true,
+    "urcenie": "podľa názvu a roku z inzerátu",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (11/2027)",
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-23T08:41:31+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198772803/01.jpg",
+    "foto/bazos-198772803/02.jpg",
+    "foto/bazos-198772803/03.jpg",
+    "foto/bazos-198772803/04.jpg",
+    "foto/bazos-198772803/05.jpg",
+    "foto/bazos-198772803/06.jpg",
+    "foto/bazos-198772803/07.jpg",
+    "foto/bazos-198772803/08.jpg",
+    "foto/bazos-198772803/09.jpg",
+    "foto/bazos-198772803/10.jpg",
+    "foto/bazos-198772803/11.jpg",
+    "foto/bazos-198772803/12.jpg",
+    "foto/bazos-198772803/13.jpg",
+    "foto/bazos-198772803/14.jpg",
+    "foto/bazos-198772803/15.jpg",
+    "foto/bazos-198772803/16.jpg",
+    "foto/bazos-198772803/17.jpg",
+    "foto/bazos-198772803/18.jpg",
+    "foto/bazos-198772803/19.jpg"
+   ],
+   "nahlad": "foto/bazos-198772803/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198772803/01.jpg"
+  },
+  {
+   "id": "bazos-198766636",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198766636/predam-originalne-elektrony-toyota-auris-17.php",
+   "nazov": "Predám originálne elektróny Toyota Auris 17\"",
+   "cena": 350,
+   "miesto": "Nitra",
+   "psc": "949 01",
+   "popis_kratky": "Predám originálne elektróny Toyota Auris 17\"\r\nPredám sadu 4 originálnych hliníkových diskov Toyota, čierne s brúseným povrchom. Pochádzajú z Toyoty Auris 1.8 hybrid , rok výroby 2017. Na diskoch boli pneumatiky rozmeru 225/45 R17.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/636/198766636.jpg",
+    "https://www.bazos.sk/img/2/636/198766636.jpg",
+    "https://www.bazos.sk/img/3/636/198766636.jpg",
+    "https://www.bazos.sk/img/4/636/198766636.jpg",
+    "https://www.bazos.sk/img/5/636/198766636.jpg"
+   ],
+   "datum": "23.12.2026",
+   "top": false,
+   "kategoria": "toyota",
+   "popis": "Predám originálne elektróny Toyota Auris 17\"\nPredám sadu 4 originálnych hliníkových diskov Toyota, čierne s brúseným povrchom. Pochádzajú z Toyoty Auris 1.8 Hybrid, rok výroby 2017. Na diskoch boli pneumatiky rozmeru 225/45 R17.",
+   "predajca": "M",
+   "lat": 48.313327,
+   "lon": 18.089311,
+   "videlo": 62,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-23T08:41:31+00:00",
+   "rok": 2017,
+   "km": null,
+   "motor": "1.8",
+   "prevodovka": null,
+   "pohon": "hybrid",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": null,
+   "model_kluc": "originalne elektrony",
+   "km_od_ba": 95,
+   "farba": "zelena",
+   "model": {
+    "model": "Toyota Corolla / Auris",
+    "vyhody": [
+     "Veľmi spoľahlivé",
+     "Dobre držia hodnotu"
+    ],
+    "nevyhody": [
+     "1.4/1.6 VVT-i citlivé na LPG",
+     "Corolla 1.8 (1ZZ) môže brať olej"
+    ],
+    "diely": "Corolla E12 a Auris zdieľajú motory 1.4/1.6 VVT-i.",
+    "fora": "Spoľahlivé; pri LPG sa odporúča častejšie nastavovať ventily.",
+    "lpg": "Áno, ale s dobrou údržbou."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-23T08:41:31+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198766636/01.jpg",
+    "foto/bazos-198766636/02.jpg",
+    "foto/bazos-198766636/03.jpg",
+    "foto/bazos-198766636/04.jpg",
+    "foto/bazos-198766636/05.jpg"
+   ],
+   "nahlad": null,
+   "foto_auta_v_inzerate": true,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198766636/01.jpg"
+  },
   {
    "id": "bazos-198759852",
    "zdroj": "Bazoš.sk",
@@ -2678,7 +2961,7 @@
    "cena": 1290,
    "miesto": "KE kraj",
    "psc": null,
-   "popis_kratky": "12 Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 0... r. 2014 Manuál 5-st. 101 000 km KE kraj 1 290 € elektrické zrkadlá, airbag 4x, deaktivácia airbagov, hmlovky, palubný počítač, multifunkčný volant, klimatizácia, elektrické okná, diaľkové ovládanie zamykania, ASR, ABS, airbagy, centrálne zamykanie, ESP, imob... 19.11.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
+   "popis_kratky": "12 Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 0... r. 2014 Manuál 5-st. 101 000 km KE kraj 1 290 € elektrické zrkadlá, airbag 4x, deaktivácia airbagov, hmlovky, palubný počítač, multifunkčný volant, klimatizácia, elektrické okná, diaľkové ovládanie zamykania, ASR, ABS, airbagy, centrálne zamykanie, ESP, imob... 23.12.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/vq08RJevN_fss?st=v8K9dGwdvYZ6f3c7tvCsW5aDt7wvW-VyU9bVlK-19eM&ts=1669829768&e=0"
    ],
@@ -3393,217 +3676,6 @@
     "foto/bazos-198550125/09.jpg"
    ],
    "nahlad": "foto/bazos-198550125/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198390695",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198390695/skoda-fabia-12-lpg-na-plyn.php",
-   "nazov": "Škoda Fabia 1.2 LPG-NA PLYN",
-   "cena": 1900,
-   "miesto": "Nové Zámky",
-   "psc": "940 02",
-   "popis_kratky": "Predám Škoda Fabia 1.2 HTP 40KW oficiálne na LPG r.v.2003 214867km VIN:TMBPW16Y633865655\r\n\r\nVÝBAVA:Airbag,central na dialkové,servo,radio,ťažné zariadenie,LPG PLNE FUNKČNÉ!!!\r\n\r\n✅️NOVÉ CELOROČNÉ PNEUMATIKY\r\n\r\n✅️NOVÉ PREDNÉ A ZADNÉ BRDY\r\n\r\n✅️NOVÁ RUČNÁ BRZDA\r\n\r\n✅️NOVÝ OLEJ A FITRE\r\n\r\nTK,EK:11/2027\r\n\r ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/695/198390695.jpg",
-    "https://www.bazos.sk/img/2/695/198390695.jpg",
-    "https://www.bazos.sk/img/3/695/198390695.jpg",
-    "https://www.bazos.sk/img/4/695/198390695.jpg",
-    "https://www.bazos.sk/img/5/695/198390695.jpg",
-    "https://www.bazos.sk/img/6/695/198390695.jpg",
-    "https://www.bazos.sk/img/7/695/198390695.jpg",
-    "https://www.bazos.sk/img/8/695/198390695.jpg",
-    "https://www.bazos.sk/img/9/695/198390695.jpg",
-    "https://www.bazos.sk/img/10/695/198390695.jpg",
-    "https://www.bazos.sk/img/11/695/198390695.jpg",
-    "https://www.bazos.sk/img/12/695/198390695.jpg",
-    "https://www.bazos.sk/img/13/695/198390695.jpg",
-    "https://www.bazos.sk/img/14/695/198390695.jpg",
-    "https://www.bazos.sk/img/15/695/198390695.jpg",
-    "https://www.bazos.sk/img/16/695/198390695.jpg",
-    "https://www.bazos.sk/img/17/695/198390695.jpg",
-    "https://www.bazos.sk/img/18/695/198390695.jpg",
-    "https://www.bazos.sk/img/19/695/198390695.jpg"
-   ],
-   "datum": "10.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predám Škoda Fabia 1.2 HTP 40KW oficiálne na LPG r.v.2003 214867km VIN:TMBPW16Y633865655\nVÝBAVA:Airbag,central na dialkové,servo,radio,ťažné zariadenie,LPG PLNE FUNKČNÉ!!!\n✅️NOVÉ CELOROČNÉ PNEUMATIKY\n✅️NOVÉ PREDNÉ A ZADNÉ BRDY\n✅️NOVÁ RUČNÁ BRZDA\n✅️NOVÝ OLEJ A FITRE\nTK,EK:11/2027\nKontakt:0905274566",
-   "predajca": "Aktuálny inzerát",
-   "lat": 47.995809,
-   "lon": 18.176923,
-   "videlo": 331,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:24+00:00",
-   "rok": 2003,
-   "km": 214867,
-   "motor": "1.2, 40 kW",
-   "prevodovka": "manuál",
-   "pohon": "benzín + LPG",
-   "stk": "11/2027",
-   "ek": "11/2027",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "skoda fabia",
-   "km_od_ba": 105,
-   "farba": "zelena",
-   "model": {
-    "model": "Škoda Fabia I / II",
-    "vyhody": [
-     "Lacné a dostupné diely všade na Slovensku",
-     "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre",
-     "Tuhá karoséria a dobré jazdné vlastnosti"
-    ],
-    "nevyhody": [
-     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
-     "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
-     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
-    ],
-    "poruchy": [
-     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
-     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
-     "1.4 16V (74 kW): vyššia spotreba oleja",
-     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
-     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
-     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
-     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
-    ],
-    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
-    "zdroje": [
-     {
-      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
-      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
-     },
-     {
-      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
-      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "skoda-fabia-1",
-    "nazov": "Škoda Fabia I (6Y)",
-    "generacia": "1. generácia (6Y), 1999–2007",
-    "karoseria": "hatchback / sedan / combi",
-    "benzin": [
-     {
-      "motor": "1.0 MPI 8V",
-      "kw": 37,
-      "ps": 50
-     },
-     {
-      "motor": "1.2 HTP 6V",
-      "kw": 40,
-      "ps": 54,
-      "kod": "AWY / BMD",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 47,
-      "ps": 64,
-      "kod": "AZQ / BME",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 44,
-      "ps": 60
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 50,
-      "ps": 68
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 55,
-      "ps": 75,
-      "kod": "AUA / BBY",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 59,
-      "ps": 80,
-      "kod": "BUD",
-      "rozvody": "remeň",
-      "pozn": "od 2006 (po facelifte)"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 74,
-      "ps": 101,
-      "kod": "AUB / BBZ",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "2.0 8V",
-      "kw": 85,
-      "ps": 116,
-      "kod": "AZL / BBX"
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
-    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     },
-     {
-      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
-      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
-     },
-     {
-      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
-      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
-     }
-    ],
-    "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (rok 2003, 1.2 HTP 40 kW)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Platná STK (11/2027)",
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198390695/01.jpg",
-    "foto/bazos-198390695/02.jpg",
-    "foto/bazos-198390695/03.jpg",
-    "foto/bazos-198390695/04.jpg",
-    "foto/bazos-198390695/05.jpg",
-    "foto/bazos-198390695/06.jpg",
-    "foto/bazos-198390695/07.jpg",
-    "foto/bazos-198390695/08.jpg",
-    "foto/bazos-198390695/09.jpg",
-    "foto/bazos-198390695/10.jpg",
-    "foto/bazos-198390695/11.jpg",
-    "foto/bazos-198390695/12.jpg",
-    "foto/bazos-198390695/13.jpg",
-    "foto/bazos-198390695/14.jpg",
-    "foto/bazos-198390695/15.jpg",
-    "foto/bazos-198390695/16.jpg",
-    "foto/bazos-198390695/17.jpg",
-    "foto/bazos-198390695/18.jpg",
-    "foto/bazos-198390695/19.jpg"
-   ],
-   "nahlad": "foto/bazos-198390695/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -5922,21 +5994,21 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 130,
-  "stiahnute_stranky": 66,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 59,
+  "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 181,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
-    "najdene": 30
+    "inzeraty": 180,
+    "poznamka": "6 hľadaných výrazov, 14 strán",
+    "najdene": 31
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 15,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -5957,20 +6029,22 @@
   ],
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 34,
-   "mimo Slovenska": 30,
-   "nie je auto (diely/dopyt)": 22,
+   "mimo Slovenska": 29,
+   "nie je auto (diely/dopyt)": 21,
    "nie je auto (kategória pneumatiky)": 18,
    "nechcený model (octavia)": 8,
+   "nechcený model (renault)": 7,
    "nie je auto (kategória prislusenstvo)": 7,
-   "nechcený model (renault)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 4,
+   "karoséria SUV": 4,
    "nechcený model (c-max)": 3,
    "nechcený model (fabia combi)": 3,
    "nechcený model (passat)": 3,
    "nie je auto (kategória tuning)": 3,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -5984,8 +6058,7 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nie je auto (kategória nahradnidily)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -6202,14 +6275,6 @@
     "miesto": "Česká republika",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198294738/motor-19-tdi-85kw-typ-auy-191000km.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Motor 1,2 44kw Typ: CGP top stav komplet",
-    "cena": 704,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198294891/motor-12-44kw-typ-cgp-top-stav-komplet.php",
     "dovod": "mimo Slovenska"
    },
    {
@@ -6893,14 +6958,6 @@
     "dovod": "nechcený model (passat)"
    },
    {
-    "nazov": "Zimné pneumatiky 205/55 R16 + disky-4ks",
-    "cena": 800,
-    "miesto": "Nitra",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198452438/zimne-pneumatiky-disky.php",
-    "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
     "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
     "cena": 699,
     "miesto": "Námestovo",
@@ -7237,6 +7294,54 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -7327,11 +7432,9 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse za posledných 24 hodín neposlal žiadne auto – ani cez formulár, ani e-mailom (v tabuľke je len testovací záznam).",
-   "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 2,
   "modely_bez_info": []
  }
 }
