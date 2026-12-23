@@ -1,6 +1,153 @@
 {
- "aktualizovane": "2026-12-23T14:00:43+00:00",
+ "aktualizovane": "2026-12-23T16:23:01+00:00",
  "auta": [
+  {
+   "id": "bazos-197855372",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/197855372/skoda-roomster-lpg.php",
+   "nazov": "Škoda Roomster LPG",
+   "cena": 1700,
+   "miesto": "Žarnovica",
+   "psc": "966 81",
+   "popis_kratky": "Predám Škodu Roomster Scout, rocník 2009, stk a ek platné do 7/2027, najazdené 260 000 km, po ciastocnej GO motora, komplet nové brzdy, tlmice, pruziny, katalizator\r\nAuto momentálne nepojazdne, treba spravit rozvody",
+   "fotky": [
+    "https://www.bazos.sk/obrazky/empty.gif"
+   ],
+   "datum": "23.12.2026",
+   "top": true,
+   "kategoria": "skoda",
+   "popis": "Predám Škodu Roomster Scout, rocník 2009, stk a ek platné do 7/2027, najazdené 260 000 km, po ciastocnej GO motora, komplet nové brzdy, tlmice, pruziny, katalizator\nAuto momentálne nepojazdne, treba spravit rozvody",
+   "predajca": "J",
+   "lat": 48.488361,
+   "lon": 18.707795,
+   "videlo": 354,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-23T16:22:59+00:00",
+   "rok": 2009,
+   "km": 260000,
+   "motor": null,
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "07/2027",
+   "ek": "07/2027",
+   "zavady": [
+    "nepojazdné",
+    "uvedené chyby (pozri popis)"
+   ],
+   "pohlavie": null,
+   "model_kluc": "skoda roomster",
+   "km_od_ba": 160,
+   "farba": "zlta",
+   "model": {
+    "model": "Škoda Roomster",
+    "vyhody": [
+     "Priestranná, ale malá",
+     "Diely spoločné s Fabiou II",
+     "Variabilné zadné sedadlá VarioFlex a veľký kufor",
+     "Podvozok sa opravuje lacno a ľahko"
+    ],
+    "nevyhody": [
+     "1.2 HTP slabý s reťazou",
+     "Väčšia spotreba ako Fabia",
+     "1.4 16V je ťahavý až vo vyšších otáčkach, reálne okolo 7 l/100 km",
+     "Citlivý na bočný vietor, len 5-stupňové prevodovky"
+    ],
+    "poruchy": [
+     "1.4 16V: rozvodový remeň meniť zhruba každých 90 000 km, ideálne aj s vodnou pumpou",
+     "1.4 16V: občas cievky a nerovnomerný chod – väčšinou to vyriešil update softvéru",
+     "Opotrebované silentbloky predných ramien, klepajúce tyčky stabilizátora, vôľa v uložení zadnej nápravy",
+     "Korózia zadného dielu výfuku"
+    ],
+    "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
+    "fora": "Autojournal v teste ojazdenky chváli priestor, ovládanie a ľahké opravy podvozku; z benzínov je 1.4 16V lepšia voľba ako 3-valec 1.2 HTP, ktorému vyčítajú spoľahlivosť.",
+    "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily.",
+    "zdroje": [
+     {
+      "nazov": "autojournal.cz – Test ojetiny Škoda Roomster",
+      "url": "https://www.autojournal.cz/test-ojetiny-skoda-roomster/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": {
+    "id": "skoda-roomster-5j",
+    "nazov": "Škoda Roomster (5J)",
+    "generacia": "1. generácia, 2006–2015",
+    "karoseria": "malé MPV",
+    "benzin": [
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 51,
+      "ps": 69,
+      "kod": "BZG / CGPA",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 TSI",
+      "kw": 63,
+      "ps": 86,
+      "kod": "CBZA",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 TSI",
+      "kw": 77,
+      "ps": 105,
+      "kod": "CBZB",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 63,
+      "ps": 86,
+      "kod": "BXW / CGGB",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 77,
+      "ps": 105,
+      "kod": "BTS / CFNA",
+      "rozvody": "reťaz"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 TDI, 1.6 TDI",
+    "podobne": "Fabia II má rovnakú prednú časť, motory aj väčšinu podvozku.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
+      "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "podľa názvu a roku z inzerátu",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (07/2027)"
+   ],
+   "nevyhody_inzerat": [
+    "Nepojazdné",
+    "Uvedené chyby (pozri popis)"
+   ],
+   "prvy_krat": "2026-12-23T16:22:59+00:00",
+   "nove": true,
+   "foto_lokal": [],
+   "nahlad": null,
+   "foto_auta_v_inzerate": false
+  },
   {
    "id": "bazos-198779754",
    "zdroj": "Bazoš.sk",
@@ -102,8 +249,7 @@
     "foto/bazos-198779754/11.jpg"
    ],
    "nahlad": "foto/bazos-198779754/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198779754/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198776740",
@@ -5429,174 +5575,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-197310667",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197310667/kia-ceed.php",
-   "nazov": "Kia Ceed benzín+LPG",
-   "cena": 1500,
-   "miesto": "Lučenec",
-   "psc": "984 01",
-   "popis_kratky": "Ponúkam na predaj úsporné vozidlo KIA cee'd s benzínovým motorom v kombinácii s pohonom na LPG, čo zaručuje mimoriadne nízke náklady na vozenie. Vozidlo je registrované v kategórii N1.\r\nZákladné údaje o vozidle:\r\n• Značka a model: KIA cee'd (ED)\r\n• Dátum prvej evidencie: 24.07.2009\r\n• Palivo: BENZÍN ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/2/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/3/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/4/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/5/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/6/667/197310667.jpg?t=1795605311"
-   ],
-   "datum": "8.11.2026",
-   "top": false,
-   "kategoria": "kia",
-   "popis": "Ponúkam na predaj úsporné vozidlo KIA cee'd s benzínovým motorom v kombinácii s pohonom na LPG, čo zaručuje mimoriadne nízke náklady na vozenie. Vozidlo je registrované v kategórii N1.\nZákladné údaje o vozidle:\n• Značka a model: KIA cee'd (ED)\n• Dátum prvej evidencie: 24.07.2009\n• Palivo: BENZÍN + LPG\n• Objem motora: 1396 cm³ (1.4 CVVT)\n• Výkon: 77,20 kW\n• Farba: Červená\n• Kategória vozidla: N1\n• Evidenčné číslo (ŠPZ): LC165DN\nStav vozidla & Veľký servis:\n• STK a EK platná do: 29.10.2027 (vozidlo čerstvo po kontrole, plne spôsobilé)\n• LPG systém: Nová plynová nádrž menená v roku 2025 (platná na 10 rokov, bez starostí a investícií).\n• Čerstvý servis (09/2026): Novo vymenená kompletná spojka a nové tlmiče (auto je pevné, nápravy nebúchajú, spojka zaberá perfektne).\n• Extra: Na oknách sú aplikované kvalitné autofólie Hanita Coatings s oficiálnym certifikátom / osvedčením.\nAuto sa nachádza priamo v Lučenci, kde je možná aj osobná obhliadka. Vďaka novej plynovej nádrži a čerstvému servisu spojky a tlmičov je auto úplne bez nutných počiatočných investícií – len sadnúť a jazdiť.",
-   "predajca": "Jela",
-   "lat": 48.32986,
-   "lon": 19.663735,
-   "videlo": 1422,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:58+00:00",
-   "rok": 2009,
-   "km": null,
-   "motor": "1.4, 77 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "10/2027",
-   "ek": "10/2027",
-   "zavady": [],
-   "pohlavie": "žena",
-   "model_kluc": "kia ceed",
-   "km_od_ba": 245,
-   "farba": "zlta",
-   "model": {
-    "model": "Hyundai i30 / Kia cee'd",
-    "vyhody": [
-     "Dobrá výbava",
-     "Spoľahlivé",
-     "1.4 CVVT (G4FA) má rozvodovú reťaz – žiadna pravidelná výmena remeňa",
-     "Diely podvozku (silentbloky, čapy ramien, tyčky stabilizátora) sú lacné a ľahko sa menia"
-    ],
-    "nevyhody": [
-     "Podvozok: na nemeckej STK (TÜV) padá pre opotrebované uloženia náprav asi 7× častejšie ako priemerné auto",
-     "Ručná brzda a okolo 7 rokov aj brzdy a brzdové kotúče často neprejdú STK",
-     "Autá pred faceliftom (do 2009) mali slabší lak – odlupuje sa lak, lokálna hrdza na piatych dverách",
-     "1.4 je pri vyšších otáčkach hlučný a s plným autom slabší"
-    ],
-    "poruchy": [
-     "Natiahnutá rozvodová reťaz alebo napínač – rachot po studenom štarte; ADAC hlási problémy s reťazou hlavne pri autách 2008–2009, mechanici to pripisujú zanedbaným výmenám oleja",
-     "Palivové čerpadlo (ADAC: hlavne 2009–2010), vybitá batéria, vlhké sviečky (2007–2010)",
-     "Silentbloky a čapy predných ramien, tyčky stabilizátora; po rokoch aj poloosi",
-     "Elektrické okná, zamŕzajúce rádio, presakujúce tesnenia dverí, matnejúce svetlomety",
-     "Občas presakovanie oleja medzi motorom a prevodovkou"
-    ],
-    "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
-    "fora": "1.4 CVVT je najmenej problémový. Mechanik z autorizovaného servisu (Auto Świat) hovorí, že benzínové motory Gamma sú vydarené, ale citlivé na zanedbaný servis a lacný olej – radí meniť olej každých 15 tis. km, inak hrozí drahá oprava napínača reťaze. Auto Świat aj otomoto.pl píšu, že poruchy prvej generácie sú väčšinou drobné a lacné.",
-    "lpg": "1.4 s LPG OK. Motor 1.4 G4FA nemá hydraulické zdvíhadlá – na LPG treba pravidelne kontrolovať vôľu ventilov (autohints.com radí každých 40–50 tis. km), inak hrozí prepálenie ventilov. Na poľských fórach (elektroda.pl) chvália kvalitne namontované kity (napr. STAG); problémy bývajú hlavne pri zlej montáži.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Kia cee'd I: Koreańczyk godny europejskim rywalom",
-      "url": "https://www.auto-swiat.pl/uzywane/kia-ceed-i-koreanczyk-godny-europejskim-rywalom/syfxp6r"
-     },
-     {
-      "nazov": "otomoto.pl – Kia Ceed I: bezawaryjne i oszczędne auto",
-      "url": "https://www.otomoto.pl/news/kia-ceed-i-bezawaryjne-i-oszczedne-auto"
-     },
-     {
-      "nazov": "web.de – Kia Ceed Gebrauchtwagencheck (TÜV, ADAC)",
-      "url": "https://web.de/magazine/auto/kia-ceed-gebrauchtwagencheck-32774508"
-     },
-     {
-      "nazov": "auto-swiat.pl – mechanik z ASO o motoroch Kia a Hyundai",
-      "url": "https://www.auto-swiat.pl/porady/wszystko-o-silniku/silniki-w-kiach-i-hyundaiach-sa-trwale-czy-sie-sypia-rozkrecilismy-je-do-ostatniej/bcb8k3k"
-     },
-     {
-      "nazov": "autohints.com – motor Hyundai G4FA 1.4",
-      "url": "https://www.autohints.com/hyundai-g4fa-14l-109hp-inline-4-cylinder-engine-6799"
-     },
-     {
-      "nazov": "elektroda.pl – fórum: LPG v Kia cee'd",
-      "url": "https://www.elektroda.pl/rtvforum/topic2783250.html"
-     }
-    ],
-    "aktualizovane": "2026-12-20"
-   },
-   "vseobecne": {
-    "id": "kia-ceed-ed",
-    "nazov": "Kia cee'd (ED)",
-    "generacia": "1. generácia (ED), 2006–2012, facelift 2009",
-    "karoseria": "hatchback / SW / pro_cee'd",
-    "benzin": [
-     {
-      "motor": "1.4 CVVT",
-      "kw": 80,
-      "ps": 109,
-      "kod": "G4FA",
-      "rozvody": "reťaz",
-      "pozn": "2006–2009"
-     },
-     {
-      "motor": "1.4 CVVT",
-      "kw": 66,
-      "ps": 90,
-      "kod": "G4FA",
-      "rozvody": "reťaz",
-      "pozn": "2009–2012"
-     },
-     {
-      "motor": "1.4 CVVT",
-      "kw": 77,
-      "ps": 105,
-      "kod": "G4FA",
-      "rozvody": "reťaz",
-      "pozn": "2009–2012",
-      "tento": true
-     },
-     {
-      "motor": "1.6 CVVT",
-      "kw": 90,
-      "ps": 122,
-      "kod": "G4FC",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "2.0 CVVT",
-      "kw": 105,
-      "ps": 143,
-      "kod": "G4GC",
-      "rozvody": "remeň"
-     }
-    ],
-    "nafta": "1.6 CRDi, 2.0 CRDi",
-    "podobne": "Hyundai i30 (FD) – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.4 CVVT – 77 kW (≈ 105 k), kód G4FA",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (cee'd ED, 2009, 1396 cm³, 77 kW)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Platná STK (10/2027)",
-    "LPG nádrž vymenená 2025 (platná do 2035)"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197310667/01.jpg",
-    "foto/bazos-197310667/02.jpg",
-    "foto/bazos-197310667/03.jpg",
-    "foto/bazos-197310667/04.jpg",
-    "foto/bazos-197310667/05.jpg",
-    "foto/bazos-197310667/06.jpg"
-   ],
-   "nahlad": "foto/bazos-197310667/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-197248739",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/197248739/citroen-c3-lpg.php",
@@ -6455,19 +6433,187 @@
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
    "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-197310667",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/197310667/kia-ceed.php",
+   "nazov": "Kia Ceed benzín+LPG",
+   "cena": 1500,
+   "miesto": "Lučenec",
+   "psc": "984 01",
+   "popis_kratky": "Ponúkam na predaj úsporné vozidlo KIA cee'd s benzínovým motorom v kombinácii s pohonom na LPG, čo zaručuje mimoriadne nízke náklady na vozenie. Vozidlo je registrované v kategórii N1.\r\nZákladné údaje o vozidle:\r\n• Značka a model: KIA cee'd (ED)\r\n• Dátum prvej evidencie: 24.07.2009\r\n• Palivo: BENZÍN ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/667/197310667.jpg?t=1795605311",
+    "https://www.bazos.sk/img/2/667/197310667.jpg?t=1795605311",
+    "https://www.bazos.sk/img/3/667/197310667.jpg?t=1795605311",
+    "https://www.bazos.sk/img/4/667/197310667.jpg?t=1795605311",
+    "https://www.bazos.sk/img/5/667/197310667.jpg?t=1795605311",
+    "https://www.bazos.sk/img/6/667/197310667.jpg?t=1795605311"
+   ],
+   "datum": "8.11.2026",
+   "top": false,
+   "kategoria": "kia",
+   "popis": "Ponúkam na predaj úsporné vozidlo KIA cee'd s benzínovým motorom v kombinácii s pohonom na LPG, čo zaručuje mimoriadne nízke náklady na vozenie. Vozidlo je registrované v kategórii N1.\nZákladné údaje o vozidle:\n• Značka a model: KIA cee'd (ED)\n• Dátum prvej evidencie: 24.07.2009\n• Palivo: BENZÍN + LPG\n• Objem motora: 1396 cm³ (1.4 CVVT)\n• Výkon: 77,20 kW\n• Farba: Červená\n• Kategória vozidla: N1\n• Evidenčné číslo (ŠPZ): LC165DN\nStav vozidla & Veľký servis:\n• STK a EK platná do: 29.10.2027 (vozidlo čerstvo po kontrole, plne spôsobilé)\n• LPG systém: Nová plynová nádrž menená v roku 2025 (platná na 10 rokov, bez starostí a investícií).\n• Čerstvý servis (09/2026): Novo vymenená kompletná spojka a nové tlmiče (auto je pevné, nápravy nebúchajú, spojka zaberá perfektne).\n• Extra: Na oknách sú aplikované kvalitné autofólie Hanita Coatings s oficiálnym certifikátom / osvedčením.\nAuto sa nachádza priamo v Lučenci, kde je možná aj osobná obhliadka. Vďaka novej plynovej nádrži a čerstvému servisu spojky a tlmičov je auto úplne bez nutných počiatočných investícií – len sadnúť a jazdiť.",
+   "predajca": "Jela",
+   "lat": 48.32986,
+   "lon": 19.663735,
+   "videlo": 1422,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:49:58+00:00",
+   "rok": 2009,
+   "km": null,
+   "motor": "1.4, 77 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "10/2027",
+   "ek": "10/2027",
+   "zavady": [],
+   "pohlavie": "žena",
+   "model_kluc": "kia ceed",
+   "km_od_ba": 245,
+   "farba": "zlta",
+   "model": {
+    "model": "Hyundai i30 / Kia cee'd",
+    "vyhody": [
+     "Dobrá výbava",
+     "Spoľahlivé",
+     "1.4 CVVT (G4FA) má rozvodovú reťaz – žiadna pravidelná výmena remeňa",
+     "Diely podvozku (silentbloky, čapy ramien, tyčky stabilizátora) sú lacné a ľahko sa menia"
+    ],
+    "nevyhody": [
+     "Podvozok: na nemeckej STK (TÜV) padá pre opotrebované uloženia náprav asi 7× častejšie ako priemerné auto",
+     "Ručná brzda a okolo 7 rokov aj brzdy a brzdové kotúče často neprejdú STK",
+     "Autá pred faceliftom (do 2009) mali slabší lak – odlupuje sa lak, lokálna hrdza na piatych dverách",
+     "1.4 je pri vyšších otáčkach hlučný a s plným autom slabší"
+    ],
+    "poruchy": [
+     "Natiahnutá rozvodová reťaz alebo napínač – rachot po studenom štarte; ADAC hlási problémy s reťazou hlavne pri autách 2008–2009, mechanici to pripisujú zanedbaným výmenám oleja",
+     "Palivové čerpadlo (ADAC: hlavne 2009–2010), vybitá batéria, vlhké sviečky (2007–2010)",
+     "Silentbloky a čapy predných ramien, tyčky stabilizátora; po rokoch aj poloosi",
+     "Elektrické okná, zamŕzajúce rádio, presakujúce tesnenia dverí, matnejúce svetlomety",
+     "Občas presakovanie oleja medzi motorom a prevodovkou"
+    ],
+    "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
+    "fora": "1.4 CVVT je najmenej problémový. Mechanik z autorizovaného servisu (Auto Świat) hovorí, že benzínové motory Gamma sú vydarené, ale citlivé na zanedbaný servis a lacný olej – radí meniť olej každých 15 tis. km, inak hrozí drahá oprava napínača reťaze. Auto Świat aj otomoto.pl píšu, že poruchy prvej generácie sú väčšinou drobné a lacné.",
+    "lpg": "1.4 s LPG OK. Motor 1.4 G4FA nemá hydraulické zdvíhadlá – na LPG treba pravidelne kontrolovať vôľu ventilov (autohints.com radí každých 40–50 tis. km), inak hrozí prepálenie ventilov. Na poľských fórach (elektroda.pl) chvália kvalitne namontované kity (napr. STAG); problémy bývajú hlavne pri zlej montáži.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Kia cee'd I: Koreańczyk godny europejskim rywalom",
+      "url": "https://www.auto-swiat.pl/uzywane/kia-ceed-i-koreanczyk-godny-europejskim-rywalom/syfxp6r"
+     },
+     {
+      "nazov": "otomoto.pl – Kia Ceed I: bezawaryjne i oszczędne auto",
+      "url": "https://www.otomoto.pl/news/kia-ceed-i-bezawaryjne-i-oszczedne-auto"
+     },
+     {
+      "nazov": "web.de – Kia Ceed Gebrauchtwagencheck (TÜV, ADAC)",
+      "url": "https://web.de/magazine/auto/kia-ceed-gebrauchtwagencheck-32774508"
+     },
+     {
+      "nazov": "auto-swiat.pl – mechanik z ASO o motoroch Kia a Hyundai",
+      "url": "https://www.auto-swiat.pl/porady/wszystko-o-silniku/silniki-w-kiach-i-hyundaiach-sa-trwale-czy-sie-sypia-rozkrecilismy-je-do-ostatniej/bcb8k3k"
+     },
+     {
+      "nazov": "autohints.com – motor Hyundai G4FA 1.4",
+      "url": "https://www.autohints.com/hyundai-g4fa-14l-109hp-inline-4-cylinder-engine-6799"
+     },
+     {
+      "nazov": "elektroda.pl – fórum: LPG v Kia cee'd",
+      "url": "https://www.elektroda.pl/rtvforum/topic2783250.html"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": {
+    "id": "kia-ceed-ed",
+    "nazov": "Kia cee'd (ED)",
+    "generacia": "1. generácia (ED), 2006–2012, facelift 2009",
+    "karoseria": "hatchback / SW / pro_cee'd",
+    "benzin": [
+     {
+      "motor": "1.4 CVVT",
+      "kw": 80,
+      "ps": 109,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "pozn": "2006–2009"
+     },
+     {
+      "motor": "1.4 CVVT",
+      "kw": 66,
+      "ps": 90,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "pozn": "2009–2012"
+     },
+     {
+      "motor": "1.4 CVVT",
+      "kw": 77,
+      "ps": 105,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "pozn": "2009–2012",
+      "tento": true
+     },
+     {
+      "motor": "1.6 CVVT",
+      "kw": 90,
+      "ps": 122,
+      "kod": "G4FC",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "2.0 CVVT",
+      "kw": 105,
+      "ps": 143,
+      "kod": "G4GC",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "1.6 CRDi, 2.0 CRDi",
+    "podobne": "Hyundai i30 (FD) – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 CVVT – 77 kW (≈ 105 k), kód G4FA",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (cee'd ED, 2009, 1396 cm³, 77 kW)",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (10/2027)",
+    "LPG nádrž vymenená 2025 (platná do 2035)"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": false,
+   "foto_lokal": [
+    "foto/bazos-197310667/01.jpg",
+    "foto/bazos-197310667/02.jpg",
+    "foto/bazos-197310667/03.jpg",
+    "foto/bazos-197310667/04.jpg",
+    "foto/bazos-197310667/05.jpg",
+    "foto/bazos-197310667/06.jpg"
+   ],
+   "nahlad": "foto/bazos-197310667/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 49,
+  "trvanie_s": 38,
   "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 180,
+    "inzeraty": 179,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 34
+    "najdene": 35
    },
    {
     "nazov": "Autobazar.sk",
@@ -6492,8 +6638,8 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 33,
-   "mimo Slovenska": 25,
+   "veľké auto / SUV / kombi / dodávka": 31,
+   "mimo Slovenska": 27,
    "nie je auto (diely/dopyt)": 22,
    "nie je auto (kategória pneumatiky)": 18,
    "nechcený model (octavia)": 8,
@@ -6503,10 +6649,10 @@
    "cena je len záloha/splátka": 5,
    "nechcený model (fabia combi)": 3,
    "nechcený model (c-max)": 3,
-   "nechcený model (passat)": 3,
    "nie je auto (kategória tuning)": 3,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
+   "nechcený model (passat)": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -6707,14 +6853,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198364273/motor-19-tdi-75kw-typ-brs-transporter-t5.php",
     "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Mercedes e280 4x4 LPG",
-    "cena": 970,
-    "miesto": "Trnava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198152955/mercedes-e280-4x4-lpg.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Mazda cx7",
@@ -7157,6 +7295,22 @@
     "dovod": "nechcený model (passat)"
    },
    {
+    "nazov": "FORD Focus, 2009, 175 tis. km",
+    "cena": 1020,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198782285/ford-focus-2009-175-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "FORD C-MAX, 2009, 188 tis. km",
+    "cena": 1230,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198782267/ford-c-max-2009-188-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
     "nazov": "VW Tiguan II 2.0 TDi - 4x4 - DSG - R-LINE - WEBASTO (358685)",
     "cena": 1999,
     "miesto": "Martin",
@@ -7379,22 +7533,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198488127/subaru-forester-ocelovy-kryt-motora-a-prevodovky.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Suzuki Scross 1.4hybrid 2022  4x4",
-    "cena": 777,
-    "miesto": "Komárno",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198480998/suzuki-scross-14hybrid-2022-4x4.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Passat b5,5 1.9 tdi 96kw",
-    "cena": 800,
-    "miesto": "Nové Zámky",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198480924/passat-b55-19-tdi-96kw.php",
-    "dovod": "nechcený model (passat)"
    },
    {
     "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
@@ -7823,7 +7961,7 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
