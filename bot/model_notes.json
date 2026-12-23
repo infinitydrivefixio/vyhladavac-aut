@@ -425,22 +425,26 @@
    "Lacné diely",
    "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
    "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
-   "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP"
+   "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP",
+   "Rio JB 1.4 (71 kW): v teste auto.cz silný a kultivovaný motor, spotreba okolo 6–8 l, priestranný interiér a kufor"
   ],
   "nevyhody": [
    "Getz/Accent: korózia prahov a podbehov",
    "Slabšia výbava",
    "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
-   "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie"
+   "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie",
+   "Rio JB: lacno pôsobiaci interiér, drobné plasty sa lámu, vŕzganie a rachotenie (RAC)",
+   "Rio JB: majitelia sa sťažujú na rýchle opotrebenie predných pneumatík (HonestJohn)"
   ],
-  "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio.",
+  "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio. Rio JB 1.4 (G4EE) má rovnakú rozvodovú sadu ako Hyundai Getz 1.4 a Accent MC.",
   "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
   "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
   "poruchy": [
    "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
    "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
    "i20: motorčeky stieračov a sťahovačky okien",
-   "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče"
+   "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče",
+   "Rio JB: mechanika je jednoduchá a vážne poruchy sa uvádzajú zriedka; motory 1.4/1.6 majú rozvody remeňom – pýtať doklad o výmene"
   ],
   "zdroje": [
    {
@@ -458,9 +462,21 @@
    {
     "nazov": "autohled.cz – Hyundai i20 1. generácia",
     "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+   },
+   {
+    "nazov": "auto.cz – TEST Kia Rio Sedan 1,4 (JB)",
+    "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
+   },
+   {
+    "nazov": "RAC – Kia Rio (2005–2011) used car review",
+    "url": "https://rac.co.uk/drive/car-reviews/kia/rio/209398"
+   },
+   {
+    "nazov": "HonestJohn – Kia Rio (2005–2011)",
+    "url": "https://honestjohn.co.uk/kia/rio/2005"
    }
   ],
-  "aktualizovane": "2026-12-22"
+  "aktualizovane": "2026-12-23"
  },
  {
   "vzor": "i30|cee.?d",
@@ -1491,6 +1507,54 @@
    {
     "nazov": "unixnerd.co.uk – BMW E46 problems and common faults",
     "url": "https://www.unixnerd.co.uk/e46problems.html"
+   }
+  ],
+  "aktualizovane": "2026-12-23"
+ },
+ {
+  "vzor": "exeo",
+  "model": "Seat Exeo",
+  "vyhody": [
+   "Technika Audi A4 B7 – kvalitnejší interiér, pohodlný a presný podvozok",
+   "Mechanici auto poznajú, diely mechaniky z A4 B6/B7 sú bežné a lacné",
+   "1.6 MPI (75 kW) je jednoduchý atmosférický 8-ventilový motor s remeňom, ľahko sa prestavuje na LPG"
+  ],
+  "nevyhody": [
+   "1.6 je na auto tejto veľkosti slabý – pomalé zrýchlenie, pri vyššom nájazde rastie spotreba oleja",
+   "Diely karosérie len pre Exeo (nárazníky, predné blatníky, svetlá) sú drahšie a horšie zohnateľné",
+   "Vzadu málo miesta na kolená"
+  ],
+  "poruchy": [
+   "1.6 ALZ: nepravidelný voľnobeh a vibrácie (pomáha vyčistiť škrtiacu klapku a vstrekovače), staré tesnenia sacieho potrubia, odvetranie kľukovej skrine",
+   "Predná náprava: 4 ramená na každej strane – vôle sú bežné, počítať s výmenou",
+   "Hrdza na predných blatníkoch a hranách dverí pri autách s vysokým nájazdom",
+   "Vlhkosť pri batérii a pod kobercami – upchaté odtoky pod čelným sklom",
+   "Kombi ST: zámok, kľučka a spínač piatych dverí, kabeláž v dverách",
+   "Pískanie posilňovača riadenia – často len prešmykujúci remeň alebo napínač"
+  ],
+  "diely": "Väčšina mechaniky je z Audi A4 B7 (8E); motor 1.6 ALZ je aj v Audi A4 B6/B7 a VW Passat B5. Len pre Exeo sú nárazníky, predné blatníky a svetlá.",
+  "fora": "Poľský magazín Otomoto berie Exeo ako lacnejšiu cestu k technike A4 B7; 1.6 chváli za jednoduchosť a vhodnosť na LPG, ale upozorňuje na slabý výkon a spotrebu oleja pri vysokom nájazde. V diskusii na auto.cz pri uvedení na trh ľudia 1.6 MPI (75 kW, 8V) kritizovali ako starý a slabý motor. Auto.cz písalo, že 1.6 sa prestal vyrábať koncom 2010.",
+  "lpg": "Otomoto uvádza benzínové 1.6 a 1.8 ako ľahko prestaviteľné na LPG. Pri staršom 1.6 s LPG pravidelne nastavovať a meniť filtre plynu; chcieť doklad o montáži a platnú revíziu nádrže.",
+  "zdroje": [
+   {
+    "nazov": "otomoto.pl – Używany Seat Exeo: opinie, usterki",
+    "url": "https://www.otomoto.pl/news/uzywany-seat-exeo-opinie-usterki"
+   },
+   {
+    "nazov": "mymotorlist.com – motor VW ALZ: problémy",
+    "url": "https://mymotorlist.com/engines/volkswagen/ea113/alz/"
+   },
+   {
+    "nazov": "auto.cz – SEAT Exeo: Španěl s geny Audi",
+    "url": "https://www.auto.cz/seat-exeo-spanel-s-geny-audi-1976"
+   },
+   {
+    "nazov": "auto.cz – diskusia k Seat Exeo (2009)",
+    "url": "https://www.auto.cz/diskuse/4099/1"
+   },
+   {
+    "nazov": "auto.cz – SEAT Exeo: Konec 1,6 (75 kW)",
+    "url": "https://www.auto.cz/seat-exeo-diody-53022"
    }
   ],
   "aktualizovane": "2026-12-23"

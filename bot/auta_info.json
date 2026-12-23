@@ -181,5 +181,15 @@
   "generacia": "skoda-fabia-1",
   "urcenie": "z inzerátu (Fabia 1, hatchback, 1.4 MPI) a fotky – Fabia I (6Y) päťdverový hatchback",
   "poznamka": "Rok výroby v inzeráte nie je – „2026“ v appke je chyba (ide o dátum výmeny batérie 12/2026). 1.4 MPI 8V mal v Fabii I 44 kW (60 k) alebo 50 kW (68 k) – ktorý, a rok výroby, over v TP. Pred/po facelifte 2004 sa z jednej zadnej fotky spoľahlivo určiť nedá."
+ },
+ "bazos-198776740": {
+  "generacia": "seat-exeo-3r",
+  "urcenie": "z inzerátu (Seat Exeo, rok 2009, 1.6, VIN …3R…) + podľa fotiek – kombi Exeo ST pred faceliftom (bez LED denného svietenia)",
+  "poznamka": "Na fotkách je kombi (Exeo ST), inzerát to nepíše – kombi Filip nechce. Výkon v inzeráte chýba; benzínový 1.6 v Exeo bol len 75 kW (ALZ), over v TP. VIN má 10. znak „A“ = modelový rok 2010, inzerát píše rok výroby 2009 – môže sedieť (výroba koncom 2009), over v TP."
+ },
+ "bazos-198776051": {
+  "generacia": "kia-rio-jb",
+  "urcenie": "z inzerátu (Kia Rio, 7/2008, 1.4) + podľa fotiek – 5-dverový hatchback JB pred faceliftom",
+  "poznamka": "Výkon v inzeráte chýba; 1.4 v tejto generácii mal 71 kW (97 k), over v TP. Kilometre sú len v texte (275 000)."
  }
 }

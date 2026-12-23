@@ -1847,5 +1847,120 @@
     "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
    }
   ]
+ },
+ {
+  "id": "seat-exeo-3r",
+  "vzor": "exeo",
+  "rok_od": 2008,
+  "rok_do": 2013,
+  "nazov": "Seat Exeo (3R)",
+  "generacia": "jediná generácia, 2008–2013 (kombi ST od 2009, facelift 2011 – LED denné svietenie v predných svetlách)",
+  "karoseria": "sedan, kombi (ST)",
+  "benzin": [
+   {
+    "motor": "1.6 MPI 8V",
+    "kw": 75,
+    "ps": 102,
+    "kod": "ALZ",
+    "rozvody": "remeň",
+    "pozn": "2009–2010, 6-st. manuál; koncom 2010 ho nahradil 1.8 TSI 88 kW"
+   },
+   {
+    "motor": "1.8 T 20V",
+    "kw": 110,
+    "ps": 150,
+    "pozn": "len začiatok výroby, v lete 2010 ho nahradil 1.8 TSI 118 kW"
+   },
+   {
+    "motor": "1.8 TSI",
+    "kw": 88,
+    "ps": 120,
+    "pozn": "od konca 2010"
+   },
+   {
+    "motor": "1.8 TSI",
+    "kw": 118,
+    "ps": 160,
+    "pozn": "od leta 2010"
+   },
+   {
+    "motor": "2.0 TSI",
+    "kw": 147,
+    "ps": 200
+   }
+  ],
+  "nafta": "2.0 TDI (88, 105 a 125 kW)",
+  "podobne": "Technicky Audi A4 B7 (8E) – podvozok, palubná doska, pozdĺžne uložený motor; 1.6 ALZ je aj v Audi A4 B6/B7 a VW Passat B5. Vlastné diely Exea sú nárazníky, predné blatníky a svetlá.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Seat Exeo ST 1.6 (102 k): kód ALZ, 8V, 6-st. manuál",
+    "url": "https://www.auto-data.net/en/seat-exeo-st-1.6-t-102hp-13593"
+   },
+   {
+    "nazov": "mymotorlist.com – motor VW ALZ (Exeo 3R, A4 B6/B7, Passat B5), rozvody remeňom",
+    "url": "https://mymotorlist.com/engines/volkswagen/ea113/alz/"
+   },
+   {
+    "nazov": "auto.cz – SEAT Exeo: Španěl s geny Audi (motory v kW, základ A4 B7)",
+    "url": "https://www.auto.cz/seat-exeo-spanel-s-geny-audi-1976"
+   },
+   {
+    "nazov": "auto.cz – SEAT Exeo: Konec 1,6 (75 kW), přichází 1,8T (88 kW)",
+    "url": "https://www.auto.cz/seat-exeo-diody-53022"
+   },
+   {
+    "nazov": "HonestJohn – SEAT Exeo (2009–2013): facelift 08/2011",
+    "url": "https://honestjohn.co.uk/seat/exeo"
+   }
+  ]
+ },
+ {
+  "id": "kia-rio-jb",
+  "vzor": "(?<![a-z0-9])rio(?![a-z0-9])",
+  "rok_od": 2005,
+  "rok_do": 2011,
+  "nazov": "Kia Rio (JB)",
+  "generacia": "2. generácia, 2005–2011 (facelift 2009 – nová maska v štýle cee'd)",
+  "karoseria": "5-dverový hatchback, sedan",
+  "benzin": [
+   {
+    "motor": "1.4 16V",
+    "kw": 71,
+    "ps": 97,
+    "kod": "G4EE",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.6 16V CVVT",
+    "kw": 82,
+    "ps": 112,
+    "kod": "G4ED",
+    "rozvody": "remeň"
+   }
+  ],
+  "nafta": "1.5 CRDi (110 k)",
+  "podobne": "Technické dvojča Hyundai Accent (MC); motor 1.4 G4EE a jeho rozvodová sada sú aj v Hyundai Getz 1.4 a Accent.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Kia Rio II Hatchback (JB) 1.4 i 16V (97 k), G4EE",
+    "url": "https://www.auto-data.net/en/kia-rio-ii-hatchback-jb-1.4-i-16v-97hp-2681"
+   },
+   {
+    "nazov": "auto.cz – TEST Kia Rio Sedan 1,4: 71 kW, 1399 cm³",
+    "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
+   },
+   {
+    "nazov": "cochesconcadena.com – Kia Rio: benzínové motory JB majú rozvodový remeň",
+    "url": "https://cochesconcadena.com/en/kia/rio/"
+   },
+   {
+    "nazov": "Bunnings – rozvodová sada pre Getz TB, Accent MC, Rio JB (G4ED/G4EE)",
+    "url": "https://www.bunnings.com.au/timing-belt-kit-for-hyundai-getz-tb-accent-lc-mc-excel-x3-kia-rio-jb-g4ec-g4ed-g4ee-g4fk_p1069771"
+   },
+   {
+    "nazov": "auto.cz – Kia Rio JB (2005–2011): facelift 2009",
+    "url": "https://www.auto.cz/kia/rio/de-2005-2011"
+   }
+  ]
  }
 ]
