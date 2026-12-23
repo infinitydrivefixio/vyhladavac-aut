@@ -755,29 +755,41 @@
    "Pohodlný podvozok",
    "1.4 8V a 1.6 8V (TU) odolné",
    "307: priestranný interiér a pohodlné sedadlá",
-   "307: karoséria dobre odoláva hrdzi, ak nebola po nehode"
+   "307: karoséria dobre odoláva hrdzi, ak nebola po nehode",
+   "308 T7: oproti 307 výrazne lepší – tuhá karoséria, dobrá ochrana proti hrdzi, pohodlný a tichý"
   ],
   "nevyhody": [
    "207/308 1.4/1.6 VTi (motor Prince): reťaz a spotreba oleja",
    "Elektrika",
-   "307: ojazdené kusy rýchlo strácajú cenu"
+   "307: ojazdené kusy rýchlo strácajú cenu",
+   "308 T7: slabé svetlá bez xenónu, priemerná 5-stupňová prevodovka, vysoká hrana kufra"
   ],
   "diely": "Motory TU (1.1/1.4/1.6) sú rovnaké ako v Citroën C2/C3/Xsara; 307 = Citroën C4 (podvozok).",
-  "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily).",
+  "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily). Auto.cz (Ojetý Peugeot 308 T7) hodnotí 308 lepšie ako 307, ale pri benzínoch VTi a THP je opatrný – chce to servisnú históriu a správny olej.",
   "lpg": "TU motory áno, VTi radšej nie.",
   "poruchy": [
    "307 1.6 16V (80 kW): visiace ventily – motor vynecháva za studena, oprava stojí veľa",
    "307 1.4 16V (66 kW): môže sa predčasne opotrebovať a brať olej",
    "307: slabé uloženie náprav a skoro hučiace ložiská kolies",
-   "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý"
+   "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý",
+   "308 1.4/1.6 VTi: berie olej (asi 0,3–0,4 l na 1000 km)",
+   "308 VTi: plastový kryt ventilov sa teplom deformuje, posunú sa snímače vačiek – motor ide nerovnomerne",
+   "308 VTi: reťaz nie je večná – hluk a nerovný chod po studenom štarte = podozrenie na natiahnutú reťaz",
+   "308 VTi: motor chodí teplejšie (okolo 103 °C) – aj malá chyba chladenia ho rýchlo zničí",
+   "308: elektrohydraulický posilňovač – upchatá hadica zničí elektrické čerpadlo (drahé)",
+   "308 prvé kusy: zatekanie do kufra a hrdza na piatych dverách pri spínači zámku"
   ],
   "zdroje": [
    {
     "nazov": "auto.cz – Bazar: Peugeot 307 – Pýcha předešla pád",
     "url": "https://www.auto.cz/bazar-peugeot-307-pycha-predesla-pad-62300"
+   },
+   {
+    "nazov": "auto.cz – Ojetý Peugeot 308 (T7): Mnohem lepší, až na jednu výjimku",
+    "url": "https://www.auto.cz/ojety-peugeot-308-t7-mnohem-lepsi-az-na-jednu-vyjimku-112739"
    }
   ],
-  "aktualizovane": "2026-12-20"
+  "aktualizovane": "2026-12-24"
  },
  {
   "vzor": "\\bc1\\b|\\b107\\b|aygo",
@@ -948,15 +960,27 @@
   "model": "Toyota Corolla / Auris",
   "vyhody": [
    "Veľmi spoľahlivé",
-   "Dobre držia hodnotu"
+   "Dobre držia hodnotu",
+   "Auris I: benzíny 1.4 (2007–2009) a 1.6 patria k najodolnejším"
   ],
   "nevyhody": [
    "1.4/1.6 VVT-i citlivé na LPG",
    "Corolla 1.8 (1ZZ) môže brať olej"
   ],
   "diely": "Corolla E12 a Auris zdieľajú motory 1.4/1.6 VVT-i.",
-  "fora": "Spoľahlivé; pri LPG sa odporúča častejšie nastavovať ventily.",
-  "lpg": "Áno, ale s dobrou údržbou."
+  "fora": "Spoľahlivé; pri LPG sa odporúča častejšie nastavovať ventily. Auto Świat (ojazdený Auris I): 1.4 a 1.6 chváli, 1.8 hybrid bez typických porúch; pri 1.33 pozerať históriu.",
+  "lpg": "Áno, ale s dobrou údržbou.",
+  "poruchy": [
+   "Auris 1.33 (od 2009, motor ZR): prvé kusy strácali kompresiu po 50–60 tis. km – overiť servisnú históriu",
+   "Auris 1.6: občas vodné čerpadlo"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Używana Toyota Auris: bez emocji i bez częstych usterek",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywana-toyota-auris-bez-emocji-i-bez-czestych-usterek/s9knqzm"
+   }
+  ],
+  "aktualizovane": "2026-12-24"
  },
  {
   "vzor": "prius|auris hybrid|yaris hybrid",
@@ -1558,5 +1582,46 @@
    }
   ],
   "aktualizovane": "2026-12-23"
+ },
+ {
+  "vzor": "impreza",
+  "model": "Subaru Impreza",
+  "vyhody": [
+   "Stály pohon 4x4 – výborný v zime a na snehu",
+   "Podvozok dobre žehlí nerovnosti, presné riadenie",
+   "Majitelia hlásia vážnejšie poruchy až okolo 200–250 tis. km",
+   "2.0 boxer (EJ20) ide ticho a bez vibrácií"
+  ],
+  "nevyhody": [
+   "1.5 je na 4x4 slabé a v meste veľa míňa",
+   "4-stupňový automat zhoršuje dynamiku",
+   "Malý kufor (asi 310 l) a nízka svetlá výška – predný nárazník drhne o obrubníky",
+   "Tvrdé plasty, vŕzganie a slabé odhlučnenie"
+  ],
+  "poruchy": [
+   "1.5 EL15: po asi 80 tis. km začne brať olej – často kontrolovať mierku, inak hrozí poškodenie ložísk",
+   "Snímač tlaku oleja je za čerpadlom – kontrolka nemusí včas varovať",
+   "Presakovanie oleja okolo krytov ventilov – oprava je pracnejšia",
+   "Hrdza na podvozku a zadnom diferenciáli – pozrieť zospodu",
+   "Pohon 4x4 môže pri ostrom zatáčaní zväzovať a hučať (zriedka)"
+  ],
+  "diely": "Rozvody remeňom – výmena asi každých 100 tis. km. Motor 1.5 EL15 bol aj v Impreze GD (2006–2007).",
+  "fora": "Majitelia (kolesa.ru, trademe.co.nz) chvália 4x4 v zime a spoľahlivosť; 1.5 berú ako slabé a smädné. Na SK/CZ fórach o tejto generácii málo podrobných skúseností.",
+  "lpg": "Dá sa, ale ventily sa nastavujú mechanicky – treba kvalitnú sekvenčnú súpravu a kontrolu vôle ventilov asi každých 100 tis. km. Na LPG míňa asi o 1–1,5 l viac.",
+  "zdroje": [
+   {
+    "nazov": "kolesa.ru – 5 dôvodov milovať a nenávidieť Subaru Impreza III",
+    "url": "https://www.kolesa.ru/article/5-prichin-lyubit-i-nenavidet-subaru-impreza-iii"
+   },
+   {
+    "nazov": "trademe.co.nz – Subaru Impreza 2007–2011 used car review",
+    "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+   },
+   {
+    "nazov": "auto-swiat.pl – Subaru Impreza na LPG? To możliwe",
+    "url": "https://www.auto-swiat.pl/subaru-impreza-na-lpg-to-mozliwe/8yh33nt"
+   }
+  ],
+  "aktualizovane": "2026-12-24"
  }
 ]

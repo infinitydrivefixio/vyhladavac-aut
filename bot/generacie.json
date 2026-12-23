@@ -1962,5 +1962,139 @@
     "url": "https://www.auto.cz/kia/rio/de-2005-2011"
    }
   ]
+ },
+ {
+  "id": "peugeot-308-t7",
+  "vzor": "peugeot\\W*308|(?<![0-9])308(?![0-9])",
+  "rok_od": 2007,
+  "rok_do": 2011,
+  "nazov": "Peugeot 308 I (T7)",
+  "generacia": "1. generácia pred faceliftom (Phase I), 2007–2011",
+  "karoseria": "hatchback 3d / 5d",
+  "benzin": [
+   {
+    "motor": "1.4 VTi 16V",
+    "kw": 70,
+    "ps": 95,
+    "kod": "EP3 (8FS)",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "1.6 VTi 16V",
+    "kw": 88,
+    "ps": 120,
+    "kod": "EP6 (5FW)",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "1.6 THP 16V",
+    "kw": 110,
+    "ps": 150,
+    "kod": "EP6DT (5FX)",
+    "rozvody": "reťaz",
+    "pozn": "turbo"
+   },
+   {
+    "motor": "1.6 THP 16V",
+    "kw": 129,
+    "ps": 175,
+    "kod": "EP6DTS (5FY)",
+    "rozvody": "reťaz",
+    "pozn": "turbo, 308 GT od 2008"
+   }
+  ],
+  "nafta": "1.6 HDi FAP (90 a 109 k), 2.0 HDi FAP (136 k)",
+  "podobne": "Motor 1.4 VTi (EP3) je aj v Peugeot 207; 1.6 VTi (EP6) aj v 207, Citroën C4 I (2008–2010), Peugeot 3008 a 5008. 308 T7 vychádza z Peugeotu 307.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Peugeot 308 I 1.4 16V VTi 95 k (8FS EP3)",
+    "url": "https://www.auto-data.net/en/peugeot-308-i-phase-i-2007-1.4-16v-vti-95hp-5d-5366"
+   },
+   {
+    "nazov": "auto-data.net – Peugeot 308 I 1.6 THP 150 k (5FX EP6DT)",
+    "url": "https://www.auto-data.net/en/peugeot-308-i-1.6i-16v-thp-150hp-5d-5368"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EP3 (8FS), reťaz",
+    "url": "https://mymotorlist.com/engines/peugeot/ep3/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EP6 (5FW), reťaz",
+    "url": "https://mymotorlist.com/engines/peugeot/ep6/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EP6DT (5FX), reťaz",
+    "url": "https://mymotorlist.com/engines/peugeot/ep6dt/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EP6DTS (5FY), reťaz",
+    "url": "https://mymotorlist.com/engines/peugeot/ep6dts/"
+   },
+   {
+    "nazov": "Wikipedia – Prince engine (výkony v kW)",
+    "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Prince_engine"
+   }
+  ]
+ },
+ {
+  "id": "subaru-impreza-gh",
+  "vzor": "impreza",
+  "rok_od": 2008,
+  "rok_do": 2011,
+  "nazov": "Subaru Impreza III (GH)",
+  "generacia": "3. generácia, v Európe od konca 2007 do 2011",
+  "karoseria": "hatchback 5d (sedan GE)",
+  "benzin": [
+   {
+    "motor": "1.5R",
+    "kw": 79,
+    "ps": 107,
+    "kod": "EL15",
+    "rozvody": "remeň",
+    "pozn": "4x4, manuál alebo automat"
+   },
+   {
+    "motor": "2.0R",
+    "kw": 110,
+    "ps": 150,
+    "kod": "EJ20",
+    "rozvody": "remeň",
+    "pozn": "4x4, manuál alebo automat"
+   },
+   {
+    "motor": "2.5 WRX",
+    "kw": 169,
+    "ps": 230,
+    "pozn": "turbo"
+   }
+  ],
+  "nafta": "2.0D boxer – pri tejto generácii len v neskorších rokoch, neoverené",
+  "podobne": "Motor 1.5 EL15 bol aj v Impreze GD (2006–2007); sedan GE má rovnakú techniku ako hatchback GH.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Impreza III hatchback 1.5 107 k AWD",
+    "url": "https://www.auto-data.net/en/subaru-impreza-iii-hatchback-r-1.5-107hp-awd-16064"
+   },
+   {
+    "nazov": "auto-data.net – Impreza III hatchback 2.0R 150 k AWD (EJ20)",
+    "url": "https://www.auto-data.net/en/subaru-impreza-iii-hatchback-2.0r-150hp-awd-16067"
+   },
+   {
+    "nazov": "autopartspro.co.uk – Impreza GH 1.5 EL15 79 kW, sady rozvodového remeňa",
+    "url": "https://www.autopartspro.co.uk/subaru-carparts/impreza-hatchback-gr-gh-g3/30355/10553/water-pump-timing-belt-kit"
+   },
+   {
+    "nazov": "mymotorlist.com – motor EL15 (remeň)",
+    "url": "https://mymotorlist.com/engines/subaru/el15/"
+   },
+   {
+    "nazov": "motonews.pl – európska ponuka Impreza 2008 (1.5R 107 k, 2.0R 150 k, 2.5 WRX 230 k)",
+    "url": "https://www.motonews.pl/subaru/news-2101-znamy-juz-europejska-specyfikacje-subaru-impreza.html"
+   },
+   {
+    "nazov": "trademe.co.nz – Impreza 2007–2011: posledná Impreza s rozvodovým remeňom",
+    "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+   }
+  ]
  }
 ]

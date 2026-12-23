@@ -191,5 +191,15 @@
   "generacia": "kia-rio-jb",
   "urcenie": "z inzerátu (Kia Rio, 7/2008, 1.4) + podľa fotiek – 5-dverový hatchback JB pred faceliftom",
   "poznamka": "Výkon v inzeráte chýba; 1.4 v tejto generácii mal 71 kW (97 k), over v TP. Kilometre sú len v texte (275 000)."
+ },
+ "bazos-198779754": {
+  "generacia": "peugeot-308-t7",
+  "urcenie": "z inzerátu (308, 1.4 16V 70 kW) a fotky – protokol LPG: motor 8FS, 1397 cm³, 70 kW; hatchback 5d pred faceliftom",
+  "poznamka": "Rok výroby v inzeráte nie je – podľa prednej masky ide o verziu pred faceliftom (2007–2011), presný rok over v TP. Motor 1.4 VTi (EP3, reťaz) je istý z protokolu o montáži LPG. Prečo ide na 3 valce, sa z inzerátu nedá určiť – treba diagnostiku."
+ },
+ "bazos-198788095": {
+  "generacia": "subaru-impreza-gh",
+  "urcenie": "podľa fotiek – Impreza 3. generácie (GH) hatchback 5d, automat; motor 1.5 z inzerátu",
+  "poznamka": "V inzeráte rok 2007, ale GH sa v Európe predával až od konca 2007 (katalógy dielov uvádzajú 1.5 od 02/2008) – over rok výroby v TP. Staršia Impreza GD 1.5R mala 77 kW, táto GH 1.5R má 79 kW (107 k). Kód motora: väčšina zdrojov EL15, auto-data.net uvádza EJ15 – over v TP."
  }
 }
