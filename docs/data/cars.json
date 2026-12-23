@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-23T21:28:13+00:00",
+ "aktualizovane": "2026-12-23T22:02:12+00:00",
  "auta": [
   {
    "id": "bazos-198788095",
@@ -47,8 +47,109 @@
    "model_kluc": "subaru impreza",
    "km_od_ba": 240,
    "farba": "zlta",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Subaru Impreza",
+    "vyhody": [
+     "Stály pohon 4x4 – výborný v zime a na snehu",
+     "Podvozok dobre žehlí nerovnosti, presné riadenie",
+     "Majitelia hlásia vážnejšie poruchy až okolo 200–250 tis. km",
+     "2.0 boxer (EJ20) ide ticho a bez vibrácií"
+    ],
+    "nevyhody": [
+     "1.5 je na 4x4 slabé a v meste veľa míňa",
+     "4-stupňový automat zhoršuje dynamiku",
+     "Malý kufor (asi 310 l) a nízka svetlá výška – predný nárazník drhne o obrubníky",
+     "Tvrdé plasty, vŕzganie a slabé odhlučnenie"
+    ],
+    "poruchy": [
+     "1.5 EL15: po asi 80 tis. km začne brať olej – často kontrolovať mierku, inak hrozí poškodenie ložísk",
+     "Snímač tlaku oleja je za čerpadlom – kontrolka nemusí včas varovať",
+     "Presakovanie oleja okolo krytov ventilov – oprava je pracnejšia",
+     "Hrdza na podvozku a zadnom diferenciáli – pozrieť zospodu",
+     "Pohon 4x4 môže pri ostrom zatáčaní zväzovať a hučať (zriedka)"
+    ],
+    "diely": "Rozvody remeňom – výmena asi každých 100 tis. km. Motor 1.5 EL15 bol aj v Impreze GD (2006–2007).",
+    "fora": "Majitelia (kolesa.ru, trademe.co.nz) chvália 4x4 v zime a spoľahlivosť; 1.5 berú ako slabé a smädné. Na SK/CZ fórach o tejto generácii málo podrobných skúseností.",
+    "lpg": "Dá sa, ale ventily sa nastavujú mechanicky – treba kvalitnú sekvenčnú súpravu a kontrolu vôle ventilov asi každých 100 tis. km. Na LPG míňa asi o 1–1,5 l viac.",
+    "zdroje": [
+     {
+      "nazov": "kolesa.ru – 5 dôvodov milovať a nenávidieť Subaru Impreza III",
+      "url": "https://www.kolesa.ru/article/5-prichin-lyubit-i-nenavidet-subaru-impreza-iii"
+     },
+     {
+      "nazov": "trademe.co.nz – Subaru Impreza 2007–2011 used car review",
+      "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+     },
+     {
+      "nazov": "auto-swiat.pl – Subaru Impreza na LPG? To możliwe",
+      "url": "https://www.auto-swiat.pl/subaru-impreza-na-lpg-to-mozliwe/8yh33nt"
+     }
+    ],
+    "aktualizovane": "2026-12-24"
+   },
+   "vseobecne": {
+    "id": "subaru-impreza-gh",
+    "nazov": "Subaru Impreza III (GH)",
+    "generacia": "3. generácia, v Európe od konca 2007 do 2011",
+    "karoseria": "hatchback 5d (sedan GE)",
+    "benzin": [
+     {
+      "motor": "1.5R",
+      "kw": 79,
+      "ps": 107,
+      "kod": "EL15",
+      "rozvody": "remeň",
+      "pozn": "4x4, manuál alebo automat",
+      "tento": true
+     },
+     {
+      "motor": "2.0R",
+      "kw": 110,
+      "ps": 150,
+      "kod": "EJ20",
+      "rozvody": "remeň",
+      "pozn": "4x4, manuál alebo automat"
+     },
+     {
+      "motor": "2.5 WRX",
+      "kw": 169,
+      "ps": 230,
+      "pozn": "turbo"
+     }
+    ],
+    "nafta": "2.0D boxer – pri tejto generácii len v neskorších rokoch, neoverené",
+    "podobne": "Motor 1.5 EL15 bol aj v Impreze GD (2006–2007); sedan GE má rovnakú techniku ako hatchback GH.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Impreza III hatchback 1.5 107 k AWD",
+      "url": "https://www.auto-data.net/en/subaru-impreza-iii-hatchback-r-1.5-107hp-awd-16064"
+     },
+     {
+      "nazov": "auto-data.net – Impreza III hatchback 2.0R 150 k AWD (EJ20)",
+      "url": "https://www.auto-data.net/en/subaru-impreza-iii-hatchback-2.0r-150hp-awd-16067"
+     },
+     {
+      "nazov": "autopartspro.co.uk – Impreza GH 1.5 EL15 79 kW, sady rozvodového remeňa",
+      "url": "https://www.autopartspro.co.uk/subaru-carparts/impreza-hatchback-gr-gh-g3/30355/10553/water-pump-timing-belt-kit"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EL15 (remeň)",
+      "url": "https://mymotorlist.com/engines/subaru/el15/"
+     },
+     {
+      "nazov": "motonews.pl – európska ponuka Impreza 2008 (1.5R 107 k, 2.0R 150 k, 2.5 WRX 230 k)",
+      "url": "https://www.motonews.pl/subaru/news-2101-znamy-juz-europejska-specyfikacje-subaru-impreza.html"
+     },
+     {
+      "nazov": "trademe.co.nz – Impreza 2007–2011: posledná Impreza s rozvodovým remeňom",
+      "url": "https://www.trademe.co.nz/c/motors/review/subaru-impreza-2007-2011-used-car-review"
+     }
+    ],
+    "motor": "1.5R – 79 kW (≈ 107 k), kód EL15",
+    "motor_isty": true,
+    "urcenie": "podľa fotiek – Impreza 3. generácie (GH) hatchback 5d, automat; motor 1.5 z inzerátu",
+    "poznamka": "V inzeráte rok 2007, ale GH sa v Európe predával až od konca 2007 (katalógy dielov uvádzajú 1.5 od 02/2008) – over rok výroby v TP. Staršia Impreza GD 1.5R mala 77 kW, táto GH 1.5R má 79 kW (107 k). Kód motora: väčšina zdrojov EL15, auto-data.net uvádza EJ15 – over v TP."
+   },
    "vyhody_inzerat": [
     "Platná STK (07/2028)"
    ],
@@ -71,8 +172,7 @@
     "foto/bazos-198788095/13.jpg"
    ],
    "nahlad": "foto/bazos-198788095/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198788095/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-197855372",
@@ -274,31 +374,117 @@
      "Pohodlný podvozok",
      "1.4 8V a 1.6 8V (TU) odolné",
      "307: priestranný interiér a pohodlné sedadlá",
-     "307: karoséria dobre odoláva hrdzi, ak nebola po nehode"
+     "307: karoséria dobre odoláva hrdzi, ak nebola po nehode",
+     "308 T7: oproti 307 výrazne lepší – tuhá karoséria, dobrá ochrana proti hrdzi, pohodlný a tichý"
     ],
     "nevyhody": [
      "207/308 1.4/1.6 VTi (motor Prince): reťaz a spotreba oleja",
      "Elektrika",
-     "307: ojazdené kusy rýchlo strácajú cenu"
+     "307: ojazdené kusy rýchlo strácajú cenu",
+     "308 T7: slabé svetlá bez xenónu, priemerná 5-stupňová prevodovka, vysoká hrana kufra"
     ],
     "poruchy": [
      "307 1.6 16V (80 kW): visiace ventily – motor vynecháva za studena, oprava stojí veľa",
      "307 1.4 16V (66 kW): môže sa predčasne opotrebovať a brať olej",
      "307: slabé uloženie náprav a skoro hučiace ložiská kolies",
-     "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý"
+     "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý",
+     "308 1.4/1.6 VTi: berie olej (asi 0,3–0,4 l na 1000 km)",
+     "308 VTi: plastový kryt ventilov sa teplom deformuje, posunú sa snímače vačiek – motor ide nerovnomerne",
+     "308 VTi: reťaz nie je večná – hluk a nerovný chod po studenom štarte = podozrenie na natiahnutú reťaz",
+     "308 VTi: motor chodí teplejšie (okolo 103 °C) – aj malá chyba chladenia ho rýchlo zničí",
+     "308: elektrohydraulický posilňovač – upchatá hadica zničí elektrické čerpadlo (drahé)",
+     "308 prvé kusy: zatekanie do kufra a hrdza na piatych dverách pri spínači zámku"
     ],
     "diely": "Motory TU (1.1/1.4/1.6) sú rovnaké ako v Citroën C2/C3/Xsara; 307 = Citroën C4 (podvozok).",
-    "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily).",
+    "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily). Auto.cz (Ojetý Peugeot 308 T7) hodnotí 308 lepšie ako 307, ale pri benzínoch VTi a THP je opatrný – chce to servisnú históriu a správny olej.",
     "lpg": "TU motory áno, VTi radšej nie.",
     "zdroje": [
      {
       "nazov": "auto.cz – Bazar: Peugeot 307 – Pýcha předešla pád",
       "url": "https://www.auto.cz/bazar-peugeot-307-pycha-predesla-pad-62300"
+     },
+     {
+      "nazov": "auto.cz – Ojetý Peugeot 308 (T7): Mnohem lepší, až na jednu výjimku",
+      "url": "https://www.auto.cz/ojety-peugeot-308-t7-mnohem-lepsi-az-na-jednu-vyjimku-112739"
      }
     ],
-    "aktualizovane": "2026-12-20"
+    "aktualizovane": "2026-12-24"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "peugeot-308-t7",
+    "nazov": "Peugeot 308 I (T7)",
+    "generacia": "1. generácia pred faceliftom (Phase I), 2007–2011",
+    "karoseria": "hatchback 3d / 5d",
+    "benzin": [
+     {
+      "motor": "1.4 VTi 16V",
+      "kw": 70,
+      "ps": 95,
+      "kod": "EP3 (8FS)",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 VTi 16V",
+      "kw": 88,
+      "ps": 120,
+      "kod": "EP6 (5FW)",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 THP 16V",
+      "kw": 110,
+      "ps": 150,
+      "kod": "EP6DT (5FX)",
+      "rozvody": "reťaz",
+      "pozn": "turbo"
+     },
+     {
+      "motor": "1.6 THP 16V",
+      "kw": 129,
+      "ps": 175,
+      "kod": "EP6DTS (5FY)",
+      "rozvody": "reťaz",
+      "pozn": "turbo, 308 GT od 2008"
+     }
+    ],
+    "nafta": "1.6 HDi FAP (90 a 109 k), 2.0 HDi FAP (136 k)",
+    "podobne": "Motor 1.4 VTi (EP3) je aj v Peugeot 207; 1.6 VTi (EP6) aj v 207, Citroën C4 I (2008–2010), Peugeot 3008 a 5008. 308 T7 vychádza z Peugeotu 307.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Peugeot 308 I 1.4 16V VTi 95 k (8FS EP3)",
+      "url": "https://www.auto-data.net/en/peugeot-308-i-phase-i-2007-1.4-16v-vti-95hp-5d-5366"
+     },
+     {
+      "nazov": "auto-data.net – Peugeot 308 I 1.6 THP 150 k (5FX EP6DT)",
+      "url": "https://www.auto-data.net/en/peugeot-308-i-1.6i-16v-thp-150hp-5d-5368"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EP3 (8FS), reťaz",
+      "url": "https://mymotorlist.com/engines/peugeot/ep3/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EP6 (5FW), reťaz",
+      "url": "https://mymotorlist.com/engines/peugeot/ep6/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EP6DT (5FX), reťaz",
+      "url": "https://mymotorlist.com/engines/peugeot/ep6dt/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor EP6DTS (5FY), reťaz",
+      "url": "https://mymotorlist.com/engines/peugeot/ep6dts/"
+     },
+     {
+      "nazov": "Wikipedia – Prince engine (výkony v kW)",
+      "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Prince_engine"
+     }
+    ],
+    "motor": "1.4 VTi 16V – 70 kW (≈ 95 k), kód EP3 (8FS)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (308, 1.4 16V 70 kW) a fotky – protokol LPG: motor 8FS, 1397 cm³, 70 kW; hatchback 5d pred faceliftom",
+    "poznamka": "Rok výroby v inzeráte nie je – podľa prednej masky ide o verziu pred faceliftom (2007–2011), presný rok over v TP. Motor 1.4 VTi (EP3, reťaz) je istý z protokolu o montáži LPG. Prečo ide na 3 valce, sa z inzerátu nedá určiť – treba diagnostiku."
+   },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
    ],
@@ -924,15 +1110,27 @@
     "model": "Toyota Corolla / Auris",
     "vyhody": [
      "Veľmi spoľahlivé",
-     "Dobre držia hodnotu"
+     "Dobre držia hodnotu",
+     "Auris I: benzíny 1.4 (2007–2009) a 1.6 patria k najodolnejším"
     ],
     "nevyhody": [
      "1.4/1.6 VVT-i citlivé na LPG",
      "Corolla 1.8 (1ZZ) môže brať olej"
     ],
+    "poruchy": [
+     "Auris 1.33 (od 2009, motor ZR): prvé kusy strácali kompresiu po 50–60 tis. km – overiť servisnú históriu",
+     "Auris 1.6: občas vodné čerpadlo"
+    ],
     "diely": "Corolla E12 a Auris zdieľajú motory 1.4/1.6 VVT-i.",
-    "fora": "Spoľahlivé; pri LPG sa odporúča častejšie nastavovať ventily.",
-    "lpg": "Áno, ale s dobrou údržbou."
+    "fora": "Spoľahlivé; pri LPG sa odporúča častejšie nastavovať ventily. Auto Świat (ojazdený Auris I): 1.4 a 1.6 chváli, 1.8 hybrid bez typických porúch; pri 1.33 pozerať históriu.",
+    "lpg": "Áno, ale s dobrou údržbou.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używana Toyota Auris: bez emocji i bez częstych usterek",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywana-toyota-auris-bez-emocji-i-bez-czestych-usterek/s9knqzm"
+     }
+    ],
+    "aktualizovane": "2026-12-24"
    },
    "vseobecne": null,
    "vyhody_inzerat": [
@@ -4267,29 +4465,41 @@
      "Pohodlný podvozok",
      "1.4 8V a 1.6 8V (TU) odolné",
      "307: priestranný interiér a pohodlné sedadlá",
-     "307: karoséria dobre odoláva hrdzi, ak nebola po nehode"
+     "307: karoséria dobre odoláva hrdzi, ak nebola po nehode",
+     "308 T7: oproti 307 výrazne lepší – tuhá karoséria, dobrá ochrana proti hrdzi, pohodlný a tichý"
     ],
     "nevyhody": [
      "207/308 1.4/1.6 VTi (motor Prince): reťaz a spotreba oleja",
      "Elektrika",
-     "307: ojazdené kusy rýchlo strácajú cenu"
+     "307: ojazdené kusy rýchlo strácajú cenu",
+     "308 T7: slabé svetlá bez xenónu, priemerná 5-stupňová prevodovka, vysoká hrana kufra"
     ],
     "poruchy": [
      "307 1.6 16V (80 kW): visiace ventily – motor vynecháva za studena, oprava stojí veľa",
      "307 1.4 16V (66 kW): môže sa predčasne opotrebovať a brať olej",
      "307: slabé uloženie náprav a skoro hučiace ložiská kolies",
-     "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý"
+     "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý",
+     "308 1.4/1.6 VTi: berie olej (asi 0,3–0,4 l na 1000 km)",
+     "308 VTi: plastový kryt ventilov sa teplom deformuje, posunú sa snímače vačiek – motor ide nerovnomerne",
+     "308 VTi: reťaz nie je večná – hluk a nerovný chod po studenom štarte = podozrenie na natiahnutú reťaz",
+     "308 VTi: motor chodí teplejšie (okolo 103 °C) – aj malá chyba chladenia ho rýchlo zničí",
+     "308: elektrohydraulický posilňovač – upchatá hadica zničí elektrické čerpadlo (drahé)",
+     "308 prvé kusy: zatekanie do kufra a hrdza na piatych dverách pri spínači zámku"
     ],
     "diely": "Motory TU (1.1/1.4/1.6) sú rovnaké ako v Citroën C2/C3/Xsara; 307 = Citroën C4 (podvozok).",
-    "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily).",
+    "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily). Auto.cz (Ojetý Peugeot 308 T7) hodnotí 308 lepšie ako 307, ale pri benzínoch VTi a THP je opatrný – chce to servisnú históriu a správny olej.",
     "lpg": "TU motory áno, VTi radšej nie.",
     "zdroje": [
      {
       "nazov": "auto.cz – Bazar: Peugeot 307 – Pýcha předešla pád",
       "url": "https://www.auto.cz/bazar-peugeot-307-pycha-predesla-pad-62300"
+     },
+     {
+      "nazov": "auto.cz – Ojetý Peugeot 308 (T7): Mnohem lepší, až na jednu výjimku",
+      "url": "https://www.auto.cz/ojety-peugeot-308-t7-mnohem-lepsi-az-na-jednu-vyjimku-112739"
      }
     ],
-    "aktualizovane": "2026-12-20"
+    "aktualizovane": "2026-12-24"
    },
    "vseobecne": {
     "id": "peugeot-307",
@@ -6678,8 +6888,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 48,
-  "stiahnute_stranky": 21,
+  "trvanie_s": 38,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -8093,9 +8303,7 @@
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
    "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 1,
-  "modely_bez_info": [
-   "Subaru Impreza"
-  ]
+  "nove_teraz": 0,
+  "modely_bez_info": []
  }
 }
