@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-23T22:02:12+00:00",
+ "aktualizovane": "2026-12-24T01:48:11+00:00",
  "auta": [
   {
    "id": "bazos-198788095",
@@ -186,7 +186,7 @@
    "fotky": [
     "https://www.bazos.sk/obrazky/empty.gif"
    ],
-   "datum": "23.12.2026",
+   "datum": "24.12.2026",
    "top": true,
    "kategoria": "skoda",
    "popis": "Predám Škodu Roomster Scout, rocník 2009, stk a ek platné do 7/2027, najazdené 260 000 km, po ciastocnej GO motora, komplet nové brzdy, tlmice, pruziny, katalizator\nAuto momentálne nepojazdne, treba spravit rozvody",
@@ -673,7 +673,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-23T10:28:54+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198776740/01.jpg",
     "foto/bazos-198776740/02.jpg",
@@ -842,7 +842,7 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-23T10:28:54+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198776051/01.jpg",
     "foto/bazos-198776051/02.jpg",
@@ -4267,7 +4267,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "23.12.2026",
+   "datum": "24.12.2026",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -4435,7 +4435,7 @@
     "https://www.bazos.sk/img/8/125/198550125.jpg?t=1797348852",
     "https://www.bazos.sk/img/9/125/198550125.jpg?t=1797348852"
    ],
-   "datum": "23.12.2026",
+   "datum": "24.12.2026",
    "top": true,
    "kategoria": "peugeot",
    "popis": "Predám PEUGEOT 307, r.v.2005, 235 000 km, objem valcov 1587 cm3 , výkon 80 kW,\nPäťrýchlostná prevodovka, benzín + LPG, TK+EK 12/2027. K autu sú zimné plášte na oceľových diskoch a letné na hliníkových. Auto je nepojazdné, má poškodenú riadiacu jednotku. Karoséria AB Hatchback 5dv, farba šedá metalíza.",
@@ -6538,365 +6538,19 @@
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
    "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198355302",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198355302/skoda-fabia-12-40kw-benzinplyn-predamrozpredam.php",
-   "nazov": "Škoda Fabia 1.2 40kw - Benzin/plyn - predám/rozpredám",
-   "cena": 350,
-   "miesto": "Levoča",
-   "psc": "054 01",
-   "popis_kratky": "Predám Škodu Fabia 1.2 (40 kW), benzín – plyn , v celku alebo rozpredám na náhradné diely. Najazdené má 207 000 km, STK a EK platia ešte rok, v aute je nová plyn ová nádrž s originálnymi papiermi. Jeden valec nemá kompresiu, auto má preto nižší výkon, ale dá sa na ňom ešte jazdiť. Cena v celku je 350  ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/302/198355302.jpg",
-    "https://www.bazos.sk/img/2/302/198355302.jpg",
-    "https://www.bazos.sk/img/3/302/198355302.jpg"
-   ],
-   "datum": "9.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predám Škodu Fabia 1.2 (40 kW), benzín – plyn, v celku alebo rozpredám na náhradné diely. Najazdené má 207 000 km, STK a EK platia ešte rok, v aute je nová plynová nádrž s originálnymi papiermi. Jeden valec nemá kompresiu, auto má preto nižší výkon, ale dá sa na ňom ešte jazdiť. Cena v celku je 350 € (dohoda možná), pri predaji na diely ideálne odber viacerých kusov naraz. Prosím volať po 17:00 hod.",
-   "predajca": "Fabia",
-   "lat": 49.026019,
-   "lon": 20.588875,
-   "videlo": 336,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:26+00:00",
-   "rok": null,
-   "km": 207000,
-   "motor": "1.2, 40 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "žena",
-   "model_kluc": "skoda fabia",
-   "km_od_ba": 350,
-   "farba": "oranzova",
-   "model": {
-    "model": "Škoda Fabia I / II",
-    "vyhody": [
-     "Lacné a dostupné diely všade na Slovensku",
-     "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre",
-     "Tuhá karoséria a dobré jazdné vlastnosti"
-    ],
-    "nevyhody": [
-     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
-     "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
-     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
-    ],
-    "poruchy": [
-     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
-     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
-     "1.4 16V (74 kW): vyššia spotreba oleja",
-     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
-     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
-     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
-     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
-    ],
-    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
-    "zdroje": [
-     {
-      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
-      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
-     },
-     {
-      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
-      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "skoda-fabia-1",
-    "nazov": "Škoda Fabia I (6Y)",
-    "generacia": "1. generácia (6Y), 1999–2007",
-    "karoseria": "hatchback / sedan / combi",
-    "benzin": [
-     {
-      "motor": "1.0 MPI 8V",
-      "kw": 37,
-      "ps": 50
-     },
-     {
-      "motor": "1.2 HTP 6V",
-      "kw": 40,
-      "ps": 54,
-      "kod": "AWY / BMD",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 47,
-      "ps": 64,
-      "kod": "AZQ / BME",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 44,
-      "ps": 60
-     },
-     {
-      "motor": "1.4 MPI 8V",
-      "kw": 50,
-      "ps": 68
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 55,
-      "ps": 75,
-      "kod": "AUA / BBY",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 59,
-      "ps": 80,
-      "kod": "BUD",
-      "rozvody": "remeň",
-      "pozn": "od 2006 (po facelifte)"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 74,
-      "ps": 101,
-      "kod": "AUB / BBZ",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "2.0 8V",
-      "kw": 85,
-      "ps": 116,
-      "kod": "AZL / BBX"
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
-    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     },
-     {
-      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
-      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
-     },
-     {
-      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
-      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
-     }
-    ],
-    "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (1.2 40 kW – taký motor mala len Fabia I)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Nová LPG nádrž"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198355302/01.jpg",
-    "foto/bazos-198355302/02.jpg",
-    "foto/bazos-198355302/03.jpg"
-   ],
-   "nahlad": "foto/bazos-198355302/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197310667",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197310667/kia-ceed.php",
-   "nazov": "Kia Ceed benzín+LPG",
-   "cena": 1500,
-   "miesto": "Lučenec",
-   "psc": "984 01",
-   "popis_kratky": "Ponúkam na predaj úsporné vozidlo KIA cee'd s benzínovým motorom v kombinácii s pohonom na LPG, čo zaručuje mimoriadne nízke náklady na vozenie. Vozidlo je registrované v kategórii N1.\r\nZákladné údaje o vozidle:\r\n• Značka a model: KIA cee'd (ED)\r\n• Dátum prvej evidencie: 24.07.2009\r\n• Palivo: BENZÍN ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/2/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/3/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/4/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/5/667/197310667.jpg?t=1795605311",
-    "https://www.bazos.sk/img/6/667/197310667.jpg?t=1795605311"
-   ],
-   "datum": "8.11.2026",
-   "top": false,
-   "kategoria": "kia",
-   "popis": "Ponúkam na predaj úsporné vozidlo KIA cee'd s benzínovým motorom v kombinácii s pohonom na LPG, čo zaručuje mimoriadne nízke náklady na vozenie. Vozidlo je registrované v kategórii N1.\nZákladné údaje o vozidle:\n• Značka a model: KIA cee'd (ED)\n• Dátum prvej evidencie: 24.07.2009\n• Palivo: BENZÍN + LPG\n• Objem motora: 1396 cm³ (1.4 CVVT)\n• Výkon: 77,20 kW\n• Farba: Červená\n• Kategória vozidla: N1\n• Evidenčné číslo (ŠPZ): LC165DN\nStav vozidla & Veľký servis:\n• STK a EK platná do: 29.10.2027 (vozidlo čerstvo po kontrole, plne spôsobilé)\n• LPG systém: Nová plynová nádrž menená v roku 2025 (platná na 10 rokov, bez starostí a investícií).\n• Čerstvý servis (09/2026): Novo vymenená kompletná spojka a nové tlmiče (auto je pevné, nápravy nebúchajú, spojka zaberá perfektne).\n• Extra: Na oknách sú aplikované kvalitné autofólie Hanita Coatings s oficiálnym certifikátom / osvedčením.\nAuto sa nachádza priamo v Lučenci, kde je možná aj osobná obhliadka. Vďaka novej plynovej nádrži a čerstvému servisu spojky a tlmičov je auto úplne bez nutných počiatočných investícií – len sadnúť a jazdiť.",
-   "predajca": "Jela",
-   "lat": 48.32986,
-   "lon": 19.663735,
-   "videlo": 1422,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:58+00:00",
-   "rok": 2009,
-   "km": null,
-   "motor": "1.4, 77 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "10/2027",
-   "ek": "10/2027",
-   "zavady": [],
-   "pohlavie": "žena",
-   "model_kluc": "kia ceed",
-   "km_od_ba": 245,
-   "farba": "zlta",
-   "model": {
-    "model": "Hyundai i30 / Kia cee'd",
-    "vyhody": [
-     "Dobrá výbava",
-     "Spoľahlivé",
-     "1.4 CVVT (G4FA) má rozvodovú reťaz – žiadna pravidelná výmena remeňa",
-     "Diely podvozku (silentbloky, čapy ramien, tyčky stabilizátora) sú lacné a ľahko sa menia"
-    ],
-    "nevyhody": [
-     "Podvozok: na nemeckej STK (TÜV) padá pre opotrebované uloženia náprav asi 7× častejšie ako priemerné auto",
-     "Ručná brzda a okolo 7 rokov aj brzdy a brzdové kotúče často neprejdú STK",
-     "Autá pred faceliftom (do 2009) mali slabší lak – odlupuje sa lak, lokálna hrdza na piatych dverách",
-     "1.4 je pri vyšších otáčkach hlučný a s plným autom slabší"
-    ],
-    "poruchy": [
-     "Natiahnutá rozvodová reťaz alebo napínač – rachot po studenom štarte; ADAC hlási problémy s reťazou hlavne pri autách 2008–2009, mechanici to pripisujú zanedbaným výmenám oleja",
-     "Palivové čerpadlo (ADAC: hlavne 2009–2010), vybitá batéria, vlhké sviečky (2007–2010)",
-     "Silentbloky a čapy predných ramien, tyčky stabilizátora; po rokoch aj poloosi",
-     "Elektrické okná, zamŕzajúce rádio, presakujúce tesnenia dverí, matnejúce svetlomety",
-     "Občas presakovanie oleja medzi motorom a prevodovkou"
-    ],
-    "diely": "Hyundai i30 (FD) a Kia cee'd (ED) sú dvojčatá – diely zhodné.",
-    "fora": "1.4 CVVT je najmenej problémový. Mechanik z autorizovaného servisu (Auto Świat) hovorí, že benzínové motory Gamma sú vydarené, ale citlivé na zanedbaný servis a lacný olej – radí meniť olej každých 15 tis. km, inak hrozí drahá oprava napínača reťaze. Auto Świat aj otomoto.pl píšu, že poruchy prvej generácie sú väčšinou drobné a lacné.",
-    "lpg": "1.4 s LPG OK. Motor 1.4 G4FA nemá hydraulické zdvíhadlá – na LPG treba pravidelne kontrolovať vôľu ventilov (autohints.com radí každých 40–50 tis. km), inak hrozí prepálenie ventilov. Na poľských fórach (elektroda.pl) chvália kvalitne namontované kity (napr. STAG); problémy bývajú hlavne pri zlej montáži.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Kia cee'd I: Koreańczyk godny europejskim rywalom",
-      "url": "https://www.auto-swiat.pl/uzywane/kia-ceed-i-koreanczyk-godny-europejskim-rywalom/syfxp6r"
-     },
-     {
-      "nazov": "otomoto.pl – Kia Ceed I: bezawaryjne i oszczędne auto",
-      "url": "https://www.otomoto.pl/news/kia-ceed-i-bezawaryjne-i-oszczedne-auto"
-     },
-     {
-      "nazov": "web.de – Kia Ceed Gebrauchtwagencheck (TÜV, ADAC)",
-      "url": "https://web.de/magazine/auto/kia-ceed-gebrauchtwagencheck-32774508"
-     },
-     {
-      "nazov": "auto-swiat.pl – mechanik z ASO o motoroch Kia a Hyundai",
-      "url": "https://www.auto-swiat.pl/porady/wszystko-o-silniku/silniki-w-kiach-i-hyundaiach-sa-trwale-czy-sie-sypia-rozkrecilismy-je-do-ostatniej/bcb8k3k"
-     },
-     {
-      "nazov": "autohints.com – motor Hyundai G4FA 1.4",
-      "url": "https://www.autohints.com/hyundai-g4fa-14l-109hp-inline-4-cylinder-engine-6799"
-     },
-     {
-      "nazov": "elektroda.pl – fórum: LPG v Kia cee'd",
-      "url": "https://www.elektroda.pl/rtvforum/topic2783250.html"
-     }
-    ],
-    "aktualizovane": "2026-12-20"
-   },
-   "vseobecne": {
-    "id": "kia-ceed-ed",
-    "nazov": "Kia cee'd (ED)",
-    "generacia": "1. generácia (ED), 2006–2012, facelift 2009",
-    "karoseria": "hatchback / SW / pro_cee'd",
-    "benzin": [
-     {
-      "motor": "1.4 CVVT",
-      "kw": 80,
-      "ps": 109,
-      "kod": "G4FA",
-      "rozvody": "reťaz",
-      "pozn": "2006–2009"
-     },
-     {
-      "motor": "1.4 CVVT",
-      "kw": 66,
-      "ps": 90,
-      "kod": "G4FA",
-      "rozvody": "reťaz",
-      "pozn": "2009–2012"
-     },
-     {
-      "motor": "1.4 CVVT",
-      "kw": 77,
-      "ps": 105,
-      "kod": "G4FA",
-      "rozvody": "reťaz",
-      "pozn": "2009–2012",
-      "tento": true
-     },
-     {
-      "motor": "1.6 CVVT",
-      "kw": 90,
-      "ps": 122,
-      "kod": "G4FC",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "2.0 CVVT",
-      "kw": 105,
-      "ps": 143,
-      "kod": "G4GC",
-      "rozvody": "remeň"
-     }
-    ],
-    "nafta": "1.6 CRDi, 2.0 CRDi",
-    "podobne": "Hyundai i30 (FD) – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.4 CVVT – 77 kW (≈ 105 k), kód G4FA",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (cee'd ED, 2009, 1396 cm³, 77 kW)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Platná STK (10/2027)",
-    "LPG nádrž vymenená 2025 (platná do 2035)"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197310667/01.jpg",
-    "foto/bazos-197310667/02.jpg",
-    "foto/bazos-197310667/03.jpg",
-    "foto/bazos-197310667/04.jpg",
-    "foto/bazos-197310667/05.jpg",
-    "foto/bazos-197310667/06.jpg"
-   ],
-   "nahlad": "foto/bazos-197310667/nahlad.jpg",
-   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
-  "stiahnute_stranky": 18,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 124,
+  "stiahnute_stranky": 66,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 180,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 36
+    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "najdene": 34
    },
    {
     "nazov": "Autobazar.sk",
