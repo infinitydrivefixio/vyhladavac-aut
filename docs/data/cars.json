@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T01:48:11+00:00",
+ "aktualizovane": "2026-12-24T08:26:56+00:00",
  "auta": [
   {
    "id": "bazos-198788095",
@@ -316,7 +316,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-23T16:22:59+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [],
    "nahlad": null,
    "foto_auta_v_inzerate": false
@@ -493,7 +493,7 @@
     "Svieti kontrolka"
    ],
    "prvy_krat": "2026-12-23T14:00:36+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198779754/01.jpg",
     "foto/bazos-198779754/02.jpg",
@@ -6541,15 +6541,15 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 124,
-  "stiahnute_stranky": 66,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 39,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 180,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 34
    },
    {
