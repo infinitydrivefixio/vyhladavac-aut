@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T13:54:59+00:00",
+ "aktualizovane": "2026-12-25T16:19:38+00:00",
  "auta": [
   {
    "id": "bazos-198804583",
@@ -6926,8 +6926,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 41,
-  "stiahnute_stranky": 19,
+  "trvanie_s": 35,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -6939,7 +6939,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 14,
+    "inzeraty": 8,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -6959,23 +6959,21 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 32,
-   "mimo Slovenska": 24,
+   "veľké auto / SUV / kombi / dodávka": 33,
+   "mimo Slovenska": 23,
    "nie je auto (diely/dopyt)": 20,
    "nie je auto (kategória pneumatiky)": 19,
    "nie je auto (kategória prislusenstvo)": 8,
    "nechcený model (octavia)": 7,
-   "nechcený model (renault)": 7,
+   "nechcený model (renault)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (fabia combi)": 3,
    "nechcený model (c-max)": 3,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -6989,7 +6987,8 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1
+   "nie je auto (kategória nahradnidily)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -7009,6 +7008,14 @@
     "dovod": "nechcený model (dacia)"
    },
    {
+    "nazov": "Škoda Fabia combi 1.4 LPG",
+    "cena": 1000,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198816345/skoda-fabia-combi-14-lpg.php",
+    "dovod": "nechcený model (fabia combi)"
+   },
+   {
     "nazov": "Subaru Outback 2004 2.5 LPG (EJ25) – s katalyzátormi, na die",
     "cena": 490,
     "miesto": "Bratislava",
@@ -7023,14 +7030,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198810740/suzuki-s4-4x4-lpg.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Škoda Fabia combi 1.4 LPG",
-    "cena": 1000,
-    "miesto": "Nitra",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198801842/skoda-fabia-combi-14-lpg.php",
-    "dovod": "nechcený model (fabia combi)"
    },
    {
     "nazov": "Škoda Fabia",
@@ -7617,6 +7616,22 @@
     "dovod": "nechcený model (passat)"
    },
    {
+    "nazov": "Zimni nepoužitá sada Toyota RAV 4 5.generace 225/60R18",
+    "cena": 1396,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198818396/zimni-nepouzita-sada-toyota-rav-4-5generace-22560r18.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Originální zimní sada Toyota RAV4 225/60R18",
+    "cena": 1308,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198818001/originalni-zimni-sada-toyota-rav4-22560r18.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
     "nazov": "🔥 Maxhaust Active Sound 🔥 Kompletný aktívny výfuk",
     "cena": 1100,
     "miesto": "Prievidza",
@@ -7630,22 +7645,6 @@
     "miesto": "Česká republika",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198799683/skoda-fabia-combi-2006-165-tis-km.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "FORD Focus, 2009, 175 tis. km",
-    "cena": 1020,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198782285/ford-focus-2009-175-tis-km.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "FORD C-MAX, 2009, 188 tis. km",
-    "cena": 1230,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198782267/ford-c-max-2009-188-tis-km.php",
     "dovod": "mimo Slovenska"
    },
    {
@@ -7671,14 +7670,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198761262/seat-leon-fr-14-tsi-e-hybrid-sport-132577km-016807.php",
     "dovod": "cena je len záloha/splátka"
-   },
-   {
-    "nazov": "CITROËN C3, 2014, 222 tis. km",
-    "cena": 1230,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198755702/citroen-c3-2014-222-tis-km.php",
-    "dovod": "mimo Slovenska"
    },
    {
     "nazov": "BMW 750i / Activehybrid 7 OEM kompletný výfuk od zvodov",
@@ -7839,6 +7830,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198531646/hybridne-turbo-19-tdi-77kw-bxe-bkc.php",
     "dovod": "nie je auto (kategória nahradnidily)"
+   },
+   {
+    "nazov": "SUBARU Forester - Oceľový kryt motora a prevodovky",
+    "cena": 335,
+    "miesto": "Žilina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198488127/subaru-forester-ocelovy-kryt-motora-a-prevodovky.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
@@ -8177,54 +8176,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -8315,7 +8266,9 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
   "nove_teraz": 0,
   "modely_bez_info": []
