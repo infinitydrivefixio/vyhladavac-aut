@@ -1071,6 +1071,53 @@
   "lpg": "Áno, s častejšou kontrolou ventilov."
  },
  {
+  "vzor": "cx[ -]?7",
+  "model": "Mazda CX-7 (2007–2012)",
+  "vyhody": [
+   "Pekný športový dizajn, priestranný a pohodlný interiér",
+   "Silný a kultivovaný motor 2.3 Turbo (191 kW)",
+   "Na SUV dobré jazdné vlastnosti, presné riadenie a ostré brzdy"
+  ],
+  "nevyhody": [
+   "Vysoká spotreba – v teste auto.cz okolo 11 l pri šetrnej jazde a okolo 15 l pri svižnej",
+   "Málo odkladacích priestorov, posilňovač riadenia pri malej rýchlosti slabší",
+   "Opravy turba či motora sú drahé – pri vysokom nájazde rátať s rezervou"
+  ],
+  "poruchy": [
+   "Rozvodová reťaz sa môže predčasne natiahnuť (výnimočne aj pretrhnúť a zničiť motor) – pri studenom štarte počúvať hrkot či cvakanie spredu motora a pýtať sa na výmenu reťaze",
+   "Turbo: olej môže unikať cez tesnenie a turbo náhle odíde; modrý dym z výfuku = nekupovať. Po výmene turba treba vyčistiť alebo vymeniť intercooler, inak nové turbo odíde tiež",
+   "Teplo pod kapotou poškodzuje hadice a plasty – skontrolovať ich stav",
+   "Pohon 4x4: rozdeľovacia prevodovka (prenosová skriňa) a jej snímače, poškodené manžety polosí",
+   "Kompresor klimatizácie – skontrolovať, či chladí"
+  ],
+  "diely": "Motor 2.3 DISI Turbo (L3-VDT) je rovnaký ako v Mazde 6 MPS. Diely nie sú také bežné ako na Škody či VW.",
+  "fora": "Na slovenských a českých fórach je o CX-7 málo skúseností. Český magazín auto.cz chváli dizajn, motor a výbavu, kritizuje spotrebu. V britských a austrálskych hodnoteniach jazdeniek sa opakuje: turbo, natiahnutá reťaz a prenosová skriňa 4x4; odporúča sa tankovať kvalitný benzín a mať doloženú servisnú históriu.",
+  "lpg": "Problematické: motor má priamy vstrek a turbo a mnohí plynári takú prestavbu odmietajú (Honest John). Ak už LPG má, pýtať sa, aký systém to je, kto ho montoval a či motor nemá problémy so zapaľovaním a výkonom.",
+  "zdroje": [
+   {
+    "nazov": "auto.cz – TEST Mazda CX-7 2,3 DISI Turbo",
+    "url": "https://www.auto.cz/mazda-cx-7-2-3-disi-turbo-1626"
+   },
+   {
+    "nazov": "carsales.com.au – Buying used: Mazda CX-7 (2007–2012)",
+    "url": "https://www.carsales.com.au/editorial/details/buying-used-mazda-cx-7-2007-2012-46705"
+   },
+   {
+    "nazov": "Honest John – Mazda CX-7 (2007–2012) Review",
+    "url": "https://www.honestjohn.co.uk/mazda/cx-7"
+   },
+   {
+    "nazov": "Honest John – Can I convert my Mazda CX-7 to LPG?",
+    "url": "https://www.honestjohn.co.uk/askhj/answer/175624/can-i-convert-my-mazda-cx-7-to-lpg-"
+   },
+   {
+    "nazov": "Honest John – CX-7 turbo failure (intercooler)",
+    "url": "https://www.honestjohn.co.uk/askhj/answer/5896/my-mazda-cx-7-s-turbo-has-blown-is-this-model-susceptible-to-turbo-problems-"
+   }
+  ],
+  "aktualizovane": "2026-12-26"
+ },
+ {
   "vzor": "mazda ?2|mazda ?3|\\bmazda\\b",
   "model": "Mazda 2 / 3",
   "vyhody": [

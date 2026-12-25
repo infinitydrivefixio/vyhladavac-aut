@@ -2139,5 +2139,48 @@
     "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/1523/honda-jazz-3"
    }
   ]
+ },
+ {
+  "id": "mazda-cx7-er",
+  "vzor": "cx[ -]?7",
+  "rok_od": 2006,
+  "rok_do": 2012,
+  "nazov": "Mazda CX-7 (ER)",
+  "generacia": "1. generácia, 2006–2012 (v Európe od 2007, facelift 3/2009)",
+  "karoseria": "SUV / crossover, 5-dverové",
+  "benzin": [
+   {
+    "motor": "2.3 MZR DISI Turbo",
+    "kw": 191,
+    "ps": 260,
+    "kod": "L3-VDT",
+    "rozvody": "reťaz",
+    "pozn": "priamy vstrek + turbo, pohon 4x4; podľa auto.cz a Honest John jediný benzín pre Európu"
+   }
+  ],
+  "nafta": "2.2 MZR-CD 127 kW (173 k) – od faceliftu 2009",
+  "podobne": "Motor 2.3 DISI Turbo je ten istý ako v Mazde 6 MPS.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Mazda CX-7 2.3 DISI Turbo 260 hp AWD (L3-VDT)",
+    "url": "https://www.auto-data.net/en/mazda-cx-7-2.3-disi-turbo-260hp-awd-17514"
+   },
+   {
+    "nazov": "auto.cz – TEST Mazda CX-7 2,3 DISI Turbo (2007)",
+    "url": "https://www.auto.cz/mazda-cx-7-2-3-disi-turbo-1626"
+   },
+   {
+    "nazov": "auto.cz – TEST Mazda CX-7 2,2 MZR-CD (127 kW; benzín 191 kW)",
+    "url": "https://www.auto.cz/test-mazda-cx-7-2-2-mzr-22017"
+   },
+   {
+    "nazov": "Honest John – Mazda CX-7 (2007–2012): motory, facelift 3/2009",
+    "url": "https://www.honestjohn.co.uk/mazda/cx-7"
+   },
+   {
+    "nazov": "australiancar.reviews – motor L3-VDT (rozvody reťazou)",
+    "url": "https://australiancar.reviews/?p=52464"
+   }
+  ]
  }
 ]
