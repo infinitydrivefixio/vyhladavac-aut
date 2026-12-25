@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T21:07:02+00:00",
+ "aktualizovane": "2026-12-25T01:37:28+00:00",
  "auta": [
   {
    "id": "bazos-198795518",
@@ -405,7 +405,7 @@
    "fotky": [
     "https://www.bazos.sk/obrazky/empty.gif"
    ],
-   "datum": "24.12.2026",
+   "datum": "25.12.2026",
    "top": true,
    "kategoria": "skoda",
    "popis": "Predám Škodu Roomster Scout, rocník 2009, stk a ek platné do 7/2027, najazdené 260 000 km, po ciastocnej GO motora, komplet nové brzdy, tlmice, pruziny, katalizator\nAuto momentálne nepojazdne, treba spravit rozvody",
@@ -4486,7 +4486,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "24.12.2026",
+   "datum": "25.12.2026",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -4654,7 +4654,7 @@
     "https://www.bazos.sk/img/8/125/198550125.jpg?t=1797348852",
     "https://www.bazos.sk/img/9/125/198550125.jpg?t=1797348852"
    ],
-   "datum": "24.12.2026",
+   "datum": "25.12.2026",
    "top": true,
    "kategoria": "peugeot",
    "popis": "Predám PEUGEOT 307, r.v.2005, 235 000 km, objem valcov 1587 cm3 , výkon 80 kW,\nPäťrýchlostná prevodovka, benzín + LPG, TK+EK 12/2027. K autu sú zimné plášte na oceľových diskoch a letné na hliníkových. Auto je nepojazdné, má poškodenú riadiacu jednotku. Karoséria AB Hatchback 5dv, farba šedá metalíza.",
@@ -6760,15 +6760,15 @@
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 39,
-  "stiahnute_stranky": 19,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 123,
+  "stiahnute_stranky": 66,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 180,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
+    "poznamka": "6 hľadaných výrazov, 62 strán",
     "najdene": 35
    },
    {
