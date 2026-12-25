@@ -1,6 +1,76 @@
 {
- "aktualizovane": "2026-12-25T16:19:38+00:00",
+ "aktualizovane": "2026-12-25T21:28:30+00:00",
  "auta": [
+  {
+   "id": "bazos-198312417",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198312417/mazda-cx7-lpg.php",
+   "nazov": "Mazda cx7 lpg",
+   "cena": 1499,
+   "miesto": "Rožňava",
+   "psc": "049 26",
+   "popis_kratky": "Predám mazdu 4x4 manual nájazd 317000 km má aj lpg nádrž na lpg plátna ešte 8 rokov na lpg trhá, stk ek 8.2028 nové zimné gumy.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/417/198312417.jpg?t=1798225981",
+    "https://www.bazos.sk/img/2/417/198312417.jpg?t=1798225981",
+    "https://www.bazos.sk/img/3/417/198312417.jpg?t=1798225981",
+    "https://www.bazos.sk/img/4/417/198312417.jpg?t=1798225981"
+   ],
+   "datum": "25.12.2026",
+   "top": true,
+   "kategoria": "mazda",
+   "popis": "Predám mazdu 4x4 manual nájazd 317000 km má aj LPG nádrž na LPG plátna ešte 8 rokov na LPG trhá, stk ek 8.2028 nové zimné gumy.",
+   "predajca": "Multi",
+   "lat": 48.790084,
+   "lon": 20.283529,
+   "videlo": 880,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-25T21:28:26+00:00",
+   "rok": null,
+   "km": 317000,
+   "motor": null,
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": "08/2028",
+   "ek": "08/2028",
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "mazda cx7",
+   "km_od_ba": 315,
+   "farba": "oranzova",
+   "model": {
+    "model": "Mazda 2 / 3",
+    "vyhody": [
+     "Dobre sa jazdí",
+     "Spoľahlivé benzínové motory"
+    ],
+    "nevyhody": [
+     "Mazda 3 (BK): silná korózia zadných blatníkov",
+     "Drahšie diely"
+    ],
+    "diely": "Mazda 2 (DY) = Ford Fiesta Mk5 / Fusion; Mazda 3 (BK) = Ford Focus Mk2.",
+    "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné.",
+    "lpg": "Vhodné."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (08/2028)"
+   ],
+   "nevyhody_inzerat": [
+    "Veľa najazdené (317 000 km)"
+   ],
+   "prvy_krat": "2026-12-25T21:28:26+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198312417/01.jpg",
+    "foto/bazos-198312417/02.jpg",
+    "foto/bazos-198312417/03.jpg",
+    "foto/bazos-198312417/04.jpg"
+   ],
+   "nahlad": "foto/bazos-198312417/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198312417/01.jpg"
+  },
   {
    "id": "bazos-198804583",
    "zdroj": "Bazoš.sk",
@@ -152,7 +222,7 @@
     "Havarované / po nehode"
    ],
    "prvy_krat": "2026-12-25T08:43:02+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198804583/01.jpg",
     "foto/bazos-198804583/02.jpg",
@@ -6071,7 +6141,7 @@
    "cena": 1333,
    "miesto": "Prešov",
    "psc": "082 16",
-   "popis_kratky": "Citroen C3 1.1i\r\nHybrid benzín+lpg 234tis km\r\n2007\r\nTK/EK 5/2028\r\nNová nádrž LPG\r\nNové prahy\r\nNové pružiny\r\nBez hrdze!\r\nDruhý agregát k nemu, na diely.\r\n\r\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\r\n\r\nCena 1333 rozumnej dohode na mieste sa  ...",
+   "popis_kratky": "Citroen C3 1.1i\r\nHybrid benzín+lpg 234tis km\r\n2007\r\nTK/EK 5/2028\r\nNová nádrž LPG\r\nNové prahy\r\nNové pružiny\r\nBez hrdze!\r\nDruhý agregát k nemu, na diely.\r\n\r\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\r\n\r\nCena 1234 rozumnej dohode na mieste sa  ...",
    "fotky": [
     "https://www.bazos.sk/img/1/739/197248739.jpg",
     "https://www.bazos.sk/img/2/739/197248739.jpg",
@@ -6926,15 +6996,15 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 35,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 39,
+  "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 179,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 36
+    "najdene": 37
    },
    {
     "nazov": "Autobazar.sk",
@@ -6959,7 +7029,7 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 33,
+   "veľké auto / SUV / kombi / dodávka": 32,
    "mimo Slovenska": 23,
    "nie je auto (diely/dopyt)": 20,
    "nie je auto (kategória pneumatiky)": 19,
@@ -7012,7 +7082,7 @@
     "cena": 1000,
     "miesto": "Nitra",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198816345/skoda-fabia-combi-14-lpg.php",
+    "url": "https://auto.bazos.sk/inzerat/198821990/skoda-fabia-combi-14-lpg.php",
     "dovod": "nechcený model (fabia combi)"
    },
    {
@@ -7158,14 +7228,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198698251/ford-focus-16-lpg.php",
     "dovod": "nechcený model (focus 1.6)"
-   },
-   {
-    "nazov": "Ford Focus 2.0 benzín LPG",
-    "cena": 1000,
-    "miesto": "Rožňava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198688160/ford-focus-20-benzin-lpg.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Mazda cx7",
@@ -8270,7 +8332,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 1,
   "modely_bez_info": []
  }
 }
