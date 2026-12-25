@@ -1,6 +1,86 @@
 {
- "aktualizovane": "2026-12-25T01:37:28+00:00",
+ "aktualizovane": "2026-12-25T08:43:08+00:00",
  "auta": [
+  {
+   "id": "bazos-198804583",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198804583/honda-insight-hybrid-lpg-2009-1-500-e-4-000-e-opravene.php",
+   "nazov": "Honda Insight Hybrid + LPG 2009 - 1 500 € / 4 000 € opravené",
+   "cena": 1500,
+   "miesto": "Trnava",
+   "psc": "917 01",
+   "popis_kratky": "Predám Honda Insight Hybrid + lpg , rok výroby 2009, čierna farba, automat. Auto štartuje a jazdí, po nehode – nie je opravené, poškodenie vidieť na fotkách (vrátane vystrelených bočných airbagov).\r\n\r\nCena: 1 500 € v tomto stave, alebo 4 000 € opravené a prihlásené na slovenských ŠPZ.\r\n\r\nHybrid + lpg ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/583/198804583.jpg",
+    "https://www.bazos.sk/img/2/583/198804583.jpg",
+    "https://www.bazos.sk/img/3/583/198804583.jpg",
+    "https://www.bazos.sk/img/4/583/198804583.jpg",
+    "https://www.bazos.sk/img/5/583/198804583.jpg",
+    "https://www.bazos.sk/img/6/583/198804583.jpg",
+    "https://www.bazos.sk/img/7/583/198804583.jpg",
+    "https://www.bazos.sk/img/8/583/198804583.jpg"
+   ],
+   "datum": "25.12.2026",
+   "top": false,
+   "kategoria": "honda",
+   "popis": "Predám Honda Insight Hybrid + LPG, rok výroby 2009, čierna farba, automat. Auto štartuje a jazdí, po nehode – nie je opravené, poškodenie vidieť na fotkách (vrátane vystrelených bočných airbagov).\nCena: 1 500 € v tomto stave, alebo 4 000 € opravené a prihlásené na slovenských ŠPZ.\nHybrid + LPG = veľmi nízka spotreba, vhodné aj ako taxi. Momentálne poľské ŠPZ.\nMožná aj výmena za karavan vhodný na bývanie, prípadne s doplatkem. Trnava a okolie. Viac info v správe.",
+   "predajca": "Erdinc Pelit",
+   "lat": 48.378038,
+   "lon": 17.586816,
+   "videlo": 111,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-25T08:43:01+00:00",
+   "rok": 2009,
+   "km": null,
+   "motor": null,
+   "prevodovka": "automat",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "havarované / po nehode"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "honda insight",
+   "km_od_ba": 55,
+   "farba": "zelena",
+   "model": {
+    "model": "Fiat Panda / Seicento / 500",
+    "vyhody": [
+     "Veľmi lacné na prevádzku",
+     "Malé do mesta"
+    ],
+    "nevyhody": [
+     "Slabé na diaľnicu",
+     "Korózia pri starších kusoch"
+    ],
+    "diely": "Panda II = Fiat 500 (2007) = Ford Ka (2008) – spoločná platforma a 1.2 FIRE.",
+    "fora": "1.1/1.2 FIRE spoľahlivé, problémy hlavne s elektrikou.",
+    "lpg": "S LPG bežne."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [
+    "Havarované / po nehode"
+   ],
+   "prvy_krat": "2026-12-25T08:43:02+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198804583/01.jpg",
+    "foto/bazos-198804583/02.jpg",
+    "foto/bazos-198804583/03.jpg",
+    "foto/bazos-198804583/04.jpg",
+    "foto/bazos-198804583/05.jpg",
+    "foto/bazos-198804583/06.jpg",
+    "foto/bazos-198804583/07.jpg",
+    "foto/bazos-198804583/08.jpg"
+   ],
+   "nahlad": "foto/bazos-198804583/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198804583/01.jpg"
+  },
   {
    "id": "bazos-198795518",
    "zdroj": "Bazoš.sk",
@@ -203,7 +283,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-24T13:47:02+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198795518/01.jpg",
     "foto/bazos-198795518/02.jpg",
@@ -6760,16 +6840,16 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 123,
-  "stiahnute_stranky": 66,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 48,
+  "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 180,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
-    "najdene": 35
+    "inzeraty": 179,
+    "poznamka": "6 hľadaných výrazov, 14 strán",
+    "najdene": 36
    },
    {
     "nazov": "Autobazar.sk",
@@ -6795,11 +6875,11 @@
   ],
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
-   "mimo Slovenska": 27,
-   "nie je auto (diely/dopyt)": 21,
+   "mimo Slovenska": 25,
+   "nie je auto (diely/dopyt)": 20,
    "nie je auto (kategória pneumatiky)": 19,
    "nechcený model (octavia)": 8,
-   "nie je auto (kategória prislusenstvo)": 7,
+   "nie je auto (kategória prislusenstvo)": 8,
    "nechcený model (renault)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
@@ -7003,14 +7083,6 @@
     "dovod": "mimo Slovenska"
    },
    {
-    "nazov": "Motor 1,9 tdi 75kw typ BRS transporter T5",
-    "cena": 1371,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198364273/motor-19-tdi-75kw-typ-brs-transporter-t5.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
     "nazov": "Mazda cx7",
     "cena": 1999,
     "miesto": "Liptovský Mikuláš",
@@ -7052,7 +7124,7 @@
    },
    {
     "nazov": "Predám Renault Fluence 2015",
-    "cena": 1200,
+    "cena": 800,
     "miesto": "Bratislava",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198586934/predam-renault-fluence-2015.php",
@@ -7683,20 +7755,20 @@
     "dovod": "nie je auto (kategória nahradnidily)"
    },
    {
-    "nazov": "Zimni nepoužitá sada Toyota RAV 4 5.generace 225/60R18",
-    "cena": 1396,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198528551/zimni-nepouzita-sada-toyota-rav-4-5generace-22560r18.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
     "nazov": "Zimná sada VW ID.4 ID.5 - VW Loen 5x112 R19 , Q4 , Enyaq",
     "cena": 699,
     "miesto": "Námestovo",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198632130/zimna-sada-vw-id4-id5-vw-loen-5x112-r19-q4-enyaq.php",
     "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Wallbox Pulsar Max 11kW/5m biely NOVÝ  24m.zaruka",
+    "cena": 550,
+    "miesto": "Zvolen",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198804926/wallbox-pulsar-max-11kw5m-biely-novy-nerozbaleny-24m-zaruk.php",
+    "dovod": "nie je auto (kategória prislusenstvo)"
    },
    {
     "nazov": "Zimná sada Tesla Model 3 R19 5x114,3 BLE snímače",
@@ -7979,14 +8051,6 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Pneumatiky",
-    "cena": 320,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197457549/pneumatiky.php",
-    "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
     "cena": 800,
     "miesto": "NR kraj",
@@ -8121,7 +8185,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 1,
   "modely_bez_info": []
  }
 }
