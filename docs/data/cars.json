@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T21:28:30+00:00",
+ "aktualizovane": "2026-12-25T21:53:58+00:00",
  "auta": [
   {
    "id": "bazos-198312417",
@@ -39,20 +39,95 @@
    "km_od_ba": 315,
    "farba": "oranzova",
    "model": {
-    "model": "Mazda 2 / 3",
+    "model": "Mazda CX-7 (2007–2012)",
     "vyhody": [
-     "Dobre sa jazdí",
-     "Spoľahlivé benzínové motory"
+     "Pekný športový dizajn, priestranný a pohodlný interiér",
+     "Silný a kultivovaný motor 2.3 Turbo (191 kW)",
+     "Na SUV dobré jazdné vlastnosti, presné riadenie a ostré brzdy"
     ],
     "nevyhody": [
-     "Mazda 3 (BK): silná korózia zadných blatníkov",
-     "Drahšie diely"
+     "Vysoká spotreba – v teste auto.cz okolo 11 l pri šetrnej jazde a okolo 15 l pri svižnej",
+     "Málo odkladacích priestorov, posilňovač riadenia pri malej rýchlosti slabší",
+     "Opravy turba či motora sú drahé – pri vysokom nájazde rátať s rezervou"
     ],
-    "diely": "Mazda 2 (DY) = Ford Fiesta Mk5 / Fusion; Mazda 3 (BK) = Ford Focus Mk2.",
-    "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné.",
-    "lpg": "Vhodné."
+    "poruchy": [
+     "Rozvodová reťaz sa môže predčasne natiahnuť (výnimočne aj pretrhnúť a zničiť motor) – pri studenom štarte počúvať hrkot či cvakanie spredu motora a pýtať sa na výmenu reťaze",
+     "Turbo: olej môže unikať cez tesnenie a turbo náhle odíde; modrý dym z výfuku = nekupovať. Po výmene turba treba vyčistiť alebo vymeniť intercooler, inak nové turbo odíde tiež",
+     "Teplo pod kapotou poškodzuje hadice a plasty – skontrolovať ich stav",
+     "Pohon 4x4: rozdeľovacia prevodovka (prenosová skriňa) a jej snímače, poškodené manžety polosí",
+     "Kompresor klimatizácie – skontrolovať, či chladí"
+    ],
+    "diely": "Motor 2.3 DISI Turbo (L3-VDT) je rovnaký ako v Mazde 6 MPS. Diely nie sú také bežné ako na Škody či VW.",
+    "fora": "Na slovenských a českých fórach je o CX-7 málo skúseností. Český magazín auto.cz chváli dizajn, motor a výbavu, kritizuje spotrebu. V britských a austrálskych hodnoteniach jazdeniek sa opakuje: turbo, natiahnutá reťaz a prenosová skriňa 4x4; odporúča sa tankovať kvalitný benzín a mať doloženú servisnú históriu.",
+    "lpg": "Problematické: motor má priamy vstrek a turbo a mnohí plynári takú prestavbu odmietajú (Honest John). Ak už LPG má, pýtať sa, aký systém to je, kto ho montoval a či motor nemá problémy so zapaľovaním a výkonom.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – TEST Mazda CX-7 2,3 DISI Turbo",
+      "url": "https://www.auto.cz/mazda-cx-7-2-3-disi-turbo-1626"
+     },
+     {
+      "nazov": "carsales.com.au – Buying used: Mazda CX-7 (2007–2012)",
+      "url": "https://www.carsales.com.au/editorial/details/buying-used-mazda-cx-7-2007-2012-46705"
+     },
+     {
+      "nazov": "Honest John – Mazda CX-7 (2007–2012) Review",
+      "url": "https://www.honestjohn.co.uk/mazda/cx-7"
+     },
+     {
+      "nazov": "Honest John – Can I convert my Mazda CX-7 to LPG?",
+      "url": "https://www.honestjohn.co.uk/askhj/answer/175624/can-i-convert-my-mazda-cx-7-to-lpg-"
+     },
+     {
+      "nazov": "Honest John – CX-7 turbo failure (intercooler)",
+      "url": "https://www.honestjohn.co.uk/askhj/answer/5896/my-mazda-cx-7-s-turbo-has-blown-is-this-model-susceptible-to-turbo-problems-"
+     }
+    ],
+    "aktualizovane": "2026-12-26"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "mazda-cx7-er",
+    "nazov": "Mazda CX-7 (ER)",
+    "generacia": "1. generácia, 2006–2012 (v Európe od 2007, facelift 3/2009)",
+    "karoseria": "SUV / crossover, 5-dverové",
+    "benzin": [
+     {
+      "motor": "2.3 MZR DISI Turbo",
+      "kw": 191,
+      "ps": 260,
+      "kod": "L3-VDT",
+      "rozvody": "reťaz",
+      "pozn": "priamy vstrek + turbo, pohon 4x4; podľa auto.cz a Honest John jediný benzín pre Európu"
+     }
+    ],
+    "nafta": "2.2 MZR-CD 127 kW (173 k) – od faceliftu 2009",
+    "podobne": "Motor 2.3 DISI Turbo je ten istý ako v Mazde 6 MPS.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Mazda CX-7 2.3 DISI Turbo 260 hp AWD (L3-VDT)",
+      "url": "https://www.auto-data.net/en/mazda-cx-7-2.3-disi-turbo-260hp-awd-17514"
+     },
+     {
+      "nazov": "auto.cz – TEST Mazda CX-7 2,3 DISI Turbo (2007)",
+      "url": "https://www.auto.cz/mazda-cx-7-2-3-disi-turbo-1626"
+     },
+     {
+      "nazov": "auto.cz – TEST Mazda CX-7 2,2 MZR-CD (127 kW; benzín 191 kW)",
+      "url": "https://www.auto.cz/test-mazda-cx-7-2-2-mzr-22017"
+     },
+     {
+      "nazov": "Honest John – Mazda CX-7 (2007–2012): motory, facelift 3/2009",
+      "url": "https://www.honestjohn.co.uk/mazda/cx-7"
+     },
+     {
+      "nazov": "australiancar.reviews – motor L3-VDT (rozvody reťazou)",
+      "url": "https://australiancar.reviews/?p=52464"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Mazda CX-7 pred faceliftom (malá maska s logom a pod ňou samostatné nasávanie, hmlovky v nárazníku), teda približne 2007–2009",
+    "poznamka": "Rok ani motor v inzeráte nie sú. V Európe sa CX-7 s benzínom predávala len s 2.3 DISI Turbo 191 kW (260 k, L3-VDT, reťaz) – takmer isto je to tento motor, ale over v TP (kód motora, kW, rok). Je to SUV 4x4 s manuálom a priamym vstrekom; pýtaj sa, aký LPG systém je namontovaný a kto ho robil."
+   },
    "vyhody_inzerat": [
     "Platná STK (08/2028)"
    ],
@@ -68,8 +143,7 @@
     "foto/bazos-198312417/04.jpg"
    ],
    "nahlad": "foto/bazos-198312417/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198312417/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198804583",
@@ -6996,8 +7070,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 39,
-  "stiahnute_stranky": 19,
+  "trvanie_s": 37,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -7009,7 +7083,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 8,
+    "inzeraty": 14,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -7035,15 +7109,17 @@
    "nie je auto (kategória pneumatiky)": 19,
    "nie je auto (kategória prislusenstvo)": 8,
    "nechcený model (octavia)": 7,
-   "nechcený model (renault)": 6,
+   "nechcený model (renault)": 7,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (fabia combi)": 3,
    "nechcený model (c-max)": 3,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -7057,8 +7133,7 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nie je auto (kategória nahradnidily)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -8238,6 +8313,54 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -8328,11 +8451,9 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": []
  }
 }
