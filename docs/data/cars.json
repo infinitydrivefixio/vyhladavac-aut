@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T08:43:08+00:00",
+ "aktualizovane": "2026-12-25T13:54:59+00:00",
  "auta": [
   {
    "id": "bazos-198804583",
@@ -45,20 +45,106 @@
    "km_od_ba": 55,
    "farba": "zelena",
    "model": {
-    "model": "Fiat Panda / Seicento / 500",
+    "model": "Honda Insight II (2009–2013)",
     "vyhody": [
-     "Veľmi lacné na prevádzku",
-     "Malé do mesta"
+     "Nízka spotreba hlavne v meste – v českom teste 5,2 l/100 km, pri pokojnej jazde aj okolo 4,3 l",
+     "Veľký kufor (408 l) na auto tejto veľkosti",
+     "Spoľahlivá mechanika; motor 1.3 má rozvodovú reťaz",
+     "Rovnaký hybridný pohon ako Honda Jazz Hybrid – diely sa dajú zohnať aj z neho"
     ],
     "nevyhody": [
-     "Slabé na diaľnicu",
-     "Korózia pri starších kusoch"
+     "Je to mild hybrid (IMA) – elektromotor len pomáha, auto nejazdí dlho len na elektrinu ako Prius",
+     "Automat CVT pri prudkom zrýchľovaní vytáča motor a do kabíny hučí",
+     "Horší výhľad dozadu (delené zadné sklo) a vzadu málo miesta nad hlavou",
+     "Na diaľnici spotreba stúpa (v teste okolo 6,4 l pri diaľničnej rýchlosti)",
+     "Tvrdé plasty v interiéri"
     ],
-    "diely": "Panda II = Fiat 500 (2007) = Ford Ka (2008) – spoločná platforma a 1.2 FIRE.",
-    "fora": "1.1/1.2 FIRE spoľahlivé, problémy hlavne s elektrikou.",
-    "lpg": "S LPG bežne."
+    "poruchy": [
+     "IMA batéria starne – pri kúpe sleduj na budíkoch nabíjanie/vybíjanie a či nesvieti kontrolka IMA",
+     "CVT: chyby/kontrolka prevodovky, cukanie pri rozbiehaní (spojka CVT za studena) – pýtaj doklady o výmene oleja v CVT",
+     "Niektoré kusy mali zvýšenú spotrebu oleja – skontroluj hladinu na mierke",
+     "Hrdza na spodku vzadu pri niektorých kusoch, hlavne bez pravidelného servisu",
+     "Autá z roku 2009 s pneumatikami Dunlop – praskanie medzi drážkami"
+    ],
+    "diely": "Pohon 1.3 i-VTEC IMA (motor LDA3, elektromotor, CVT) je rovnaký ako v Honde Jazz Hybrid (2011–2015). Bežné diely (brzdové platničky, štartér, svetlo) nie sú drahé, hybridné diely (batéria, elektronika) áno.",
+    "fora": "Majitelia aj české testy chvália nízku spotrebu v meste, priestor a spoľahlivosť; sťažujú sa na hlučný CVT pri zrýchľovaní, výhľad dozadu a tvrdé plasty. Reálna spotreba podľa majiteľov býva asi o štvrtinu až tretinu vyššia ako katalógová. Na poľskom autocentrum.pl je len pár hlásení porúch (kontrolka CVT, batéria pri ~80 tis. km).",
+    "lpg": "Od výroby LPG nebolo. Prestavba hybridu je zložitejšia kvôli elektronike, ktorá riadi hybridný pohon, a niektorí odborníci ju neodporúčajú. Pri aute s LPG chcieť doklad o montáži, zápis v TP a vedieť, kto plyn nastavoval.",
+    "zdroje": [
+     {
+      "nazov": "automobilrevue.cz – Náš test: Honda Insight 2010, dostupný hybrid",
+      "url": "https://www.automobilrevue.cz/rubriky/testy/nas-test/honda-insight-2010-dostupny-hybrid_39387.html"
+     },
+     {
+      "nazov": "auto.cz – TEST Honda Insight – květinové dítě",
+      "url": "https://www.auto.cz/test-honda-insight-kvetinove-dite-2149"
+     },
+     {
+      "nazov": "autocentrum.pl – usterki Honda Insight",
+      "url": "https://www.autocentrum.pl/usterki/honda/insight/"
+     },
+     {
+      "nazov": "Honest John – Honda Insight (2009–2014), skúsenosti majiteľov",
+      "url": "https://honestjohn.co.uk/honda/insight"
+     },
+     {
+      "nazov": "RAC – Honda Insight (2009–2014) used car review",
+      "url": "https://www.rac.co.uk/drive/car-reviews/honda/insight/insight-2009-2014/"
+     },
+     {
+      "nazov": "completecar.ie – dá sa Insight prestavať na LPG?",
+      "url": "https://www.completecar.ie/askusanything/question/14940/can-you-convert-a-honda-insight-to-lpg"
+     },
+     {
+      "nazov": "hondanews.eu – Jazz Hybrid s rovnakým pohonom ako Insight",
+      "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/1523/honda-jazz-3"
+     }
+    ],
+    "aktualizovane": "2026-12-25"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "honda-insight-ze2",
+    "nazov": "Honda Insight II (ZE2)",
+    "generacia": "2. generácia, 2009–2013 (facelift 2012)",
+    "karoseria": "5-dverový hatchback",
+    "benzin": [
+     {
+      "motor": "1.3 i-VTEC IMA hybrid",
+      "kw": 65,
+      "ps": 88,
+      "kod": "LDA3",
+      "rozvody": "reťaz",
+      "pozn": "výkon samotného benzínového motora; s elektromotorom 10 kW (14 k) je systémový výkon 72 kW (98 k); vždy automat CVT"
+     }
+    ],
+    "nafta": "nevyrábala sa – len benzínový hybrid",
+    "podobne": "Honda Jazz Hybrid (2011–2015) má rovnaký pohon 1.3 i-VTEC IMA (motor 65 kW + elektromotor 10 kW, CVT).",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Honda Insight II 1.3 i-VTEC (88 k) Hybrid CVT, motor LDA3",
+      "url": "https://auto-data.net/en/honda-insight-ii-1.3-i-vtec-88hp-hybrid-cvt-12359"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Insight 1.3 Hybrid (06/09–02/12): LDA3, 72 kW systémový výkon, rozvodová reťaz",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation/217735/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Insight facelift (02/12–10/13)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation-facelift/231435"
+     },
+     {
+      "nazov": "automobilrevue.cz – test Honda Insight 2010 (65 kW + 10 kW)",
+      "url": "https://www.automobilrevue.cz/rubriky/testy/nas-test/honda-insight-2010-dostupny-hybrid_39387.html"
+     },
+     {
+      "nazov": "hondanews.eu – Jazz Hybrid má rovnaký pohon ako Insight",
+      "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/1523/honda-jazz-3"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "z inzerátu (Honda Insight Hybrid, rok 2009, automat) a podľa fotiek – 5-dverový hatchback 2. generácie s nápismi INSIGHT a HYBRID",
+    "poznamka": "Motor v inzeráte nie je uvedený, ale Insight II sa v Európe predával len s 1.3 i-VTEC IMA (benzín 65 kW + elektromotor 10 kW, spolu 72 kW) a automatom CVT – over v TP. Či ide o verziu pred faceliftom alebo po ňom (2012), sa z fotiek nedá s istotou povedať; rok 2009 zodpovedá verzii pred faceliftom. LPG nie je od výroby – je to dodatočná prestavba, nechaj si ukázať doklad o montáži a zápis v TP (auto má zatiaľ poľské ŠPZ)."
+   },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
    ],
@@ -78,8 +164,7 @@
     "foto/bazos-198804583/08.jpg"
    ],
    "nahlad": "foto/bazos-198804583/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198804583/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198795518",
@@ -4300,7 +4385,7 @@
    "cena": 1400,
    "miesto": "KE kraj",
    "psc": null,
-   "popis_kratky": "Chevrolet Aveo LPG r. 2009 Manuál 5-st. 203 283 km KE kraj 1 400 € ABS, android Auto, apple CarPlay, airbag 4x, deaktivácia airbagov, dotykový displej, bluetooth handsfree, parkovacia kamera, ...",
+   "popis_kratky": "12 Chevrolet Aveo LPG r. 2009 Manuál 5-st. 203 283 km KE kraj 1 400 € ABS, android Auto, apple CarPlay, airbag 4x, deaktivácia airbagov, dotykový displej, bluetooth handsfree, parkovacia kamera, hliníkové disky, navigačný systém, klimatizácia, fólie, elektrické okná, autorádio, i... 04.12.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/vkv9Zz67P_fss?st=oBZp1CnYVF8PvdKDcOTzo5IxWFAcCKkqZknlBrVBj5c&ts=1796381329&e=0"
    ],
@@ -6841,8 +6926,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 48,
-  "stiahnute_stranky": 20,
+  "trvanie_s": 41,
+  "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -6854,7 +6939,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 14,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 3
    },
@@ -6874,21 +6959,23 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 31,
-   "mimo Slovenska": 25,
+   "veľké auto / SUV / kombi / dodávka": 32,
+   "mimo Slovenska": 24,
    "nie je auto (diely/dopyt)": 20,
    "nie je auto (kategória pneumatiky)": 19,
-   "nechcený model (octavia)": 8,
    "nie je auto (kategória prislusenstvo)": 8,
-   "nechcený model (renault)": 6,
+   "nechcený model (octavia)": 7,
+   "nechcený model (renault)": 7,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
+   "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (fabia combi)": 3,
    "nechcený model (c-max)": 3,
-   "nie je auto (kategória tuning)": 3,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -6902,8 +6989,7 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nie je auto (kategória nahradnidily)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -6921,6 +7007,22 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198218284/dacia-sandero-16-mpi-lpg.php",
     "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Subaru Outback 2004 2.5 LPG (EJ25) – s katalyzátormi, na die",
+    "cena": 490,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198814701/subaru-outback-2004-25-lpg-ej25-s-katalyzatormi-na-die.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Suzuki s4 4x4 lpg",
+    "cena": 1900,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198810740/suzuki-s4-4x4-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Škoda Fabia combi 1.4 LPG",
@@ -7067,22 +7169,6 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
-    "nazov": "Skoda Octavia 2  1.4 mpi 59kw benzin + LPG",
-    "cena": 2000,
-    "miesto": "Žilina",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198661765/skoda-octavia-2-14-mpi-59kw-benzin-lpg.php",
-    "dovod": "nechcený model (octavia)"
-   },
-   {
-    "nazov": "Motor 2,0 tdi 103kw Typ BRT 126.000km dovoz",
-    "cena": 1625,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198361361/motor-20-tdi-103kw-typ-brt-126000km-dovoz.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
     "nazov": "Mazda cx7",
     "cena": 1999,
     "miesto": "Liptovský Mikuláš",
@@ -7155,14 +7241,6 @@
     "dovod": "nechcený model (clk)"
    },
    {
-    "nazov": "Predám Mercedes-Benz ML320 W163",
-    "cena": 2000,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197077262/predam-mercedes-benz-ml320-w163.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
     "nazov": "Renault Clio kombi 1.2 benzin plyn",
     "cena": 600,
     "miesto": "Michalovce",
@@ -7201,6 +7279,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198241422/rozpredam-alebo-predam-v-celku-opel-astra-16-16v-benzinplyn.php",
     "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Peugeot Partner 1.6 benzín LPG",
+    "cena": 950,
+    "miesto": "Galanta",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198203711/peugeot-partner-16-benzin-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Mazda 6 GY",
@@ -7531,6 +7617,14 @@
     "dovod": "nechcený model (passat)"
    },
    {
+    "nazov": "🔥 Maxhaust Active Sound 🔥 Kompletný aktívny výfuk",
+    "cena": 1100,
+    "miesto": "Prievidza",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198811336/maxhaust-active-sound-kompletny-aktivny-vyfuk.php",
+    "dovod": "nie je auto (kategória tuning)"
+   },
+   {
     "nazov": "ŠKODA FABIA COMBI, 2006, 165 tis. km",
     "cena": 1020,
     "miesto": "Česká republika",
@@ -7585,14 +7679,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198755702/citroen-c3-2014-222-tis-km.php",
     "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Suv michelin crossclimate 2 celoročne pneumatiky 235/60 r18",
-    "cena": 425,
-    "miesto": "Piešťany",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198735918/suv-michelin-crossclimate-2-celorocne-pneumatiky-23560-r18.php",
-    "dovod": "nie je auto (diely/dopyt)"
    },
    {
     "nazov": "BMW 750i / Activehybrid 7 OEM kompletný výfuk od zvodov",
@@ -8091,6 +8177,54 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -8181,11 +8315,9 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": []
  }
 }
