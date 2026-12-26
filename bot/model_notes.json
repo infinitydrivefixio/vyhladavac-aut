@@ -1728,5 +1728,72 @@
    }
   ],
   "aktualizovane": "2026-12-24"
+ },
+ {
+  "vzor": "(?<![a-z0-9])e90(?![0-9])",
+  "model": "BMW radu 3 E90",
+  "vyhody": [
+   "Výborné jazdné vlastnosti, pohon zadných kolies",
+   "320i/318i do 2007 (N46, nepriamy vstrek) poľské a české testy odporúčajú pred neskoršími motormi s priamym vstrekom",
+   "320i 110 kW: majitelia na tipcars píšu o spotrebe do 10 l aj pri svižnejšej jazde",
+   "Na poľskom autocentrum.pl má 320i E90 150 k na LPG hodnotenie 5/5 (vyše 90 tis. km na plyn)"
+  ],
+  "nevyhody": [
+   "Drahšie diely a servis ako pri bežných autách",
+   "Veľa kusov je z dovozu po firemných flotilách s vysokým nájazdom a slabšou výbavou",
+   "Run-flat pneumatiky tvrdo tlmia a namáhajú podvozok – testy radia prezuť na klasické",
+   "Hrdzavý podvozok a zapečené skrutky, ktoré sa potom ťažko povoľujú"
+  ],
+  "poruchy": [
+   "N46 (318i/320i do 2007): napínač a lišty rozvodovej reťaze (chrastenie po studenom štarte), pri zanedbanej údržbe naťahovanie reťaze okolo 200 tis. km",
+   "N46: zvýšená spotreba oleja (tesnenia driekov ventilov, piestne krúžky) – najprv vylúčiť odvetranie kľukovej skrine, ktoré je lacnejšie",
+   "N46: úniky oleja (veko ventilov, puzdro olejového filtra, vákuové čerpadlo), porucha motorčeka alebo snímača Valvetronicu, zapaľovacie cievky",
+   "Motory s priamym vstrekom od 2007 (318i/320i N43): vstrekovače, cievky, niekedy vysokotlakové čerpadlo",
+   "Dvojhmotový zotrvačník vydrží zhruba 200 tis. km",
+   "Podvozok: predné ramená a ich uloženia, plávajúci silentblok zadného nosiča kolesa, tečúce zadné tlmiče",
+   "Elektronika pri autách pred faceliftom (zámok riadenia, softvér), opotrebované zámky dverí a tesnenia"
+  ],
+  "diely": "Touring E91, kupé E92 a kabriolet E93 majú rovnaké motory a väčšinu techniky. Pri dieloch na motor rozhoduje kód motora (N46 do 2007, potom N43 alebo N46) – over ho v TP.",
+  "fora": "Autojournal pri 320i 110 kW chváli kultivovaný chod a radí vyhnúť sa 316i a neskoršej 320i s priamym vstrekom. Majitelia na českom tipcars píšu, že 320i s Valvetronicom je pri dobrej údržbe spoľahlivý a spotreba je do 10 l; počítať treba s drahšími dielmi. Auto Świat radí meniť olej zhruba každých 12–15 tis. km kvôli reťazi.",
+  "lpg": "Ide, ale treba skúsenú dielňu: motor N46 má Valvetronic a nemá klasickú škrtiacu klapku, takže v sání je málo podtlaku a inštalácia musí byť na to nastavená. Na poľskom fóre elektroda rieši majiteľ E90 318i (N46) so STAG chyby zmesi P1100/P1101 po 100–150 km na plyne – príčina býva v zle namontovanej alebo nastavenej inštalácii. Chcieť doklad o montáži a platnú revíziu nádrže.",
+  "zdroje": [
+   {
+    "nazov": "autojournal.cz – TEST ojetiny BMW řady 3 (2005–2012) – Stará škola",
+    "url": "https://www.autojournal.cz/?p=90510"
+   },
+   {
+    "nazov": "tipcars.com fórum – BMW E90 320i je vhodná?",
+    "url": "https://www.tipcars.com/forum/bmw/bmw-e90-320i-je-vhodna-115424.html"
+   },
+   {
+    "nazov": "tipcars.com fórum – BMW LPG přeměna (E90)",
+    "url": "https://www.tipcars.com/forum/bmw/bmw-lpg-premena-112227.html"
+   },
+   {
+    "nazov": "auto-swiat.pl – Używane BMW serii 3 (E90): auto godne uwagi, ale wymagające",
+    "url": "https://www.auto-swiat.pl/uzywane/uzywane-bmw-serii-3-auto-godne-uwagi-ale-wymagajace/dzyl275"
+   },
+   {
+    "nazov": "auto-swiat.pl – BMW trójka E90: typowe usterki",
+    "url": "https://www.auto-swiat.pl/uzywane/bmw-trojka-e90-typowe-usterki/tz5wjt6"
+   },
+   {
+    "nazov": "auto-swiat.pl – Który silnik w BMW warto wybrać? (N46: napínač reťaze, Valvetronic)",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ktory-silnik-w-bmw-warto-wybrac/y9xzmh7"
+   },
+   {
+    "nazov": "Euro Premium Parts – BMW N46: časté poruchy",
+    "url": "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-n46-engine-guide-reliability-common-problems-tuning-potential"
+   },
+   {
+    "nazov": "autocentrum.pl – názory majiteľov BMW na LPG",
+    "url": "https://www.autocentrum.pl/opinie-lpg/bmw/"
+   },
+   {
+    "nazov": "elektroda.com – E90 318i N46 na LPG: chyby P1100/P1101",
+    "url": "https://www.elektroda.com/rtvforum/topic3390070.html"
+   }
+  ],
+  "aktualizovane": "2026-12-27"
  }
 ]
