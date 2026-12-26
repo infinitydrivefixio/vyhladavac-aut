@@ -1,6 +1,74 @@
 {
- "aktualizovane": "2026-12-26T08:18:35+00:00",
+ "aktualizovane": "2026-12-26T15:08:38+00:00",
  "auta": [
+  {
+   "id": "bazos-198835766",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198835766/e90.php",
+   "nazov": "E90",
+   "cena": 1350,
+   "miesto": "Čadca",
+   "psc": "022 04",
+   "popis_kratky": "Zdravím, predám e90 320i 110kw ročník 2006\r\n\r\nStk platí do 12/2027\r\nNájazd 430xxx \r\nV aute je aj lpg Auto funguje, no začalo mať problémy s motorom, ktoré rád zodpoviem v telefóne. Pravdepodobne ho bude treba vymeniť/repasovať\r\n\r\nKaroséria je veľmi zachovalá na svoj vek , jediné chyby sú odfotené ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/766/198835766.jpg?t=1798283458",
+    "https://www.bazos.sk/img/2/766/198835766.jpg?t=1798283458",
+    "https://www.bazos.sk/img/3/766/198835766.jpg?t=1798283458",
+    "https://www.bazos.sk/img/4/766/198835766.jpg?t=1798283458",
+    "https://www.bazos.sk/img/5/766/198835766.jpg?t=1798283458",
+    "https://www.bazos.sk/img/6/766/198835766.jpg?t=1798283458",
+    "https://www.bazos.sk/img/7/766/198835766.jpg?t=1798283458",
+    "https://www.bazos.sk/img/8/766/198835766.jpg?t=1798283458"
+   ],
+   "datum": "26.12.2026",
+   "top": true,
+   "kategoria": "bmw",
+   "popis": "Zdravím, predám e90 320i 110kw ročník 2006\nStk platí do 12/2027\nNájazd 430xxx\nV aute je aj lpg\nAuto funguje, no začalo mať problémy s motorom, ktoré rád zodpoviem v telefóne. Pravdepodobne ho bude treba vymeniť/repasovať\nKaroséria je veľmi zachovalá na svoj vek , jediné chyby sú odfotené na fotkách (prasklina na zadnom svetle, prasklina od kytu, kapota od kamienkov)\nMá nové brzdy,alternátor,sviečky,cievky,vstreky,chladič,termostat,tyčky stabilizátora, solenoidy , palivové čerpadlá atď.\nPri vážnom záujme sa vieme dohodnúť na cene",
+   "predajca": "bmw",
+   "lat": 49.436599,
+   "lon": 18.769197,
+   "videlo": 197,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-26T15:08:33+00:00",
+   "rok": 2006,
+   "km": 430000,
+   "motor": "110 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "12/2027",
+   "ek": null,
+   "zavady": [
+    "uvedené chyby (pozri popis)"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "e90",
+   "km_od_ba": 240,
+   "farba": "zlta",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (12/2027)"
+   ],
+   "nevyhody_inzerat": [
+    "Veľa najazdené (430 000 km)",
+    "Uvedené chyby (pozri popis)"
+   ],
+   "prvy_krat": "2026-12-26T15:08:33+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198835766/01.jpg",
+    "foto/bazos-198835766/02.jpg",
+    "foto/bazos-198835766/03.jpg",
+    "foto/bazos-198835766/04.jpg",
+    "foto/bazos-198835766/05.jpg",
+    "foto/bazos-198835766/06.jpg",
+    "foto/bazos-198835766/07.jpg",
+    "foto/bazos-198835766/08.jpg"
+   ],
+   "nahlad": "foto/bazos-198835766/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198835766/01.jpg"
+  },
   {
    "id": "bazos-198312417",
    "zdroj": "Bazoš.sk",
@@ -135,7 +203,7 @@
     "Veľa najazdené (317 000 km)"
    ],
    "prvy_krat": "2026-12-25T21:28:26+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198312417/01.jpg",
     "foto/bazos-198312417/02.jpg",
@@ -3644,398 +3712,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-198685494",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198685494/skoda-roomster-lpg.php",
-   "nazov": "Škoda Roomster lpg",
-   "cena": 1500,
-   "miesto": "Bardejov",
-   "psc": "085 01",
-   "popis_kratky": "Predám Roomster 1,2  51kw lpg . r.v.2015  tmavé skla, ABS,ASR,konzola tlaku pneumatík,zimná a letná sada pneumatík na diskoch,ťažné zariadenie,naj. 400 000 km korózia ľavý prah a zadny lem , kozmetické chyby inak plne funkčná,STK a ek plátna ešte rok a pred rokom menena plynová nádrž takže platna eš ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/494/198685494.jpg",
-    "https://www.bazos.sk/img/2/494/198685494.jpg",
-    "https://www.bazos.sk/img/3/494/198685494.jpg",
-    "https://www.bazos.sk/img/4/494/198685494.jpg",
-    "https://www.bazos.sk/img/5/494/198685494.jpg",
-    "https://www.bazos.sk/img/6/494/198685494.jpg"
-   ],
-   "datum": "20.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predám Roomster 1,2  51kw LPG . r.v.2015  tmavé skla, ABS,ASR,konzola tlaku pneumatík,zimná a letná sada pneumatík na diskoch,ťažné zariadenie,naj. 400 000 km korózia ľavý prah a zadny lem , kozmetické chyby inak plne funkčná,STK a ek plátna ešte rok a pred rokom menena plynová nádrž takže platna ešte 9 rokov\nLen volať nie sms",
-   "predajca": "Jan",
-   "lat": 49.294685,
-   "lon": 21.276441,
-   "videlo": 78,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-20T13:49:55+00:00",
-   "rok": 2015,
-   "km": 400000,
-   "motor": "1.2, 51 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "hrdza / korózia"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "skoda roomster",
-   "km_od_ba": 425,
-   "farba": "cervena",
-   "model": {
-    "model": "Škoda Roomster",
-    "vyhody": [
-     "Priestranná, ale malá",
-     "Diely spoločné s Fabiou II",
-     "Variabilné zadné sedadlá VarioFlex a veľký kufor",
-     "Podvozok sa opravuje lacno a ľahko"
-    ],
-    "nevyhody": [
-     "1.2 HTP slabý s reťazou",
-     "Väčšia spotreba ako Fabia",
-     "1.4 16V je ťahavý až vo vyšších otáčkach, reálne okolo 7 l/100 km",
-     "Citlivý na bočný vietor, len 5-stupňové prevodovky"
-    ],
-    "poruchy": [
-     "1.4 16V: rozvodový remeň meniť zhruba každých 90 000 km, ideálne aj s vodnou pumpou",
-     "1.4 16V: občas cievky a nerovnomerný chod – väčšinou to vyriešil update softvéru",
-     "Opotrebované silentbloky predných ramien, klepajúce tyčky stabilizátora, vôľa v uložení zadnej nápravy",
-     "Korózia zadného dielu výfuku"
-    ],
-    "diely": "Takmer všetko spoločné so Škoda Fabia II a VW Polo 9N.",
-    "fora": "Autojournal v teste ojazdenky chváli priestor, ovládanie a ľahké opravy podvozku; z benzínov je 1.4 16V lepšia voľba ako 3-valec 1.2 HTP, ktorému vyčítajú spoľahlivosť.",
-    "lpg": "1.4/1.6 16V s LPG funguje, kontrolovať ventily.",
-    "zdroje": [
-     {
-      "nazov": "autojournal.cz – Test ojetiny Škoda Roomster",
-      "url": "https://www.autojournal.cz/test-ojetiny-skoda-roomster/"
-     }
-    ],
-    "aktualizovane": "2026-12-20"
-   },
-   "vseobecne": {
-    "id": "skoda-roomster-5j",
-    "nazov": "Škoda Roomster (5J)",
-    "generacia": "1. generácia, 2006–2015",
-    "karoseria": "malé MPV",
-    "benzin": [
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 47,
-      "ps": 64,
-      "kod": "BME",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 51,
-      "ps": 69,
-      "kod": "BZG / CGPA",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.2 TSI",
-      "kw": 63,
-      "ps": 86,
-      "kod": "CBZA",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.2 TSI",
-      "kw": 77,
-      "ps": 105,
-      "kod": "CBZB",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 63,
-      "ps": 86,
-      "kod": "BXW / CGGB",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 77,
-      "ps": 105,
-      "kod": "BTS / CFNA",
-      "rozvody": "reťaz"
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 TDI, 1.6 TDI",
-    "podobne": "Fabia II má rovnakú prednú časť, motory aj väčšinu podvozku.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     },
-     {
-      "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
-      "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
-     }
-    ],
-    "motor": "1.2 HTP 12V – 51 kW (≈ 69 k), kód BZG / CGPA",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (Roomster, 2015, 1.2 51 kW) – na fotkách Roomster po facelifte (2010+), čo s rokom sedí",
-    "poznamka": "51 kW pri 1.2 zodpovedá 3-valcu 1.2 HTP 12V (reťaz); 1.2 TSI mal 63 alebo 77 kW. Rok 2015 je úplný koniec výroby – presný kód motora over v TP."
-   },
-   "vyhody_inzerat": [
-    "Nová LPG nádrž"
-   ],
-   "nevyhody_inzerat": [
-    "Veľa najazdené (400 000 km)",
-    "Ďaleko – cca 425 km cesta",
-    "Hrdza / korózia"
-   ],
-   "prvy_krat": "2026-12-20T13:49:57+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198685494/01.jpg",
-    "foto/bazos-198685494/02.jpg",
-    "foto/bazos-198685494/03.jpg",
-    "foto/bazos-198685494/04.jpg",
-    "foto/bazos-198685494/05.jpg",
-    "foto/bazos-198685494/06.jpg"
-   ],
-   "nahlad": "foto/bazos-198685494/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198680975",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198680975/volvo-s60-24i-103kw-rv2001.php",
-   "nazov": "Volvo S60 2.4i 103kw rv:2001",
-   "cena": 1700,
-   "miesto": "Hlohovec",
-   "psc": "920 01",
-   "popis_kratky": "Predám Volvo S60 2.4i 103kw rv:2001 v dobrom stave naj 391000 km bez investicii plnepojazdne dovezene s rakuska od prveho majitela komplet servisna historia blizsie info na tel:0944754256 pre vyhl:4x4 lpg ofrooad",
-   "fotky": [
-    "https://www.bazos.sk/img/1/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/2/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/3/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/4/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/5/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/6/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/7/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/8/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/9/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/10/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/11/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/12/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/13/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/14/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/15/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/16/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/17/975/198680975.jpg?t=1797769838",
-    "https://www.bazos.sk/img/18/975/198680975.jpg?t=1797769838"
-   ],
-   "datum": "20.12.2026",
-   "top": false,
-   "kategoria": "volvo",
-   "popis": "Predám Volvo S60 2.4i 103kw rv:2001 v dobrom stave naj 391000 km bez investicii plnepojazdne dovezene s rakuska od prveho majitela komplet servisna historia blizsie info na tel:0944754256 pre vyhl:4x4 lpg ofrooad",
-   "predajca": "Peter",
-   "lat": 48.426296,
-   "lon": 17.79974,
-   "videlo": 93,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-20T13:49:57+00:00",
-   "rok": 2001,
-   "km": 391000,
-   "motor": "2.4, 103 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "volvo s60",
-   "km_od_ba": 75,
-   "farba": "zelena",
-   "model": {
-    "model": "Volvo S60 I",
-    "vyhody": [
-     "Veľmi dobrá ochrana proti hrdzi – aj staré kusy bývajú bez povrchovej korózie",
-     "Kvalitné spracovanie, pohodlné sedadlá, dobrá pasívna bezpečnosť",
-     "Pokojný a kultivovaný 5-valec 2.4, podľa Otomoto má z benzínov najlepšiu povesť",
-     "Lacné na kúpu za pevné auto"
-    ],
-    "nevyhody": [
-     "Vzadu málo miesta na nohy, malý otvor kufra",
-     "Vyššia spotreba ako pri menších autách",
-     "Drahšia údržba v značkovom servise, treba mechanika, čo pozná Volvo",
-     "Väčšina inzerátov má veľmi vysoký nájazd"
-    ],
-    "poruchy": [
-     "2.4 bez turba (do modelového roku 2004): elektronická škrtiaca klapka – nestabilné voľnobehy a trhanie, oprava čistením alebo výmenou",
-     "Zanesené odvetranie kľukovej skrine (PCV) – motor sa potí olejom a tlačí ho cez tesnenia",
-     "2.4 pri vysokom nájazde (nad 250 000 km): spotreba oleja – zapečené piestne krúžky, opotrebované tesnenia ventilov",
-     "Presakujúci variátor vačky na 2.4 – olej kvapká na rebrovaný remeň, ten sa môže roztrhnúť a dostať pod rozvodový remeň",
-     "Chladenie: slabé chladiče, ventilátor a jeho riadiaca jednotka – prehriatie môže poškodiť hlavu",
-     "Zadná viacprvková náprava – veľa silentblokov, korózia uchytení zadnej nápravnice",
-     "Modul ABS/ESP – praskajúce spoje (hláška „Anti-skid“), občas štartér a odpájajúce sa spoje v budíkoch",
-     "Automat Aisin sa prehrieva a trhá pri radení – olej meniť často; 5-stupňový manuál je spoľahlivejší",
-     "Dvojhmotný zotrvačník vydrží približne 200 000–250 000 km"
-    ],
-    "diely": "Platforma P2 – veľa dielov spoločných s Volvo V70 II, S80 I a XC70; motor 2.4 je aj vo V70 II a S80 I.",
-    "fora": "Auto.cz ho opisuje ako jedno z posledných „pravých švédskych“ Volvo s odolnými 5-valcami a dobrou ochranou proti hrdzi; slabinou je skôr opotrebenie (náprava, zotrvačník, automat) a vek. Otomoto odporúča z benzínov práve atmosférický 2.4. Ruské skúsenosti (Kolesa.ru) pri 2.4 upozorňujú hlavne na škrtiacu klapku, odvetranie kľukovej skrine a chladenie.",
-    "lpg": "Podľa Otomoto väčšina benzínových motorov S60 ide na LPG bez sťažností, niektoré kusy mali LPG z výroby (Bi-Fuel, 103 kW). Otomoto upozorňuje, že ventily nemajú hydraulické vymedzovanie vôle, takže pri LPG treba kontrolovať a nastavovať vôľu ventilov.",
-    "zdroje": [
-     {
-      "nazov": "auto.cz – Ojeté Volvo S60 (1. generace): Pravý Švéd",
-      "url": "https://www.auto.cz/ojete-volvo-s60-1-generace-pravy-sved-149615"
-     },
-     {
-      "nazov": "auto.cz – Volvo S60 (2000–2009): malý, luxusní, spolehlivý",
-      "url": "https://www.auto.cz/volvo-s60-2000-2009-maly-luxusni-spolehlivy-1449"
-     },
-     {
-      "nazov": "otomoto.pl – Używane Volvo S60 I: opinie, usterki, jaki silnik",
-      "url": "https://www.otomoto.pl/news/uzywane-volvo-s60"
-     },
-     {
-      "nazov": "kolesa.ru – Volvo S60 I s nájazdom: náprava, automat, motory",
-      "url": "https://www.kolesa.ru/article/volvo-s60-i-s-probegom-zolotaya-zadnyaya-podveska-goryachie-akp-i-treshchiny-v-bloke"
-     }
-    ],
-    "aktualizovane": "2026-12-21"
-   },
-   "vseobecne": {
-    "id": "volvo-s60-1",
-    "nazov": "Volvo S60 I",
-    "generacia": "1. generácia, 2000–2009 (facelift 2004, modelový rok 2005)",
-    "karoseria": "sedan",
-    "benzin": [
-     {
-      "motor": "2.0 T 20V",
-      "kw": 132,
-      "ps": 180,
-      "kod": "B5204T5",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "2.4 20V",
-      "kw": 103,
-      "ps": 140,
-      "kod": "B5244S2",
-      "rozvody": "remeň",
-      "pozn": "rovnaký výkon mala aj verzia 2.4 Bi-Fuel s LPG alebo CNG z výroby (iný kód motora)",
-      "tento": true
-     },
-     {
-      "motor": "2.4 20V",
-      "kw": 125,
-      "ps": 170,
-      "kod": "B5244S",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "2.4 T 20V",
-      "kw": 147,
-      "ps": 200,
-      "kod": "B5244T3",
-      "rozvody": "remeň",
-      "pozn": "pred faceliftom"
-     },
-     {
-      "motor": "2.5 T 20V",
-      "kw": 154,
-      "ps": 210,
-      "kod": "B5254T2",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "2.3 T5 20V",
-      "kw": 184,
-      "ps": 250,
-      "kod": "B5234T3",
-      "rozvody": "remeň",
-      "pozn": "pred faceliftom"
-     },
-     {
-      "motor": "2.4 T5 20V",
-      "kw": 191,
-      "ps": 260,
-      "kod": "B5244T5",
-      "rozvody": "remeň",
-      "pozn": "po facelifte"
-     },
-     {
-      "motor": "2.5 T R 20V",
-      "kw": 221,
-      "ps": 300,
-      "kod": "B5254T4",
-      "rozvody": "remeň",
-      "pozn": "S60 R, len pohon 4x4"
-     }
-    ],
-    "nafta": "2.4 D a 2.4 D5 (5-valec Volvo)",
-    "podobne": "Platforma P2 – spoločné diely s Volvo V70 II, S80 I a XC70; motory 2.4 (B5244S/S2) aj vo V70 II a S80 I.",
-    "zdroje": [
-     {
-      "nazov": "australiancar.reviews – Volvo 5-valcové benzínové motory (kódy, kW, roky, rozvodový remeň)",
-      "url": "https://www.australiancar.reviews/?p=52501"
-     },
-     {
-      "nazov": "auto-data.net – Volvo S60 2.4 20V 140 k (B5244S2)",
-      "url": "https://www.auto-data.net/en/volvo-s60-2.4-20v-140hp-9217"
-     },
-     {
-      "nazov": "auto-data.net – Volvo S60 2.4i 20V 170 k (B5244S)",
-      "url": "https://www.auto-data.net/en/volvo-s60-2.4i-20v-170hp-9222"
-     },
-     {
-      "nazov": "auto-data.net – Volvo S60 2.4i T5 260 k (B5244T5) a zoznam motorov",
-      "url": "https://www.auto-data.net/en/volvo-s60-2.4i-t5-20v-260hp-9223"
-     },
-     {
-      "nazov": "media.volvocars.com – Volvo 60-series (2000–2009)",
-      "url": "https://media.volvocars.com/global/en-gb/heritagemodels/volvo-s60-gen-1/227042"
-     },
-     {
-      "nazov": "motor1.com – Volvo S60: novinky pre modelový rok 2005 (facelift)",
-      "url": "https://de.motor1.com/news/172668/volvo-s60-v70-und-xc70-neuheiten-im-modelljahr-2005/"
-     }
-    ],
-    "motor": "2.4 20V – 103 kW (≈ 140 k), kód B5244S2",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (S60, 2.4i 103 kW, rok 2001) a fotky – sedan S60 1. generácie pred faceliftom (svetlá a nárazník bez chrómových líšt)",
-    "poznamka": "103 kW zodpovedá motoru 2.4 20V B5244S2. Slová „4x4 lpg ofrooad“ sú na konci inzerátu len ako slová pre vyhľadávanie – či auto naozaj má LPG, inzerát nepíše, over u predajcu a v TP. Rovnaký výkon mala aj verzia Bi-Fuel s LPG z výroby."
-   },
-   "vyhody_inzerat": [
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [
-    "Veľa najazdené (391 000 km)"
-   ],
-   "prvy_krat": "2026-12-20T13:49:57+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198680975/01.jpg",
-    "foto/bazos-198680975/02.jpg",
-    "foto/bazos-198680975/03.jpg",
-    "foto/bazos-198680975/04.jpg",
-    "foto/bazos-198680975/05.jpg",
-    "foto/bazos-198680975/06.jpg",
-    "foto/bazos-198680975/07.jpg",
-    "foto/bazos-198680975/08.jpg",
-    "foto/bazos-198680975/09.jpg",
-    "foto/bazos-198680975/10.jpg",
-    "foto/bazos-198680975/11.jpg",
-    "foto/bazos-198680975/12.jpg",
-    "foto/bazos-198680975/13.jpg",
-    "foto/bazos-198680975/14.jpg",
-    "foto/bazos-198680975/15.jpg",
-    "foto/bazos-198680975/16.jpg",
-    "foto/bazos-198680975/17.jpg",
-    "foto/bazos-198680975/18.jpg"
-   ],
-   "nahlad": "foto/bazos-198680975/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "autobazareu-Amlpz0fuqrZ",
    "zdroj": "Autobazar.eu",
    "url": "https://www.autobazar.eu/detail/skoda-roomster-pojazdne-14-16v-2009-lpg-plusbenzin-212-tkm-63-kw-m5-diely-v-cene/Amlpz0fuqrZ/",
@@ -6767,16 +6443,16 @@
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 42,
-  "stiahnute_stranky": 19,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 130,
+  "stiahnute_stranky": 67,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 179,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 36
+    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "najdene": 35
    },
    {
     "nazov": "Autobazar.sk",
@@ -6810,10 +6486,10 @@
    "nechcený model (renault)": 7,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
+   "nechcený model (fabia combi)": 4,
    "nie je auto (kategória tuning)": 4,
    "karoséria SUV": 4,
    "nechcený model (dacia)": 3,
-   "nechcený model (fabia combi)": 3,
    "nechcený model (c-max)": 3,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
@@ -6851,20 +6527,28 @@
     "dovod": "nechcený model (dacia)"
    },
    {
+    "nazov": "Škoda Fabia combi 1.4 LPG",
+    "cena": 1000,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198831466/skoda-fabia-combi-14-lpg.php",
+    "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Škoda Fabia 2 combi 1,2 htp LPG r.v.2013",
+    "cena": 1700,
+    "miesto": "Prievidza",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198830943/skoda-fabia-2-combi-12-htp-lpg-rv2013.php",
+    "dovod": "nechcený model (fabia combi)"
+   },
+   {
     "nazov": "Dacia Logan 2014",
     "cena": 1450,
     "miesto": "Bratislava",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198824932/dacia-logan-2014.php",
     "dovod": "nechcený model (dacia)"
-   },
-   {
-    "nazov": "Škoda Fabia combi 1.4 LPG",
-    "cena": 1000,
-    "miesto": "Nitra",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198821990/skoda-fabia-combi-14-lpg.php",
-    "dovod": "nechcený model (fabia combi)"
    },
    {
     "nazov": "Subaru Outback 2004 2.5 LPG (EJ25) – s katalyzátormi, na die",
@@ -6964,7 +6648,7 @@
    },
    {
     "nazov": "Škoda Octavia LPG",
-    "cena": 1300,
+    "cena": 1150,
     "miesto": "Košice",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198757516/skoda-octavia-lpg.php",
@@ -8159,7 +7843,9 @@
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
    "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 0,
-  "modely_bez_info": []
+  "nove_teraz": 1,
+  "modely_bez_info": [
+   "E90"
+  ]
  }
 }
