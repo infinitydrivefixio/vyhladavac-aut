@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-26T15:08:38+00:00",
+ "aktualizovane": "2026-12-26T19:36:01+00:00",
  "auta": [
   {
    "id": "bazos-198835766",
@@ -66,8 +66,7 @@
     "foto/bazos-198835766/08.jpg"
    ],
    "nahlad": "foto/bazos-198835766/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198835766/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198312417",
@@ -6443,15 +6442,15 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 130,
-  "stiahnute_stranky": 67,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 46,
+  "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 179,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 35
    },
    {
@@ -6527,11 +6526,19 @@
     "dovod": "nechcený model (dacia)"
    },
    {
+    "nazov": "Škoda Fabia",
+    "cena": 1900,
+    "miesto": "Veľký Krtíš",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198843733/skoda-fabia.php",
+    "dovod": "cena je len záloha/splátka"
+   },
+   {
     "nazov": "Škoda Fabia combi 1.4 LPG",
     "cena": 1000,
     "miesto": "Nitra",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198831466/skoda-fabia-combi-14-lpg.php",
+    "url": "https://auto.bazos.sk/inzerat/198842687/skoda-fabia-combi-14-lpg.php",
     "dovod": "nechcený model (fabia combi)"
    },
    {
@@ -6565,14 +6572,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198810740/suzuki-s4-4x4-lpg.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Škoda Fabia",
-    "cena": 1900,
-    "miesto": "Veľký Krtíš",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198801314/skoda-fabia.php",
-    "dovod": "cena je len záloha/splátka"
    },
    {
     "nazov": "Motor 1,2 44kw Typ: CGP top stav komplet",
@@ -7843,7 +7842,7 @@
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
    "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "E90"
   ]
