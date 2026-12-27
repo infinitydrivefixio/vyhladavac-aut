@@ -231,5 +231,20 @@
   "generacia": "citroen-ds5-1",
   "urcenie": "z inzerátu (DS5, rok 2012, „hybrid-nafta“ 2.0, 120 kW, automat) a podľa fotiek – znak Citroën v maske a nápis Citroën na piatych dverách = DS5 pred faceliftom (do 2015)",
   "poznamka": "Je to DS5 Hybrid4 – jediná verzia s naftou a hybridom: vpredu 2.0 HDi 120 kW (163 k), vzadu elektromotor 27 kW, spolu 200 k, pohon 4x4 a 6-st. robotizovaná prevodovka. 120 kW v inzeráte je výkon samotného dieselu. Benzínový motor toto auto nemá – benzíny v zozname sú len pre porovnanie generácie. Rok 2012 s generáciou sedí. Predajca píše, že odišla hybridná batéria a auto je v núdzovom režime – cenu opravy alebo výmeny batérie over v servise ešte pred obhliadkou."
+ },
+ "bazos-198870496": {
+  "generacia": "vw-golf-5",
+  "urcenie": "z inzerátu (Golf V, 1.4 benzín 59 kW, r. v. 2007)",
+  "poznamka": "Rok 2007 a 59 kW sedí na 1.4 16V s kódom BUD (80 k, v Golfe V 2006–2008, rozvody remeňom). Kód motora v inzeráte nie je a fotky auta v inzeráte nie sú – kód motora aj karosériu (3 alebo 5 dverí) over v TP. Pri 270 000 km sa pýtaj na poslednú výmenu rozvodov."
+ },
+ "bazos-198866072": {
+  "generacia": "skoda-fabia-1",
+  "urcenie": "z inzerátu (Fabia 1.4 16V 74 kW) a podľa fotiek – Fabia I hatchback 5 dverí (tvar karosérie, svetlá, maska aj budíky 1. generácie)",
+  "poznamka": "74 kW pri 1.4 16V mala len Fabia I (kód AUB alebo BBZ, rozvody remeňom); Fabia II mala 1.4 16V so 63 kW. Rok v inzeráte nie je a z fotiek sa nedá isto povedať, či ide o auto pred faceliftom alebo po ňom (2004) – rok a kód motora over v TP. Predajca píše o pokazenom diferenciáli (prevodovka), chybe motora (EGR), hrdzi a dieravom výfuku, auto je nepojazdné."
+ },
+ "bazos-198857729": {
+  "generacia": "fiat-punto-199-2012",
+  "urcenie": "z inzerátu (1.2, 51 kW, r. 2013, VIN ZFA199…) – fotky v inzeráte nie sú",
+  "poznamka": "Predajca píše „Grande Punto“, ale rok 2013 a 51 kW (69 k) sedí na Fiat Punto (199) 2012–2018, ktorý Grande Punto a Punto Evo nahradil; VIN ZFA199 majú všetky tri, takže neisté. Grande Punto mal 1.2 8V hlavne so 48 kW (65 k). Motor je asi 1.2 8V 169A4000 (remeň). LPG je dorobené – z výroby malo LPG len 1.4 8V EasyPower. Generáciu over v TP (dátum prvej registrácie, typ)."
  }
 }

@@ -149,15 +149,48 @@
   "model": "Volkswagen Golf IV / V",
   "vyhody": [
    "Diely všade",
-   "1.6 8V (AKL/AEE/BFQ) je na LPG výborný"
+   "1.6 8V (AKL/AEE/BFQ) je na LPG výborný",
+   "Golf V: karoséria dobre chránená proti hrdzi, zadná viacprvková náprava je odolná",
+   "Golf V 1.4 16V: pre pokojnú jazdu stačí, odporúča sa skôr novšia 80-koňová verzia (59 kW, od 2006)"
   ],
   "nevyhody": [
    "Pri tejto cene vysoké km",
-   "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné"
+   "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné",
+   "Golf V 1.4 16V (55/59 kW): na takéto auto slabý, spotreba okolo 7 l/100 km",
+   "Golf V: lak náchylný na odprýskanie, olupuje sa lak na kľučkách, vypínači svetiel a tlačidlách okien"
   ],
   "diely": "Golf IV = Bora, Octavia I, Seat Leon I/Toledo II, Audi A3 8L. Golf V = Octavia II, Leon II, Audi A3 8P.",
-  "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky).",
-  "lpg": "8V motory ideálne; FSI radšej nie."
+  "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky). Poľské testy hodnotia Golf V ako auto, ktoré „málokedy lezie na nervy“; pri 1.4 16V je hlavná vec rozvody a voľnobeh.",
+  "lpg": "8V motory ideálne; FSI radšej nie. Pri 1.4 16V (BCA/BUD) zdroje konkrétne odporúčanie k LPG neuvádzajú – neisté; pri kúpe chcieť doklady o montáži a servise plynu.",
+  "poruchy": [
+   "1.4 16V (BCA/BUD): rozvody remeňom – výrobca predpisuje výmenu po 90 000 km, potom kontrolu; pri pretrhnutí sa ohnú ventily. Opotrebúva sa plastový napínač – pýtať doklad o výmene",
+   "1.4 16V: zanesená škrtiaca klapka a EGR ventil = nestabilné voľnobehy (často pomôže vyčistenie), občas zapaľovacie cievky",
+   "1.4 16V: môže sa upchať sitko nasávania oleja – pravidelné výmeny oleja sú dôležité",
+   "Golf V: občas ventilátor chladiča a alternátor, poruchy zámkov dverí"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Używany Volkswagen Golf V (2003–09)",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-golf-v-2003-09-zadbany-nadal-ma-wiele-do-zaoferowania/h0r0cl9"
+   },
+   {
+    "nazov": "auto-swiat.pl – Golf V: samochód, który rzadko działa na nerwy",
+    "url": "https://www.auto-swiat.pl/uzywane/golf-v-generacji-samochod-ktory-rzadko-dziala-na-nerwy/qz6pse3"
+   },
+   {
+    "nazov": "otomoto.pl – Volkswagen Golf V: na co zwrócić uwagę",
+    "url": "https://www.otomoto.pl/news/volkswagen-golf-v-na-co-zwrocic-uwage"
+   },
+   {
+    "nazov": "avtotachki.com – motor VW BUD (rozvody, poruchy)",
+    "url": "https://en.avtotachki.com/dvigatel-volkswagen-bud/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor VW BUD",
+    "url": "https://mymotorlist.com/engines/volkswagen/ea111/bud/"
+   }
+  ],
+  "aktualizovane": "2026-12-28"
  },
  {
   "vzor": "bora|jetta",

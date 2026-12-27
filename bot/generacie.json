@@ -2373,5 +2373,204 @@
     "url": "https://www.km77.com/coches/citroen/ds5/2012/5-puertas/informacion/citroen-ds5-2012-evolucion-de-la-gama?amp=1"
    }
   ]
+ },
+ {
+  "id": "vw-golf-5",
+  "vzor": "golf",
+  "nevzor": "plus|variant|golf\\W*(i{1,3}|iv|vi{1,2}|[1-46-8])(?![0-9a-z.,])",
+  "rok_od": 2004,
+  "rok_do": 2008,
+  "nazov": "Volkswagen Golf V (1K)",
+  "generacia": "5. generácia (1K), 2003–2008",
+  "karoseria": "hatchback 3/5 dverí",
+  "benzin": [
+   {
+    "motor": "1.4 16V",
+    "kw": 55,
+    "ps": 75,
+    "kod": "BCA",
+    "rozvody": "remeň",
+    "pozn": "2003–2006"
+   },
+   {
+    "motor": "1.4 16V",
+    "kw": 59,
+    "ps": 80,
+    "kod": "BUD",
+    "rozvody": "remeň",
+    "pozn": "2006–2008"
+   },
+   {
+    "motor": "1.4 FSI",
+    "kw": 66,
+    "ps": 90,
+    "kod": "BKG / BLN",
+    "pozn": "priamy vstrek, 2003–2006"
+   },
+   {
+    "motor": "1.4 TSI",
+    "kw": 90,
+    "ps": 122,
+    "kod": "CAXA",
+    "pozn": "2007–2008"
+   },
+   {
+    "motor": "1.4 TSI",
+    "kw": 103,
+    "ps": 140,
+    "kod": "BMY",
+    "pozn": "2006–2008"
+   },
+   {
+    "motor": "1.4 TSI (GT)",
+    "kw": 125,
+    "ps": 170,
+    "kod": "BLG",
+    "pozn": "Golf GT"
+   },
+   {
+    "motor": "1.6 8V",
+    "kw": 75,
+    "ps": 102,
+    "kod": "BGU / BSE / BSF"
+   },
+   {
+    "motor": "1.6 FSI",
+    "kw": 85,
+    "ps": 115,
+    "kod": "BAG / BLF / BLP",
+    "pozn": "priamy vstrek, 2003–2007"
+   },
+   {
+    "motor": "2.0 FSI",
+    "kw": 110,
+    "ps": 150,
+    "kod": "AXW / BLR / BLX / BLY / BVX / BVY / BVZ",
+    "pozn": "priamy vstrek"
+   },
+   {
+    "motor": "2.0 TFSI (GTI)",
+    "kw": 147,
+    "ps": 200,
+    "kod": "AXX / BWA"
+   },
+   {
+    "motor": "2.0 TFSI (GTI Edition 30)",
+    "kw": 169,
+    "ps": 230,
+    "kod": "BYD"
+   },
+   {
+    "motor": "3.2 VR6 (R32)",
+    "kw": 184,
+    "ps": 250,
+    "kod": "BUB",
+    "pozn": "pohon 4x4"
+   }
+  ],
+  "nafta": "1.9 TDI, 2.0 SDI, 2.0 TDI",
+  "podobne": "Platforma PQ35 – veľa dielov zdieľa so Škodou Octavia II, Seatom Leon II / Toledo III, Audi A3 8P, VW Jetta V, Golf Plus a Touran. Motor 1.4 16V 59 kW (BUD) je aj vo Fabii I (od 2006), Pole 9N, Octavii II a Caddy III.",
+  "zdroje": [
+   {
+    "nazov": "Volkswagen Newsroom – Golf 5 Steckbrief (motory a roky výroby)",
+    "url": "https://www.volkswagen-newsroom.com/de/fahrzeugdaten-golf-5-steckbrief-19481"
+   },
+   {
+    "nazov": "mecatechnic.com – Golf 5: motory a kódy motorov",
+    "url": "https://www.mecatechnic.com/en-GB/b-volkswagen/m-golf-5/motorizations"
+   },
+   {
+    "nazov": "mymotorlist.com – motor VW BUD (1.4 16V, remeň)",
+    "url": "https://mymotorlist.com/engines/volkswagen/ea111/bud/"
+   },
+   {
+    "nazov": "auto-swiat.pl – Używany Volkswagen Golf V (2003–09)",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-golf-v-2003-09-zadbany-nadal-ma-wiele-do-zaoferowania/h0r0cl9"
+   }
+  ]
+ },
+ {
+  "id": "fiat-punto-199-2012",
+  "vzor": "punto",
+  "nevzor": "evo|abarth",
+  "rok_od": 2012,
+  "rok_do": 2018,
+  "nazov": "Fiat Punto (199) 2012–2018",
+  "generacia": "Punto (199) po faceliftu 2012 – nástupca Grande Punto a Punto Evo, 2012–2018",
+  "karoseria": "hatchback 3/5 dverí",
+  "benzin": [
+   {
+    "motor": "1.2 8V",
+    "kw": 51,
+    "ps": 69,
+    "kod": "169A4000",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.4 8V",
+    "kw": 57,
+    "ps": 77,
+    "kod": "350A1000",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.4 8V EasyPower (LPG z výroby)",
+    "kw": 57,
+    "ps": 77,
+    "kod": "350A1000",
+    "rozvody": "remeň",
+    "pozn": "benzín + LPG z fabriky"
+   },
+   {
+    "motor": "1.4 8V Natural Power (CNG z výroby)",
+    "kw": 57,
+    "ps": 77,
+    "kod": "350A1000",
+    "rozvody": "remeň",
+    "pozn": "na CNG 51 kW (70 k)"
+   },
+   {
+    "motor": "0.9 TwinAir Turbo",
+    "kw": 62,
+    "ps": 85,
+    "kod": "312A2000",
+    "rozvody": "reťaz",
+    "pozn": "2-valec"
+   },
+   {
+    "motor": "1.4 MultiAir 16V",
+    "kw": 77,
+    "ps": 105,
+    "kod": "955A6000",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.4 MultiAir Turbo 16V",
+    "kw": 99,
+    "ps": 135,
+    "kod": "955A2000",
+    "rozvody": "remeň"
+   }
+  ],
+  "nafta": "1.3 Multijet",
+  "podobne": "Rovnaký základ ako Grande Punto / Punto Evo (platforma SCCS, aj Opel Corsa D). Motor 1.2 8V 69 k (169A4000) je aj vo Fiate 500, Pande, Lancii Ypsilon a Forde Ka II.",
+  "zdroje": [
+   {
+    "nazov": "Fiat (Stellantis media) – technické údaje Punto 2012",
+    "url": "https://www.media.stellantis.com/uploads/em/2012/FIAT/SCHEDE_TECNICHE/120207_F_Punto2012_ST_ALL_GBR.PDF"
+   },
+   {
+    "nazov": "automoli.com – Fiat Punto III (199) 2012–2018, kódy motorov",
+    "url": "https://www.automoli.com/au/vehicles/fiat/punto/punto-iii-199-3975/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor Fiat 169A4000",
+    "url": "https://mymotorlist.com/engines/fiat/169a4000/"
+   },
+   {
+    "nazov": "auto-data.net – Fiat Punto III (199) 1.2 8V 69 k",
+    "url": "https://auto-data.net/en/fiat-punto-iii-199-1.2-8v-69hp-start-stop-18110"
+   }
+  ]
  }
 ]
