@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-27T02:46:34+00:00",
+ "aktualizovane": "2026-12-27T05:47:22+00:00",
  "auta": [
   {
    "id": "bazos-198848802",
@@ -51,8 +51,7 @@
     "foto/bazos-198848802/03.jpg"
    ],
    "nahlad": null,
-   "foto_auta_v_inzerate": true,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198848802/01.jpg"
+   "foto_auta_v_inzerate": true
   },
   {
    "id": "bazos-198846907",
@@ -506,7 +505,7 @@
     "Uvedené chyby (pozri popis)"
    ],
    "prvy_krat": "2026-12-26T15:08:33+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198835766/01.jpg",
     "foto/bazos-198835766/02.jpg",
@@ -6895,8 +6894,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 45,
-  "stiahnute_stranky": 19,
+  "trvanie_s": 39,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -8239,7 +8238,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v"
   ]
