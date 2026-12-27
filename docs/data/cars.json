@@ -1,6 +1,72 @@
 {
- "aktualizovane": "2026-12-27T05:47:22+00:00",
+ "aktualizovane": "2026-12-27T09:55:45+00:00",
  "auta": [
+  {
+   "id": "bazos-198855137",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198855137/ds5.php",
+   "nazov": "Ds5",
+   "cena": 2000,
+   "miesto": "Košice",
+   "psc": "040 17",
+   "popis_kratky": "Predám tento hybrid -nafta s 2l motorom a 120kw. Je to 2012 r.v, automat... V lete boli menené tlmiče, ložisko, predné a zadné brzdy. Kotúče a dosky, nová baterka, brzdové lanká. Stk 07.2027. Najazdené okolo 238000\r\nPred mesiacom mi odišla hybrid ná batéria a tým pádom je auto v núdzovom režime, nepoj ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/137/198855137.jpg",
+    "https://www.bazos.sk/img/2/137/198855137.jpg",
+    "https://www.bazos.sk/img/3/137/198855137.jpg",
+    "https://www.bazos.sk/img/4/137/198855137.jpg",
+    "https://www.bazos.sk/img/5/137/198855137.jpg",
+    "https://www.bazos.sk/img/6/137/198855137.jpg",
+    "https://www.bazos.sk/img/7/137/198855137.jpg"
+   ],
+   "datum": "27.12.2026",
+   "top": false,
+   "kategoria": "citroen",
+   "popis": "Predám tento hybrid-nafta s 2l motorom a 120kw. Je to 2012 r.v, automat... V lete boli menené tlmiče, ložisko, predné a zadné brzdy. Kotúče a dosky, nová baterka, brzdové lanká. Stk 07.2027. Najazdené okolo 238000\nPred mesiacom mi odišla hybridná batéria a tým pádom je auto v núdzovom režime, nepojazdne, preto taka nízka cena. Má aj chybičky krásy",
+   "predajca": "Ja",
+   "lat": 48.67379,
+   "lon": 21.265755,
+   "videlo": 74,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-27T09:55:37+00:00",
+   "rok": 2012,
+   "km": null,
+   "motor": "120 kW",
+   "prevodovka": "automat",
+   "pohon": "hybrid",
+   "stk": "07/2027",
+   "ek": null,
+   "zavady": [
+    "nepojazdné"
+   ],
+   "pohlavie": null,
+   "model_kluc": "ds5",
+   "km_od_ba": 400,
+   "farba": "oranzova",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (07/2027)"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 400 km cesta",
+    "Nepojazdné"
+   ],
+   "prvy_krat": "2026-12-27T09:55:39+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198855137/01.jpg",
+    "foto/bazos-198855137/02.jpg",
+    "foto/bazos-198855137/03.jpg",
+    "foto/bazos-198855137/04.jpg",
+    "foto/bazos-198855137/05.jpg",
+    "foto/bazos-198855137/06.jpg",
+    "foto/bazos-198855137/07.jpg"
+   ],
+   "nahlad": "foto/bazos-198855137/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198855137/01.jpg"
+  },
   {
    "id": "bazos-198848802",
    "zdroj": "Bazoš.sk",
@@ -6894,20 +6960,20 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 39,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 61,
+  "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 178,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 37
+    "najdene": 38
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 8,
+    "inzeraty": 14,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -6929,19 +6995,21 @@
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
    "mimo Slovenska": 23,
-   "nie je auto (diely/dopyt)": 21,
-   "nie je auto (kategória pneumatiky)": 17,
+   "nie je auto (diely/dopyt)": 20,
+   "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
    "nechcený model (octavia)": 7,
-   "nechcený model (renault)": 6,
+   "nechcený model (renault)": 7,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nechcený model (fabia combi)": 4,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (dacia)": 3,
    "nechcený model (c-max)": 3,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -6954,9 +7022,7 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nechcený model (altea)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -6976,6 +7042,14 @@
     "dovod": "nechcený model (dacia)"
    },
    {
+    "nazov": "Škoda Fabia combi 1.4 LPG",
+    "cena": 1000,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198856450/skoda-fabia-combi-14-lpg.php",
+    "dovod": "nechcený model (fabia combi)"
+   },
+   {
     "nazov": "Peugeot 207 sw 1.4i + LPG / 2009 rok / manual",
     "cena": 1650,
     "miesto": "Košice",
@@ -6990,14 +7064,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198843733/skoda-fabia.php",
     "dovod": "cena je len záloha/splátka"
-   },
-   {
-    "nazov": "Škoda Fabia combi 1.4 LPG",
-    "cena": 1000,
-    "miesto": "Nitra",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198842687/skoda-fabia-combi-14-lpg.php",
-    "dovod": "nechcený model (fabia combi)"
    },
    {
     "nazov": "Škoda Fabia 2 combi 1,2 htp LPG r.v.2013",
@@ -7800,12 +7866,12 @@
     "dovod": "nechcený model (octavia)"
    },
    {
-    "nazov": "Hybridné turbo 1.9 tdi 77kw BXE BKC ...",
-    "cena": 330,
-    "miesto": "Martin",
+    "nazov": "Hankook 255/45 R19 104W",
+    "cena": 450,
+    "miesto": "Trnava",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198531646/hybridne-turbo-19-tdi-77kw-bxe-bkc.php",
-    "dovod": "nie je auto (kategória nahradnidily)"
+    "url": "https://auto.bazos.sk/inzerat/198855891/hankook-25545-r19-104w.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
     "nazov": "\"Nabíjacia stanica\" Wallbox - MAX 22kW",
@@ -8096,14 +8162,6 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Pneumatiky",
-    "cena": 320,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197457549/pneumatiky.php",
-    "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
     "cena": 800,
     "miesto": "NR kraj",
@@ -8142,6 +8200,54 @@
     "zdroj": "Autobazar.sk",
     "url": "https://www.autobazar.sk/28477283/skoda-fabia-combi-1-2mpi-51kw-lpg/",
     "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
    },
    {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
@@ -8234,13 +8340,12 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 1,
   "modely_bez_info": [
-   "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v"
+   "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
+   "Ds5"
   ]
  }
 }
