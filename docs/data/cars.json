@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-27T21:17:54+00:00",
+ "aktualizovane": "2026-12-27T21:56:22+00:00",
  "auta": [
   {
    "id": "bazos-198870496",
@@ -39,17 +39,165 @@
     "model": "Volkswagen Golf IV / V",
     "vyhody": [
      "Diely všade",
-     "1.6 8V (AKL/AEE/BFQ) je na LPG výborný"
+     "1.6 8V (AKL/AEE/BFQ) je na LPG výborný",
+     "Golf V: karoséria dobre chránená proti hrdzi, zadná viacprvková náprava je odolná",
+     "Golf V 1.4 16V: pre pokojnú jazdu stačí, odporúča sa skôr novšia 80-koňová verzia (59 kW, od 2006)"
     ],
     "nevyhody": [
      "Pri tejto cene vysoké km",
-     "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné"
+     "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné",
+     "Golf V 1.4 16V (55/59 kW): na takéto auto slabý, spotreba okolo 7 l/100 km",
+     "Golf V: lak náchylný na odprýskanie, olupuje sa lak na kľučkách, vypínači svetiel a tlačidlách okien"
+    ],
+    "poruchy": [
+     "1.4 16V (BCA/BUD): rozvody remeňom – výrobca predpisuje výmenu po 90 000 km, potom kontrolu; pri pretrhnutí sa ohnú ventily. Opotrebúva sa plastový napínač – pýtať doklad o výmene",
+     "1.4 16V: zanesená škrtiaca klapka a EGR ventil = nestabilné voľnobehy (často pomôže vyčistenie), občas zapaľovacie cievky",
+     "1.4 16V: môže sa upchať sitko nasávania oleja – pravidelné výmeny oleja sú dôležité",
+     "Golf V: občas ventilátor chladiča a alternátor, poruchy zámkov dverí"
     ],
     "diely": "Golf IV = Bora, Octavia I, Seat Leon I/Toledo II, Audi A3 8L. Golf V = Octavia II, Leon II, Audi A3 8P.",
-    "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky).",
-    "lpg": "8V motory ideálne; FSI radšej nie."
+    "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky). Poľské testy hodnotia Golf V ako auto, ktoré „málokedy lezie na nervy“; pri 1.4 16V je hlavná vec rozvody a voľnobeh.",
+    "lpg": "8V motory ideálne; FSI radšej nie. Pri 1.4 16V (BCA/BUD) zdroje konkrétne odporúčanie k LPG neuvádzajú – neisté; pri kúpe chcieť doklady o montáži a servise plynu.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Volkswagen Golf V (2003–09)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-golf-v-2003-09-zadbany-nadal-ma-wiele-do-zaoferowania/h0r0cl9"
+     },
+     {
+      "nazov": "auto-swiat.pl – Golf V: samochód, który rzadko działa na nerwy",
+      "url": "https://www.auto-swiat.pl/uzywane/golf-v-generacji-samochod-ktory-rzadko-dziala-na-nerwy/qz6pse3"
+     },
+     {
+      "nazov": "otomoto.pl – Volkswagen Golf V: na co zwrócić uwagę",
+      "url": "https://www.otomoto.pl/news/volkswagen-golf-v-na-co-zwrocic-uwage"
+     },
+     {
+      "nazov": "avtotachki.com – motor VW BUD (rozvody, poruchy)",
+      "url": "https://en.avtotachki.com/dvigatel-volkswagen-bud/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor VW BUD",
+      "url": "https://mymotorlist.com/engines/volkswagen/ea111/bud/"
+     }
+    ],
+    "aktualizovane": "2026-12-28"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "vw-golf-5",
+    "nazov": "Volkswagen Golf V (1K)",
+    "generacia": "5. generácia (1K), 2003–2008",
+    "karoseria": "hatchback 3/5 dverí",
+    "benzin": [
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "BCA",
+      "rozvody": "remeň",
+      "pozn": "2003–2006"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "2006–2008",
+      "tento": true
+     },
+     {
+      "motor": "1.4 FSI",
+      "kw": 66,
+      "ps": 90,
+      "kod": "BKG / BLN",
+      "pozn": "priamy vstrek, 2003–2006"
+     },
+     {
+      "motor": "1.4 TSI",
+      "kw": 90,
+      "ps": 122,
+      "kod": "CAXA",
+      "pozn": "2007–2008"
+     },
+     {
+      "motor": "1.4 TSI",
+      "kw": 103,
+      "ps": 140,
+      "kod": "BMY",
+      "pozn": "2006–2008"
+     },
+     {
+      "motor": "1.4 TSI (GT)",
+      "kw": 125,
+      "ps": 170,
+      "kod": "BLG",
+      "pozn": "Golf GT"
+     },
+     {
+      "motor": "1.6 8V",
+      "kw": 75,
+      "ps": 102,
+      "kod": "BGU / BSE / BSF"
+     },
+     {
+      "motor": "1.6 FSI",
+      "kw": 85,
+      "ps": 115,
+      "kod": "BAG / BLF / BLP",
+      "pozn": "priamy vstrek, 2003–2007"
+     },
+     {
+      "motor": "2.0 FSI",
+      "kw": 110,
+      "ps": 150,
+      "kod": "AXW / BLR / BLX / BLY / BVX / BVY / BVZ",
+      "pozn": "priamy vstrek"
+     },
+     {
+      "motor": "2.0 TFSI (GTI)",
+      "kw": 147,
+      "ps": 200,
+      "kod": "AXX / BWA"
+     },
+     {
+      "motor": "2.0 TFSI (GTI Edition 30)",
+      "kw": 169,
+      "ps": 230,
+      "kod": "BYD"
+     },
+     {
+      "motor": "3.2 VR6 (R32)",
+      "kw": 184,
+      "ps": 250,
+      "kod": "BUB",
+      "pozn": "pohon 4x4"
+     }
+    ],
+    "nafta": "1.9 TDI, 2.0 SDI, 2.0 TDI",
+    "podobne": "Platforma PQ35 – veľa dielov zdieľa so Škodou Octavia II, Seatom Leon II / Toledo III, Audi A3 8P, VW Jetta V, Golf Plus a Touran. Motor 1.4 16V 59 kW (BUD) je aj vo Fabii I (od 2006), Pole 9N, Octavii II a Caddy III.",
+    "zdroje": [
+     {
+      "nazov": "Volkswagen Newsroom – Golf 5 Steckbrief (motory a roky výroby)",
+      "url": "https://www.volkswagen-newsroom.com/de/fahrzeugdaten-golf-5-steckbrief-19481"
+     },
+     {
+      "nazov": "mecatechnic.com – Golf 5: motory a kódy motorov",
+      "url": "https://www.mecatechnic.com/en-GB/b-volkswagen/m-golf-5/motorizations"
+     },
+     {
+      "nazov": "mymotorlist.com – motor VW BUD (1.4 16V, remeň)",
+      "url": "https://mymotorlist.com/engines/volkswagen/ea111/bud/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Volkswagen Golf V (2003–09)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-golf-v-2003-09-zadbany-nadal-ma-wiele-do-zaoferowania/h0r0cl9"
+     }
+    ],
+    "motor": "1.4 16V – 59 kW (≈ 80 k), kód BUD",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Golf V, 1.4 benzín 59 kW, r. v. 2007)",
+    "poznamka": "Rok 2007 a 59 kW sedí na 1.4 16V s kódom BUD (80 k, v Golfe V 2006–2008, rozvody remeňom). Kód motora v inzeráte nie je a fotky auta v inzeráte nie sú – kód motora aj karosériu (3 alebo 5 dverí) over v TP. Pri 270 000 km sa pýtaj na poslednú výmenu rozvodov."
+   },
    "vyhody_inzerat": [
     "Platná STK (nová)",
     "Klimatizácia"
@@ -143,7 +291,92 @@
     ],
     "aktualizovane": "2026-12-19"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
+     }
+    ],
+    "motor": "1.4 16V – 74 kW (≈ 101 k), kód AUB / BBZ",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Fabia 1.4 16V 74 kW) a podľa fotiek – Fabia I hatchback 5 dverí (tvar karosérie, svetlá, maska aj budíky 1. generácie)",
+    "poznamka": "74 kW pri 1.4 16V mala len Fabia I (kód AUB alebo BBZ, rozvody remeňom); Fabia II mala 1.4 16V so 63 kW. Rok v inzeráte nie je a z fotiek sa nedá isto povedať, či ide o auto pred faceliftom alebo po ňom (2004) – rok a kód motora over v TP. Predajca píše o pokazenom diferenciáli (prevodovka), chybe motora (EGR), hrdzi a dieravom výfuku, auto je nepojazdné."
+   },
    "vyhody_inzerat": [
     "Platná STK (08/2028)",
     "LPG zapísané v technickom preukaze",
@@ -239,7 +472,91 @@
     ],
     "aktualizovane": "2026-12-20"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "fiat-punto-199-2012",
+    "nazov": "Fiat Punto (199) 2012–2018",
+    "generacia": "Punto (199) po faceliftu 2012 – nástupca Grande Punto a Punto Evo, 2012–2018",
+    "karoseria": "hatchback 3/5 dverí",
+    "benzin": [
+     {
+      "motor": "1.2 8V",
+      "kw": 51,
+      "ps": 69,
+      "kod": "169A4000",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.4 8V",
+      "kw": 57,
+      "ps": 77,
+      "kod": "350A1000",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 8V EasyPower (LPG z výroby)",
+      "kw": 57,
+      "ps": 77,
+      "kod": "350A1000",
+      "rozvody": "remeň",
+      "pozn": "benzín + LPG z fabriky"
+     },
+     {
+      "motor": "1.4 8V Natural Power (CNG z výroby)",
+      "kw": 57,
+      "ps": 77,
+      "kod": "350A1000",
+      "rozvody": "remeň",
+      "pozn": "na CNG 51 kW (70 k)"
+     },
+     {
+      "motor": "0.9 TwinAir Turbo",
+      "kw": 62,
+      "ps": 85,
+      "kod": "312A2000",
+      "rozvody": "reťaz",
+      "pozn": "2-valec"
+     },
+     {
+      "motor": "1.4 MultiAir 16V",
+      "kw": 77,
+      "ps": 105,
+      "kod": "955A6000",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 MultiAir Turbo 16V",
+      "kw": 99,
+      "ps": 135,
+      "kod": "955A2000",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "1.3 Multijet",
+    "podobne": "Rovnaký základ ako Grande Punto / Punto Evo (platforma SCCS, aj Opel Corsa D). Motor 1.2 8V 69 k (169A4000) je aj vo Fiate 500, Pande, Lancii Ypsilon a Forde Ka II.",
+    "zdroje": [
+     {
+      "nazov": "Fiat (Stellantis media) – technické údaje Punto 2012",
+      "url": "https://www.media.stellantis.com/uploads/em/2012/FIAT/SCHEDE_TECNICHE/120207_F_Punto2012_ST_ALL_GBR.PDF"
+     },
+     {
+      "nazov": "automoli.com – Fiat Punto III (199) 2012–2018, kódy motorov",
+      "url": "https://www.automoli.com/au/vehicles/fiat/punto/punto-iii-199-3975/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor Fiat 169A4000",
+      "url": "https://mymotorlist.com/engines/fiat/169a4000/"
+     },
+     {
+      "nazov": "auto-data.net – Fiat Punto III (199) 1.2 8V 69 k",
+      "url": "https://auto-data.net/en/fiat-punto-iii-199-1.2-8v-69hp-start-stop-18110"
+     }
+    ],
+    "motor": "1.2 8V – 51 kW (≈ 69 k), kód 169A4000",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (1.2, 51 kW, r. 2013, VIN ZFA199…) – fotky v inzeráte nie sú",
+    "poznamka": "Predajca píše „Grande Punto“, ale rok 2013 a 51 kW (69 k) sedí na Fiat Punto (199) 2012–2018, ktorý Grande Punto a Punto Evo nahradil; VIN ZFA199 majú všetky tri, takže neisté. Grande Punto mal 1.2 8V hlavne so 48 kW (65 k). Motor je asi 1.2 8V 169A4000 (remeň). LPG je dorobené – z výroby malo LPG len 1.4 8V EasyPower. Generáciu over v TP (dátum prvej registrácie, typ)."
+   },
    "vyhody_inzerat": [
     "Platná STK (03/2027)"
    ],
@@ -417,7 +734,7 @@
     "Nepojazdné"
    ],
    "prvy_krat": "2026-12-27T09:55:39+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198855137/01.jpg",
     "foto/bazos-198855137/02.jpg",
@@ -7484,8 +7801,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
-  "stiahnute_stranky": 20,
+  "trvanie_s": 35,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -7497,7 +7814,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 15,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -7522,16 +7839,18 @@
    "nie je auto (diely/dopyt)": 21,
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
+   "nechcený model (renault)": 7,
    "nechcený model (octavia)": 6,
-   "nechcený model (renault)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nechcený model (c-max)": 4,
    "nechcený model (fabia combi)": 4,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (dacia)": 3,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -7544,8 +7863,7 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nie je auto (kategória nahradnidily)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -8741,6 +9059,54 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -8831,11 +9197,9 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "4 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "4 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v"
   ]
