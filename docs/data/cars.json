@@ -1,6 +1,92 @@
 {
- "aktualizovane": "2026-12-27T09:55:45+00:00",
+ "aktualizovane": "2026-12-27T13:54:47+00:00",
  "auta": [
+  {
+   "id": "bazos-198857729",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198857729/fiat-punto-grande-lpgbenzin.php",
+   "nazov": "Fiat Punto Grande LPG+Benzín",
+   "cena": 800,
+   "miesto": "Tvrdošín",
+   "psc": "027 32",
+   "popis_kratky": "Predám Fiat Punto Grande 1.2, lpg +benzín, 51kW, r.2013.\r\n\r\nNajazdených km je približne 203 000. TK a EK je platná do 03/2027. \r\n\r\nAuto vykazuje známky veku a používania, preto je vhodné skor pre niekoho, kto si vie zabezpečit potrebné opravy. \r\n\r\nTechnický stav a nedostatky: \r\n- na karosérií sa nach ...",
+   "fotky": [
+    "https://www.bazos.sk/obrazky/empty.gif"
+   ],
+   "datum": "27.12.2026",
+   "top": false,
+   "kategoria": "fiat",
+   "popis": "Predám Fiat Punto Grande 1.2, LPG+benzín, 51kW, r.2013.\nNajazdených km je približne 203 000. TK a EK je platná do 03/2027.\nAuto vykazuje známky veku a používania, preto je vhodné skor pre niekoho, kto si vie zabezpečit potrebné opravy.\nTechnický stav a nedostatky:\n- na karosérií sa nachádzajú drobné miesta s hrdzou (nič prevratné)\n- bola menená olejová vana, ale je potrebné ju pretesnit (dochádza ku kvapkaniu oleja)\n-pri splynovači dochádza k úniku chladiacej kvapaliny - potrebné pretesnenie.\n- LPG nádrž dosiahla 10 rokov, preto je potrebné ju vymeniť.\nVšetky uvedené nedostatky sú zohľadnené v cene.\nVIN: ZFA19900000947690\nNajazdené km: 203000",
+   "predajca": "Július",
+   "lat": 49.258747,
+   "lon": 19.612799,
+   "videlo": 64,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-27T13:54:44+00:00",
+   "rok": 2013,
+   "km": null,
+   "motor": "1.2, 51 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "03/2027",
+   "ek": "03/2027",
+   "zavady": [
+    "hrdza / korózia"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "fiat punto",
+   "km_od_ba": 285,
+   "farba": "zlta",
+   "model": {
+    "model": "Fiat Punto / Grande Punto",
+    "vyhody": [
+     "Lacné diely",
+     "1.2 8V FIRE je veľmi odolný",
+     "Fiat mal aj LPG z výroby",
+     "Punto II: jednoduchá konštrukcia, opraví ho každý mechanik",
+     "Punto II: dobrá ochrana karosérie proti hrdzi – hrdza na karosérii zvyčajne znamená nehodu"
+    ],
+    "nevyhody": [
+     "Elektrika",
+     "Slabšia kvalita interiéru",
+     "Punto II 1.2 8V (44 kW): v meste v pohode, na diaľnici slabý",
+     "Slabšia predná náprava"
+    ],
+    "poruchy": [
+     "Punto II: riadiaca jednotka motora (najmä autá pred 2003) – často stačí opraviť zapaľovací modul vo vnútri, nie meniť celú jednotku",
+     "Posilňovač Dualdrive: prestane fungovať režim City (snímač uhla volantu / elektronika)",
+     "Alternátor: praská kryt a po prejazde kaluží ho zničí voda",
+     "Predná náprava: guľové čapy, silentbloky ramien, tyčky a gumy stabilizátora; zadné tlmiče nevydržia dlho",
+     "Spojka niekedy odíde skoro, vodné čerpadlo; hrdzavie výfuk (koncový tlmič) a ramená stieračov"
+    ],
+    "diely": "Grande Punto / Punto Evo = Opel Corsa D (platforma SCCS); motor 1.2/1.4 FIRE je aj v Paande, 500, Doble.",
+    "fora": "1.2 a 1.4 8V FIRE chvália; 1.4 16V je citlivejší. Auto Świat hodnotí Punto II ako lacné a trvanlivé, s chybami hlavne v elektronike; 1.2 8V aj 16V sú jednoduché a dlhoveké. Pri kúpe skúsiť tlačidlo City, spojku a prevodovku.",
+    "lpg": "Výborné, FIRE motory LPG znášajú dobre.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Fiat Punto II: elektryka może spłatać figla",
+      "url": "https://www.auto-swiat.pl/uzywane/fiat-punto-ii-elektryka-moze-splatac-figla/wdw1m62"
+     },
+     {
+      "nazov": "auto-swiat.pl – Fiat Punto II: niedrogo i kropka",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/fiat-punto-ii-niedrogo-i-kropka/n13ysbm"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (03/2027)"
+   ],
+   "nevyhody_inzerat": [
+    "Hrdza / korózia"
+   ],
+   "prvy_krat": "2026-12-27T13:54:46+00:00",
+   "nove": true,
+   "foto_lokal": [],
+   "nahlad": null,
+   "foto_auta_v_inzerate": false
+  },
   {
    "id": "bazos-198855137",
    "zdroj": "Bazoš.sk",
@@ -43,8 +129,121 @@
    "model_kluc": "ds5",
    "km_od_ba": 400,
    "farba": "oranzova",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Citroën DS5 (2011–2015)",
+    "vyhody": [
+     "Výrazný dizajn a kvalitne spracovaný interiér",
+     "Hybrid4: pohon 4x4 (elektromotor poháňa zadné kolesá) a nízka spotreba nafty – v teste auto.cz okolo 6 l/100 km v meste a 5 l mimo mesta",
+     "Hybrid4 má vzadu viacprvkovú nápravu, preto jazdí pohodlnejšie a neutrálnejšie ako ostatné DS5 s torznou nápravou"
+    ],
+    "nevyhody": [
+     "6-st. robotizovaná prevodovka (Hybrid4, 1.6 e-HDi) je pomalá a pri radení cuká, aj vo vyšších rýchlostiach",
+     "Málo miesta vzadu, karoséria je menej praktická",
+     "Hybrid4: kufor len 325 l – batéria, elektromotor a elektronika sú vzadu",
+     "Hybridné diely sú drahé"
+    ],
+    "poruchy": [
+     "Hybrid4: porucha hybridného systému / batérie (Ni-MH) – auto ide do núdzového režimu, oprava je drahá; pýtaj doklady a diagnostiku",
+     "Robotizovaná prevodovka: opotrebovaná spojka, u jedného majiteľa aj ložiská v prevodovke",
+     "Hybrid4: elektrický režim (ZEV) nejde hneď po studenom štarte – je to normálne, motor sa musí najprv zahriať",
+     "1.6 THP (motor Prince): natiahnutá rozvodová reťaz a napínač – rachot po studenom štarte; ak reťaz preskočí, ventily narazia do piestov",
+     "1.6 THP: spotreba oleja, karbón na sacích ventiloch (priamy vstrek), turbo, vysokotlaké a vákuové čerpadlo, únik chladiacej kvapaliny / termostat"
+    ],
+    "diely": "Benzín 1.6 THP 156 (5FV) je rovnaký motor ako v Peugeot 308, 5008, 508 a Citroën C4, C5, DS3 – diely motora sa dajú zohnať. Hybridný pohon (2.0 HDi + elektromotor vzadu) majú aj Peugeot 3008 HYbrid4 a 508 HYbrid4 / RXH. Hybridná batéria a elektronika sú drahé.",
+    "fora": "Auto.cz pri DS5 Hybrid4 chváli dizajn, interiér, výbavu a spotrebu, kritizuje trhavú robotizovanú prevodovku a miesto vzadu. Majitelia na Honest John hlásia drahé opravy prevodoviek. Francúzsky majiteľ Hybrid4 s 200 000 km (fiches-auto.fr) písal, že mu odišiel hybridný systém a výmenu v servise odhadol asi na 10 000 €; iný mu odpovedal, že batéria kúpená inde a vymenená svojpomocne vyjde zhruba na tretinu. Pri 1.6 THP české aj poľské magazíny (Autojournal, Auto Świat) radia kupovať len s doloženou údržbou a častou výmenou oleja.",
+    "lpg": "Od výroby nie. Benzín 1.6 THP má priamy vstrek – prestavba na LPG je podľa auto.cz zložitá a drahá (zhruba 60–70 tis. Kč) a úspora menšia, lebo časť benzínu musí ísť stále. Hybrid4 je naftový, LPG sa pri ňom nerieši.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – TEST Citroën DS5 HYbrid4 – Pětka hybrid",
+      "url": "https://www.auto.cz/test-citroen-ds5-hybrid4-petka-hybrid-72386"
+     },
+     {
+      "nazov": "autojournal.cz – motor 1.6 THP Prince ako ojazdený (reťaz, olej, karbón)",
+      "url": "https://www.autojournal.cz/?p=243444"
+     },
+     {
+      "nazov": "auto.cz – LPG prestavba: aké motory sú vhodné (priamy vstrek)",
+      "url": "https://www.auto.cz/lpg-prestavba-vyhoda-nevyhoda-montaz-cena"
+     },
+     {
+      "nazov": "auto-swiat.pl – Všetko o motore 1.6 THP: čo sa kazí",
+      "url": "https://www.auto-swiat.pl/porady/wszystko-o-silniku/wszystko-o-silniku-16-thp-sprawdzamy-co-sie-psuje-we-wspolnym-produkcie-bmw-oraz/vc0q9e8"
+     },
+     {
+      "nazov": "Honest John – DS 5 / Citroën DS5, skúsenosti majiteľov",
+      "url": "https://www.honestjohn.co.uk/ds/5"
+     },
+     {
+      "nazov": "fiches-auto.fr – recenzia majiteľa DS5 2.0 HDi Hybrid4 (2012, 200 000 km)",
+      "url": "https://www.fiches-auto.fr/avis-ds/avis-unique-339-58312-ds-ds5-20-hdi-hybrid4-200-ch-08-2012-200000km.php"
+     },
+     {
+      "nazov": "km77.com – Citroën DS5 (2012), Hybrid4 rovnaký ako v Peugeot 3008 / 508 HYbrid4",
+      "url": "https://www.km77.com/coches/citroen/ds5/2012/5-puertas/informacion/citroen-ds5-2012-evolucion-de-la-gama?amp=1"
+     }
+    ],
+    "aktualizovane": "2026-12-27"
+   },
+   "vseobecne": {
+    "id": "citroen-ds5-1",
+    "nazov": "Citroën DS5",
+    "generacia": "1. generácia pred faceliftom (ešte so znakom Citroën), 2011–2015; od 2015 sa predávala ako DS 5",
+    "karoseria": "5-dverový hatchback",
+    "benzin": [
+     {
+      "motor": "1.6 THP 155",
+      "kw": 115,
+      "ps": 156,
+      "kod": "5FV",
+      "rozvody": "reťaz",
+      "pozn": "len so 6-st. automatom"
+     },
+     {
+      "motor": "1.6 THP 200",
+      "kw": 147,
+      "ps": 200,
+      "kod": "5FU",
+      "rozvody": "reťaz",
+      "pozn": "len so 6-st. manuálom"
+     }
+    ],
+    "nafta": "1.6 e-HDi 115 k (robot), 1.6 BlueHDi 120 k, 2.0 HDi 160 k (automat) a 165 k, 2.0 BlueHDi 150 a 180 k, 2.0 HDi Hybrid4 – diesel 163 k + elektromotor vzadu, spolu 200 k, 4x4, robot",
+    "podobne": "Benzín 1.6 THP 156 (5FV) je ten istý motor ako v Peugeot 308, 5008, 508, Citroën C4, C5 a DS3. Hybridný pohon Hybrid4 (2.0 HDi vpredu, elektromotor na zadnej náprave) majú aj Peugeot 3008 HYbrid4 a 508 HYbrid4 / RXH.",
+    "zdroje": [
+     {
+      "nazov": "Citroën DS5 – návod na obsluhu, tabuľka benzínových motorov (5FV 115 kW, 5FU 147 kW)",
+      "url": "https://www.manualslib.com/manual/978994/Citroen-Ds5.html?page=240"
+     },
+     {
+      "nazov": "auto-data.net – Citroën DS5 1.6 THP 200 (zoznam motorov generácie)",
+      "url": "https://www.auto-data.net/en/citroen-ds5-1.6-thp-200hp-18226"
+     },
+     {
+      "nazov": "auto-data.net – Citroën DS5 1.6 THP 155 automat",
+      "url": "https://www.auto-data.net/en/citroen-ds5-1.6-thp-155hp-automatic-21279"
+     },
+     {
+      "nazov": "auto-data.net – Citroën DS5 2.0 Hybrid4 200 k",
+      "url": "https://auto-data.net/en/citroen-ds5-2.0-hybrid4-200hp-airdream-18230"
+     },
+     {
+      "nazov": "auto-abc.eu – Citroën DS5 1.6 200 k (EP6CDTX, reťaz)",
+      "url": "https://www.auto-abc.eu/Citroen-DS5/v15074-2011"
+     },
+     {
+      "nazov": "autohints.com – motor PSA 5FV (EP6CDT) 115 kW, reťaz",
+      "url": "https://www.autohints.com/psa-5fv-ep6cdt-16l-156hp-inline-4-cylinder-engine-2576"
+     },
+     {
+      "nazov": "km77.com – Citroën DS5 (2012), vývoj ponuky motorov",
+      "url": "https://www.km77.com/coches/citroen/ds5/2012/5-puertas/informacion/citroen-ds5-2012-evolucion-de-la-gama?amp=1"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "z inzerátu (DS5, rok 2012, „hybrid-nafta“ 2.0, 120 kW, automat) a podľa fotiek – znak Citroën v maske a nápis Citroën na piatych dverách = DS5 pred faceliftom (do 2015)",
+    "poznamka": "Je to DS5 Hybrid4 – jediná verzia s naftou a hybridom: vpredu 2.0 HDi 120 kW (163 k), vzadu elektromotor 27 kW, spolu 200 k, pohon 4x4 a 6-st. robotizovaná prevodovka. 120 kW v inzeráte je výkon samotného dieselu. Benzínový motor toto auto nemá – benzíny v zozname sú len pre porovnanie generácie. Rok 2012 s generáciou sedí. Predajca píše, že odišla hybridná batéria a auto je v núdzovom režime – cenu opravy alebo výmeny batérie over v servise ešte pred obhliadkou."
+   },
    "vyhody_inzerat": [
     "Platná STK (07/2027)"
    ],
@@ -64,8 +263,7 @@
     "foto/bazos-198855137/07.jpg"
    ],
    "nahlad": "foto/bazos-198855137/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198855137/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198848802",
@@ -311,7 +509,7 @@
     "Veľa najazdené (430 000 km)"
    ],
    "prvy_krat": "2026-12-26T22:11:19+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198846907/01.jpg",
     "foto/bazos-198846907/02.jpg",
@@ -3613,6 +3811,187 @@
    "foto_auta_v_inzerate": false
   },
   {
+   "id": "bazos-198604027",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198604027/hyundai-i20-12i-benzin-55kw.php",
+   "nazov": "Hyundai i20 1.2i benzín + LPG",
+   "cena": 899,
+   "miesto": "Košice",
+   "psc": "040 01",
+   "popis_kratky": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\r\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\r\nZákladné informácie:\r\nrok výroby: 2010\r\nNajazdené: 290 000 km\r\nPalivo: benzín ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/2/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/3/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/4/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/5/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/6/027/198604027.jpg?t=1797852374",
+    "https://www.bazos.sk/img/7/027/198604027.jpg?t=1797852374"
+   ],
+   "datum": "17.12.2026",
+   "top": false,
+   "kategoria": "hyundai",
+   "popis": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\nZákladné informácie:\nrok výroby: 2010\nNajazdené: 290 000 km\nPalivo: benzín + plyn\nSTK/EK platná do 06/2027\nÚsporná a spoľahlivá motorizácia\nVýbava:\nPosilňovač riadenia\nElektrické okná\nManuálna klimatizácia\nCentrálne zamykanie na diaľkové ovládanie\nCertifikované tónované fólie\nAuto je vhodné na každodenné jazdenie, ideálne aj ako nenáročné a úsporné vozidlo do mesta.\nviac info na tč: 0940 369 797\nKošice-železniky",
+   "predajca": "i20",
+   "lat": 48.722396,
+   "lon": 21.251593,
+   "videlo": 694,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-21T13:49:34+00:00",
+   "rok": 2010,
+   "km": 290000,
+   "motor": "1.2",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": "06/2027",
+   "ek": "06/2027",
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "hyundai i20",
+   "km_od_ba": 400,
+   "farba": "oranzova",
+   "model": {
+    "model": "Hyundai i20 / Getz / Accent, Kia Rio",
+    "vyhody": [
+     "Spoľahlivé motory",
+     "Lacné diely",
+     "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
+     "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
+     "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP",
+     "Rio JB 1.4 (71 kW): v teste auto.cz silný a kultivovaný motor, spotreba okolo 6–8 l, priestranný interiér a kufor"
+    ],
+    "nevyhody": [
+     "Getz/Accent: korózia prahov a podbehov",
+     "Slabšia výbava",
+     "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
+     "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie",
+     "Rio JB: lacno pôsobiaci interiér, drobné plasty sa lámu, vŕzganie a rachotenie (RAC)",
+     "Rio JB: majitelia sa sťažujú na rýchle opotrebenie predných pneumatík (HonestJohn)"
+    ],
+    "poruchy": [
+     "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
+     "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
+     "i20: motorčeky stieračov a sťahovačky okien",
+     "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče",
+     "Rio JB: mechanika je jednoduchá a vážne poruchy sa uvádzajú zriedka; motory 1.4/1.6 majú rozvody remeňom – pýtať doklad o výmene"
+    ],
+    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio. Rio JB 1.4 (G4EE) má rovnakú rozvodovú sadu ako Hyundai Getz 1.4 a Accent MC.",
+    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
+    "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Hyundai i20: niezłe auto, ale koroduje",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+     },
+     {
+      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+      "url": "https://www.auto.cz/test-hyundai-i20-1987"
+     },
+     {
+      "nazov": "autocentrum.pl – opinie LPG Hyundai i20",
+      "url": "https://www.autocentrum.pl/opinie-lpg/hyundai/i20/"
+     },
+     {
+      "nazov": "autohled.cz – Hyundai i20 1. generácia",
+      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+     },
+     {
+      "nazov": "auto.cz – TEST Kia Rio Sedan 1,4 (JB)",
+      "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
+     },
+     {
+      "nazov": "RAC – Kia Rio (2005–2011) used car review",
+      "url": "https://rac.co.uk/drive/car-reviews/kia/rio/209398"
+     },
+     {
+      "nazov": "HonestJohn – Kia Rio (2005–2011)",
+      "url": "https://honestjohn.co.uk/kia/rio/2005"
+     }
+    ],
+    "aktualizovane": "2026-12-23"
+   },
+   "vseobecne": {
+    "id": "hyundai-i20-pb",
+    "nazov": "Hyundai i20 (PB) pred faceliftom",
+    "generacia": "1. generácia, 2008–2012 (facelift 2012, výroba do 2014)",
+    "karoseria": "hatchback 3- a 5-dverový",
+    "benzin": [
+     {
+      "motor": "1.2 Kappa (1248 cm³)",
+      "kw": 57,
+      "ps": 78,
+      "kod": "G4LA",
+      "rozvody": "reťaz",
+      "pozn": "aj verzia s LPG z výroby (na plyn 54 kW); po facelifte 63 kW",
+      "tento": true
+     },
+     {
+      "motor": "1.4 CVVT",
+      "kw": 74,
+      "ps": 100,
+      "kod": "G4FA",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 CVVT",
+      "kw": 93,
+      "ps": 126,
+      "kod": "G4FC",
+      "rozvody": "reťaz",
+      "pozn": "len pred faceliftom, zriedkavý"
+     }
+    ],
+    "nafta": "1.4 CRDi, 1.6 CRDi",
+    "podobne": "Motor 1.2 G4LA je aj v Hyundai i10 a Kia Picanto/Rio; 1.4 a 1.6 Gamma sú aj v Hyundai ix20 / Kia Venga.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Hyundai i20 I (PB) 1.2 78 k (G4LA)",
+      "url": "https://www.auto-data.net/en/hyundai-i20-i-pb-1.2-78hp-13926"
+     },
+     {
+      "nazov": "autohled.cz – Hyundai i20 1. generácia (motory a výkony)",
+      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Hyundai i20 (PB)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+     },
+     {
+      "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC)",
+      "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
+     },
+     {
+      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+      "url": "https://www.auto.cz/test-hyundai-i20-1987"
+     }
+    ],
+    "motor": "1.2 Kappa (1248 cm³) – 57 kW (≈ 78 k), kód G4LA",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2010, 1.2) a fotky – i20 1. generácie (PB) pred faceliftom",
+    "poznamka": "Výkon v inzeráte nie je; 1.2 mal pred faceliftom 57 kW (78 k) – over v TP. Či je LPG z výroby alebo dodatočné, sa z inzerátu nedá zistiť."
+   },
+   "vyhody_inzerat": [
+    "Platná STK (06/2027)",
+    "Klimatizácia"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 400 km cesta"
+   ],
+   "prvy_krat": "2026-12-21T13:49:34+00:00",
+   "nove": false,
+   "foto_lokal": [
+    "foto/bazos-198604027/01.jpg",
+    "foto/bazos-198604027/02.jpg",
+    "foto/bazos-198604027/03.jpg",
+    "foto/bazos-198604027/04.jpg",
+    "foto/bazos-198604027/05.jpg",
+    "foto/bazos-198604027/06.jpg",
+    "foto/bazos-198604027/07.jpg"
+   ],
+   "nahlad": "foto/bazos-198604027/nahlad.jpg",
+   "foto_auta_v_inzerate": false
+  },
+  {
    "id": "bazos-198718017",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198718017/c5-lpg-20.php",
@@ -3816,187 +4195,6 @@
    "nove": false,
    "foto_lokal": [],
    "nahlad": null,
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198604027",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198604027/hyundai-i20-12i-benzin-55kw.php",
-   "nazov": "Hyundai i20 1.2i benzín + LPG",
-   "cena": 899,
-   "miesto": "Košice",
-   "psc": "040 01",
-   "popis_kratky": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\r\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\r\nZákladné informácie:\r\nrok výroby: 2010\r\nNajazdené: 290 000 km\r\nPalivo: benzín ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/2/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/3/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/4/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/5/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/6/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/7/027/198604027.jpg?t=1797852374"
-   ],
-   "datum": "17.12.2026",
-   "top": false,
-   "kategoria": "hyundai",
-   "popis": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\nZákladné informácie:\nrok výroby: 2010\nNajazdené: 290 000 km\nPalivo: benzín + plyn\nSTK/EK platná do 06/2027\nÚsporná a spoľahlivá motorizácia\nVýbava:\nPosilňovač riadenia\nElektrické okná\nManuálna klimatizácia\nCentrálne zamykanie na diaľkové ovládanie\nCertifikované tónované fólie\nAuto je vhodné na každodenné jazdenie, ideálne aj ako nenáročné a úsporné vozidlo do mesta.\nviac info na tč: 0940 369 797\nKošice-železniky",
-   "predajca": "i20",
-   "lat": 48.722396,
-   "lon": 21.251593,
-   "videlo": 694,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-21T13:49:34+00:00",
-   "rok": 2010,
-   "km": 290000,
-   "motor": "1.2",
-   "prevodovka": "manuál",
-   "pohon": "benzín + LPG",
-   "stk": "06/2027",
-   "ek": "06/2027",
-   "zavady": [],
-   "pohlavie": "firma",
-   "model_kluc": "hyundai i20",
-   "km_od_ba": 400,
-   "farba": "oranzova",
-   "model": {
-    "model": "Hyundai i20 / Getz / Accent, Kia Rio",
-    "vyhody": [
-     "Spoľahlivé motory",
-     "Lacné diely",
-     "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
-     "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
-     "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP",
-     "Rio JB 1.4 (71 kW): v teste auto.cz silný a kultivovaný motor, spotreba okolo 6–8 l, priestranný interiér a kufor"
-    ],
-    "nevyhody": [
-     "Getz/Accent: korózia prahov a podbehov",
-     "Slabšia výbava",
-     "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
-     "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie",
-     "Rio JB: lacno pôsobiaci interiér, drobné plasty sa lámu, vŕzganie a rachotenie (RAC)",
-     "Rio JB: majitelia sa sťažujú na rýchle opotrebenie predných pneumatík (HonestJohn)"
-    ],
-    "poruchy": [
-     "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
-     "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
-     "i20: motorčeky stieračov a sťahovačky okien",
-     "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče",
-     "Rio JB: mechanika je jednoduchá a vážne poruchy sa uvádzajú zriedka; motory 1.4/1.6 majú rozvody remeňom – pýtať doklad o výmene"
-    ],
-    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio. Rio JB 1.4 (G4EE) má rovnakú rozvodovú sadu ako Hyundai Getz 1.4 a Accent MC.",
-    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
-    "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Hyundai i20: niezłe auto, ale koroduje",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
-     },
-     {
-      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
-      "url": "https://www.auto.cz/test-hyundai-i20-1987"
-     },
-     {
-      "nazov": "autocentrum.pl – opinie LPG Hyundai i20",
-      "url": "https://www.autocentrum.pl/opinie-lpg/hyundai/i20/"
-     },
-     {
-      "nazov": "autohled.cz – Hyundai i20 1. generácia",
-      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
-     },
-     {
-      "nazov": "auto.cz – TEST Kia Rio Sedan 1,4 (JB)",
-      "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
-     },
-     {
-      "nazov": "RAC – Kia Rio (2005–2011) used car review",
-      "url": "https://rac.co.uk/drive/car-reviews/kia/rio/209398"
-     },
-     {
-      "nazov": "HonestJohn – Kia Rio (2005–2011)",
-      "url": "https://honestjohn.co.uk/kia/rio/2005"
-     }
-    ],
-    "aktualizovane": "2026-12-23"
-   },
-   "vseobecne": {
-    "id": "hyundai-i20-pb",
-    "nazov": "Hyundai i20 (PB) pred faceliftom",
-    "generacia": "1. generácia, 2008–2012 (facelift 2012, výroba do 2014)",
-    "karoseria": "hatchback 3- a 5-dverový",
-    "benzin": [
-     {
-      "motor": "1.2 Kappa (1248 cm³)",
-      "kw": 57,
-      "ps": 78,
-      "kod": "G4LA",
-      "rozvody": "reťaz",
-      "pozn": "aj verzia s LPG z výroby (na plyn 54 kW); po facelifte 63 kW",
-      "tento": true
-     },
-     {
-      "motor": "1.4 CVVT",
-      "kw": 74,
-      "ps": 100,
-      "kod": "G4FA",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.6 CVVT",
-      "kw": 93,
-      "ps": 126,
-      "kod": "G4FC",
-      "rozvody": "reťaz",
-      "pozn": "len pred faceliftom, zriedkavý"
-     }
-    ],
-    "nafta": "1.4 CRDi, 1.6 CRDi",
-    "podobne": "Motor 1.2 G4LA je aj v Hyundai i10 a Kia Picanto/Rio; 1.4 a 1.6 Gamma sú aj v Hyundai ix20 / Kia Venga.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – Hyundai i20 I (PB) 1.2 78 k (G4LA)",
-      "url": "https://www.auto-data.net/en/hyundai-i20-i-pb-1.2-78hp-13926"
-     },
-     {
-      "nazov": "autohled.cz – Hyundai i20 1. generácia (motory a výkony)",
-      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używany Hyundai i20 (PB)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
-     },
-     {
-      "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC)",
-      "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
-     },
-     {
-      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
-      "url": "https://www.auto.cz/test-hyundai-i20-1987"
-     }
-    ],
-    "motor": "1.2 Kappa (1248 cm³) – 57 kW (≈ 78 k), kód G4LA",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (rok 2010, 1.2) a fotky – i20 1. generácie (PB) pred faceliftom",
-    "poznamka": "Výkon v inzeráte nie je; 1.2 mal pred faceliftom 57 kW (78 k) – over v TP. Či je LPG z výroby alebo dodatočné, sa z inzerátu nedá zistiť."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (06/2027)",
-    "Klimatizácia"
-   ],
-   "nevyhody_inzerat": [
-    "Ďaleko – cca 400 km cesta"
-   ],
-   "prvy_krat": "2026-12-21T13:49:34+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198604027/01.jpg",
-    "foto/bazos-198604027/02.jpg",
-    "foto/bazos-198604027/03.jpg",
-    "foto/bazos-198604027/04.jpg",
-    "foto/bazos-198604027/05.jpg",
-    "foto/bazos-198604027/06.jpg",
-    "foto/bazos-198604027/07.jpg"
-   ],
-   "nahlad": "foto/bazos-198604027/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -6960,15 +7158,15 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 61,
+  "trvanie_s": 39,
   "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 178,
+    "inzeraty": 179,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 38
+    "najdene": 39
    },
    {
     "nazov": "Autobazar.sk",
@@ -6998,20 +7196,20 @@
    "nie je auto (diely/dopyt)": 20,
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
-   "nechcený model (octavia)": 7,
    "nechcený model (renault)": 7,
+   "nechcený model (octavia)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nechcený model (fabia combi)": 4,
+   "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
    "karoséria SUV": 4,
    "nechcený model (dacia)": 3,
-   "nechcený model (c-max)": 3,
+   "nechcený model (mercedes c)": 2,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
    "karoséria Combi": 2,
    "nechcený model (v50)": 2,
-   "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
    "nechcený model (vaz)": 1,
@@ -7019,10 +7217,10 @@
    "nie je auto (kategória karavany)": 1,
    "nechcený model (golf 1.6)": 1,
    "nechcený model (astra 1.6)": 1,
-   "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1
+   "nechcený model (altea)": 1,
+   "nie je auto (kategória nahradnidily)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -7040,6 +7238,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198218284/dacia-sandero-16-mpi-lpg.php",
     "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Mercedes c230 lpg",
+    "cena": 2000,
+    "miesto": "Prešov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198858108/mercedes-c230-lpg.php",
+    "dovod": "nechcený model (mercedes c)"
    },
    {
     "nazov": "Škoda Fabia combi 1.4 LPG",
@@ -7210,12 +7416,12 @@
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
-    "nazov": "Ford focus 1.6 LPG",
-    "cena": 900,
-    "miesto": "Trebišov",
+    "nazov": "Ford Cmax 1.8 + LPG",
+    "cena": 500,
+    "miesto": "Trenčín",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198698251/ford-focus-16-lpg.php",
-    "dovod": "nechcený model (focus 1.6)"
+    "url": "https://auto.bazos.sk/inzerat/198865403/ford-cmax-18-lpg.php",
+    "dovod": "nechcený model (c-max)"
    },
    {
     "nazov": "Mazda cx7",
@@ -7531,7 +7737,7 @@
    },
    {
     "nazov": "FORD C-MAX",
-    "cena": 950,
+    "cena": 800,
     "miesto": "Partizánske",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197126681/ford-c-max.php",
@@ -7656,6 +7862,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198347923/vw-passat-variant-20-tdi-4x4-dsg-highline-117601.php",
     "dovod": "nechcený model (passat)"
+   },
+   {
+    "nazov": "BMW G30 G31 530e hybridný nabíjací modul",
+    "cena": 350,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198865256/bmw-g30-g31-530e-hybridny-nabijaci-modul.php",
+    "dovod": "nie je auto (kategória nahradnidily)"
    },
    {
     "nazov": "Zimni nepoužitá sada Toyota RAV 4 5.generace 225/60R18",
@@ -7856,14 +8070,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198558035/20-new-porsche-cayenne-zimna-sada-27545-r2030540-r20.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Hybridné turbo 2.0 tdi BKP BKD",
-    "cena": 330,
-    "miesto": "Martin",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198531647/hybridne-turbo-20-tdi-bkp-bkd.php",
-    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Hankook 255/45 R19 104W",
@@ -8340,12 +8546,11 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
   "nove_teraz": 1,
   "modely_bez_info": [
-   "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
-   "Ds5"
+   "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v"
   ]
  }
 }
