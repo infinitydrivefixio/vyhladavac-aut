@@ -1,6 +1,59 @@
 {
- "aktualizovane": "2026-12-26T23:27:23+00:00",
+ "aktualizovane": "2026-12-27T02:46:34+00:00",
  "auta": [
+  {
+   "id": "bazos-198848802",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198848802/3008-208-ii-12-hybrid-136-km-turbina-985154498001-mgt1240v.php",
+   "nazov": "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
+   "cena": 600,
+   "miesto": "Vranov nad Topľou",
+   "psc": "093 01",
+   "popis_kratky": "Originál Turbo GARRETT Peugeot 3008,208 ii 1.2 hybrid 0km  \r\n\r\nKód 985154498001 MGT1240V",
+   "fotky": [
+    "https://www.bazos.sk/img/1/802/198848802.jpg",
+    "https://www.bazos.sk/img/2/802/198848802.jpg",
+    "https://www.bazos.sk/img/3/802/198848802.jpg"
+   ],
+   "datum": "27.12.2026",
+   "top": false,
+   "kategoria": "peugeot",
+   "popis": "Originál Turbo GARRETT Peugeot 3008,208 ii 1.2 hybrid  0km\nKód 985154498001 MGT1240V",
+   "predajca": "spol.s.r.o.",
+   "lat": 48.890598,
+   "lon": 21.681815,
+   "videlo": 54,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-27T02:46:30+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.2",
+   "prevodovka": null,
+   "pohon": "hybrid",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "3008 208",
+   "km_od_ba": 445,
+   "farba": "cervena",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 445 km cesta"
+   ],
+   "prvy_krat": "2026-12-27T02:46:30+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198848802/01.jpg",
+    "foto/bazos-198848802/02.jpg",
+    "foto/bazos-198848802/03.jpg"
+   ],
+   "nahlad": null,
+   "foto_auta_v_inzerate": true,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198848802/01.jpg"
+  },
   {
    "id": "bazos-198846907",
    "zdroj": "Bazoš.sk",
@@ -6842,20 +6895,20 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 42,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 45,
+  "stiahnute_stranky": 19,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 179,
+    "inzeraty": 178,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 36
+    "najdene": 37
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 14,
+    "inzeraty": 8,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -6875,23 +6928,21 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 33,
+   "veľké auto / SUV / kombi / dodávka": 31,
    "mimo Slovenska": 23,
    "nie je auto (diely/dopyt)": 21,
    "nie je auto (kategória pneumatiky)": 17,
    "nie je auto (kategória prislusenstvo)": 9,
    "nechcený model (octavia)": 7,
-   "nechcený model (renault)": 7,
+   "nechcený model (renault)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nechcený model (fabia combi)": 4,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (dacia)": 3,
    "nechcený model (c-max)": 3,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -6905,7 +6956,8 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1
+   "nie je auto (kategória nahradnidily)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -7429,14 +7481,6 @@
     "dovod": "nechcený model (felicia)"
    },
    {
-    "nazov": "Jeep compass",
-    "cena": 1800,
-    "miesto": "Tvrdošín",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/196928636/jeep-compass.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
     "nazov": "Ford Maverick 2.3 110kw LPG",
     "cena": null,
     "miesto": "Kežmarok",
@@ -7763,14 +7807,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198531646/hybridne-turbo-19-tdi-77kw-bxe-bkc.php",
     "dovod": "nie je auto (kategória nahradnidily)"
-   },
-   {
-    "nazov": "SUBARU Forester - Oceľový kryt motora a prevodovky",
-    "cena": 335,
-    "miesto": "Žilina",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198488127/subaru-forester-ocelovy-kryt-motora-a-prevodovky.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "\"Nabíjacia stanica\" Wallbox - MAX 22kW",
@@ -8109,54 +8145,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -8247,9 +8235,13 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 0,
-  "modely_bez_info": []
+  "nove_teraz": 1,
+  "modely_bez_info": [
+   "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v"
+  ]
  }
 }
