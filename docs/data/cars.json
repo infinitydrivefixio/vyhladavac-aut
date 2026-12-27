@@ -1,6 +1,66 @@
 {
- "aktualizovane": "2026-12-27T16:51:22+00:00",
+ "aktualizovane": "2026-12-27T21:17:54+00:00",
  "auta": [
+  {
+   "id": "bazos-198870496",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198870496/volkswagen-golf-v-14-benzin-59kwlpg.php",
+   "nazov": "Volkswagen Golf V 1.4  benzín 59kw+LPG",
+   "cena": 1500,
+   "miesto": "Rožňava",
+   "psc": "048 01",
+   "popis_kratky": "Predám Volkswagen Golf 1.4 benzín 59kw + lpg r.v.2007 naj.270tisic km\r\nVo výbave GOOAL\r\nservo centrál na DO ABS,ESP 4x el.okna el.zrkadla palubný PC tempomat digitálna dvojzonova klimatizácia vyhrievane predné sedadlá rádio cd denné svietenie hmlovky vyh.spetne zrkadlá 2x vys.nast sedadla 2x lakťova ...",
+   "fotky": [
+    "https://www.bazos.sk/obrazky/empty.gif"
+   ],
+   "datum": "27.12.2026",
+   "top": false,
+   "kategoria": "volkswagen",
+   "popis": "Predám Volkswagen Golf 1.4 benzín 59kw + LPG r.v.2007 naj.270tisic km\nVo výbave GOOAL\nservo centrál na DO ABS,ESP 4x el.okna el.zrkadla palubný PC tempomat digitálna dvojzonova klimatizácia vyhrievane predné sedadlá rádio cd denné svietenie hmlovky vyh.spetne zrkadlá 2x vys.nast sedadla 2x lakťova opierka fólie cuvaci senzor...\nNová TK, EK\nPOZNAMKA: Boli menené komplet brzdy kotúče platničky, tlmice\nVolať iba vážny záujem DOHODA",
+   "predajca": "...",
+   "lat": 48.662829,
+   "lon": 20.533863,
+   "videlo": 69,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-27T21:17:51+00:00",
+   "rok": 2007,
+   "km": 270000,
+   "motor": "1.4, 59 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "nová",
+   "ek": null,
+   "zavady": [],
+   "pohlavie": null,
+   "model_kluc": "volkswagen golf",
+   "km_od_ba": 330,
+   "farba": "oranzova",
+   "model": {
+    "model": "Volkswagen Golf IV / V",
+    "vyhody": [
+     "Diely všade",
+     "1.6 8V (AKL/AEE/BFQ) je na LPG výborný"
+    ],
+    "nevyhody": [
+     "Pri tejto cene vysoké km",
+     "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné"
+    ],
+    "diely": "Golf IV = Bora, Octavia I, Seat Leon I/Toledo II, Audi A3 8L. Golf V = Octavia II, Leon II, Audi A3 8P.",
+    "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky).",
+    "lpg": "8V motory ideálne; FSI radšej nie."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (nová)",
+    "Klimatizácia"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-27T21:17:53+00:00",
+   "nove": true,
+   "foto_lokal": [],
+   "nahlad": null,
+   "foto_auta_v_inzerate": false
+  },
   {
    "id": "bazos-198866072",
    "zdroj": "Bazoš.sk",
@@ -7424,20 +7484,20 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 46,
-  "stiahnute_stranky": 19,
+  "trvanie_s": 38,
+  "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 179,
+    "inzeraty": 180,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 41
+    "najdene": 42
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 15,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -7457,24 +7517,21 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 30,
+   "veľké auto / SUV / kombi / dodávka": 31,
    "mimo Slovenska": 24,
    "nie je auto (diely/dopyt)": 21,
-   "nie je auto (kategória pneumatiky)": 17,
+   "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
-   "nechcený model (renault)": 7,
    "nechcený model (octavia)": 6,
+   "nechcený model (renault)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nechcený model (c-max)": 4,
    "nechcený model (fabia combi)": 4,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (dacia)": 3,
-   "nechcený model (mercedes c)": 2,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -7483,10 +7540,12 @@
    "nie je auto (kategória karavany)": 1,
    "nechcený model (golf 1.6)": 1,
    "nechcený model (astra 1.6)": 1,
+   "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1
+   "nie je auto (kategória nahradnidily)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -7506,28 +7565,28 @@
     "dovod": "nechcený model (dacia)"
    },
    {
+    "nazov": "Ford C max 1.8 + LPG",
+    "cena": 500,
+    "miesto": "Trenčín",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198873061/ford-c-max-18-lpg.php",
+    "dovod": "nechcený model (c-max)"
+   },
+   {
+    "nazov": "Mercedes-Benz E 280 4MATIC W210 Avantgarde LPG",
+    "cena": 1199,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198869930/mercedes-benz-e-280-4matic-w210-204-koni-v6-lpg.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
     "nazov": "Motor 2,0 TFSI 147kw Typ: AXX kompletní motor",
     "cena": 1979,
     "miesto": "Česká republika",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198869494/motor-20-tfsi-147kw-typ-axx-kompletni-motor.php",
     "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Ford Cmax 1.8 + LPG",
-    "cena": 500,
-    "miesto": "Trenčín",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198865403/ford-cmax-18-lpg.php",
-    "dovod": "nechcený model (c-max)"
-   },
-   {
-    "nazov": "Mercedes c230 lpg",
-    "cena": 2000,
-    "miesto": "Prešov",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198858108/mercedes-c230-lpg.php",
-    "dovod": "nechcený model (mercedes c)"
    },
    {
     "nazov": "Škoda Fabia combi 1.4 LPG",
@@ -8114,6 +8173,14 @@
     "dovod": "nechcený model (passat)"
    },
    {
+    "nazov": "Letné Dunlop SP Sport Maxx 050 – 225/50 R18 95V",
+    "cena": 350,
+    "miesto": "Prešov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198870258/dunlop-sp-sport-maxx-050-22550-r18-95v.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
     "nazov": "Pneumatiky Michelin E-Primacy",
     "cena": 400,
     "miesto": "Nitra",
@@ -8314,20 +8381,20 @@
     "dovod": "nechcený model (passat)"
    },
    {
-    "nazov": "Pirelli Scorpion 235/50 R20 Elect Seal Inside",
-    "cena": 400,
-    "miesto": "Košice",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198575337/pirelli-scorpion-23550-r20-elect-seal-inside.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
     "nazov": "Letná sada VW Loen 5x112 R20 VW ID.4 a ID.5 Dvojrozmer",
     "cena": 1499,
     "miesto": "Námestovo",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197163396/letna-sada-vw-loen-5x112-r20-vw-id4-a-id5-dvojrozmer.php",
     "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Zimné pneumatiky Nokian 225/50 R18",
+    "cena": 350,
+    "miesto": "Michalovce",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198872890/zimne-pneumatiky-nokian-22550-r18.php",
+    "dovod": "nie je auto (diely/dopyt)"
    },
    {
     "nazov": "Hankook 255/45 R19 104W",
@@ -8426,12 +8493,12 @@
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
-    "nazov": "Zimné pneumatiky 225/50 R18",
-    "cena": 350,
-    "miesto": "Michalovce",
+    "nazov": "Pirelli Scorpion 235/50 R20 Elect Seal Inside",
+    "cena": 400,
+    "miesto": "Košice",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198615920/zimne-pneumatiky-22550-r18.php",
-    "dovod": "nie je auto (diely/dopyt)"
+    "url": "https://auto.bazos.sk/inzerat/198575337/pirelli-scorpion-23550-r20-elect-seal-inside.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
     "nazov": "NOVÁ wallbox KEBA KeContact P30 c-series 22 kW, MID + RFID",
@@ -8674,54 +8741,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -8812,7 +8831,9 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "4 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
   "nove_teraz": 1,
   "modely_bez_info": [
