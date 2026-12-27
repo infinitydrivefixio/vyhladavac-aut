@@ -1795,5 +1795,61 @@
    }
   ],
   "aktualizovane": "2026-12-27"
+ },
+ {
+  "vzor": "\\bds ?5\\b",
+  "model": "Citroën DS5 (2011–2015)",
+  "vyhody": [
+   "Výrazný dizajn a kvalitne spracovaný interiér",
+   "Hybrid4: pohon 4x4 (elektromotor poháňa zadné kolesá) a nízka spotreba nafty – v teste auto.cz okolo 6 l/100 km v meste a 5 l mimo mesta",
+   "Hybrid4 má vzadu viacprvkovú nápravu, preto jazdí pohodlnejšie a neutrálnejšie ako ostatné DS5 s torznou nápravou"
+  ],
+  "nevyhody": [
+   "6-st. robotizovaná prevodovka (Hybrid4, 1.6 e-HDi) je pomalá a pri radení cuká, aj vo vyšších rýchlostiach",
+   "Málo miesta vzadu, karoséria je menej praktická",
+   "Hybrid4: kufor len 325 l – batéria, elektromotor a elektronika sú vzadu",
+   "Hybridné diely sú drahé"
+  ],
+  "poruchy": [
+   "Hybrid4: porucha hybridného systému / batérie (Ni-MH) – auto ide do núdzového režimu, oprava je drahá; pýtaj doklady a diagnostiku",
+   "Robotizovaná prevodovka: opotrebovaná spojka, u jedného majiteľa aj ložiská v prevodovke",
+   "Hybrid4: elektrický režim (ZEV) nejde hneď po studenom štarte – je to normálne, motor sa musí najprv zahriať",
+   "1.6 THP (motor Prince): natiahnutá rozvodová reťaz a napínač – rachot po studenom štarte; ak reťaz preskočí, ventily narazia do piestov",
+   "1.6 THP: spotreba oleja, karbón na sacích ventiloch (priamy vstrek), turbo, vysokotlaké a vákuové čerpadlo, únik chladiacej kvapaliny / termostat"
+  ],
+  "lpg": "Od výroby nie. Benzín 1.6 THP má priamy vstrek – prestavba na LPG je podľa auto.cz zložitá a drahá (zhruba 60–70 tis. Kč) a úspora menšia, lebo časť benzínu musí ísť stále. Hybrid4 je naftový, LPG sa pri ňom nerieši.",
+  "diely": "Benzín 1.6 THP 156 (5FV) je rovnaký motor ako v Peugeot 308, 5008, 508 a Citroën C4, C5, DS3 – diely motora sa dajú zohnať. Hybridný pohon (2.0 HDi + elektromotor vzadu) majú aj Peugeot 3008 HYbrid4 a 508 HYbrid4 / RXH. Hybridná batéria a elektronika sú drahé.",
+  "fora": "Auto.cz pri DS5 Hybrid4 chváli dizajn, interiér, výbavu a spotrebu, kritizuje trhavú robotizovanú prevodovku a miesto vzadu. Majitelia na Honest John hlásia drahé opravy prevodoviek. Francúzsky majiteľ Hybrid4 s 200 000 km (fiches-auto.fr) písal, že mu odišiel hybridný systém a výmenu v servise odhadol asi na 10 000 €; iný mu odpovedal, že batéria kúpená inde a vymenená svojpomocne vyjde zhruba na tretinu. Pri 1.6 THP české aj poľské magazíny (Autojournal, Auto Świat) radia kupovať len s doloženou údržbou a častou výmenou oleja.",
+  "zdroje": [
+   {
+    "nazov": "auto.cz – TEST Citroën DS5 HYbrid4 – Pětka hybrid",
+    "url": "https://www.auto.cz/test-citroen-ds5-hybrid4-petka-hybrid-72386"
+   },
+   {
+    "nazov": "autojournal.cz – motor 1.6 THP Prince ako ojazdený (reťaz, olej, karbón)",
+    "url": "https://www.autojournal.cz/?p=243444"
+   },
+   {
+    "nazov": "auto.cz – LPG prestavba: aké motory sú vhodné (priamy vstrek)",
+    "url": "https://www.auto.cz/lpg-prestavba-vyhoda-nevyhoda-montaz-cena"
+   },
+   {
+    "nazov": "auto-swiat.pl – Všetko o motore 1.6 THP: čo sa kazí",
+    "url": "https://www.auto-swiat.pl/porady/wszystko-o-silniku/wszystko-o-silniku-16-thp-sprawdzamy-co-sie-psuje-we-wspolnym-produkcie-bmw-oraz/vc0q9e8"
+   },
+   {
+    "nazov": "Honest John – DS 5 / Citroën DS5, skúsenosti majiteľov",
+    "url": "https://www.honestjohn.co.uk/ds/5"
+   },
+   {
+    "nazov": "fiches-auto.fr – recenzia majiteľa DS5 2.0 HDi Hybrid4 (2012, 200 000 km)",
+    "url": "https://www.fiches-auto.fr/avis-ds/avis-unique-339-58312-ds-ds5-20-hdi-hybrid4-200-ch-08-2012-200000km.php"
+   },
+   {
+    "nazov": "km77.com – Citroën DS5 (2012), Hybrid4 rovnaký ako v Peugeot 3008 / 508 HYbrid4",
+    "url": "https://www.km77.com/coches/citroen/ds5/2012/5-puertas/informacion/citroen-ds5-2012-evolucion-de-la-gama?amp=1"
+   }
+  ],
+  "aktualizovane": "2026-12-27"
  }
 ]

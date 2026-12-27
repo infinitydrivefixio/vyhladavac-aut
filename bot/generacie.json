@@ -2314,5 +2314,64 @@
     "url": "https://www.autojournal.cz/?p=90510"
    }
   ]
+ },
+ {
+  "id": "citroen-ds5-1",
+  "vzor": "\\bds ?5\\b",
+  "rok_od": 2011,
+  "rok_do": 2015,
+  "nazov": "Citroën DS5",
+  "generacia": "1. generácia pred faceliftom (ešte so znakom Citroën), 2011–2015; od 2015 sa predávala ako DS 5",
+  "karoseria": "5-dverový hatchback",
+  "benzin": [
+   {
+    "motor": "1.6 THP 155",
+    "kw": 115,
+    "ps": 156,
+    "kod": "5FV",
+    "rozvody": "reťaz",
+    "pozn": "len so 6-st. automatom"
+   },
+   {
+    "motor": "1.6 THP 200",
+    "kw": 147,
+    "ps": 200,
+    "kod": "5FU",
+    "rozvody": "reťaz",
+    "pozn": "len so 6-st. manuálom"
+   }
+  ],
+  "nafta": "1.6 e-HDi 115 k (robot), 1.6 BlueHDi 120 k, 2.0 HDi 160 k (automat) a 165 k, 2.0 BlueHDi 150 a 180 k, 2.0 HDi Hybrid4 – diesel 163 k + elektromotor vzadu, spolu 200 k, 4x4, robot",
+  "podobne": "Benzín 1.6 THP 156 (5FV) je ten istý motor ako v Peugeot 308, 5008, 508, Citroën C4, C5 a DS3. Hybridný pohon Hybrid4 (2.0 HDi vpredu, elektromotor na zadnej náprave) majú aj Peugeot 3008 HYbrid4 a 508 HYbrid4 / RXH.",
+  "zdroje": [
+   {
+    "nazov": "Citroën DS5 – návod na obsluhu, tabuľka benzínových motorov (5FV 115 kW, 5FU 147 kW)",
+    "url": "https://www.manualslib.com/manual/978994/Citroen-Ds5.html?page=240"
+   },
+   {
+    "nazov": "auto-data.net – Citroën DS5 1.6 THP 200 (zoznam motorov generácie)",
+    "url": "https://www.auto-data.net/en/citroen-ds5-1.6-thp-200hp-18226"
+   },
+   {
+    "nazov": "auto-data.net – Citroën DS5 1.6 THP 155 automat",
+    "url": "https://www.auto-data.net/en/citroen-ds5-1.6-thp-155hp-automatic-21279"
+   },
+   {
+    "nazov": "auto-data.net – Citroën DS5 2.0 Hybrid4 200 k",
+    "url": "https://auto-data.net/en/citroen-ds5-2.0-hybrid4-200hp-airdream-18230"
+   },
+   {
+    "nazov": "auto-abc.eu – Citroën DS5 1.6 200 k (EP6CDTX, reťaz)",
+    "url": "https://www.auto-abc.eu/Citroen-DS5/v15074-2011"
+   },
+   {
+    "nazov": "autohints.com – motor PSA 5FV (EP6CDT) 115 kW, reťaz",
+    "url": "https://www.autohints.com/psa-5fv-ep6cdt-16l-156hp-inline-4-cylinder-engine-2576"
+   },
+   {
+    "nazov": "km77.com – Citroën DS5 (2012), vývoj ponuky motorov",
+    "url": "https://www.km77.com/coches/citroen/ds5/2012/5-puertas/informacion/citroen-ds5-2012-evolucion-de-la-gama?amp=1"
+   }
+  ]
  }
 ]
