@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T01:32:01+00:00",
+ "aktualizovane": "2026-12-28T05:47:04+00:00",
  "auta": [
   {
    "id": "bazos-198876903",
@@ -52,8 +52,7 @@
     "foto/bazos-198876903/03.jpg"
    ],
    "nahlad": null,
-   "foto_auta_v_inzerate": true,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198876903/01.jpg"
+   "foto_auta_v_inzerate": true
   },
   {
    "id": "bazos-198870496",
@@ -428,7 +427,7 @@
     "Hrdza / korózia"
    ],
    "prvy_krat": "2026-12-27T13:54:46+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [],
    "nahlad": null,
    "foto_auta_v_inzerate": false
@@ -6840,15 +6839,15 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 129,
-  "stiahnute_stranky": 67,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 37,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 180,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 38
    },
    {
@@ -8184,7 +8183,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Letné 18\" pneu na Volvo EX30"
