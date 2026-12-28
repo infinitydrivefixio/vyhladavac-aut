@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T05:47:04+00:00",
+ "aktualizovane": "2026-12-28T08:48:13+00:00",
  "auta": [
   {
    "id": "bazos-198876903",
@@ -6840,7 +6840,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 37,
+  "trvanie_s": 46,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -6853,14 +6853,14 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 15,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
    {
     "nazov": "Autobazar.eu",
     "ok": true,
-    "inzeraty": 13,
+    "inzeraty": 12,
     "poznamka": "LPG / hybrid / elektro",
     "najdene": 1
    },
@@ -6874,20 +6874,22 @@
   ],
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
-   "mimo Slovenska": 24,
+   "mimo Slovenska": 23,
    "nie je auto (diely/dopyt)": 20,
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
+   "nechcený model (renault)": 7,
    "nechcený model (octavia)": 6,
-   "nechcený model (renault)": 6,
    "bez ceny / dohodou": 6,
    "cena je len záloha/splátka": 5,
    "nechcený model (c-max)": 4,
    "nechcený model (fabia combi)": 4,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (dacia)": 3,
    "nechcený model (clk)": 2,
    "nechcený model (passat)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -6900,8 +6902,7 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nie je auto (kategória nahradnidily)": 1,
-   "karoséria Combi": 1
+   "nie je auto (kategória nahradnidily)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -8089,6 +8090,54 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 375,
     "miesto": "BA kraj",
@@ -8167,21 +8216,11 @@
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/volvo-v50-18-momentum-2005-lpg-plusbenzin-od-2018-264-tkm-92-kw-m5-po-go-motora-2021/AmOWSP0wOTr/",
     "dovod": "nechcený model (v50)"
-   },
-   {
-    "nazov": "Fiat Punto 1.4 i CNG",
-    "cena": 375,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.eu",
-    "url": "https://www.autobazar.eu/detail/fiat-punto-14-i-cng/AeRxtD34jYH/",
-    "dovod": "mimo Slovenska"
    }
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
   "nove_teraz": 0,
   "modely_bez_info": [
