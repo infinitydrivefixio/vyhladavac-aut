@@ -1,6 +1,55 @@
 {
- "aktualizovane": "2026-12-29T02:50:51+00:00",
+ "aktualizovane": "2026-12-29T10:35:05+00:00",
  "auta": [
+  {
+   "id": "bazos-198916177",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198916177/ford-benzin-16-lpg.php",
+   "nazov": "Ford benzín 1.6 - lpg",
+   "cena": 450,
+   "miesto": "Brezno",
+   "psc": "977 01",
+   "popis_kratky": "Predám len náhradné diely bez prepisu je tam veľa vecí pomenenych niekomu poslúži na Súbor náhradných dielov ( len vážny záujem)",
+   "fotky": [
+    "https://www.bazos.sk/img/1/177/198916177.jpg?t=1798536202",
+    "https://www.bazos.sk/img/2/177/198916177.jpg?t=1798536202"
+   ],
+   "datum": "29.12.2026",
+   "top": false,
+   "kategoria": "ford",
+   "popis": "Predám len náhradné diely bez prepisu je tam veľa vecí pomenenych niekomu poslúži na Súbor náhradných dielov ( len vážny záujem)",
+   "predajca": "Michal",
+   "lat": 48.806356,
+   "lon": 19.643888,
+   "videlo": 47,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-29T10:34:59+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.6",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "ford 1",
+   "km_od_ba": 255,
+   "farba": "zlta",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-29T10:35:01+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198916177/01.jpg",
+    "foto/bazos-198916177/02.jpg"
+   ],
+   "nahlad": "foto/bazos-198916177/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198916177/01.jpg"
+  },
   {
    "id": "bazos-198902099",
    "zdroj": "Bazoš.sk",
@@ -45,7 +94,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198902099/01.jpg",
     "foto/bazos-198902099/02.jpg",
@@ -149,7 +198,7 @@
     "Hrdza / korózia"
    ],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198901358/01.jpg",
     "foto/bazos-198901358/02.jpg",
@@ -367,7 +416,7 @@
     "Veľa najazdené (391 000 km)"
    ],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198898509/01.jpg",
     "foto/bazos-198898509/02.jpg",
@@ -492,7 +541,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198896419/01.jpg",
     "foto/bazos-198896419/02.jpg",
@@ -525,7 +574,7 @@
    "cena": 1200,
    "miesto": "Myjava",
    "psc": "916 16",
-   "popis_kratky": "Predám Chevrolet Cruze r.v.2011\r\nObsah 1,6 - 91KW , Benzín + lpg Stav tachometra 274 000 km.Kúpené ako nové na Slovensku.\r\nSom prvý majiteľ. STK a EK platná do 20.1.2027.\r\nAuto ma problém s únikom chladiacej kvapaliny.\r\nCca raz za 1500- 2000 km dolievam motorový olej. \r\nDohoda možná.",
+   "popis_kratky": "Predám Chevrolet Cruze r.v.2011\r\nObsah 1,6 - 91KW , Benzín + lpg Stav tachometra 274 666 km.Kúpené ako nové na Slovensku.\r\nSom prvý majiteľ. STK a EK platná do 20.1.2027.\r\nAuto ma problém s únikom chladiacej kvapaliny.\r\nCca raz za 1500- 2000 km dolievam motorový olej.Poprípade aj na náhradné dieli. ...",
    "fotky": [
     "https://www.bazos.sk/img/1/622/198895622.jpg?t=1798469734"
    ],
@@ -573,7 +622,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198895622/01.jpg"
    ],
@@ -630,7 +679,7 @@
     "Hrdza / korózia"
    ],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198893973/01.jpg",
     "foto/bazos-198893973/02.jpg",
@@ -791,7 +840,7 @@
     "Ďaleko – cca 390 km cesta"
    ],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198891285/01.jpg",
     "foto/bazos-198891285/02.jpg",
@@ -875,7 +924,7 @@
     "Hrdza / korózia"
    ],
    "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198889399/01.jpg",
     "foto/bazos-198889399/02.jpg",
@@ -3404,7 +3453,7 @@
    "cena": 1900,
    "miesto": "Nové Zámky",
    "psc": "940 02",
-   "popis_kratky": "Predám Škoda Fabia 1.2 HTP 40KW oficiálne na lpg r.v.2003 214867km VIN:TMBPW16Y633865655\r\n\r\nVÝBAVA:Airbag,central na dialkové,servo,radio,ťažné zariadenie, lpg PLNE FUNKČNÉ!!!\r\n\r\n✅️NOVÉ CELOROČNÉ PNEUMATIKY\r\n\r\n✅️NOVÉ PREDNÉ A ZADNÉ BRDY\r\n\r\n✅️NOVÁ RUČNÁ BRZDA\r\n\r\n✅️NOVÝ OLEJ A FITRE\r\n\r\nTK,EK:11/2027\r\n\r ...",
+   "popis_kratky": "Predám Škoda Fabia 1.2 HTP 40KW oficiálne na LPG r.v.2003 214867km VIN:TMBPW16Y633865655\r\n\r\nVÝBAVA:Airbag,central na dialkové,servo,radio,ťažné zariadenie,LPG PLNE FUNKČNÉ!!!\r\n\r\n✅️NOVÉ CELOROČNÉ PNEUMATIKY\r\n\r\n✅️NOVÉ PREDNÉ A ZADNÉ BRDY\r\n\r\n✅️NOVÁ RUČNÁ BRZDA\r\n\r\n✅️NOVÝ OLEJ A FITRE\r\n\r\nTK,EK:11/2027\r\n\r ...",
    "fotky": [
     "https://www.bazos.sk/img/1/803/198772803.jpg",
     "https://www.bazos.sk/img/2/803/198772803.jpg",
@@ -3689,422 +3738,6 @@
    "foto_auta_v_inzerate": true
   },
   {
-   "id": "bazos-198758666",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198758666/bmw-radu-5-e39-520i-1997-benzin-20-110-kw-a-lpg.php",
-   "nazov": "BMW radu 5 E39 520i, 1997, benzin 2.0 (110 kW) a LPG",
-   "cena": 1400,
-   "miesto": "Stropkov",
-   "psc": "091 01",
-   "popis_kratky": "Základné údaje:\n\n* Rok výroby: 1997\n* Motor: 2.0 benzín, 110 kW\n* Palivo: Benzín + lpg * Prevodovka: Manuálna\n* Najazdené: 334 000 km\n* STK/EK: platná do konca roka 2027\n* Lokalita: Stropkov\n\nTechnický stav:\n\nBMW je pojazdné, motor ide pekne, za studena štartuje bez problémov, nič neklepe. O auto bo ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/666/198758666.jpg",
-    "https://www.bazos.sk/img/2/666/198758666.jpg",
-    "https://www.bazos.sk/img/3/666/198758666.jpg",
-    "https://www.bazos.sk/img/4/666/198758666.jpg",
-    "https://www.bazos.sk/img/5/666/198758666.jpg",
-    "https://www.bazos.sk/img/6/666/198758666.jpg",
-    "https://www.bazos.sk/img/7/666/198758666.jpg",
-    "https://www.bazos.sk/img/8/666/198758666.jpg",
-    "https://www.bazos.sk/img/9/666/198758666.jpg",
-    "https://www.bazos.sk/img/10/666/198758666.jpg",
-    "https://www.bazos.sk/img/11/666/198758666.jpg"
-   ],
-   "datum": "22.12.2026",
-   "top": false,
-   "kategoria": "bmw",
-   "popis": "Základné údaje:\n* Rok výroby: 1997\n* Motor: 2.0 benzín, 110 kW\n* Palivo: Benzín + LPG\n* Prevodovka: Manuálna\n* Najazdené: 334 000 km\n* STK/EK: platná do konca roka 2027\n* Lokalita: Stropkov\nTechnický stav:\nBMW je pojazdné, motor ide pekne, za studena štartuje bez problémov, nič neklepe. O auto bolo priebežne starané.\nPodľa informácií od predchádzajúceho majiteľa boli menené:\n* Rozvody\n* Brzdy\n* Vodná pumpa\n* Tlmiče\nVýbava:\n* Kožený interiér, zachovalý vzhľadom na vek vozidla\n* 4× elektrické okná\n* Elektrické vyhrievanie zadného skla\n* LPG\n* Strešné okno\nStrešné okno sa momentálne neotvára, pravdepodobne bude potrebné pozrieť sa na elektriku.\nDôvod predaja: Kúpa nového auta.\nPri serióznom a rýchlom jednaní je dohoda na cene trocha možná\nV prípade záujmu ma kontaktujte telefonicky:\n0944 323 687",
-   "predajca": "Kristián",
-   "lat": 49.202619,
-   "lon": 21.651825,
-   "videlo": 110,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-22T21:50:35+00:00",
-   "rok": 1997,
-   "km": 334000,
-   "motor": "2.0, 110 kW",
-   "prevodovka": "manuál",
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": "2027",
-   "zavady": [
-    "problém s motorom"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "bmw radu",
-   "km_od_ba": 455,
-   "farba": "cervena",
-   "model": {
-    "model": "BMW radu 5 E39",
-    "vyhody": [
-     "Radový šesťvalec 2.0 (M52) je tichý a kultivovaný, rozvody reťazou",
-     "Pohodlné a stabilné auto na diaľnicu",
-     "Nehavarovaná karoséria podľa auto.cz takmer nehrdzavie",
-     "Radové šesťvalce E39 znášajú LPG dobre"
-    ],
-    "nevyhody": [
-     "2.0 je na veľké auto slabší – majitelia na fórach ho považujú za málo pružný",
-     "Spotreba benzínu okolo 9–11 l/100 km",
-     "Veľa kusov je po nehode, s nejasnou históriou a veľmi vysokým nájazdom",
-     "Drahšia údržba – veľa dielov na starých kusoch je opotrebovaných"
-    ],
-    "poruchy": [
-     "Chladenie: termostat a jeho plastové teleso, chladič, viskospojka ventilátora, expanzná nádobka; pôvodné M52 mali vodnú pumpu s plastovým obežným kolesom – prehriatie môže poškodiť hliníkový motor",
-     "M52 do jesene 1998: valce s povrchom Nikasil – pri palive s vyšším obsahom síry opotrebenie valcov, spotreba oleja a pokles kompresie",
-     "Hydraulické zdvíhadlá potrebujú kvalitný olej a dodržané intervaly",
-     "Podvozok: predné ramená a čapy vŕzgajú a opotrebujú sa, uloženie zadnej nápravnice treba meniť každých pár rokov; hliníkové diely nemajú rady výtlky",
-     "Upchatý odtok vody pod ľavým peľovým filtrom (pri posilňovači bŕzd) môže pustiť vodu do sania a zničiť motor",
-     "Elektrika: displeje budíkov strácajú pixely, kontrolka airbagu (konektor v sedadle spolujazdca), matnúce svetlomety",
-     "Korózia: brzdové trubky nad nádržou, okolie hrdla nádrže a kapota"
-    ],
-    "diely": "M52B20 je aj v BMW 320i E36; motory a veľa dielov chladenia sú spoločné s radom 3 E36/E46. Na podvozok sa odporúčajú zosilnené ramená (Meyle, Lemförder).",
-    "fora": "Na tipcars fóre majitelia chvália komfort, ale 2.0 neodporúčajú pre malú pružnosť – radšej 2.5 alebo 2.8. Auto.cz považuje M52 za spoľahlivý, no kusy bývajú veľmi najazdené a podvozok málokedy v poriadku; autocentrum.pl varuje pred zlými cestami kvôli hliníkovému podvozku.",
-    "lpg": "Podľa autocentrum.pl radové šesťvalce LPG znášajú dobre a majitelia E39 hlásia aj 100 000+ km na plyn bez problémov (recenzie sú hlavne pre 2.2 a 2.8, pre 2.0 M52 som konkrétne skúsenosti nenašiel). Dôležitý je dobrý stav motora a kvalitná sekvenčná montáž.",
-    "zdroje": [
-     {
-      "nazov": "auto.cz – BMW 5 E39 (1995–2003): Malá revoluce v Mnichově",
-      "url": "https://www.auto.cz/bmw-5-e39-1995-2003-mala-revoluce-v-mnichove-80928"
-     },
-     {
-      "nazov": "auto.cz – Ojeté šestiválce BMW M52TU a M54",
-      "url": "https://www.auto.cz/ojete-sestivalce-bmw-m52tu-a-m54-jsou-tim-nejlepsim-od-bmw-128925"
-     },
-     {
-      "nazov": "autocentrum.pl – BMW 5 E39 poradnik kupującego",
-      "url": "https://www.autocentrum.pl/publikacje/porady/bmw-serii-5-e39-1995-2004-poradnik-kupujacego/"
-     },
-     {
-      "nazov": "autocentrum.pl – opinie LPG BMW serii 5",
-      "url": "https://www.autocentrum.pl/opinie-lpg/bmw/seria-5/"
-     },
-     {
-      "nazov": "Honest John Classics – BMW 5 E39 buying guide",
-      "url": "https://classics.honestjohn.co.uk/reviews/bmw/bmw-5-series-e39/"
-     },
-     {
-      "nazov": "tipcars.com fórum – BMW rady 5 E39",
-      "url": "https://www.tipcars.com/forum/bmw-rada-5/bmw-rady-5-e39-36291.html"
-     }
-    ],
-    "aktualizovane": "2026-12-22"
-   },
-   "vseobecne": {
-    "id": "bmw-5-e39",
-    "nazov": "BMW radu 5 (E39)",
-    "generacia": "1995–2004 (facelift 2000; sedan do 2003, Touring do 2004)",
-    "karoseria": "sedan, kombi (Touring)",
-    "benzin": [
-     {
-      "motor": "2.0 R6 (520i)",
-      "kw": 110,
-      "ps": 150,
-      "kod": "M52B20 (od jesene 1998 M52TU)",
-      "rozvody": "reťaz",
-      "pozn": "do faceliftu 2000; M52 do jesene 1998 mal valce s povrchom Nikasil, M52TU liatinové vložky a dvojitý VANOS",
-      "tento": true
-     },
-     {
-      "motor": "2.2 R6 (520i)",
-      "kw": 125,
-      "ps": 170,
-      "kod": "M54B22",
-      "rozvody": "reťaz",
-      "pozn": "po facelifte (od 2000)"
-     },
-     {
-      "motor": "2.5 R6 (523i)",
-      "kw": 125,
-      "ps": 170,
-      "kod": "M52B25 (od jesene 1998 M52TU)",
-      "rozvody": "reťaz",
-      "pozn": "do faceliftu 2000"
-     },
-     {
-      "motor": "2.5 R6 (525i)",
-      "kw": 141,
-      "ps": 192,
-      "kod": "M54B25",
-      "rozvody": "reťaz",
-      "pozn": "po facelifte (od 2000)"
-     },
-     {
-      "motor": "2.8 R6 (528i)",
-      "kw": 142,
-      "ps": 193,
-      "kod": "M52B28 (od jesene 1998 M52TU)",
-      "rozvody": "reťaz",
-      "pozn": "do faceliftu 2000"
-     },
-     {
-      "motor": "3.0 R6 (530i)",
-      "kw": 170,
-      "ps": 231,
-      "kod": "M54B30",
-      "rozvody": "reťaz",
-      "pozn": "po facelifte (od 2000)"
-     },
-     {
-      "motor": "3.5 V8 (535i)",
-      "kw": 180,
-      "ps": 245,
-      "kod": "M62",
-      "pozn": "existovala aj verzia s 235 k"
-     },
-     {
-      "motor": "4.4 V8 (540i)",
-      "kw": 210,
-      "ps": 286,
-      "kod": "M62B44"
-     },
-     {
-      "motor": "4.9 V8 (M5)",
-      "kw": 294,
-      "ps": 400,
-      "kod": "S62B50",
-      "pozn": "1998–2003"
-     }
-    ],
-    "nafta": "525tds, 520d, 530d",
-    "podobne": "Motor M52B20 bol aj v BMW 320i E36; šesťvalce M52/M54 a veľa dielov chladenia a rozvodov sú spoločné s BMW radu 3 E36/E46.",
-    "zdroje": [
-     {
-      "nazov": "Wikipedia – BMW 5 Series (E39)",
-      "url": "https://en.wikipedia.org/wiki/BMW_E39"
-     },
-     {
-      "nazov": "auto-data.net – BMW 5 E39 520i 150 k (M52B20)",
-      "url": "https://www.auto-data.net/en/bmw-5-series-e39-520i-150hp-9630"
-     },
-     {
-      "nazov": "engine-specs.net – BMW M52B20",
-      "url": "https://www.engine-specs.net/bmw/m52b20.html"
-     },
-     {
-      "nazov": "auto.cz – Ojeté šestiválce BMW M52TU a M54",
-      "url": "https://www.auto.cz/ojete-sestivalce-bmw-m52tu-a-m54-jsou-tim-nejlepsim-od-bmw-128925"
-     },
-     {
-      "nazov": "unixnerd.co.uk – BMW M50/M52/M54 (rozvody reťazou)",
-      "url": "https://www.unixnerd.co.uk/m50.html"
-     },
-     {
-      "nazov": "autocentrum.pl – BMW 5 E39 poradnik kupującego",
-      "url": "https://www.autocentrum.pl/publikacje/porady/bmw-serii-5-e39-1995-2004-poradnik-kupujacego/"
-     }
-    ],
-    "motor": "2.0 R6 (520i) – 110 kW (≈ 150 k), kód M52B20 (od jesene 1998 M52TU)",
-    "motor_isty": true,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Veľa najazdené (334 000 km)",
-    "Ďaleko – cca 455 km cesta",
-    "Problém s motorom"
-   ],
-   "prvy_krat": "2026-12-22T21:50:35+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198758666/01.jpg",
-    "foto/bazos-198758666/02.jpg",
-    "foto/bazos-198758666/03.jpg",
-    "foto/bazos-198758666/04.jpg",
-    "foto/bazos-198758666/05.jpg",
-    "foto/bazos-198758666/06.jpg",
-    "foto/bazos-198758666/07.jpg",
-    "foto/bazos-198758666/08.jpg",
-    "foto/bazos-198758666/09.jpg",
-    "foto/bazos-198758666/10.jpg",
-    "foto/bazos-198758666/11.jpg"
-   ],
-   "nahlad": "foto/bazos-198758666/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198748123",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198748123/fabia2-12i-lpg.php",
-   "nazov": "Fabia2 1.2i lpg",
-   "cena": 500,
-   "miesto": "Čadca",
-   "psc": "023 12",
-   "popis_kratky": "Predám Škodu Fabiu2 1.2i lpg .r.v.2010.platnost nádrže 2030.dovoz.motor začal ísť na bielo.mechanika ok.mensia korozia.vybava:centrál cd.el.okna.klima.bud na diely alebo opravu.viac info po tel.Len volať",
-   "fotky": [
-    "https://www.bazos.sk/img/1/123/198748123.jpg?t=1797932733",
-    "https://www.bazos.sk/img/2/123/198748123.jpg?t=1797932733",
-    "https://www.bazos.sk/img/3/123/198748123.jpg?t=1797932733",
-    "https://www.bazos.sk/img/4/123/198748123.jpg?t=1797932733",
-    "https://www.bazos.sk/img/5/123/198748123.jpg?t=1797932733",
-    "https://www.bazos.sk/img/6/123/198748123.jpg?t=1797932733",
-    "https://www.bazos.sk/img/7/123/198748123.jpg?t=1797932733",
-    "https://www.bazos.sk/img/8/123/198748123.jpg?t=1797932733"
-   ],
-   "datum": "22.12.2026",
-   "top": false,
-   "kategoria": "skoda",
-   "popis": "Predám Škodu Fabiu2 1.2i LPG.r.v.2010.platnost nádrže 2030.dovoz.motor začal ísť na bielo.mechanika ok.mensia korozia.vybava:centrál cd.el.okna.klima.bud na diely alebo opravu.viac info po tel.Len volať",
-   "predajca": "Fabia2",
-   "lat": 49.481045,
-   "lon": 18.79204,
-   "videlo": 86,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-22T13:56:33+00:00",
-   "rok": 2010,
-   "km": null,
-   "motor": "1.2",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "hrdza / korózia"
-   ],
-   "pohlavie": "firma",
-   "model_kluc": "fabia2 1",
-   "km_od_ba": 245,
-   "farba": "zlta",
-   "model": {
-    "model": "Škoda Fabia I / II",
-    "vyhody": [
-     "Lacné a dostupné diely všade na Slovensku",
-     "Jednoduchá oprava, pozná ju každý servis",
-     "1.4 MPI 8V znáša LPG veľmi dobre",
-     "Tuhá karoséria a dobré jazdné vlastnosti"
-    ],
-    "nevyhody": [
-     "1.2 HTP (3-valec) je slabý a má problémy s rozvodovou reťazou",
-     "1.4 16V (BBY/BUD) môže papať olej",
-     "Staršie kusy: hrdza na prahoch a lemoch blatníkov",
-     "1.2 HTP je v meste v pohode (okolo 5 l), ale na diaľnici je slabý a míňa výrazne viac"
-    ],
-    "poruchy": [
-     "1.2 HTP: rozvodová reťaz a napínač, prepálené ventily, spotreba oleja – pýtať sa, či sa reťaz menila, pozrieť dym z výfuku a emulziu pod uzáverom oleja",
-     "1.2 HTP: zapaľovacie cievky / zapaľovací modul",
-     "1.4 16V (74 kW): vyššia spotreba oleja",
-     "Tyčky a uloženie predného stabilizátora – klepanie v podvozku",
-     "Ložiská kolies – hučanie (skôr pri autách bez ABS), občas presakuje posilňovač riadenia",
-     "Hrdza pri starších kusoch: prahy, lemy blatníkov, spodné hrany dverí, piate dvere a spodok",
-     "Vyblednuté svetlomety, časté prasknuté žiarovky H7, termostat"
-    ],
-    "diely": "Platforma PQ24 – veľa dielov je spoločných s VW Polo 9N, Seat Ibiza 6L / Cordoba a Škoda Roomster (motory 1.2 HTP a 1.4 MPI/16V sú rovnaké).",
-    "fora": "V českých testoch ojazdeniek a poradniach sa najviac odporúča 1.4 16V (55/59 kW) alebo pokojnejší 1.4 MPI 44 kW; 1.2 HTP stačí do mesta, ale treba mať doloženú výmenu reťaze. Diely sú lacné, hlavný nepriateľ je hrdza.",
-    "lpg": "Pri 1.4 MPI bez problémov; pri 16V motoroch kontrolovať vôľu ventilov. 1.4 16V sa na LPG odporúča aj v poľských testoch. 1.2 HTP má sklon k prepáleniu ventilov aj bez plynu – pri LPG strážiť dobré nastavenie zmesi.",
-    "zdroje": [
-     {
-      "nazov": "autotrip.cz – Test ojetiny: Škoda Fabia 1 s motorem 1.2 HTP",
-      "url": "https://autotrip.cz/test-skoda-fabia-1-12-htp/"
-     },
-     {
-      "nazov": "tn.nova.cz – Poradna: kupujeme ojetou Škodu Fabia",
-      "url": "https://tn.nova.cz/zpravodajstvi/clanek/186718-poradna-kupujeme-ojetou-skodu-fabia"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używana Skoda Fabia I (1999–2007)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-skoda-fabia-i-1999-2007-warto-wybrac-egzemplarz-poliftingowy/qly8305"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "skoda-fabia-2",
-    "nazov": "Škoda Fabia II (5J)",
-    "generacia": "2. generácia (5J), 2007–2014",
-    "karoseria": "hatchback / combi",
-    "benzin": [
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 44,
-      "ps": 60,
-      "kod": "BBM / CHFA",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.2 HTP 12V",
-      "kw": 51,
-      "ps": 69,
-      "kod": "BZG / CGPA",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.2 TSI",
-      "kw": 63,
-      "ps": 86,
-      "kod": "CBZA",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.2 TSI",
-      "kw": 77,
-      "ps": 105,
-      "kod": "CBZB",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 63,
-      "ps": 86,
-      "kod": "BXW / CGGB",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 77,
-      "ps": 105,
-      "kod": "BTS / CFNA",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 TSI RS",
-      "kw": 132,
-      "ps": 180,
-      "kod": "CAVE"
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 TDI, 1.2 TDI, 1.6 TDI",
-    "podobne": "Škoda Roomster – rovnaká predná časť a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     },
-     {
-      "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
-      "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
-     }
-    ],
-    "motor": "Jeden z týchto: 1.2 HTP 12V 44 kW, 1.2 HTP 12V 51 kW, 1.2 TSI 63 kW, 1.2 TSI 77 kW",
-    "motor_isty": false,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "LPG nádrž platná do 2030",
-    "Klimatizácia"
-   ],
-   "nevyhody_inzerat": [
-    "Hrdza / korózia"
-   ],
-   "prvy_krat": "2026-12-22T13:56:38+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198748123/01.jpg",
-    "foto/bazos-198748123/02.jpg",
-    "foto/bazos-198748123/03.jpg",
-    "foto/bazos-198748123/04.jpg",
-    "foto/bazos-198748123/05.jpg",
-    "foto/bazos-198748123/06.jpg",
-    "foto/bazos-198748123/07.jpg",
-    "foto/bazos-198748123/08.jpg"
-   ],
-   "nahlad": "foto/bazos-198748123/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198741541",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198741541/seat-cordoba-14-benzinplyn.php",
@@ -4311,161 +3944,6 @@
     "foto/bazos-198741541/09.jpg"
    ],
    "nahlad": "foto/bazos-198741541/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198743601",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198743601/vw-t4-syncro.php",
-   "nazov": "Vw t4 syncro",
-   "cena": 1690,
-   "miesto": "Zvolen",
-   "psc": "962 21",
-   "popis_kratky": "Predam vw t4 syncro 2.5 benzín\r\nPlne funkčné.\r\nJe možna aj výmena za niečo z VW group,zlomkové zlato alebo niečo zaujimavé.\r\nAuto je zdvyhnute o cca 10cm\r\nAuto je po čiastočnom vyvárani stači to streknut a spravit stk,ek a moze jazdit.\r\nV tp je zapisane lpg 7miestne, rok 1998\r\nZahradka a original  ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/601/198743601.jpg"
-   ],
-   "datum": "22.12.2026",
-   "top": false,
-   "kategoria": "volkswagen",
-   "popis": "Predam vw t4 syncro 2.5 benzín\nPlne funkčné.\nJe možna aj výmena za niečo z VW group,zlomkové zlato alebo niečo zaujimavé.\nAuto je zdvyhnute o cca 10cm\nAuto je po čiastočnom vyvárani stači to streknut a spravit stk,ek a moze jazdit.\nV tp je zapisane LPG\n7miestne, rok 1998\nZahradka a original vyklopny držiak rezervy niesu v cene a niesu zvlášť na predaj, su za príplatok",
-   "predajca": "Erik",
-   "lat": 48.579093,
-   "lon": 19.192965,
-   "videlo": 38,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-22T08:44:29+00:00",
-   "rok": 1998,
-   "km": null,
-   "motor": "2.5",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "vw t4",
-   "km_od_ba": 205,
-   "farba": "zlta",
-   "model": {
-    "model": "Volkswagen Transporter T4",
-    "vyhody": [
-     "Veľký priestor – 7 až 9 miest alebo nákladný priestor",
-     "2.5 benzín (5-valec) má povesť veľmi spoľahlivého motora",
-     "Syncro = pohon všetkých kolies"
-    ],
-    "nevyhody": [
-     "Je to dodávka / minibus, nie malé osobné auto",
-     "2.5 benzín – majitelia sa sťažujú hlavne na vysokú spotrebu",
-     "Hrdza je najväčší nepriateľ modelu",
-     "Originálne karosárske diely sú drahé, lacné náhrady bývajú nekvalitné",
-     "Nad 120 km/h hlučný"
-    ],
-    "poruchy": [
-     "Hrdza: rám čelného skla, predné blatníky, spodky dverí, prahy, podlaha v priestore pre cestujúcich, zadné dvere",
-     "2.5 benzín: zapaľovanie (rozdeľovač, palec, cievka) – zlý chod a cukanie",
-     "2.5 benzín: zanesený stabilizátor voľnobehu – nestabilný voľnobeh alebo zhasínanie",
-     "Popraskané podtlakové hadičky, praskliny výfukového zberného potrubia",
-     "Opotrebované tesnenia driekov ventilov – modrastý dym po studenom štarte",
-     "Vôľa v tiahlach radenia; automat sa prehrieva pri ťahaní prívesu",
-     "Rozvodový remeň – zistiť, kedy sa menil"
-    ],
-    "diely": "Caravelle, Multivan a California sú ten istý T4 – karoséria a mechanika sú spoločné. Mechanické diely sa zoženú, karosárske sú drahšie.",
-    "fora": "Poľský auto-swiat: najväčší problém je hrdza a vysoké nájazdy (aj 500–700 tisíc km), servisná história často chýba. Na 2.5 benzín sa majitelia sťažujú hlavne na spotrebu, inak je to odolný motor.",
-    "lpg": "LPG je pri 2.5 benzíne bežné; pri dlhodobej jazde na plyn sa môžu zanášať vstrekovače.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Volkswagen T4 Multivan (youngtimer)",
-      "url": "https://www.auto-swiat.pl/klasyki/youngtimer/volkswagen-t4-multivan-nie-chce-sie-zestarzec/6321g5k"
-     },
-     {
-      "nazov": "autohints.com – VW AAF/ACU 2.5 5-valec: problémy",
-      "url": "https://www.autohints.com/volkswagen-aaf-acu-25l-110hp-inline-5-cylinder-engine-15473"
-     },
-     {
-      "nazov": "mymotorlist.com – motor VW AET (2.5, 115 k)",
-      "url": "https://mymotorlist.com/engines/volkswagen/ea153/aet/"
-     }
-    ],
-    "aktualizovane": "2026-12-22"
-   },
-   "vseobecne": {
-    "id": "vw-t4",
-    "nazov": "Volkswagen Transporter T4",
-    "generacia": "4. generácia, 1990–2003 (krátka predná časť; od 1996 aj dlhá)",
-    "karoseria": "dodávka / minibus (Transporter, Caravelle, Multivan), aj Syncro 4x4",
-    "benzin": [
-     {
-      "motor": "1.8",
-      "kw": 49,
-      "ps": 66,
-      "kod": "PD",
-      "pozn": "len do 1995"
-     },
-     {
-      "motor": "2.0",
-      "kw": 62,
-      "ps": 84,
-      "kod": "AAC"
-     },
-     {
-      "motor": "2.5 (5-valec)",
-      "kw": 81,
-      "ps": 110,
-      "kod": "AAF / ACU / AEN / AEU",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "2.5 (5-valec)",
-      "kw": 85,
-      "ps": 115,
-      "kod": "AET / APL / AVT",
-      "rozvody": "remeň",
-      "pozn": "od 1996",
-      "tento": true
-     },
-     {
-      "motor": "2.8 VR6",
-      "kw": 103,
-      "ps": 140,
-      "kod": "AES",
-      "pozn": "od 1996"
-     }
-    ],
-    "nafta": "1.9 D, 1.9 TD, 2.4 D, 2.5 TDI",
-    "podobne": "Caravelle, Multivan a California sú ten istý T4 s inou výbavou – karoséria a mechanika sú spoločné.",
-    "zdroje": [
-     {
-      "nazov": "mecatechnic.com – motorizácie VW Transporter T4",
-      "url": "https://www.mecatechnic.com/en-GB/b-volkswagen/m-transporter-t4/motorisations"
-     },
-     {
-      "nazov": "auto-data.net – Caravelle T4 2.5 110 k Syncro (AAF/ACU)",
-      "url": "https://www.auto-data.net/en/volkswagen-caravelle-t4-long-2.5-110hp-syncro-49341"
-     },
-     {
-      "nazov": "autohints.com – VW AAF/ACU 2.5 5-valec",
-      "url": "https://www.autohints.com/volkswagen-aaf-acu-25l-110hp-inline-5-cylinder-engine-15473"
-     },
-     {
-      "nazov": "mymotorlist.com – motor VW AET (2.5, 115 k)",
-      "url": "https://mymotorlist.com/engines/volkswagen/ea153/aet/"
-     }
-    ],
-    "motor": "Jeden z týchto: 2.5 (5-valec) 81 kW, 2.5 (5-valec) 85 kW",
-    "motor_isty": false,
-    "urcenie": "z inzerátu (T4 Syncro, rok 1998, 2.5 benzín) a fotky – T4 s krátkou prednou časťou",
-    "poznamka": "2.5 benzín (5-valec) mal v T4 81 kW (110 k) alebo 85 kW (115 k) – ktorý, over v TP. Pozor: je to dodávka / 7-miestny minibus s pohonom 4x4 (Syncro), nie hatchback."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-22T08:44:31+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198743601/01.jpg"
-   ],
-   "nahlad": "foto/bazos-198743601/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -7378,185 +6856,24 @@
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
    "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197500839",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
-   "nazov": "Astra gtc 1.4 benzín plyn",
-   "cena": 400,
-   "miesto": "Topoľčany",
-   "psc": "955 01",
-   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "fotky": [
-    "https://www.bazos.sk/img/1/839/197500839.jpg"
-   ],
-   "datum": "14.11.2026",
-   "top": false,
-   "kategoria": "opel",
-   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "predajca": "Jan",
-   "lat": 48.558444,
-   "lon": 18.171697,
-   "videlo": 461,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:47+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "astra gtc",
-   "km_od_ba": 115,
-   "farba": "zelena",
-   "model": {
-    "model": "Opel Astra G / H",
-    "vyhody": [
-     "Lacné diely",
-     "1.4 a 1.8 s LPG bežné",
-     "Astra H: dobrý podvozok, tuhá karoséria a priestranný interiér"
-    ],
-    "nevyhody": [
-     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
-     "Korózia pri Astra G",
-     "Astra H: Easytronic (robotizovaná prevodovka) – pomalé radenie a trhané rozbiehanie, neodporúča sa"
-    ],
-    "poruchy": [
-     "Astra H 1.4: reťazový rozvod – pri dlhých intervaloch oleja trpí napínač; olej meniť asi každých 15 tis. km",
-     "Astra H: zanesený ventil EGR, občas lambda sonda, termostat a zapaľovacia cievka (najmä pri zriedkavej výmene sviečok)",
-     "Astra H: podľa ADAC/TÜV hlavne úniky oleja z motora a zlomené pružiny",
-     "Astra H: hrdza na horných uloženiach predných tlmičov, pätkách zrkadiel, krytoch zadných bŕzd a predných pružinách; prehrdzavený zadný tlmič výfuku a praskajúci flexibilný spoj",
-     "Astra H: vôľa tyčí riadenia a tyčiek stabilizátora, potiace sa zadné tlmiče, rozpadnuté dorazy zadných tlmičov",
-     "Astra H: klapka kúrenia, zahmlené svetlomety, pri starších kusoch únik z kompresora klímy"
-    ],
-    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
-    "fora": "České a poľské testy ojazdeniek opisujú Astru H ako lacnú, no prehliadanú voľbu: v štatistike porúch ADAC je v strede, diely a opravy podvozku sú lacné. Pri 1.4 Twinport je hlavné pravidelne meniť olej kvôli reťazi a vyhnúť sa Easytronicu.",
-    "lpg": "1.4/1.8 OK.",
-    "zdroje": [
-     {
-      "nazov": "autojournal.cz – Test ojetiny: Opel Astra H",
-      "url": "https://www.autojournal.cz/test-ojetiny-opel-astra-h-levna-ale-prehlizena-volba-2/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Opel Astra H: niezły pomysł na niedrogi kompakt",
-      "url": "https://www.auto-swiat.pl/uzywane/opel-astra-h-niezly-pomysl-na-niedrogi-kompakt/9wk6e28"
-     },
-     {
-      "nazov": "ADAC – Opel Astra (2004–2010) benzín, správa o ojazdenom aute",
-      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0009-opel-astra-2004-2010-benziner-bericht.pdf"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "opel-astra-h",
-    "nazov": "Opel Astra H",
-    "generacia": "3. generácia (H), 2004–2010 (aj GTC 3-dverová)",
-    "karoseria": "hatchback / sedan / GTC / combi",
-    "benzin": [
-     {
-      "motor": "1.4 16V Twinport",
-      "kw": 66,
-      "ps": 90,
-      "kod": "Z14XEP",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.6 16V Twinport",
-      "kw": 77,
-      "ps": 105,
-      "kod": "Z16XEP"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 85,
-      "ps": 116,
-      "kod": "Z16XER"
-     },
-     {
-      "motor": "1.8 16V",
-      "kw": 92,
-      "ps": 125,
-      "kod": "Z18XE"
-     },
-     {
-      "motor": "1.8 16V",
-      "kw": 103,
-      "ps": 140,
-      "kod": "Z18XER"
-     },
-     {
-      "motor": "1.6 Turbo",
-      "kw": 132,
-      "ps": 180,
-      "kod": "Z16LET"
-     },
-     {
-      "motor": "2.0 Turbo",
-      "kw": 125,
-      "ps": 170,
-      "kod": "Z20LEL"
-     },
-     {
-      "motor": "2.0 Turbo",
-      "kw": 147,
-      "ps": 200,
-      "kod": "Z20LER"
-     },
-     {
-      "motor": "2.0 Turbo OPC",
-      "kw": 177,
-      "ps": 241,
-      "kod": "Z20LEH"
-     }
-    ],
-    "nafta": "1.3 CDTI, 1.7 CDTI, 1.9 CDTI",
-    "podobne": "Opel Zafira B – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.4 16V Twinport – 66 kW (≈ 90 k), kód Z14XEP",
-    "motor_isty": true,
-    "urcenie": "podľa fotiek – Astra H (GTC je 3-dverová verzia)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197500839/01.jpg"
-   ],
-   "nahlad": "foto/bazos-197500839/nahlad.jpg",
-   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 39,
-  "stiahnute_stranky": 18,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 137,
+  "stiahnute_stranky": 68,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 182,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 45
+    "inzeraty": 184,
+    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "najdene": 42
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 16,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -7577,21 +6894,23 @@
   ],
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
-   "mimo Slovenska": 21,
+   "mimo Slovenska": 22,
    "nie je auto (diely/dopyt)": 21,
-   "nie je auto (kategória pneumatiky)": 17,
+   "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
+   "nechcený model (renault)": 7,
    "bez ceny / dohodou": 7,
-   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 6,
    "nechcený model (fabia combi)": 4,
-   "cena je len záloha/splátka": 4,
+   "nechcený model (dacia)": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
-   "nechcený model (dacia)": 3,
+   "karoséria SUV": 4,
+   "cena je len záloha/splátka": 3,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "nechcený model (passat)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -7603,17 +6922,32 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1,
-   "karoséria Combi": 1
+   "nechcený model (altea)": 1
   },
   "vyradene_inzeraty": [
+   {
+    "nazov": "Citroen Berlingo 1.6i 16V 80kW LPG klima STK 11/2028 2007",
+    "cena": 1900,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198916634/citroen-berlingo-16i-16v-80kw-lpg-klima-stk-112028-2007.php",
+    "dovod": "mimo Slovenska"
+   },
    {
     "nazov": "Škoda Fabia combi 1.4 LPG",
     "cena": 1000,
     "miesto": "Nitra",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198906438/skoda-fabia-combi-14-lpg.php",
+    "url": "https://auto.bazos.sk/inzerat/198914294/skoda-fabia-combi-14-lpg.php",
     "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Predám Hyundai i30 SW, rok výroby 2011, na náhradné diely. .",
+    "cena": 900,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198912558/predam-hyundai-i30-sw-rok-vyroby-2011-na-nahradne-diely.php",
+    "dovod": "nie je auto (diely/dopyt)"
    },
    {
     "nazov": "Dacia Sandero 1.6 MPi LPG",
@@ -7760,12 +7094,12 @@
     "dovod": "nechcený model (octavia)"
    },
    {
-    "nazov": "VW Polo 1.4 MPI benzín + LPG, 59kW, MT/5, rok:03.2009.",
-    "cena": 1990,
-    "miesto": "Nové Zámky",
+    "nazov": "Hyundai tucson 2,0 Benzin plyn",
+    "cena": 600,
+    "miesto": "Bánovce nad Bebravou",
     "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198775908/vw-polo-14-mpi-benzin-lpg-59kw-mt5-rok032009.php",
-    "dovod": "cena je len záloha/splátka"
+    "url": "https://auto.bazos.sk/inzerat/198886365/hyundai-tucson-20-benzin-plyn.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Ford C-MAX Ghia 1.8 BENZÍN + PLYN 92kw",
@@ -7774,14 +7108,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198555810/ford-c-max-ghia-18-benzin-plyn-92kw.php",
     "dovod": "nechcený model (c-max)"
-   },
-   {
-    "nazov": "Hyundai tucson 2,0 Benzin plyn",
-    "cena": 600,
-    "miesto": "Bánovce nad Bebravou",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198886365/hyundai-tucson-20-benzin-plyn.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Škoda Octavia LPG",
@@ -8440,6 +7766,14 @@
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
+    "nazov": "Letná sada Škoda Enyaq - Vega 5x112 R20 Dvojrozmer",
+    "cena": 1149,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198917501/letna-sada-skoda-enyaq-vega-5x112-r20-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
     "nazov": "Zimné pneumatiky Nokian 225/50 R18",
     "cena": 350,
     "miesto": "Michalovce",
@@ -8728,14 +8062,6 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Prémiové letné pneumatiky Bridgestone Potenza Sport Enliten",
-    "cena": 350,
-    "miesto": "Bytča",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197476016/premiove-letne-pneumatiky-bridgestone-potenza-sport-enliten.php",
-    "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
     "cena": 800,
     "miesto": "NR kraj",
@@ -8784,8 +8110,64 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
+    "cena": 2000,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
+    "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/mercedes-benz-eqe-350-burmester/Ab2C7np9mt0/",
@@ -8801,7 +8183,7 @@
    },
    {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/volkswagen-sharan-4motion-vr6-150kw-lpg/AeqNEnS4R9D/",
@@ -8809,7 +8191,7 @@
    },
    {
     "nazov": "Volkswagen Golf PRODÁM SVÉHO PRVNÍHO GOLFA",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/volkswagen-golf-prodam-sveho-prvniho-golfa/AerVNu34unZ/",
@@ -8817,7 +8199,7 @@
    },
    {
     "nazov": "Volvo XC90 2.5 LPG + benzín 154kW Automat. prevodovka",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/volvo-xc90-25-lpg-benzin-154kw-automat-prevodovka/Ae7w87GFSBl/",
@@ -8825,7 +8207,7 @@
    },
    {
     "nazov": "Mazda CX-60 Tacumi na prenájom",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/mazda-cx-60-tacumi-na-prenajom/AmPKqR5xxCb/",
@@ -8833,7 +8215,7 @@
    },
    {
     "nazov": "Chevrolet Aveo LPG",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/chevrolet-aveo-lpg/AeyxzqXW1vS/",
@@ -8841,7 +8223,7 @@
    },
    {
     "nazov": "Chevrolet Kalos 1.2 i LPG",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/chevrolet-kalos-12-i-lpg/AeK857nhLoz/",
@@ -8849,7 +8231,7 @@
    },
    {
     "nazov": "Opel Meriva 1.4 Benzin-LPG",
-    "cena": 375,
+    "cena": 309,
     "miesto": "BA kraj",
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/opel-meriva/AmabW9iBZoM/",
@@ -8866,14 +8248,13 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 1,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Citroen Xantia",
+   "Ford benzín 1.6 - lpg",
    "Letné 18\" pneu na Volvo EX30",
    "Lexus rx 300"
   ]
