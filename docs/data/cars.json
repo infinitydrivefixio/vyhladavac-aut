@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T19:52:46+00:00",
+ "aktualizovane": "2026-12-29T02:50:51+00:00",
  "auta": [
   {
    "id": "bazos-198902099",
@@ -53,8 +53,7 @@
     "foto/bazos-198902099/04.jpg"
    ],
    "nahlad": "foto/bazos-198902099/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198902099/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198901358",
@@ -158,8 +157,7 @@
     "foto/bazos-198901358/04.jpg"
    ],
    "nahlad": "foto/bazos-198901358/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198901358/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198898509",
@@ -391,8 +389,7 @@
     "foto/bazos-198898509/18.jpg"
    ],
    "nahlad": "foto/bazos-198898509/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198898509/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198896419",
@@ -518,8 +515,7 @@
     "foto/bazos-198896419/19.jpg"
    ],
    "nahlad": "foto/bazos-198896419/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198896419/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198895622",
@@ -582,8 +578,7 @@
     "foto/bazos-198895622/01.jpg"
    ],
    "nahlad": "foto/bazos-198895622/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198895622/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198893973",
@@ -646,8 +641,7 @@
     "foto/bazos-198893973/07.jpg"
    ],
    "nahlad": "foto/bazos-198893973/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198893973/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198891285",
@@ -818,8 +812,7 @@
     "foto/bazos-198891285/17.jpg"
    ],
    "nahlad": "foto/bazos-198891285/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198891285/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198889399",
@@ -890,8 +883,7 @@
     "foto/bazos-198889399/04.jpg"
    ],
    "nahlad": "foto/bazos-198889399/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198889399/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198876903",
@@ -1775,7 +1767,7 @@
     "https://www.bazos.sk/img/7/766/198835766.jpg?t=1798283458",
     "https://www.bazos.sk/img/8/766/198835766.jpg?t=1798283458"
    ],
-   "datum": "28.12.2026",
+   "datum": "29.12.2026",
    "top": true,
    "kategoria": "bmw",
    "popis": "Zdravím, predám e90 320i 110kw ročník 2006\nStk platí do 12/2027\nNájazd 430xxx\nV aute je aj lpg\nAuto funguje, no začalo mať problémy s motorom, ktoré rád zodpoviem v telefóne. Pravdepodobne ho bude treba vymeniť/repasovať\nKaroséria je veľmi zachovalá na svoj vek , jediné chyby sú odfotené na fotkách (prasklina na zadnom svetle, prasklina od kytu, kapota od kamienkov)\nMá nové brzdy,alternátor,sviečky,cievky,vstreky,chladič,termostat,tyčky stabilizátora, solenoidy , palivové čerpadlá atď.\nPri vážnom záujme sa vieme dohodnúť na cene",
@@ -2035,7 +2027,7 @@
     "https://www.bazos.sk/img/3/417/198312417.jpg?t=1798225981",
     "https://www.bazos.sk/img/4/417/198312417.jpg?t=1798225981"
    ],
-   "datum": "28.12.2026",
+   "datum": "29.12.2026",
    "top": true,
    "kategoria": "mazda",
    "popis": "Predám mazdu 4x4 manual nájazd 317000 km má aj LPG nádrž na LPG plátna ešte 8 rokov na LPG trhá, stk ek 8.2028 nové zimné gumy.",
@@ -2733,7 +2725,7 @@
    "fotky": [
     "https://www.bazos.sk/obrazky/empty.gif"
    ],
-   "datum": "28.12.2026",
+   "datum": "29.12.2026",
    "top": true,
    "kategoria": "skoda",
    "popis": "Predám Škodu Roomster Scout, rocník 2009, stk a ek platné do 7/2027, najazdené 260 000 km, po ciastocnej GO motora, komplet nové brzdy, tlmice, pruziny, katalizator\nAuto momentálne nepojazdne, treba spravit rozvody",
@@ -5115,7 +5107,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "28.12.2026",
+   "datum": "29.12.2026",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -7551,8 +7543,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 96,
-  "stiahnute_stranky": 29,
+  "trvanie_s": 39,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -7586,14 +7578,14 @@
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
    "mimo Slovenska": 21,
-   "nie je auto (diely/dopyt)": 20,
-   "nie je auto (kategória pneumatiky)": 18,
+   "nie je auto (diely/dopyt)": 21,
+   "nie je auto (kategória pneumatiky)": 17,
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
    "nechcený model (renault)": 6,
    "nechcený model (octavia)": 6,
-   "cena je len záloha/splátka": 4,
    "nechcený model (fabia combi)": 4,
+   "cena je len záloha/splátka": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
    "nechcený model (dacia)": 3,
@@ -7615,6 +7607,14 @@
    "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
+   {
+    "nazov": "Škoda Fabia combi 1.4 LPG",
+    "cena": 1000,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198906438/skoda-fabia-combi-14-lpg.php",
+    "dovod": "nechcený model (fabia combi)"
+   },
    {
     "nazov": "Dacia Sandero 1.6 MPi LPG",
     "cena": 1499,
@@ -7638,14 +7638,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198901353/skoda-fabia.php",
     "dovod": "cena je len záloha/splátka"
-   },
-   {
-    "nazov": "Škoda Fabia combi 1.4 LPG",
-    "cena": 1000,
-    "miesto": "Nitra",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198899999/skoda-fabia-combi-14-lpg.php",
-    "dovod": "nechcený model (fabia combi)"
    },
    {
     "nazov": "ŠKODA Kodiaq 1.5 TSi LPG - DSG - STYLE - 122.377KM (402989)",
@@ -8409,7 +8401,7 @@
    },
    {
     "nazov": "TOYOTA RAV4 XA50/HYBRID/PHEV/ ZIMNE 225 60 18",
-    "cena": 1060,
+    "cena": 1090,
     "miesto": "Trnava",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198148603/nissanr18original-sadatpmsleto.php",
@@ -8533,14 +8525,6 @@
     "miesto": "Námestovo",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197027416/nepouzita-letna-sada-vw-id7-mataro-5x112-r21-dvojrozmer.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
-    "nazov": "Letná sada Škoda Enyaq - Vega 5x112 R20 Dvojrozmer",
-    "cena": 1149,
-    "miesto": "Námestovo",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/196967412/letna-sada-skoda-enyaq-vega-5x112-r20-dvojrozmer.php",
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
@@ -8744,6 +8728,14 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
+    "nazov": "Prémiové letné pneumatiky Bridgestone Potenza Sport Enliten",
+    "cena": 350,
+    "miesto": "Bytča",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197476016/premiove-letne-pneumatiky-bridgestone-potenza-sport-enliten.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
     "cena": 800,
     "miesto": "NR kraj",
@@ -8878,7 +8870,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 8,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Citroen Xantia",
