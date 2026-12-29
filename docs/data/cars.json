@@ -1,6 +1,476 @@
 {
- "aktualizovane": "2026-12-29T14:08:07+00:00",
+ "aktualizovane": "2026-12-29T18:37:22+00:00",
  "auta": [
+  {
+   "id": "bazos-198930892",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198930892/vw-golf.php",
+   "nazov": "VW Golf IV",
+   "cena": 850,
+   "miesto": "Prešov",
+   "psc": "080 01",
+   "popis_kratky": "Volkswagen Golf 4, r. 2001\n\nMotor 1.4 benzín 16v (55 kW - 75 koní), 5-dverová verzia, čierna metalíza, 5 stupňová manuálna prevodovka. Nájazd 190 000 km.\nVzhľadom na to že auto je rok 2001 sú známky bežného opotrebenia \n\n* Zrepasovaná predná náprava a výfuk\n* Funkčné strešné okno\n* Elektrické okná a ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/892/198930892.jpg",
+    "https://www.bazos.sk/img/2/892/198930892.jpg",
+    "https://www.bazos.sk/img/3/892/198930892.jpg",
+    "https://www.bazos.sk/img/4/892/198930892.jpg",
+    "https://www.bazos.sk/img/5/892/198930892.jpg",
+    "https://www.bazos.sk/img/6/892/198930892.jpg",
+    "https://www.bazos.sk/img/7/892/198930892.jpg",
+    "https://www.bazos.sk/img/8/892/198930892.jpg",
+    "https://www.bazos.sk/img/9/892/198930892.jpg",
+    "https://www.bazos.sk/img/10/892/198930892.jpg",
+    "https://www.bazos.sk/img/11/892/198930892.jpg",
+    "https://www.bazos.sk/img/12/892/198930892.jpg",
+    "https://www.bazos.sk/img/13/892/198930892.jpg",
+    "https://www.bazos.sk/img/14/892/198930892.jpg",
+    "https://www.bazos.sk/img/15/892/198930892.jpg",
+    "https://www.bazos.sk/img/16/892/198930892.jpg",
+    "https://www.bazos.sk/img/17/892/198930892.jpg"
+   ],
+   "datum": "29.12.2026",
+   "top": false,
+   "kategoria": "volkswagen",
+   "popis": "Volkswagen Golf 4, r. 2001\nMotor 1.4 benzín 16v (55 kW - 75 koní), 5-dverová verzia, čierna metalíza, 5 stupňová manuálna prevodovka. Nájazd 190 000 km.\nVzhľadom na to že auto je rok 2001 sú známky bežného opotrebenia\n* Zrepasovaná predná náprava a výfuk\n* Funkčné strešné okno\n* Elektrické okná a spätné zrkadlá\n* Centrálne zamykanie, Bluetooth rádio\n* Zatmavené zadné okná s preukazom\n* Nové zimné pneumatiky (4/2024)\n* Možnosť prestavby na LPG\nVozidlo je dočasne odhlásené z dôvodu nepoužívania\nVIN: WVWZZZ1JZ2W117270\nViac informácií telefonicky. Špekulanti nevolať!",
+   "predajca": "Šimon",
+   "lat": 48.991201,
+   "lon": 21.245413,
+   "videlo": 52,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-29T18:37:05+00:00",
+   "rok": 2001,
+   "km": 190000,
+   "motor": "1.4, 55 kW",
+   "prevodovka": "manuál 5-st.",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "dočasne vyradené / odhlásené"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "vw golf",
+   "km_od_ba": 410,
+   "farba": "oranzova",
+   "model": {
+    "model": "Volkswagen Golf IV / V",
+    "vyhody": [
+     "Diely všade",
+     "1.6 8V (AKL/AEE/BFQ) je na LPG výborný",
+     "Golf V: karoséria dobre chránená proti hrdzi, zadná viacprvková náprava je odolná",
+     "Golf V 1.4 16V: pre pokojnú jazdu stačí, odporúča sa skôr novšia 80-koňová verzia (59 kW, od 2006)"
+    ],
+    "nevyhody": [
+     "Pri tejto cene vysoké km",
+     "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné",
+     "Golf V 1.4 16V (55/59 kW): na takéto auto slabý, spotreba okolo 7 l/100 km",
+     "Golf V: lak náchylný na odprýskanie, olupuje sa lak na kľučkách, vypínači svetiel a tlačidlách okien"
+    ],
+    "poruchy": [
+     "1.4 16V (BCA/BUD): rozvody remeňom – výrobca predpisuje výmenu po 90 000 km, potom kontrolu; pri pretrhnutí sa ohnú ventily. Opotrebúva sa plastový napínač – pýtať doklad o výmene",
+     "1.4 16V: zanesená škrtiaca klapka a EGR ventil = nestabilné voľnobehy (často pomôže vyčistenie), občas zapaľovacie cievky",
+     "1.4 16V: môže sa upchať sitko nasávania oleja – pravidelné výmeny oleja sú dôležité",
+     "Golf V: občas ventilátor chladiča a alternátor, poruchy zámkov dverí"
+    ],
+    "diely": "Golf IV = Bora, Octavia I, Seat Leon I/Toledo II, Audi A3 8L. Golf V = Octavia II, Leon II, Audi A3 8P.",
+    "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky). Poľské testy hodnotia Golf V ako auto, ktoré „málokedy lezie na nervy“; pri 1.4 16V je hlavná vec rozvody a voľnobeh.",
+    "lpg": "8V motory ideálne; FSI radšej nie. Pri 1.4 16V (BCA/BUD) zdroje konkrétne odporúčanie k LPG neuvádzajú – neisté; pri kúpe chcieť doklady o montáži a servise plynu.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Volkswagen Golf V (2003–09)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-golf-v-2003-09-zadbany-nadal-ma-wiele-do-zaoferowania/h0r0cl9"
+     },
+     {
+      "nazov": "auto-swiat.pl – Golf V: samochód, który rzadko działa na nerwy",
+      "url": "https://www.auto-swiat.pl/uzywane/golf-v-generacji-samochod-ktory-rzadko-dziala-na-nerwy/qz6pse3"
+     },
+     {
+      "nazov": "otomoto.pl – Volkswagen Golf V: na co zwrócić uwagę",
+      "url": "https://www.otomoto.pl/news/volkswagen-golf-v-na-co-zwrocic-uwage"
+     },
+     {
+      "nazov": "avtotachki.com – motor VW BUD (rozvody, poruchy)",
+      "url": "https://en.avtotachki.com/dvigatel-volkswagen-bud/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor VW BUD",
+      "url": "https://mymotorlist.com/engines/volkswagen/ea111/bud/"
+     }
+    ],
+    "aktualizovane": "2026-12-28"
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 410 km cesta",
+    "Dočasne vyradené / odhlásené"
+   ],
+   "prvy_krat": "2026-12-29T18:37:08+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198930892/01.jpg",
+    "foto/bazos-198930892/02.jpg",
+    "foto/bazos-198930892/03.jpg",
+    "foto/bazos-198930892/04.jpg",
+    "foto/bazos-198930892/05.jpg",
+    "foto/bazos-198930892/06.jpg",
+    "foto/bazos-198930892/07.jpg",
+    "foto/bazos-198930892/08.jpg",
+    "foto/bazos-198930892/09.jpg",
+    "foto/bazos-198930892/10.jpg",
+    "foto/bazos-198930892/11.jpg",
+    "foto/bazos-198930892/12.jpg",
+    "foto/bazos-198930892/13.jpg",
+    "foto/bazos-198930892/14.jpg",
+    "foto/bazos-198930892/15.jpg",
+    "foto/bazos-198930892/16.jpg",
+    "foto/bazos-198930892/17.jpg"
+   ],
+   "nahlad": "foto/bazos-198930892/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198930892/01.jpg"
+  },
+  {
+   "id": "bazos-198928603",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198928603/predam-spolahlivy-opel-corsa-12-benzin-lpg-2009.php",
+   "nazov": "Predám spoľahlivý Opel Corsa 1.2 Benzín Lpg (2009)",
+   "cena": 1990,
+   "miesto": "Banská Bystrica",
+   "psc": "974 09",
+   "popis_kratky": "Opel Corsa D (2009) – Benzín + lpg , NOVÁ STK, po veľkom servise\r\nPredám zachovalý a úsporný Opel Corsa D v čiernej farbe s atraktívnym červeným interiérom. Vďaka pohonu na lpg má auto minimálne prevádzkové náklady a je ideálne do mesta aj na každodenné dochádzanie. Auto prešlo veľkým servisom a je b ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/603/198928603.jpg",
+    "https://www.bazos.sk/img/2/603/198928603.jpg",
+    "https://www.bazos.sk/img/3/603/198928603.jpg"
+   ],
+   "datum": "29.12.2026",
+   "top": false,
+   "kategoria": "opel",
+   "popis": "Opel Corsa D (2009) – Benzín + LPG, NOVÁ STK, po veľkom servise\nPredám zachovalý a úsporný Opel Corsa D v čiernej farbe s atraktívnym červeným interiérom. Vďaka pohonu na LPG má auto minimálne prevádzkové náklady a je ideálne do mesta aj na každodenné dochádzanie. Auto prešlo veľkým servisom a je bez nutných počiatočných investícií.Auto ma namontované ťažné zariadenie.\nZákladné údaje:\n• Rok výroby: 2009\n• Najazdené: 165 000 km\n• Palivo: Benzín + LPG (zapísané v TP)\n• Prevodovka: Manuálna\n• Farba: Čierna metalíza (3-dverová verzia)\n• STK / EK: Úplne nová\nČerstvý veľký servis (všetko hotové):\n• Nové rozvody\n• Nové predné brzdové strmene\n• Kompletný veľký servis (olej, filtre, kontrola podvozku a bŕzd)",
+   "predajca": "Alzbetka",
+   "lat": 48.742979,
+   "lon": 19.109549,
+   "videlo": 83,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-29T18:37:06+00:00",
+   "rok": 2009,
+   "km": 165000,
+   "motor": "1.2",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": "nová",
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "žena",
+   "model_kluc": "spolahlivy opel",
+   "km_od_ba": 205,
+   "farba": "zlta",
+   "model": {
+    "model": "Opel Corsa C / D",
+    "vyhody": [
+     "Veľa áut na trhu, lacné diely",
+     "Nízka spotreba, LPG častá úprava",
+     "Karoséria Corsy D dobre odoláva hrdzi (12-ročná záruka proti prehrdzaveniu)"
+    ],
+    "nevyhody": [
+     "1.2/1.4 Twinport: EGR ventil a rozvodová reťaz",
+     "Easytronic (polo-automat) robí problémy",
+     "Motory majú sklon brať olej",
+     "Kvalita manuálnej prevodovky je priemerná – hlučné ložiská"
+    ],
+    "poruchy": [
+     "1.2 16V: natiahnutá rozvodová reťaz (hrkot po studenom štarte) – podľa servisov sa objavuje okolo 80 000–120 000 km",
+     "Termostat – kúrenie slabo hreje, motor nedosiahne teplotu",
+     "Zanesená škrtiaca klapka / EGR – nerovnomerný voľnobeh",
+     "Ložiská manuálnej prevodovky, hlučnosť v niektorých rýchlostiach",
+     "Elektrický posilňovač riadenia, motorčeky okien, centrálne zamykanie, prasknuté pružiny"
+    ],
+    "diely": "Corsa D zdieľa platformu s Fiat Grande Punto / Punto Evo; Corsa C s Opel Meriva A a Combo C.",
+    "fora": "Nemecký test ojazdenky Corsy D chváli nenáročnú a odolnú konštrukciu, ale upozorňuje na reťaze a spotrebu oleja; ruské skúsenosti radia vyhnúť sa Easytronicu a počítať s výmenou termostatu.",
+    "lpg": "S LPG bežne jazdia, kontrola ventilov a sviečok.",
+    "zdroje": [
+     {
+      "nazov": "autobild.de – Opel Corsa D Gebrauchtwagen-Test",
+      "url": "https://www.autobild.de/artikel/opel-corsa-d-gebrauchtwagen-test-4560512.html"
+     },
+     {
+      "nazov": "zr.ru – Opel Corsa D (2007–2014): poruchy",
+      "url": "https://www.zr.ru/content/articles/931750-opel-corsa-d-2007-2014-neispravnosti/"
+     },
+     {
+      "nazov": "autodoc.co.uk – Problems with the Opel Corsa D",
+      "url": "https://www.autodoc.co.uk/info/problems-with-the-opel-corsa-d"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": {
+    "id": "opel-corsa-d",
+    "nazov": "Opel Corsa D",
+    "generacia": "4. generácia (D), 2006–2014",
+    "karoseria": "hatchback 3/5 dverí",
+    "benzin": [
+     {
+      "motor": "1.0 12V",
+      "kw": 44,
+      "ps": 60,
+      "kod": "Z10XEP / A10XEP",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "Z12XEP",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 63,
+      "ps": 86,
+      "kod": "A12XER",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 66,
+      "ps": 90,
+      "kod": "Z14XEP",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "A14XER",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 Turbo",
+      "kw": 110,
+      "ps": 150,
+      "kod": "Z16LER"
+     },
+     {
+      "motor": "1.6 Turbo OPC",
+      "kw": 141,
+      "ps": 192
+     }
+    ],
+    "nafta": "1.3 CDTI, 1.7 CDTI",
+    "podobne": "Fiat Grande Punto má rovnakú platformu (veľa dielov podvozku).",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.2 16V 59 kW, 1.2 16V 63 kW",
+    "motor_isty": false,
+    "urcenie": "podľa názvu a roku z inzerátu",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (nová)",
+    "Na svoj vek menej km (165 000 km)",
+    "LPG zapísané v technickom preukaze"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-29T18:37:08+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198928603/01.jpg",
+    "foto/bazos-198928603/02.jpg",
+    "foto/bazos-198928603/03.jpg"
+   ],
+   "nahlad": "foto/bazos-198928603/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198928603/01.jpg"
+  },
+  {
+   "id": "bazos-198925264",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198925264/hyundai-i20-12i-benzin-lpg.php",
+   "nazov": "Hyundai i20 1.2i benzín + LPG -",
+   "cena": 890,
+   "miesto": "Košice",
+   "psc": "040 22",
+   "popis_kratky": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na lpg . Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\r\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\r\nZákladné informácie:\r\nrok výroby: 2010\r\nNajazdené: 290 000 km\r\nPalivo: benzín ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/264/198925264.jpg",
+    "https://www.bazos.sk/img/2/264/198925264.jpg",
+    "https://www.bazos.sk/img/3/264/198925264.jpg",
+    "https://www.bazos.sk/img/4/264/198925264.jpg",
+    "https://www.bazos.sk/img/5/264/198925264.jpg",
+    "https://www.bazos.sk/img/6/264/198925264.jpg"
+   ],
+   "datum": "29.12.2026",
+   "top": false,
+   "kategoria": "hyundai",
+   "popis": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\nZákladné informácie:\nrok výroby: 2010\nNajazdené: 290 000 km\nPalivo: benzín + plyn\nSTK/EK platná do 06/2027\nÚsporná a spoľahlivá motorizácia\nVýbava:\nPosilňovač riadenia\nElektrické okná\nManuálna klimatizácia\nCentrálne zamykanie na diaľkové ovládanie\nCertifikované tónované fólie\nAuto je vhodné na každodenné jazdenie, ideálne aj ako nenáročné a úsporné vozidlo do mesta.\nviac info na tč: 0940 369 797",
+   "predajca": "i20",
+   "lat": 48.737116,
+   "lon": 21.284895,
+   "videlo": 172,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-29T18:37:08+00:00",
+   "rok": 2010,
+   "km": 290000,
+   "motor": "1.2",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": "06/2027",
+   "ek": "06/2027",
+   "zavady": [],
+   "pohlavie": "firma",
+   "model_kluc": "hyundai i20",
+   "km_od_ba": 405,
+   "farba": "oranzova",
+   "model": {
+    "model": "Hyundai i20 / Getz / Accent, Kia Rio",
+    "vyhody": [
+     "Spoľahlivé motory",
+     "Lacné diely",
+     "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
+     "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
+     "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP",
+     "Rio JB 1.4 (71 kW): v teste auto.cz silný a kultivovaný motor, spotreba okolo 6–8 l, priestranný interiér a kufor"
+    ],
+    "nevyhody": [
+     "Getz/Accent: korózia prahov a podbehov",
+     "Slabšia výbava",
+     "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
+     "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie",
+     "Rio JB: lacno pôsobiaci interiér, drobné plasty sa lámu, vŕzganie a rachotenie (RAC)",
+     "Rio JB: majitelia sa sťažujú na rýchle opotrebenie predných pneumatík (HonestJohn)"
+    ],
+    "poruchy": [
+     "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
+     "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
+     "i20: motorčeky stieračov a sťahovačky okien",
+     "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče",
+     "Rio JB: mechanika je jednoduchá a vážne poruchy sa uvádzajú zriedka; motory 1.4/1.6 majú rozvody remeňom – pýtať doklad o výmene"
+    ],
+    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio. Rio JB 1.4 (G4EE) má rovnakú rozvodovú sadu ako Hyundai Getz 1.4 a Accent MC.",
+    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
+    "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Hyundai i20: niezłe auto, ale koroduje",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+     },
+     {
+      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+      "url": "https://www.auto.cz/test-hyundai-i20-1987"
+     },
+     {
+      "nazov": "autocentrum.pl – opinie LPG Hyundai i20",
+      "url": "https://www.autocentrum.pl/opinie-lpg/hyundai/i20/"
+     },
+     {
+      "nazov": "autohled.cz – Hyundai i20 1. generácia",
+      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+     },
+     {
+      "nazov": "auto.cz – TEST Kia Rio Sedan 1,4 (JB)",
+      "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
+     },
+     {
+      "nazov": "RAC – Kia Rio (2005–2011) used car review",
+      "url": "https://rac.co.uk/drive/car-reviews/kia/rio/209398"
+     },
+     {
+      "nazov": "HonestJohn – Kia Rio (2005–2011)",
+      "url": "https://honestjohn.co.uk/kia/rio/2005"
+     }
+    ],
+    "aktualizovane": "2026-12-23"
+   },
+   "vseobecne": {
+    "id": "hyundai-i20-pb",
+    "nazov": "Hyundai i20 (PB) pred faceliftom",
+    "generacia": "1. generácia, 2008–2012 (facelift 2012, výroba do 2014)",
+    "karoseria": "hatchback 3- a 5-dverový",
+    "benzin": [
+     {
+      "motor": "1.2 Kappa (1248 cm³)",
+      "kw": 57,
+      "ps": 78,
+      "kod": "G4LA",
+      "rozvody": "reťaz",
+      "pozn": "aj verzia s LPG z výroby (na plyn 54 kW); po facelifte 63 kW",
+      "tento": true
+     },
+     {
+      "motor": "1.4 CVVT",
+      "kw": 74,
+      "ps": 100,
+      "kod": "G4FA",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 CVVT",
+      "kw": 93,
+      "ps": 126,
+      "kod": "G4FC",
+      "rozvody": "reťaz",
+      "pozn": "len pred faceliftom, zriedkavý"
+     }
+    ],
+    "nafta": "1.4 CRDi, 1.6 CRDi",
+    "podobne": "Motor 1.2 G4LA je aj v Hyundai i10 a Kia Picanto/Rio; 1.4 a 1.6 Gamma sú aj v Hyundai ix20 / Kia Venga.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Hyundai i20 I (PB) 1.2 78 k (G4LA)",
+      "url": "https://www.auto-data.net/en/hyundai-i20-i-pb-1.2-78hp-13926"
+     },
+     {
+      "nazov": "autohled.cz – Hyundai i20 1. generácia (motory a výkony)",
+      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Hyundai i20 (PB)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
+     },
+     {
+      "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC)",
+      "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
+     },
+     {
+      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
+      "url": "https://www.auto.cz/test-hyundai-i20-1987"
+     }
+    ],
+    "motor": "1.2 Kappa (1248 cm³) – 57 kW (≈ 78 k), kód G4LA",
+    "motor_isty": true,
+    "urcenie": "podľa názvu a roku z inzerátu",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (06/2027)",
+    "Klimatizácia"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 405 km cesta"
+   ],
+   "prvy_krat": "2026-12-29T18:37:08+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198925264/01.jpg",
+    "foto/bazos-198925264/02.jpg",
+    "foto/bazos-198925264/03.jpg",
+    "foto/bazos-198925264/04.jpg",
+    "foto/bazos-198925264/05.jpg",
+    "foto/bazos-198925264/06.jpg"
+   ],
+   "nahlad": "foto/bazos-198925264/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198925264/01.jpg"
+  },
   {
    "id": "bazos-198916177",
    "zdroj": "Bazoš.sk",
@@ -3696,7 +4166,7 @@
    "cena": 300,
    "miesto": "Dunajská Streda",
    "psc": "929 01",
-   "popis_kratky": "Predám Peugeot 308 1.4 16V 70kw benzín+ lpg lpg platne do 2029\r\n\r\nAuto je dočasne odhlásené\r\nSTK skončila 21.11.26\r\nSoferove dvere buchnuté\r\nAuto ide na 3 valce kontrolka motora niekedy svieti niekedy nie. Auto je pojazdné aj keď ide na 3 valce.",
+   "popis_kratky": "Predám Peugeot 308 1.4 16V 70kw benzín+lpg LPG platne do 2029\r\n\r\nAuto je dočasne odhlásené\r\nSTK skončila 21.11.26\r\nSoferove dvere buchnuté\r\nAuto ide na 3 valce kontrolka motora niekedy svieti niekedy nie. Auto je pojazdné aj keď ide na 3 valce.",
    "fotky": [
     "https://www.bazos.sk/img/1/754/198779754.jpg",
     "https://www.bazos.sk/img/2/754/198779754.jpg",
@@ -7639,15 +8109,15 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 37,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 54,
+  "stiahnute_stranky": 21,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 184,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 42
+    "najdene": 45
    },
    {
     "nazov": "Autobazar.sk",
@@ -7659,7 +8129,7 @@
    {
     "nazov": "Autobazar.eu",
     "ok": true,
-    "inzeraty": 12,
+    "inzeraty": 11,
     "poznamka": "LPG / hybrid / elektro",
     "najdene": 1
    },
@@ -7679,12 +8149,13 @@
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
    "nechcený model (renault)": 6,
-   "nechcený model (octavia)": 6,
+   "nechcený model (octavia)": 5,
    "nechcený model (fabia combi)": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
-   "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
+   "nechcený model (passat)": 2,
+   "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "nechcený model (v50)": 2,
@@ -7699,10 +8170,25 @@
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
    "nechcený model (altea)": 1,
-   "nechcený model (passat)": 1,
    "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
+   {
+    "nazov": "0915713470",
+    "cena": 567,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198930625/0915713470.php",
+    "dovod": "nechcený model (passat)"
+   },
+   {
+    "nazov": "Suzuki Jimny 1.3i na opravu",
+    "cena": 1199,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198928432/suzuki-jimny-13i-na-opravu.php",
+    "dovod": "mimo Slovenska"
+   },
    {
     "nazov": "Citroen Berlingo 1.6i 16V 80kW LPG klima STK 11/2028 2007",
     "cena": 1900,
@@ -7808,14 +8294,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Dacia Logan 2014",
-    "cena": 1450,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198824932/dacia-logan-2014.php",
-    "dovod": "nechcený model (dacia)"
-   },
-   {
     "nazov": "Subaru Outback 2004 2.5 LPG (EJ25) – s katalyzátormi, na die",
     "cena": 490,
     "miesto": "Bratislava",
@@ -7862,14 +8340,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198450487/motor-12-htp-40kw-typ-avy-top-stav.php",
     "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Škoda Octavia Combi 2.0i 85kw Benzín LPG, rok výroby 2003, t",
-    "cena": 950,
-    "miesto": "Partizánske",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198776361/skoda-octavia-combi-20i-85kw-benzin-lpg-rok-vyroby-2003-t.php",
-    "dovod": "nechcený model (octavia)"
    },
    {
     "nazov": "Hyundai tucson 2,0 Benzin plyn",
@@ -8912,22 +9382,6 @@
     "dovod": "mimo Slovenska"
    },
    {
-    "nazov": "Volkswagen Golf PRODÁM SVÉHO PRVNÍHO GOLFA",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.eu",
-    "url": "https://www.autobazar.eu/detail/volkswagen-golf-prodam-sveho-prvniho-golfa/AerVNu34unZ/",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Volvo XC90 2.5 LPG + benzín 154kW Automat. prevodovka",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.eu",
-    "url": "https://www.autobazar.eu/detail/volvo-xc90-25-lpg-benzin-154kw-automat-prevodovka/Ae7w87GFSBl/",
-    "dovod": "mimo Slovenska"
-   },
-   {
     "nazov": "Mazda CX-60 Tacumi na prenájom",
     "cena": 309,
     "miesto": "BA kraj",
@@ -8966,6 +9420,14 @@
     "zdroj": "Autobazar.eu",
     "url": "https://www.autobazar.eu/detail/volvo-v50-18-momentum-2005-lpg-plusbenzin-od-2018-264-tkm-92-kw-m5-po-go-motora-2021/AmOWSP0wOTr/",
     "dovod": "nechcený model (v50)"
+   },
+   {
+    "nazov": "Fiat Punto 1.4 i CNG",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.eu",
+    "url": "https://www.autobazar.eu/detail/fiat-punto-14-i-cng/AeRxtD34jYH/",
+    "dovod": "mimo Slovenska"
    }
   ],
   "chyby": [
@@ -8974,7 +9436,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 3,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
