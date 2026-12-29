@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-29T10:35:05+00:00",
+ "aktualizovane": "2026-12-29T14:08:07+00:00",
  "auta": [
   {
    "id": "bazos-198916177",
@@ -37,7 +37,117 @@
    "km_od_ba": 255,
    "farba": "zlta",
    "model": null,
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "ford-focus-mk2",
+    "nazov": "Ford Focus II (Mk2)",
+    "generacia": "2. generácia (Mk2), 2004–2011 (pred faceliftom aj po ňom)",
+    "karoseria": "hatchback 3d / 5d / sedan / kombi (Turnier) / kabriolet",
+    "benzin": [
+     {
+      "motor": "1.4 Duratec 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "ASDA / ASDB",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 Duratec 16V",
+      "kw": 74,
+      "ps": 100,
+      "kod": "HWDA / HWDB / SHDA / SHDB / SHDC",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.6 Duratec Ti-VCT 16V",
+      "kw": 85,
+      "ps": 115,
+      "kod": "HXDA / HXDB",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.8 Duratec-HE 16V",
+      "kw": 92,
+      "ps": 125,
+      "kod": "QQDB",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "2.0 Duratec-HE 16V",
+      "kw": 107,
+      "ps": 145,
+      "kod": "AODA / AODB",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "2.5 Duratec ST 20V turbo",
+      "kw": 166,
+      "ps": 225,
+      "kod": "HYDA",
+      "rozvody": "remeň",
+      "pozn": "Focus ST"
+     },
+     {
+      "motor": "2.5 RS 20V turbo",
+      "kw": 224,
+      "ps": 305,
+      "pozn": "Focus RS"
+     }
+    ],
+    "nafta": "1.6 TDCi (90 a 109 k), 1.8 TDCi (116 k), 2.0 TDCi (136 k)",
+    "podobne": "Platforma C1 – spoločná s Mazdou 3 (BK), Volvom S40 / V50 a Fordom C-Max. Motory 1.8 a 2.0 Duratec-HE sú od Mazdy (MZR), 2.0 AODA je aj v C-Maxe I; 1.6 HWDA je vo Volvách ako B4164S3.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Focus II Hatchback 2.0 Duratec 16V 145 k (AODA / AODB)",
+      "url": "https://www.auto-data.net/en/ford-focus-ii-hatchback-2.0-duratec-16v-145hp-7323"
+     },
+     {
+      "nazov": "auto-data.net – Focus Turnier II 1.8 16V 125 k (QQDB) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.8-i-16v-125hp-7348"
+     },
+     {
+      "nazov": "auto-data.net – Focus Turnier II 1.6 Duratec 16V 100 k (HWDA…)",
+      "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.6-duratec-16v-100hp-7343"
+     },
+     {
+      "nazov": "auto-data.net – Focus Turnier II 1.6 Ti-VCT 115 k (HXDA / HXDB)",
+      "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.6-duratec-ti-vct-16v-115hp-7345"
+     },
+     {
+      "nazov": "auto-data.net – Focus II ST 2.5 225 k (HYDA)",
+      "url": "https://www.auto-data.net/en/ford-focus-ii-hatchback-st-2.5-i-20v-225hp-7325"
+     },
+     {
+      "nazov": "mymotorlist.com – motor AODA (reťaz)",
+      "url": "https://mymotorlist.com/engines/ford/aoda/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor QQDB (reťaz)",
+      "url": "https://mymotorlist.com/engines/ford/duratec-he-1-8-l/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor ASDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/asda/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor HWDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/duratec-16v-sigma/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor HXDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/hxda/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor HYDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/hyda/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.6 Duratec 16V 74 kW, 1.6 Duratec Ti-VCT 16V 85 kW",
+    "motor_isty": false,
+    "urcenie": "podľa fotiek – Ford Focus II kombi (Turnier) pred faceliftom: tvar predku s menšou maskou a svetlami, zadné svetlá a nápis FOCUS na piatych dverách",
+    "poznamka": "V inzeráte nie je model ani rok, len „Ford benzín 1.6 – LPG“. 1.6 vo Focuse II mohol byť 74 kW (100 k, napr. HWDA) alebo 1.6 Ti-VCT 85 kW (115 k, HXDA / HXDB) – výkon a kód over v TP. Predajca predáva auto ako súbor náhradných dielov bez prepisu. Pozor: Focus 1.6 a kombi sú na Filipovom zozname Nechcem."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-29T10:35:01+00:00",
@@ -47,8 +157,7 @@
     "foto/bazos-198916177/02.jpg"
    ],
    "nahlad": "foto/bazos-198916177/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198916177/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198902099",
@@ -87,8 +196,100 @@
    "model_kluc": "lexus rx",
    "km_od_ba": 70,
    "farba": "zelena",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Lexus RX (XU30)",
+    "vyhody": [
+     "Motor 3.0 V6 aj automat sú podľa čitateľov Auto Bildu veľmi odolné – autá prešli 150 000 km bez väčších porúch",
+     "Tichý a pohodlný, bohatá výbava (ESP, automatická klíma, tempomat)",
+     "Veľký a variabilný interiér, posuvná deliteľná zadná lavica"
+    ],
+    "nevyhody": [
+     "Vysoká spotreba – test auto.cz namerial 14,6 l/100 km, Auto Bild uvádza 12–13 l",
+     "Drahé opravy motora a výfuku (aj keď sa kazia zriedka)",
+     "Malá svetlá výška (175 mm) a brodivosť – do terénu sa nehodí",
+     "Zlý výhľad dozadu pri cúvaní"
+    ],
+    "poruchy": [
+     "Predné brzdové kotúče sa opotrebujú rýchlo (asi 30–80 tis. km)",
+     "Po jazde v teréne: poškodený spodok a utrhnutý výfuk; voda v diferenciáloch a prevodovke – vytie alebo hučanie pohonu je varovanie",
+     "RX 300: rozvody remeňom – pýtaj sa na poslednú výmenu"
+    ],
+    "diely": "Motor 1MZ-FE (RX 300) je aj v Lexus ES 300 a Toyote Camry V6 – rozvodová sada je spoločná.",
+    "fora": "Auto Bild (ojazdený RX 300) nenašiel systematické slabiny a hodnotí ho ako veľmi spoľahlivý; pri kúpe skontrolovať spodok, výfuk a zvuky pohonu. Auto.cz v teste RX 300 (2003) chváli tichý chod a jemný 5-st. automat, slabinou je spotreba.",
+    "lpg": "Zdroje sa LPG pri RX nevenujú – pri dorobenom LPG pýtaj doklady o montáži a zápis v TP.",
+    "zdroje": [
+     {
+      "nazov": "autobild.de – Lexus RX 300 im Gebrauchtwagen-Test",
+      "url": "https://www.autobild.de/artikel/lexus-rx-300-im-gebrauchtwagen-test-57307.html"
+     },
+     {
+      "nazov": "auto.cz – TEST Lexus RX 300 – Jezděte lexusně (11/2003)",
+      "url": "https://www.auto.cz/lexus-rx-300-jezdete-lexusne-11-2003-353"
+     }
+    ],
+    "aktualizovane": "2026-12-29"
+   },
+   "vseobecne": {
+    "id": "lexus-rx-xu30",
+    "nazov": "Lexus RX (XU30)",
+    "generacia": "2. generácia (XU30), 2003–2009",
+    "karoseria": "SUV 5d",
+    "benzin": [
+     {
+      "motor": "RX 300 3.0 V6",
+      "kw": 150,
+      "ps": 204,
+      "kod": "1MZ-FE",
+      "rozvody": "remeň",
+      "pozn": "2003–2006",
+      "tento": true
+     },
+     {
+      "motor": "RX 350 3.5 V6",
+      "kw": 203,
+      "ps": 276,
+      "kod": "2GR-FE",
+      "rozvody": "reťaz",
+      "pozn": "od 2006"
+     },
+     {
+      "motor": "RX 400h 3.3 V6 hybrid",
+      "kw": 155,
+      "ps": 211,
+      "kod": "3MZ-FE",
+      "rozvody": "remeň",
+      "pozn": "hybrid, výkon celého systému 200 kW (272 k), 2005–2009"
+     }
+    ],
+    "nafta": "Naftu RX nemal.",
+    "podobne": "Motor 1MZ-FE je aj v Lexus ES 300 a Toyote Camry V6 (rovnaká rozvodová sada).",
+    "zdroje": [
+     {
+      "nazov": "ADAC Autokatalog – RX 300 (150 kW, remeň, 05/03–03/06; séria 05/03–05/09)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/995632"
+     },
+     {
+      "nazov": "ADAC Autokatalog – RX 350 (203 kW, 2GR-FE, reťaz, 03/06–05/09)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/206116"
+     },
+     {
+      "nazov": "ADAC Autokatalog – RX 400h (3MZ-FE 155 kW, systém 200 kW, remeň)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/202996"
+     },
+     {
+      "nazov": "auto-data.net – RX II 300 4WD 204 k (1MZ-FE)",
+      "url": "https://www.auto-data.net/en/lexus-rx-ii-300-4wd-204hp-5889"
+     },
+     {
+      "nazov": "Bunnings – rozvodová sada pre ES300 / RX300 / Camry (1MZ-FE)",
+      "url": "https://www.bunnings.com.au/timing-belt-kit-for-lexus-es300-rx300-toyota-avalon-camry-harrier-vienta-1mz-fe_p1069965"
+     }
+    ],
+    "motor": "RX 300 3.0 V6 – 150 kW (≈ 204 k), kód 1MZ-FE",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (RX 300, r. v. 2006, 3.0 benzín) a podľa fotiek – 2. generácia RX (XU30): tvar karosérie, svetlá, maska aj interiér",
+    "poznamka": "RX 300 (3.0 V6 1MZ-FE, 150 kW, rozvody remeňom) sa podľa ADAC predával 05/2003–03/2006, potom ho nahradil RX 350 – rok 2006 sedí, ale je na hrane, dátum výroby over v TP. Zadné svetlá a čierne disky na fotkách vyzerajú ako neoriginálne doplnky (neisté). LPG je dorobené. Predajca uvádza 515 000 km a že automat občas trhne – počítaj s opravou prevodovky. Je to SUV, ktoré Filip inak nechce."
+   },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
    ],
@@ -186,7 +387,92 @@
     ],
     "aktualizovane": "2026-12-19"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "skoda-fabia-1",
+    "nazov": "Škoda Fabia I (6Y)",
+    "generacia": "1. generácia (6Y), 1999–2007",
+    "karoseria": "hatchback / sedan / combi",
+    "benzin": [
+     {
+      "motor": "1.0 MPI 8V",
+      "kw": 37,
+      "ps": 50
+     },
+     {
+      "motor": "1.2 HTP 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 HTP 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 44,
+      "ps": 60
+     },
+     {
+      "motor": "1.4 MPI 8V",
+      "kw": 50,
+      "ps": 68
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "AUA / BBY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "BUD",
+      "rozvody": "remeň",
+      "pozn": "od 2006 (po facelifte)"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "AUB / BBZ",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "2.0 8V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "AZL / BBX"
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "VW Polo 9N a Seat Ibiza / Cordoba 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Fabia Sedan 1.4 16V 59 kW (BUD, 05/06–12/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/1generation-facelift/206763"
+     },
+     {
+      "nazov": "auto-data.net – Fabia Sedan I (6Y) facelift 2004",
+      "url": "https://www.auto-data.net/en/skoda-fabia-sedan-i-6y-facelift-2004-generation-8924"
+     }
+    ],
+    "motor": "1.4 16V – 74 kW (≈ 101 k), kód AUB / BBZ",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Fabia 1.4 16V 74 kW) a podľa fotiek – Fabia I hatchback 5 dverí (tvar karosérie, svetlá, maska aj budíky 1. generácie)",
+    "poznamka": "74 kW pri 1.4 16V mala len Fabia I (kód AUB alebo BBZ, rozvody remeňom); Fabia II mala 1.4 16V so 63 kW. Rok v inzeráte nie je a z fotiek sa nedá isto povedať, či ide o auto pred faceliftom alebo po ňom (2004) – rok a kód motora over v TP. Predajca píše o pokazenom diferenciáli (prevodovka), chybe motora (EGR), hrdzi a dieravom výfuku, auto je nepojazdné."
+   },
    "vyhody_inzerat": [
     "Platná STK (08/2028)",
     "LPG zapísané v technickom preukaze",
@@ -534,7 +820,115 @@
     ],
     "aktualizovane": "2026-12-24"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "peugeot-207",
+    "nazov": "Peugeot 207",
+    "generacia": "2006–2012 (facelift v polovici 2009)",
+    "karoseria": "hatchback 3d / 5d / SW (kombi, aj SW Outdoor) / CC",
+    "benzin": [
+     {
+      "motor": "1.4 8V",
+      "kw": 54,
+      "ps": 75,
+      "kod": "TU3A (KFV)",
+      "rozvody": "remeň",
+      "pozn": "do 2009"
+     },
+     {
+      "motor": "1.4 8V",
+      "kw": 54,
+      "ps": 73,
+      "pozn": "po facelifte"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 65,
+      "ps": 88,
+      "kod": "ET3J4 (KFU)",
+      "rozvody": "remeň",
+      "pozn": "do 2009"
+     },
+     {
+      "motor": "1.4 VTi 16V",
+      "kw": 70,
+      "ps": 95,
+      "kod": "EP3 (8FS)",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 80,
+      "ps": 109,
+      "kod": "TU5JP4 (NFU)",
+      "rozvody": "remeň",
+      "pozn": "2006–2007"
+     },
+     {
+      "motor": "1.6 VTi 16V",
+      "kw": 88,
+      "ps": 120,
+      "kod": "EP6 (5FW)",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 THP 16V",
+      "kw": 110,
+      "ps": 150,
+      "kod": "EP6DT (5FX)",
+      "rozvody": "reťaz",
+      "pozn": "turbo"
+     },
+     {
+      "motor": "1.6 THP 16V",
+      "kw": 129,
+      "ps": 175,
+      "kod": "EP6DTS (5FY)",
+      "rozvody": "reťaz",
+      "pozn": "turbo, 207 RC"
+     }
+    ],
+    "nafta": "1.4 HDi (70 k), 1.6 HDi (90 a 110 k)",
+    "podobne": "Motory TU a ET3 sú rovnaké ako v Citroën C3 I a Peugeot 206 / 307; 1.4 VTi (EP3) a 1.6 VTi / THP (EP6) sú aj v Peugeot 308 I, 3008 a Citroën C4.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – 207 SW 1.4 VTi 95 k (8FS EP3, 2007–2009)",
+      "url": "https://www.auto-data.net/en/peugeot-207-sw-1.4-vti-95hp-34055"
+     },
+     {
+      "nazov": "auto-data.net – 207 1.4 75 k (KFV TU3A) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/peugeot-207-1.4-i-75hp-5351"
+     },
+     {
+      "nazov": "auto-data.net – 207 1.4 16V (KFU ET3J4)",
+      "url": "https://auto-data.net/en/peugeot-207-1.4-i-16v-90hp-5352"
+     },
+     {
+      "nazov": "auto-data.net – 207 RC 1.6 (5FY EP6DTS)",
+      "url": "https://auto-data.net/en/peugeot-207-rc-1.6-174hp-33994"
+     },
+     {
+      "nazov": "auto-data.net – 207 SW facelift 2009 1.4 (73 k)",
+      "url": "https://www.auto-data.net/en/compare?carId1=17616"
+     },
+     {
+      "nazov": "ADAC Autokatalog – 207 95 VTi (70 kW, 8FS, reťaz); séria 06/06–06/09",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/207/1generation/219021/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – 207 110 (80 kW, NFU, remeň, 06/06–08/07)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/207/1generation/205587/"
+     },
+     {
+      "nazov": "L'argus – 207 SW Premium Outdoor 1.4 VTi",
+      "url": "https://www.largus.fr/actualite-automobile/peugeot-207-sw-premium-outdoor-14-vti-135333.html"
+     }
+    ],
+    "motor": "1.4 VTi 16V – 70 kW (≈ 95 k), kód EP3 (8FS)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (207 Outdoor, 1.4 70 kW, r. v. 2009) a podľa fotiek – 207 SW Outdoor (kombi) s predkom pred faceliftom",
+    "poznamka": "70 kW = 1.4 VTi 16V (95 k, kód EP3 / 8FS, rozvody reťazou). Rok 2009 s generáciou sedí; facelift prišiel v polovici 2009 a toto auto má ešte predok pred faceliftom. LPG BRC je dorobené – na VTi motory sa LPG neodporúča, sleduj spotrebu oleja a stav ventilov. Outdoor je kombi (SW), ktoré Filip inak nechce."
+   },
    "vyhody_inzerat": [
     "Platná STK (03/2028)",
     "Na svoj vek menej km (117 000 km)"
@@ -604,17 +998,120 @@
     "model": "Chevrolet Lacetti / Cruze, Daewoo Nubira",
     "vyhody": [
      "Veľké auto za málo peňazí",
-     "LPG veľmi časté"
+     "LPG veľmi časté",
+     "Cruze: priestranný interiér (rázvor 2,7 m), bohatá výbava a nízka cena",
+     "Cruze: všetky atmosférické benzíny (1.6 a 1.8) majú rozvody remeňom – lacná a známa výmena"
     ],
     "nevyhody": [
      "Cruze 1.6/1.8: termostat a únik chladiacej kvapaliny",
-     "Lacetti: slabšia kvalita"
+     "Lacetti: slabšia kvalita",
+     "Cruze 1.6: do 3000 ot./min je ospalý, hlučný a spotreba vyššia, než by sa čakalo (test auto.cz: 6,7 l pri 100 km/h, 8,3 l pri 130 km/h)",
+     "Cruze: tvrdé plasty, horšie tlmenie krátkych nerovností a hluk pri diaľničnej rýchlosti",
+     "Cruze sedan: kufor 450 l s nešikovným otváraním veka"
+    ],
+    "poruchy": [
+     "Cruze 1.6 F16D4: variátor (fázovač) vačkového hriadeľa – najznámejšia porucha, prvé kusy menili v záruke",
+     "Cruze 1.6 F16D4: netesný chladič oleja – olej sa môže dostať do chladiacej kvapaliny alebo naopak",
+     "Cruze 1.6 / 1.8: elektronický termostat, zapaľovací modul, riadiaca jednotka; pri 1.8 aj elektronická škrtiaca klapka",
+     "Cruze 1.6: roztrhnutá membrána ventilu odvetrania (PCV) a úniky oleja cez tesnenia; 1.8: úniky z veka ventilov a tesnenia výmenníka",
+     "Cruze 1.8 F18D4: rachot ako od dieselu = elektromagnetické ventily variátora vačiek",
+     "Cruze 1.6 / 1.8: chýbajú hydraulické zdvíhadlá – vôľu ventilov treba nastavovať (pri 1.8 asi každých 100 000 km); pretrhnutý remeň ohne ventily"
     ],
     "diely": "Lacetti = Daewoo Nubira III; Cruze zdieľa platformu s Opel Astra J.",
-    "fora": "Cruze 1.8 + LPG sa bežne používa v taxi – odolné, ak sa servisuje.",
-    "lpg": "Veľmi vhodné."
+    "fora": "Cruze 1.8 + LPG sa bežne používa v taxi – odolné, ak sa servisuje. Auto Express pri ojazdenom Cruze odporúča radšej 1.8 než 1.6, oba benzíny sú však pomalé a hlučnejšie (len 5-st. prevodovka); celkovo ho hodnotí ako lacný a odolný.",
+    "lpg": "Veľmi vhodné. Pri Cruze 1.6 / 1.8 bez hydraulických zdvíhadiel treba s LPG pravidelne kontrolovať a nastavovať vôľu ventilov.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – TEST Chevrolet Cruze 1,6 (83 kW) – Cruze Control",
+      "url": "https://www.auto.cz/test-chevrolet-cruze-1-6-83-kw-cruze-control-2043"
+     },
+     {
+      "nazov": "mymotorlist.com – motor F16D4 (poruchy)",
+      "url": "https://mymotorlist.com/engines/chevrolet/f16d4/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor F18D4 (poruchy)",
+      "url": "https://mymotorlist.com/engines/chevrolet/f18d4/"
+     },
+     {
+      "nazov": "Auto Express – Chevrolet Cruze used buyer's guide",
+      "url": "https://www.autoexpress.co.uk/chevrolet/cruze/84886/chevrolet-cruze-used-buyers-guide"
+     }
+    ],
+    "aktualizovane": "2026-12-29"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "chevrolet-cruze-j300",
+    "nazov": "Chevrolet Cruze (J300)",
+    "generacia": "1. generácia (J300), 2009–2016 (facelift 09/2012)",
+    "karoseria": "sedan / hatchback 5d / kombi (SW)",
+    "benzin": [
+     {
+      "motor": "1.6 16V",
+      "kw": 83,
+      "ps": 113,
+      "kod": "F16D4",
+      "rozvody": "remeň",
+      "pozn": "2009–2011"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 91,
+      "ps": 124,
+      "kod": "F16D4",
+      "rozvody": "remeň",
+      "pozn": "od 2011",
+      "tento": true
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 104,
+      "ps": 141,
+      "kod": "F18D4",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 Turbo",
+      "kw": 103,
+      "ps": 140,
+      "kod": "A14NET",
+      "rozvody": "reťaz",
+      "pozn": "po facelifte"
+     }
+    ],
+    "nafta": "2.0 VCDi, 1.7 VCDi",
+    "podobne": "Platforma GM Delta II ako Opel Astra J; motor 1.8 F18D4 je aj v Chevrolet Orlando, 1.6 F16D4 aj v Chevrolet Aveo (T300); 1.4 Turbo A14NET je motor Opelu.",
+    "zdroje": [
+     {
+      "nazov": "ADAC Autokatalog – Cruze 1.6 LS (83 kW, F16D4, remeň, 05/09–01/11)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/217922/"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Cruze SW 1.4T (103 kW, A14NET, reťaz, 09/12–08/14)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233562"
+     },
+     {
+      "nazov": "auto-data.net – Cruze Sedan 1.6 16V 124 k",
+      "url": "https://www.auto-data.net/en/chevrolet-cruze-sedan-1.6-16v-124hp-16937"
+     },
+     {
+      "nazov": "angurten.de – motory Cruze (1.6 83 kW, 1.8 104 kW)",
+      "url": "https://www.angurten.de/is/motoren/1198-Cruze/11051"
+     },
+     {
+      "nazov": "mymotorlist.com – motor F16D4 (113 a 124 k, remeň)",
+      "url": "https://mymotorlist.com/engines/chevrolet/f16d4/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor F18D4 (remeň)",
+      "url": "https://mymotorlist.com/engines/chevrolet/f18d4/"
+     }
+    ],
+    "motor": "1.6 16V – 91 kW (≈ 124 k), kód F16D4",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Cruze, r. v. 2011, 1.6 91 kW) a podľa fotky – sedan pred faceliftom (ten prišiel 09/2012)",
+    "poznamka": "91 kW (124 k) = 1.6 16V F16D4 (rozvody remeňom, motor nemá hydraulické zdvíhadlá – vôľa ventilov sa nastavuje). Predajca píše o úniku chladiacej kvapaliny a dolievaní oleja (asi raz za 1500–2000 km). Pri F16D4 je známa netesnosť chladiča oleja, keď sa môže miešať olej s chladiacou kvapalinou – over to pred kúpou (pozri hladiny a emulziu). LPG je dorobené."
+   },
    "vyhody_inzerat": [
     "Platná STK (01/2027)",
     "Prvý majiteľ",
@@ -671,8 +1168,147 @@
    "model_kluc": "citroen xantia",
    "km_od_ba": 375,
    "farba": "oranzova",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Citroën Xantia",
+    "vyhody": [
+     "Veľmi pohodlná vďaka hydropneumatickému pruženiu, ktoré drží svetlú výšku bez ohľadu na náklad",
+     "Priestranný interiér a veľký, dobre prístupný kufor",
+     "V nemeckom TÜV Reporte 2003 vyšla ako najspoľahlivejšie francúzske auto"
+    ],
+    "nevyhody": [
+     "Hydraulika potrebuje servis, ktorý jej rozumie – kvapalina LHM je drahá a treba ju kontrolovať a meniť",
+     "Vysokotlakové čerpadlo napája aj brzdy a riadenie – keď odíde, auto je nepojazdné",
+     "Opravy po nehode sú náročné (presné vedenie vysokotlakových trubiek)",
+     "Staré auto – počítaj s opotrebením všetkého (gumy, hadice, elektrika)",
+     "Slabé hodnotenie v Euro NCAP (1997), horší výhľad dozadu"
+    ],
+    "poruchy": [
+     "Elektrika: batéria, alternátor (hlavne prvé roky výroby), imobilizér, nepresný palivomer, stierače a ostrekovače, relé palivového čerpadla",
+     "Úniky oleja, hrdzavý výfuk, pri ročníkoch 1993–1995 netesné hadice chladenia a kúrenia",
+     "Rozvodový remeň: pri ročníku 1996 praskal – over, kedy sa menil; pri 2.0 16V (XU10J4R) môže prasknúť aj pred 120 000 km",
+     "2.0 16V (XU10J4R): lacný olej ničí hydraulické zdvíhadlá, nestabilný voľnobeh (regulátor voľnobehu), praská plastové sacie potrubie, mierna spotreba oleja",
+     "Hydraulické gule pruženia časom strácajú tlak a auto stvrdne – sú drahšie, ale vymeniteľné"
+    ],
+    "diely": "Motory 1.8 16V (XU7JP4) a 2.0 16V (XU10J4R) sú rovnaké ako v Peugeot 306 / 406 a Citroën Xsara – motorové diely sú dostupné; hydraulika je špecifická pre Citroën.",
+    "fora": "Auto.cz (Citroën Xantia – komfort, krása, kvalita) píše, že hydropneumatika nie je taká poruchová, ako má povesť, ak je udržiavaná. Auto Świat chváli komfort a priestor, ale zdôrazňuje pravidelný servis hydrauliky; ako najlepší motor odporúča diesel. Facelift (koniec 1997) priniesol novú masku, nárazníky a prístrojovú dosku.",
+    "lpg": "Zdroje sa LPG pri Xantii nevenujú. Pri 2.0 16V pozor na hydraulické zdvíhadlá a kvalitný olej; LPG musí byť zapísané v TP.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Citroën Xantia: komfort, krása, kvalita",
+      "url": "https://www.auto.cz/citroen-xantia-komfort-krasa-kvalita-802"
+     },
+     {
+      "nazov": "auto-swiat.pl – Citroën Xantia: zawieszenie, komfort, serwis",
+      "url": "https://www.auto-swiat.pl/uzywane/citroen-xantia-zawieszenie-komfort-serwis-ile-pali-citroen-xantia/6xxns78"
+     },
+     {
+      "nazov": "mymotorlist.com – motor XU10J4R (poruchy)",
+      "url": "https://mymotorlist.com/engines/peugeot/xu10j4r/"
+     }
+    ],
+    "aktualizovane": "2026-12-29"
+   },
+   "vseobecne": {
+    "id": "citroen-xantia",
+    "nazov": "Citroën Xantia",
+    "generacia": "X1 (1993–1997) a X2 (facelift na konci 1997, modelový rok 1998–2001)",
+    "karoseria": "liftback 5d / Break (kombi)",
+    "benzin": [
+     {
+      "motor": "1.8i 8V",
+      "kw": 66,
+      "ps": 90,
+      "kod": "XU7JB (LFX)",
+      "pozn": "X2"
+     },
+     {
+      "motor": "1.8i 16V",
+      "kw": 81,
+      "ps": 110,
+      "kod": "XU7JP4 (LFY)",
+      "rozvody": "remeň",
+      "pozn": "od 1995"
+     },
+     {
+      "motor": "2.0i 8V",
+      "kw": 89,
+      "ps": 121,
+      "kod": "XU10J2C (RFX)",
+      "pozn": "v X2 len v roku 1998"
+     },
+     {
+      "motor": "2.0i 16V",
+      "kw": 97,
+      "ps": 132,
+      "kod": "XU10J4R (RFV)",
+      "rozvody": "remeň",
+      "pozn": "od 1995",
+      "tento": true
+     },
+     {
+      "motor": "2.0 Turbo CT",
+      "kw": 110,
+      "ps": 150,
+      "kod": "XU10J2TE (RGX)",
+      "pozn": "turbo"
+     },
+     {
+      "motor": "3.0 V6 24V",
+      "kw": 140,
+      "ps": 190,
+      "kod": "ES9J4 (XFZ)",
+      "pozn": "X2"
+     }
+    ],
+    "nafta": "1.9 D / 1.9 TD, 2.1 TD, 2.0 HDi (od 1998)",
+    "podobne": "Motory XU7JP4 a XU10J4R sú aj v Peugeot 306 / 406 a Citroën Xsara. Benzínov z X1 pred faceliftom je v zozname len časť (overené sú hlavne motory X2).",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Xantia (X2) 2.0i 16V 132 k (RFV XU10J4R, 1998–2001)",
+      "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-i-16v-132hp-14945"
+     },
+     {
+      "nazov": "auto-data.net – Xantia (X2) 1.8i 16V 110 k (LFY XU7JP4)",
+      "url": "https://www.auto-data.net/en/citroen-xantia-x2-1.8-i-16v-110hp-14940"
+     },
+     {
+      "nazov": "auto-data.net – Xantia (X2) 1.8i 90 k (LFX XU7JB)",
+      "url": "https://www.auto-data.net/en/citroen-xantia-x2-1.8-i-90hp-14939"
+     },
+     {
+      "nazov": "auto-data.net – Xantia (X2) 2.0i 121 k (RFX XU10J2C)",
+      "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-i-121hp-14944"
+     },
+     {
+      "nazov": "auto-data.net – Xantia (X2) 2.0 Turbo CT (RGX XU10J2TE)",
+      "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-turbo-ct-147hp-14946"
+     },
+     {
+      "nazov": "auto-data.net – Xantia (X2) 3.0 V6 190 k (XFZ ES9J4)",
+      "url": "https://www.auto-data.net/en/citroen-xantia-x2-3.0-v6-s-190hp-14948"
+     },
+     {
+      "nazov": "autohled.cz – Xantia 1. facelift: 1.8 66 kW, 1.8 16V 81 kW, 2.0 16V 97 kW, 3.0 V6 140 kW",
+      "url": "https://www.autohled.cz/wiki/citroen/xantia/1generation-facelift-1998/"
+     },
+     {
+      "nazov": "cararac.com – Xantia hatchback 1998–2001 (2.0 Turbo 110 kW)",
+      "url": "https://cararac.com/spec/citroen/xantia/hatchback-1998/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor XU10J4R (remeň, Xantia 1995–2000)",
+      "url": "https://mymotorlist.com/engines/peugeot/xu10j4r/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor XU7JP4 (remeň)",
+      "url": "https://mymotorlist.com/engines/peugeot/xu7jp4/"
+     }
+    ],
+    "motor": "2.0i 16V – 97 kW (≈ 132 k), kód XU10J4R (RFV)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Xantia 2.0i 16V 97 kW, kód RFV) a podľa fotiek – liftback 5 dverí s nápisom 2.0i 16V",
+    "poznamka": "Rok v inzeráte nie je. Motor RFV (XU10J4R, rozvody remeňom) sa montoval od 1995, teda do X1 aj X2 (facelift na konci 1997) – z fotiek s istotou neurčím, ktorá fáza to je, rok over v TP. Predajca píše, že auto nemá Hydractive, len základnú hydropneumatiku. LPG nie je zapísané v TP."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
     "Veľa najazdené (330 000 km)",
@@ -906,17 +1542,160 @@
     "model": "Ford Focus",
     "vyhody": [
      "Výborne sa jazdí",
-     "Diely lacné"
+     "Diely lacné",
+     "Focus II: veľmi dobrý podvozok a riadenie, priestranný interiér a veľký kufor",
+     "Focus II: karoséria už takmer nehrdzavie (Mk1 hrdzavel), diely a servis sú lacné",
+     "1.8 a 2.0 Duratec-HE (od Mazdy) majú rozvody reťazou; 2.0 má príjemnú dynamiku pri rozumnej spotrebe"
     ],
     "nevyhody": [
      "Korózia pri Mk1",
-     "1.8/2.0 vyššia spotreba"
+     "1.8/2.0 vyššia spotreba",
+     "Focus II: tvrdé plasty, opotrebované čalúnenie a poťah volantu pri najazdených kusoch",
+     "Veľa áut zo služobných flotíl s vysokým nájazdom",
+     "1.4 (59 kW) stačí do mesta, na diaľnici je slabý"
+    ],
+    "poruchy": [
+     "1.8 / 2.0 Duratec-HE: vírivé klapky v sacom potrubí sa zasekávajú alebo odlomia – pri odtrhnutí hrozí poškodenie ventilov a piestov",
+     "1.8 / 2.0: spotreba oleja (zapečené piestne krúžky), pri zanedbanej výmene oleja opotrebované vačky; reťaz a variátor vačky okolo 200–250 tis. km",
+     "1.8 / 2.0: palivové čerpadlo s regulátorom tlaku, netesné zadné tesnenie kľukového hriadeľa, praskajúce hadice odvetrania kľukovej skrine",
+     "1.4: voda z hadičiek ostrekovačov steká na sviečky; po 250 tis. km môže rásť spotreba oleja",
+     "Elektrika Focusu II: centrálne zamykanie, rádio, palubný počítač, budíky; zbernica CAN citlivá na vlhkosť a zle zapojené doplnky",
+     "Podvozok: predné tlmiče, ložiská kolies, guľové čapy; zadná viacprvková náprava je drahšia na opravu – kontroluj geometriu",
+     "Zámok kapoty ovládaný kľúčom sa môže zaseknúť; vlhkosť vo svetlometoch"
     ],
     "diely": "Focus Mk2 = Mazda 3 (BK) = Volvo S40 (platforma C1).",
-    "fora": "Mk2 1.8 Duratec + LPG je obľúbené spojenie.",
-    "lpg": "1.8/2.0 Duratec vhodné."
+    "fora": "Mk2 1.8 Duratec + LPG je obľúbené spojenie. Auto.cz (Ojetý Ford Focus II) z benzínov odporúča 2.0 alebo 1.8 od Mazdy so servisnou históriou, do mesta stačí 1.4; verziám 1.8 FFV (na E85) sa radšej vyhnúť. Pri obhliadke dôkladne preskúšať elektroniku, podvozok a brzdy.",
+    "lpg": "1.8/2.0 Duratec vhodné. Pozor: Auto Świat upozorňuje, že benzínové motory Focusu II LPG znášajú zle (problémy s riadiacou jednotkou). Duratec-HE nemá hydraulické zdvíhadlá – pri LPG kontrolovať vôľu ventilov.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Ojetý Ford Focus II (2004–2011): Rozumná volba",
+      "url": "https://www.auto.cz/ojety-ford-focus-ii-2004-2011-rozumna-volba-88704"
+     },
+     {
+      "nazov": "auto.cz – Ojetý Ford Focus 2. generace: Více dieselů i kvality",
+      "url": "https://www.auto.cz/ojety-ford-focus-2-generace-vice-dieselu-i-kvality-96400"
+     },
+     {
+      "nazov": "auto-swiat.pl – Ford Focus II: opinie",
+      "url": "https://www.auto-swiat.pl/uzywane/ford-focus-ii-zignoruj-go-a-bedziesz-zalowac-opinie/hr18c2q"
+     },
+     {
+      "nazov": "mymotorlist.com – motor AODA (2.0)",
+      "url": "https://mymotorlist.com/engines/ford/aoda/"
+     }
+    ],
+    "aktualizovane": "2026-12-29"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "ford-focus-mk2",
+    "nazov": "Ford Focus II (Mk2)",
+    "generacia": "2. generácia (Mk2), 2004–2011 (pred faceliftom aj po ňom)",
+    "karoseria": "hatchback 3d / 5d / sedan / kombi (Turnier) / kabriolet",
+    "benzin": [
+     {
+      "motor": "1.4 Duratec 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "ASDA / ASDB",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 Duratec 16V",
+      "kw": 74,
+      "ps": 100,
+      "kod": "HWDA / HWDB / SHDA / SHDB / SHDC",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 Duratec Ti-VCT 16V",
+      "kw": 85,
+      "ps": 115,
+      "kod": "HXDA / HXDB",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.8 Duratec-HE 16V",
+      "kw": 92,
+      "ps": 125,
+      "kod": "QQDB",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "2.0 Duratec-HE 16V",
+      "kw": 107,
+      "ps": 145,
+      "kod": "AODA / AODB",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "2.5 Duratec ST 20V turbo",
+      "kw": 166,
+      "ps": 225,
+      "kod": "HYDA",
+      "rozvody": "remeň",
+      "pozn": "Focus ST"
+     },
+     {
+      "motor": "2.5 RS 20V turbo",
+      "kw": 224,
+      "ps": 305,
+      "pozn": "Focus RS"
+     }
+    ],
+    "nafta": "1.6 TDCi (90 a 109 k), 1.8 TDCi (116 k), 2.0 TDCi (136 k)",
+    "podobne": "Platforma C1 – spoločná s Mazdou 3 (BK), Volvom S40 / V50 a Fordom C-Max. Motory 1.8 a 2.0 Duratec-HE sú od Mazdy (MZR), 2.0 AODA je aj v C-Maxe I; 1.6 HWDA je vo Volvách ako B4164S3.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Focus II Hatchback 2.0 Duratec 16V 145 k (AODA / AODB)",
+      "url": "https://www.auto-data.net/en/ford-focus-ii-hatchback-2.0-duratec-16v-145hp-7323"
+     },
+     {
+      "nazov": "auto-data.net – Focus Turnier II 1.8 16V 125 k (QQDB) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.8-i-16v-125hp-7348"
+     },
+     {
+      "nazov": "auto-data.net – Focus Turnier II 1.6 Duratec 16V 100 k (HWDA…)",
+      "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.6-duratec-16v-100hp-7343"
+     },
+     {
+      "nazov": "auto-data.net – Focus Turnier II 1.6 Ti-VCT 115 k (HXDA / HXDB)",
+      "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.6-duratec-ti-vct-16v-115hp-7345"
+     },
+     {
+      "nazov": "auto-data.net – Focus II ST 2.5 225 k (HYDA)",
+      "url": "https://www.auto-data.net/en/ford-focus-ii-hatchback-st-2.5-i-20v-225hp-7325"
+     },
+     {
+      "nazov": "mymotorlist.com – motor AODA (reťaz)",
+      "url": "https://mymotorlist.com/engines/ford/aoda/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor QQDB (reťaz)",
+      "url": "https://mymotorlist.com/engines/ford/duratec-he-1-8-l/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor ASDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/asda/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor HWDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/duratec-16v-sigma/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor HXDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/hxda/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor HYDA (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/hyda/"
+     }
+    ],
+    "motor": "2.0 Duratec-HE 16V – 107 kW (≈ 145 k), kód AODA / AODB",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Focus MK2, 2.0 benzín 107 kW) a podľa fotiek – kombi (Turnier) po facelifte: predok s veľkou spodnou maskou, nové zadné svetlá a budíky",
+    "poznamka": "107 kW (145 k) = 2.0 Duratec-HE (kód AODA alebo AODB, rozvody reťazou). Rok v inzeráte nie je – podľa vzhľadu je to auto po facelifte, presný rok over v TP. Na tachometri na fotke je asi 199 000 km. LPG je dorobené. Je to kombi, ktoré Filip inak nechce."
+   },
    "vyhody_inzerat": [
     "Platná STK (02/2028)"
    ],
@@ -6859,21 +7638,21 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 137,
-  "stiahnute_stranky": 68,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 37,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 184,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 42
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 16,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -6895,22 +7674,19 @@
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
    "mimo Slovenska": 22,
-   "nie je auto (diely/dopyt)": 21,
+   "nie je auto (diely/dopyt)": 22,
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
-   "nechcený model (renault)": 7,
    "bez ceny / dohodou": 7,
+   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 6,
    "nechcený model (fabia combi)": 4,
-   "nechcený model (dacia)": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
+   "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
-   "nechcený model (passat)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -6922,7 +7698,9 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1
+   "nechcený model (altea)": 1,
+   "nechcený model (passat)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -7502,6 +8280,14 @@
     "dovod": "bez ceny / dohodou"
    },
    {
+    "nazov": "Predám návesovú pneumatiku Continenal",
+    "cena": 500,
+    "miesto": "Ilava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198923767/predam-navesovu-pneumatiku-continenal.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
     "nazov": "volvo v60 s60 blatník hybrid 2018+",
     "cena": 350,
     "miesto": "Žilina",
@@ -7748,14 +8534,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198616986/turbo-johndeere-s200-hybrid.php",
     "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
-    "nazov": "Predám passat b5,5 4motion 1.9tdi 96kw",
-    "cena": 1300,
-    "miesto": "Stará Ľubovňa",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198602607/predam-passat-b55-4motion-19tdi-96kw.php",
-    "dovod": "nechcený model (passat)"
    },
    {
     "nazov": "Letná sada VW Loen 5x112 R20 VW ID.4 a ID.5 Dvojrozmer",
@@ -8110,62 +8888,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
-    "cena": 2000,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
-    "dovod": "nechcený model (dacia)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 309,
     "miesto": "BA kraj",
@@ -8248,15 +8970,15 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
-   "Citroen Xantia",
    "Ford benzín 1.6 - lpg",
-   "Letné 18\" pneu na Volvo EX30",
-   "Lexus rx 300"
+   "Letné 18\" pneu na Volvo EX30"
   ]
  }
 }
