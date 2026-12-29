@@ -2375,6 +2375,136 @@
   ]
  },
  {
+  "id": "vw-golf-4",
+  "vzor": "golf",
+  "nevzor": "plus|sportsvan|golf\\W*(i{1,3}|v|vi{1,2}|[1-35-8])(?![0-9a-z.,])",
+  "rok_od": 1997,
+  "rok_do": 2006,
+  "nazov": "Volkswagen Golf IV (1J)",
+  "generacia": "4. generácia (1J), hatchback 1997–2003, Variant 1999–2006",
+  "karoseria": "hatchback 3/5 dverí, kombi Variant (sedan je samostatný model VW Bora)",
+  "benzin": [
+   {
+    "motor": "1.4 16V",
+    "kw": 55,
+    "ps": 75,
+    "kod": "AHW / AKQ / APE / AXP / BCA",
+    "rozvody": "remeň (2 ozubené remene)",
+    "pozn": "kód podľa roku výroby"
+   },
+   {
+    "motor": "1.6 8V",
+    "kw": 74,
+    "ps": 100,
+    "kod": "AEH / AKL / APF",
+    "pozn": "hatchback 1997–2000"
+   },
+   {
+    "motor": "1.6 8V",
+    "kw": 75,
+    "ps": 102,
+    "kod": "AVU / BFQ"
+   },
+   {
+    "motor": "1.6 16V",
+    "kw": 77,
+    "ps": 105,
+    "kod": "ATN / AUS / AZD / BCB",
+    "rozvody": "remeň (2 ozubené remene)",
+    "pozn": "2000–2003"
+   },
+   {
+    "motor": "1.6 FSI",
+    "kw": 81,
+    "ps": 110,
+    "kod": "BAD",
+    "rozvody": "remeň (2 ozubené remene)",
+    "pozn": "priamy vstrek, 2002–2003"
+   },
+   {
+    "motor": "1.8 20V",
+    "kw": 92,
+    "ps": 125,
+    "kod": "AGN",
+    "pozn": "1997–2000"
+   },
+   {
+    "motor": "1.8 T 20V",
+    "kw": 110,
+    "ps": 150,
+    "kod": "AGU / ARZ / AUM"
+   },
+   {
+    "motor": "1.8 T 20V (GTI)",
+    "kw": 132,
+    "ps": 180,
+    "kod": "AUQ"
+   },
+   {
+    "motor": "2.0 8V",
+    "kw": 85,
+    "ps": 115,
+    "kod": "APK / AQY / AZG / AZH / AZJ / BEH",
+    "pozn": "od 1999"
+   },
+   {
+    "motor": "2.3 V5",
+    "kw": 110,
+    "ps": 150,
+    "kod": "AGZ"
+   },
+   {
+    "motor": "2.3 V5 20V",
+    "kw": 125,
+    "ps": 170,
+    "kod": "AQN"
+   },
+   {
+    "motor": "2.8 V6 (4Motion)",
+    "kw": 150,
+    "ps": 204,
+    "kod": "AQP / AUE / BDE",
+    "pozn": "pohon 4x4, 1999–2003"
+   },
+   {
+    "motor": "3.2 VR6 (R32)",
+    "kw": 177,
+    "ps": 241,
+    "kod": "BFH / BML",
+    "rozvody": "reťaz",
+    "pozn": "pohon 4x4, 2002–2003"
+   }
+  ],
+  "nafta": "1.9 SDI, 1.9 TDI",
+  "podobne": "Platforma A4 (PQ34) – veľa dielov zdieľa s VW Bora, Škodou Octavia I, Seatom Leon I / Toledo II a Audi A3 8L. Rozvodová sada (2 remene) pre 1.4 16V a 1.6 16V z Golfu IV pasuje aj do New Beetle 1.4 (BCA).",
+  "zdroje": [
+   {
+    "nazov": "Volkswagen Newsroom – Golf 4 Steckbrief (motory a roky výroby)",
+    "url": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-4-profile-19478"
+   },
+   {
+    "nazov": "mecatechnic.com – Golf 4: motory a kódy motorov",
+    "url": "https://www.mecatechnic.com/en-GB/b-volkswagen/m-golf-4/motorizations"
+   },
+   {
+    "nazov": "mecatechnic.com – rozvodová sada Golf 4 1.4/1.6 16V (2 remene)",
+    "url": "https://www.mecatechnic.com/en-GB/timing-kit-belts-rollers-for-golf-4-and-new-beetle_GD30008.htm"
+   },
+   {
+    "nazov": "auto-data.net – Golf IV 1.4 16V 75 k",
+    "url": "https://www.auto-data.net/en/volkswagen-golf-iv-1.4-16v-75hp-8659"
+   },
+   {
+    "nazov": "ultimatespecs.com – Golf 4 (výkony v kW)",
+    "url": "https://www.ultimatespecs.com/car-specs/Volkswagen/M526/Golf-4"
+   },
+   {
+    "nazov": "bar-tek.com – rozvodová reťaz VR6 (Golf IV R32 BFH/BML)",
+    "url": "https://www.bar-tek.com/de/vr6-steuerkette-gleitschienen-kettenspanner"
+   }
+  ]
+ },
+ {
   "id": "vw-golf-5",
   "vzor": "golf",
   "nevzor": "plus|variant|golf\\W*(i{1,3}|iv|vi{1,2}|[1-46-8])(?![0-9a-z.,])",
