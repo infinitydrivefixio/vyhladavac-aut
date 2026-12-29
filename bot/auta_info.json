@@ -251,5 +251,40 @@
   "generacia": null,
   "urcenie": "z inzerátu a fotiek – nie je to auto, ale sada 4 letných pneumatík Goodyear EfficientGrip Performance 2 225/55 R18 102V (bez diskov)",
   "poznamka": "Inzerát predáva len pneumatiky (podľa predajcu z Volva EX30, nájazd do 7000 km), na fotkách sú iba samotné pneu v igelite, na boku je značka „VOL“ (prvovýbava pre Volvo) – všeobecné informácie o modeli sa preto nepridávajú. Kilometre a elektrický pohon v appke patria k autu, z ktorého pneu pochádzajú, nie k predávanej veci. Rok výroby (DOT) na fotkách čitateľný nie je – over u predajcu."
+ },
+ "bazos-198916177": {
+  "generacia": "ford-focus-mk2",
+  "urcenie": "podľa fotiek – Ford Focus II kombi (Turnier) pred faceliftom: tvar predku s menšou maskou a svetlami, zadné svetlá a nápis FOCUS na piatych dverách",
+  "poznamka": "V inzeráte nie je model ani rok, len „Ford benzín 1.6 – LPG“. 1.6 vo Focuse II mohol byť 74 kW (100 k, napr. HWDA) alebo 1.6 Ti-VCT 85 kW (115 k, HXDA / HXDB) – výkon a kód over v TP. Predajca predáva auto ako súbor náhradných dielov bez prepisu. Pozor: Focus 1.6 a kombi sú na Filipovom zozname Nechcem."
+ },
+ "bazos-198902099": {
+  "generacia": "lexus-rx-xu30",
+  "urcenie": "z inzerátu (RX 300, r. v. 2006, 3.0 benzín) a podľa fotiek – 2. generácia RX (XU30): tvar karosérie, svetlá, maska aj interiér",
+  "poznamka": "RX 300 (3.0 V6 1MZ-FE, 150 kW, rozvody remeňom) sa podľa ADAC predával 05/2003–03/2006, potom ho nahradil RX 350 – rok 2006 sedí, ale je na hrane, dátum výroby over v TP. Zadné svetlá a čierne disky na fotkách vyzerajú ako neoriginálne doplnky (neisté). LPG je dorobené. Predajca uvádza 515 000 km a že automat občas trhne – počítaj s opravou prevodovky. Je to SUV, ktoré Filip inak nechce."
+ },
+ "bazos-198901358": {
+  "generacia": "skoda-fabia-1",
+  "urcenie": "z inzerátu (Fabia 1.4 16V 74 kW) a podľa fotiek – Fabia I hatchback 5 dverí (tvar karosérie, svetlá, maska aj budíky 1. generácie)",
+  "poznamka": "74 kW pri 1.4 16V mala len Fabia I (kód AUB alebo BBZ, rozvody remeňom); Fabia II mala 1.4 16V so 63 kW. Rok v inzeráte nie je a z fotiek sa nedá isto povedať, či ide o auto pred faceliftom alebo po ňom (2004) – rok a kód motora over v TP. Predajca píše o pokazenom diferenciáli (prevodovka), chybe motora (EGR), hrdzi a dieravom výfuku, auto je nepojazdné."
+ },
+ "bazos-198896419": {
+  "generacia": "peugeot-207",
+  "urcenie": "z inzerátu (207 Outdoor, 1.4 70 kW, r. v. 2009) a podľa fotiek – 207 SW Outdoor (kombi) s predkom pred faceliftom",
+  "poznamka": "70 kW = 1.4 VTi 16V (95 k, kód EP3 / 8FS, rozvody reťazou). Rok 2009 s generáciou sedí; facelift prišiel v polovici 2009 a toto auto má ešte predok pred faceliftom. LPG BRC je dorobené – na VTi motory sa LPG neodporúča, sleduj spotrebu oleja a stav ventilov. Outdoor je kombi (SW), ktoré Filip inak nechce."
+ },
+ "bazos-198895622": {
+  "generacia": "chevrolet-cruze-j300",
+  "urcenie": "z inzerátu (Cruze, r. v. 2011, 1.6 91 kW) a podľa fotky – sedan pred faceliftom (ten prišiel 09/2012)",
+  "poznamka": "91 kW (124 k) = 1.6 16V F16D4 (rozvody remeňom, motor nemá hydraulické zdvíhadlá – vôľa ventilov sa nastavuje). Predajca píše o úniku chladiacej kvapaliny a dolievaní oleja (asi raz za 1500–2000 km). Pri F16D4 je známa netesnosť chladiča oleja, keď sa môže miešať olej s chladiacou kvapalinou – over to pred kúpou (pozri hladiny a emulziu). LPG je dorobené."
+ },
+ "bazos-198893973": {
+  "generacia": "citroen-xantia",
+  "urcenie": "z inzerátu (Xantia 2.0i 16V 97 kW, kód RFV) a podľa fotiek – liftback 5 dverí s nápisom 2.0i 16V",
+  "poznamka": "Rok v inzeráte nie je. Motor RFV (XU10J4R, rozvody remeňom) sa montoval od 1995, teda do X1 aj X2 (facelift na konci 1997) – z fotiek s istotou neurčím, ktorá fáza to je, rok over v TP. Predajca píše, že auto nemá Hydractive, len základnú hydropneumatiku. LPG nie je zapísané v TP."
+ },
+ "bazos-198889399": {
+  "generacia": "ford-focus-mk2",
+  "urcenie": "z inzerátu (Focus MK2, 2.0 benzín 107 kW) a podľa fotiek – kombi (Turnier) po facelifte: predok s veľkou spodnou maskou, nové zadné svetlá a budíky",
+  "poznamka": "107 kW (145 k) = 2.0 Duratec-HE (kód AODA alebo AODB, rozvody reťazou). Rok v inzeráte nie je – podľa vzhľadu je to auto po facelifte, presný rok over v TP. Na tachometri na fotke je asi 199 000 km. LPG je dorobené. Je to kombi, ktoré Filip inak nechce."
  }
 }

@@ -2572,5 +2572,449 @@
     "url": "https://auto-data.net/en/fiat-punto-iii-199-1.2-8v-69hp-start-stop-18110"
    }
   ]
+ },
+ {
+  "id": "ford-focus-mk2",
+  "vzor": "focus",
+  "nevzor": "c-?max|mk ?[134](?![0-9])|focus\\W+(i|iii|iv|1|3|4)(?![0-9a-z.,])",
+  "rok_od": 2004,
+  "rok_do": 2011,
+  "nazov": "Ford Focus II (Mk2)",
+  "generacia": "2. generácia (Mk2), 2004–2011 (pred faceliftom aj po ňom)",
+  "karoseria": "hatchback 3d / 5d / sedan / kombi (Turnier) / kabriolet",
+  "benzin": [
+   {
+    "motor": "1.4 Duratec 16V",
+    "kw": 59,
+    "ps": 80,
+    "kod": "ASDA / ASDB",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.6 Duratec 16V",
+    "kw": 74,
+    "ps": 100,
+    "kod": "HWDA / HWDB / SHDA / SHDB / SHDC",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.6 Duratec Ti-VCT 16V",
+    "kw": 85,
+    "ps": 115,
+    "kod": "HXDA / HXDB",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.8 Duratec-HE 16V",
+    "kw": 92,
+    "ps": 125,
+    "kod": "QQDB",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "2.0 Duratec-HE 16V",
+    "kw": 107,
+    "ps": 145,
+    "kod": "AODA / AODB",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "2.5 Duratec ST 20V turbo",
+    "kw": 166,
+    "ps": 225,
+    "kod": "HYDA",
+    "rozvody": "remeň",
+    "pozn": "Focus ST"
+   },
+   {
+    "motor": "2.5 RS 20V turbo",
+    "kw": 224,
+    "ps": 305,
+    "pozn": "Focus RS"
+   }
+  ],
+  "nafta": "1.6 TDCi (90 a 109 k), 1.8 TDCi (116 k), 2.0 TDCi (136 k)",
+  "podobne": "Platforma C1 – spoločná s Mazdou 3 (BK), Volvom S40 / V50 a Fordom C-Max. Motory 1.8 a 2.0 Duratec-HE sú od Mazdy (MZR), 2.0 AODA je aj v C-Maxe I; 1.6 HWDA je vo Volvách ako B4164S3.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Focus II Hatchback 2.0 Duratec 16V 145 k (AODA / AODB)",
+    "url": "https://www.auto-data.net/en/ford-focus-ii-hatchback-2.0-duratec-16v-145hp-7323"
+   },
+   {
+    "nazov": "auto-data.net – Focus Turnier II 1.8 16V 125 k (QQDB) a zoznam motorov",
+    "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.8-i-16v-125hp-7348"
+   },
+   {
+    "nazov": "auto-data.net – Focus Turnier II 1.6 Duratec 16V 100 k (HWDA…)",
+    "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.6-duratec-16v-100hp-7343"
+   },
+   {
+    "nazov": "auto-data.net – Focus Turnier II 1.6 Ti-VCT 115 k (HXDA / HXDB)",
+    "url": "https://www.auto-data.net/en/ford-focus-turnier-ii-1.6-duratec-ti-vct-16v-115hp-7345"
+   },
+   {
+    "nazov": "auto-data.net – Focus II ST 2.5 225 k (HYDA)",
+    "url": "https://www.auto-data.net/en/ford-focus-ii-hatchback-st-2.5-i-20v-225hp-7325"
+   },
+   {
+    "nazov": "mymotorlist.com – motor AODA (reťaz)",
+    "url": "https://mymotorlist.com/engines/ford/aoda/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor QQDB (reťaz)",
+    "url": "https://mymotorlist.com/engines/ford/duratec-he-1-8-l/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor ASDA (remeň)",
+    "url": "https://mymotorlist.com/engines/ford/asda/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor HWDA (remeň)",
+    "url": "https://mymotorlist.com/engines/ford/duratec-16v-sigma/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor HXDA (remeň)",
+    "url": "https://mymotorlist.com/engines/ford/hxda/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor HYDA (remeň)",
+    "url": "https://mymotorlist.com/engines/ford/hyda/"
+   }
+  ]
+ },
+ {
+  "id": "peugeot-207",
+  "vzor": "peugeot\\W*207|(?<![0-9])207(?![0-9])",
+  "rok_od": 2006,
+  "rok_do": 2012,
+  "nazov": "Peugeot 207",
+  "generacia": "2006–2012 (facelift v polovici 2009)",
+  "karoseria": "hatchback 3d / 5d / SW (kombi, aj SW Outdoor) / CC",
+  "benzin": [
+   {
+    "motor": "1.4 8V",
+    "kw": 54,
+    "ps": 75,
+    "kod": "TU3A (KFV)",
+    "rozvody": "remeň",
+    "pozn": "do 2009"
+   },
+   {
+    "motor": "1.4 8V",
+    "kw": 54,
+    "ps": 73,
+    "pozn": "po facelifte"
+   },
+   {
+    "motor": "1.4 16V",
+    "kw": 65,
+    "ps": 88,
+    "kod": "ET3J4 (KFU)",
+    "rozvody": "remeň",
+    "pozn": "do 2009"
+   },
+   {
+    "motor": "1.4 VTi 16V",
+    "kw": 70,
+    "ps": 95,
+    "kod": "EP3 (8FS)",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "1.6 16V",
+    "kw": 80,
+    "ps": 109,
+    "kod": "TU5JP4 (NFU)",
+    "rozvody": "remeň",
+    "pozn": "2006–2007"
+   },
+   {
+    "motor": "1.6 VTi 16V",
+    "kw": 88,
+    "ps": 120,
+    "kod": "EP6 (5FW)",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "1.6 THP 16V",
+    "kw": 110,
+    "ps": 150,
+    "kod": "EP6DT (5FX)",
+    "rozvody": "reťaz",
+    "pozn": "turbo"
+   },
+   {
+    "motor": "1.6 THP 16V",
+    "kw": 129,
+    "ps": 175,
+    "kod": "EP6DTS (5FY)",
+    "rozvody": "reťaz",
+    "pozn": "turbo, 207 RC"
+   }
+  ],
+  "nafta": "1.4 HDi (70 k), 1.6 HDi (90 a 110 k)",
+  "podobne": "Motory TU a ET3 sú rovnaké ako v Citroën C3 I a Peugeot 206 / 307; 1.4 VTi (EP3) a 1.6 VTi / THP (EP6) sú aj v Peugeot 308 I, 3008 a Citroën C4.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – 207 SW 1.4 VTi 95 k (8FS EP3, 2007–2009)",
+    "url": "https://www.auto-data.net/en/peugeot-207-sw-1.4-vti-95hp-34055"
+   },
+   {
+    "nazov": "auto-data.net – 207 1.4 75 k (KFV TU3A) a zoznam motorov",
+    "url": "https://www.auto-data.net/en/peugeot-207-1.4-i-75hp-5351"
+   },
+   {
+    "nazov": "auto-data.net – 207 1.4 16V (KFU ET3J4)",
+    "url": "https://auto-data.net/en/peugeot-207-1.4-i-16v-90hp-5352"
+   },
+   {
+    "nazov": "auto-data.net – 207 RC 1.6 (5FY EP6DTS)",
+    "url": "https://auto-data.net/en/peugeot-207-rc-1.6-174hp-33994"
+   },
+   {
+    "nazov": "auto-data.net – 207 SW facelift 2009 1.4 (73 k)",
+    "url": "https://www.auto-data.net/en/compare?carId1=17616"
+   },
+   {
+    "nazov": "ADAC Autokatalog – 207 95 VTi (70 kW, 8FS, reťaz); séria 06/06–06/09",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/207/1generation/219021/"
+   },
+   {
+    "nazov": "ADAC Autokatalog – 207 110 (80 kW, NFU, remeň, 06/06–08/07)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/207/1generation/205587/"
+   },
+   {
+    "nazov": "L'argus – 207 SW Premium Outdoor 1.4 VTi",
+    "url": "https://www.largus.fr/actualite-automobile/peugeot-207-sw-premium-outdoor-14-vti-135333.html"
+   }
+  ]
+ },
+ {
+  "id": "chevrolet-cruze-j300",
+  "vzor": "cruze",
+  "rok_od": 2009,
+  "rok_do": 2016,
+  "nazov": "Chevrolet Cruze (J300)",
+  "generacia": "1. generácia (J300), 2009–2016 (facelift 09/2012)",
+  "karoseria": "sedan / hatchback 5d / kombi (SW)",
+  "benzin": [
+   {
+    "motor": "1.6 16V",
+    "kw": 83,
+    "ps": 113,
+    "kod": "F16D4",
+    "rozvody": "remeň",
+    "pozn": "2009–2011"
+   },
+   {
+    "motor": "1.6 16V",
+    "kw": 91,
+    "ps": 124,
+    "kod": "F16D4",
+    "rozvody": "remeň",
+    "pozn": "od 2011"
+   },
+   {
+    "motor": "1.8 16V",
+    "kw": 104,
+    "ps": 141,
+    "kod": "F18D4",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.4 Turbo",
+    "kw": 103,
+    "ps": 140,
+    "kod": "A14NET",
+    "rozvody": "reťaz",
+    "pozn": "po facelifte"
+   }
+  ],
+  "nafta": "2.0 VCDi, 1.7 VCDi",
+  "podobne": "Platforma GM Delta II ako Opel Astra J; motor 1.8 F18D4 je aj v Chevrolet Orlando, 1.6 F16D4 aj v Chevrolet Aveo (T300); 1.4 Turbo A14NET je motor Opelu.",
+  "zdroje": [
+   {
+    "nazov": "ADAC Autokatalog – Cruze 1.6 LS (83 kW, F16D4, remeň, 05/09–01/11)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/217922/"
+   },
+   {
+    "nazov": "ADAC Autokatalog – Cruze SW 1.4T (103 kW, A14NET, reťaz, 09/12–08/14)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233562"
+   },
+   {
+    "nazov": "auto-data.net – Cruze Sedan 1.6 16V 124 k",
+    "url": "https://www.auto-data.net/en/chevrolet-cruze-sedan-1.6-16v-124hp-16937"
+   },
+   {
+    "nazov": "angurten.de – motory Cruze (1.6 83 kW, 1.8 104 kW)",
+    "url": "https://www.angurten.de/is/motoren/1198-Cruze/11051"
+   },
+   {
+    "nazov": "mymotorlist.com – motor F16D4 (113 a 124 k, remeň)",
+    "url": "https://mymotorlist.com/engines/chevrolet/f16d4/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor F18D4 (remeň)",
+    "url": "https://mymotorlist.com/engines/chevrolet/f18d4/"
+   }
+  ]
+ },
+ {
+  "id": "lexus-rx-xu30",
+  "vzor": "lexus\\W*rx|(?<![a-z0-9])rx ?(300|350|400 ?h)(?![0-9])",
+  "rok_od": 2003,
+  "rok_do": 2009,
+  "nazov": "Lexus RX (XU30)",
+  "generacia": "2. generácia (XU30), 2003–2009",
+  "karoseria": "SUV 5d",
+  "benzin": [
+   {
+    "motor": "RX 300 3.0 V6",
+    "kw": 150,
+    "ps": 204,
+    "kod": "1MZ-FE",
+    "rozvody": "remeň",
+    "pozn": "2003–2006"
+   },
+   {
+    "motor": "RX 350 3.5 V6",
+    "kw": 203,
+    "ps": 276,
+    "kod": "2GR-FE",
+    "rozvody": "reťaz",
+    "pozn": "od 2006"
+   },
+   {
+    "motor": "RX 400h 3.3 V6 hybrid",
+    "kw": 155,
+    "ps": 211,
+    "kod": "3MZ-FE",
+    "rozvody": "remeň",
+    "pozn": "hybrid, výkon celého systému 200 kW (272 k), 2005–2009"
+   }
+  ],
+  "nafta": "Naftu RX nemal.",
+  "podobne": "Motor 1MZ-FE je aj v Lexus ES 300 a Toyote Camry V6 (rovnaká rozvodová sada).",
+  "zdroje": [
+   {
+    "nazov": "ADAC Autokatalog – RX 300 (150 kW, remeň, 05/03–03/06; séria 05/03–05/09)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/995632"
+   },
+   {
+    "nazov": "ADAC Autokatalog – RX 350 (203 kW, 2GR-FE, reťaz, 03/06–05/09)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/206116"
+   },
+   {
+    "nazov": "ADAC Autokatalog – RX 400h (3MZ-FE 155 kW, systém 200 kW, remeň)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/202996"
+   },
+   {
+    "nazov": "auto-data.net – RX II 300 4WD 204 k (1MZ-FE)",
+    "url": "https://www.auto-data.net/en/lexus-rx-ii-300-4wd-204hp-5889"
+   },
+   {
+    "nazov": "Bunnings – rozvodová sada pre ES300 / RX300 / Camry (1MZ-FE)",
+    "url": "https://www.bunnings.com.au/timing-belt-kit-for-lexus-es300-rx300-toyota-avalon-camry-harrier-vienta-1mz-fe_p1069965"
+   }
+  ]
+ },
+ {
+  "id": "citroen-xantia",
+  "vzor": "xantia",
+  "rok_od": 1993,
+  "rok_do": 2001,
+  "nazov": "Citroën Xantia",
+  "generacia": "X1 (1993–1997) a X2 (facelift na konci 1997, modelový rok 1998–2001)",
+  "karoseria": "liftback 5d / Break (kombi)",
+  "benzin": [
+   {
+    "motor": "1.8i 8V",
+    "kw": 66,
+    "ps": 90,
+    "kod": "XU7JB (LFX)",
+    "pozn": "X2"
+   },
+   {
+    "motor": "1.8i 16V",
+    "kw": 81,
+    "ps": 110,
+    "kod": "XU7JP4 (LFY)",
+    "rozvody": "remeň",
+    "pozn": "od 1995"
+   },
+   {
+    "motor": "2.0i 8V",
+    "kw": 89,
+    "ps": 121,
+    "kod": "XU10J2C (RFX)",
+    "pozn": "v X2 len v roku 1998"
+   },
+   {
+    "motor": "2.0i 16V",
+    "kw": 97,
+    "ps": 132,
+    "kod": "XU10J4R (RFV)",
+    "rozvody": "remeň",
+    "pozn": "od 1995"
+   },
+   {
+    "motor": "2.0 Turbo CT",
+    "kw": 110,
+    "ps": 150,
+    "kod": "XU10J2TE (RGX)",
+    "pozn": "turbo"
+   },
+   {
+    "motor": "3.0 V6 24V",
+    "kw": 140,
+    "ps": 190,
+    "kod": "ES9J4 (XFZ)",
+    "pozn": "X2"
+   }
+  ],
+  "nafta": "1.9 D / 1.9 TD, 2.1 TD, 2.0 HDi (od 1998)",
+  "podobne": "Motory XU7JP4 a XU10J4R sú aj v Peugeot 306 / 406 a Citroën Xsara. Benzínov z X1 pred faceliftom je v zozname len časť (overené sú hlavne motory X2).",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Xantia (X2) 2.0i 16V 132 k (RFV XU10J4R, 1998–2001)",
+    "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-i-16v-132hp-14945"
+   },
+   {
+    "nazov": "auto-data.net – Xantia (X2) 1.8i 16V 110 k (LFY XU7JP4)",
+    "url": "https://www.auto-data.net/en/citroen-xantia-x2-1.8-i-16v-110hp-14940"
+   },
+   {
+    "nazov": "auto-data.net – Xantia (X2) 1.8i 90 k (LFX XU7JB)",
+    "url": "https://www.auto-data.net/en/citroen-xantia-x2-1.8-i-90hp-14939"
+   },
+   {
+    "nazov": "auto-data.net – Xantia (X2) 2.0i 121 k (RFX XU10J2C)",
+    "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-i-121hp-14944"
+   },
+   {
+    "nazov": "auto-data.net – Xantia (X2) 2.0 Turbo CT (RGX XU10J2TE)",
+    "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-turbo-ct-147hp-14946"
+   },
+   {
+    "nazov": "auto-data.net – Xantia (X2) 3.0 V6 190 k (XFZ ES9J4)",
+    "url": "https://www.auto-data.net/en/citroen-xantia-x2-3.0-v6-s-190hp-14948"
+   },
+   {
+    "nazov": "autohled.cz – Xantia 1. facelift: 1.8 66 kW, 1.8 16V 81 kW, 2.0 16V 97 kW, 3.0 V6 140 kW",
+    "url": "https://www.autohled.cz/wiki/citroen/xantia/1generation-facelift-1998/"
+   },
+   {
+    "nazov": "cararac.com – Xantia hatchback 1998–2001 (2.0 Turbo 110 kW)",
+    "url": "https://cararac.com/spec/citroen/xantia/hatchback-1998/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor XU10J4R (remeň, Xantia 1995–2000)",
+    "url": "https://mymotorlist.com/engines/peugeot/xu10j4r/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor XU7JP4 (remeň)",
+    "url": "https://mymotorlist.com/engines/peugeot/xu7jp4/"
+   }
+  ]
  }
 ]

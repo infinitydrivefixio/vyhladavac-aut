@@ -627,15 +627,47 @@
   "model": "Chevrolet Lacetti / Cruze, Daewoo Nubira",
   "vyhody": [
    "Veľké auto za málo peňazí",
-   "LPG veľmi časté"
+   "LPG veľmi časté",
+   "Cruze: priestranný interiér (rázvor 2,7 m), bohatá výbava a nízka cena",
+   "Cruze: všetky atmosférické benzíny (1.6 a 1.8) majú rozvody remeňom – lacná a známa výmena"
   ],
   "nevyhody": [
    "Cruze 1.6/1.8: termostat a únik chladiacej kvapaliny",
-   "Lacetti: slabšia kvalita"
+   "Lacetti: slabšia kvalita",
+   "Cruze 1.6: do 3000 ot./min je ospalý, hlučný a spotreba vyššia, než by sa čakalo (test auto.cz: 6,7 l pri 100 km/h, 8,3 l pri 130 km/h)",
+   "Cruze: tvrdé plasty, horšie tlmenie krátkych nerovností a hluk pri diaľničnej rýchlosti",
+   "Cruze sedan: kufor 450 l s nešikovným otváraním veka"
   ],
   "diely": "Lacetti = Daewoo Nubira III; Cruze zdieľa platformu s Opel Astra J.",
-  "fora": "Cruze 1.8 + LPG sa bežne používa v taxi – odolné, ak sa servisuje.",
-  "lpg": "Veľmi vhodné."
+  "fora": "Cruze 1.8 + LPG sa bežne používa v taxi – odolné, ak sa servisuje. Auto Express pri ojazdenom Cruze odporúča radšej 1.8 než 1.6, oba benzíny sú však pomalé a hlučnejšie (len 5-st. prevodovka); celkovo ho hodnotí ako lacný a odolný.",
+  "lpg": "Veľmi vhodné. Pri Cruze 1.6 / 1.8 bez hydraulických zdvíhadiel treba s LPG pravidelne kontrolovať a nastavovať vôľu ventilov.",
+  "poruchy": [
+   "Cruze 1.6 F16D4: variátor (fázovač) vačkového hriadeľa – najznámejšia porucha, prvé kusy menili v záruke",
+   "Cruze 1.6 F16D4: netesný chladič oleja – olej sa môže dostať do chladiacej kvapaliny alebo naopak",
+   "Cruze 1.6 / 1.8: elektronický termostat, zapaľovací modul, riadiaca jednotka; pri 1.8 aj elektronická škrtiaca klapka",
+   "Cruze 1.6: roztrhnutá membrána ventilu odvetrania (PCV) a úniky oleja cez tesnenia; 1.8: úniky z veka ventilov a tesnenia výmenníka",
+   "Cruze 1.8 F18D4: rachot ako od dieselu = elektromagnetické ventily variátora vačiek",
+   "Cruze 1.6 / 1.8: chýbajú hydraulické zdvíhadlá – vôľu ventilov treba nastavovať (pri 1.8 asi každých 100 000 km); pretrhnutý remeň ohne ventily"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – TEST Chevrolet Cruze 1,6 (83 kW) – Cruze Control",
+    "url": "https://www.auto.cz/test-chevrolet-cruze-1-6-83-kw-cruze-control-2043"
+   },
+   {
+    "nazov": "mymotorlist.com – motor F16D4 (poruchy)",
+    "url": "https://mymotorlist.com/engines/chevrolet/f16d4/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor F18D4 (poruchy)",
+    "url": "https://mymotorlist.com/engines/chevrolet/f18d4/"
+   },
+   {
+    "nazov": "Auto Express – Chevrolet Cruze used buyer's guide",
+    "url": "https://www.autoexpress.co.uk/chevrolet/cruze/84886/chevrolet-cruze-used-buyers-guide"
+   }
+  ],
+  "aktualizovane": "2026-12-29"
  },
  {
   "vzor": "spark|matiz",
@@ -688,15 +720,49 @@
   "model": "Ford Focus",
   "vyhody": [
    "Výborne sa jazdí",
-   "Diely lacné"
+   "Diely lacné",
+   "Focus II: veľmi dobrý podvozok a riadenie, priestranný interiér a veľký kufor",
+   "Focus II: karoséria už takmer nehrdzavie (Mk1 hrdzavel), diely a servis sú lacné",
+   "1.8 a 2.0 Duratec-HE (od Mazdy) majú rozvody reťazou; 2.0 má príjemnú dynamiku pri rozumnej spotrebe"
   ],
   "nevyhody": [
    "Korózia pri Mk1",
-   "1.8/2.0 vyššia spotreba"
+   "1.8/2.0 vyššia spotreba",
+   "Focus II: tvrdé plasty, opotrebované čalúnenie a poťah volantu pri najazdených kusoch",
+   "Veľa áut zo služobných flotíl s vysokým nájazdom",
+   "1.4 (59 kW) stačí do mesta, na diaľnici je slabý"
   ],
   "diely": "Focus Mk2 = Mazda 3 (BK) = Volvo S40 (platforma C1).",
-  "fora": "Mk2 1.8 Duratec + LPG je obľúbené spojenie.",
-  "lpg": "1.8/2.0 Duratec vhodné."
+  "fora": "Mk2 1.8 Duratec + LPG je obľúbené spojenie. Auto.cz (Ojetý Ford Focus II) z benzínov odporúča 2.0 alebo 1.8 od Mazdy so servisnou históriou, do mesta stačí 1.4; verziám 1.8 FFV (na E85) sa radšej vyhnúť. Pri obhliadke dôkladne preskúšať elektroniku, podvozok a brzdy.",
+  "lpg": "1.8/2.0 Duratec vhodné. Pozor: Auto Świat upozorňuje, že benzínové motory Focusu II LPG znášajú zle (problémy s riadiacou jednotkou). Duratec-HE nemá hydraulické zdvíhadlá – pri LPG kontrolovať vôľu ventilov.",
+  "poruchy": [
+   "1.8 / 2.0 Duratec-HE: vírivé klapky v sacom potrubí sa zasekávajú alebo odlomia – pri odtrhnutí hrozí poškodenie ventilov a piestov",
+   "1.8 / 2.0: spotreba oleja (zapečené piestne krúžky), pri zanedbanej výmene oleja opotrebované vačky; reťaz a variátor vačky okolo 200–250 tis. km",
+   "1.8 / 2.0: palivové čerpadlo s regulátorom tlaku, netesné zadné tesnenie kľukového hriadeľa, praskajúce hadice odvetrania kľukovej skrine",
+   "1.4: voda z hadičiek ostrekovačov steká na sviečky; po 250 tis. km môže rásť spotreba oleja",
+   "Elektrika Focusu II: centrálne zamykanie, rádio, palubný počítač, budíky; zbernica CAN citlivá na vlhkosť a zle zapojené doplnky",
+   "Podvozok: predné tlmiče, ložiská kolies, guľové čapy; zadná viacprvková náprava je drahšia na opravu – kontroluj geometriu",
+   "Zámok kapoty ovládaný kľúčom sa môže zaseknúť; vlhkosť vo svetlometoch"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Ojetý Ford Focus II (2004–2011): Rozumná volba",
+    "url": "https://www.auto.cz/ojety-ford-focus-ii-2004-2011-rozumna-volba-88704"
+   },
+   {
+    "nazov": "auto.cz – Ojetý Ford Focus 2. generace: Více dieselů i kvality",
+    "url": "https://www.auto.cz/ojety-ford-focus-2-generace-vice-dieselu-i-kvality-96400"
+   },
+   {
+    "nazov": "auto-swiat.pl – Ford Focus II: opinie",
+    "url": "https://www.auto-swiat.pl/uzywane/ford-focus-ii-zignoruj-go-a-bedziesz-zalowac-opinie/hr18c2q"
+   },
+   {
+    "nazov": "mymotorlist.com – motor AODA (2.0)",
+    "url": "https://mymotorlist.com/engines/ford/aoda/"
+   }
+  ],
+  "aktualizovane": "2026-12-29"
  },
  {
   "vzor": "mondeo",
@@ -1884,5 +1950,80 @@
    }
   ],
   "aktualizovane": "2026-12-27"
+ },
+ {
+  "vzor": "xantia",
+  "model": "Citroën Xantia",
+  "vyhody": [
+   "Veľmi pohodlná vďaka hydropneumatickému pruženiu, ktoré drží svetlú výšku bez ohľadu na náklad",
+   "Priestranný interiér a veľký, dobre prístupný kufor",
+   "V nemeckom TÜV Reporte 2003 vyšla ako najspoľahlivejšie francúzske auto"
+  ],
+  "nevyhody": [
+   "Hydraulika potrebuje servis, ktorý jej rozumie – kvapalina LHM je drahá a treba ju kontrolovať a meniť",
+   "Vysokotlakové čerpadlo napája aj brzdy a riadenie – keď odíde, auto je nepojazdné",
+   "Opravy po nehode sú náročné (presné vedenie vysokotlakových trubiek)",
+   "Staré auto – počítaj s opotrebením všetkého (gumy, hadice, elektrika)",
+   "Slabé hodnotenie v Euro NCAP (1997), horší výhľad dozadu"
+  ],
+  "poruchy": [
+   "Elektrika: batéria, alternátor (hlavne prvé roky výroby), imobilizér, nepresný palivomer, stierače a ostrekovače, relé palivového čerpadla",
+   "Úniky oleja, hrdzavý výfuk, pri ročníkoch 1993–1995 netesné hadice chladenia a kúrenia",
+   "Rozvodový remeň: pri ročníku 1996 praskal – over, kedy sa menil; pri 2.0 16V (XU10J4R) môže prasknúť aj pred 120 000 km",
+   "2.0 16V (XU10J4R): lacný olej ničí hydraulické zdvíhadlá, nestabilný voľnobeh (regulátor voľnobehu), praská plastové sacie potrubie, mierna spotreba oleja",
+   "Hydraulické gule pruženia časom strácajú tlak a auto stvrdne – sú drahšie, ale vymeniteľné"
+  ],
+  "diely": "Motory 1.8 16V (XU7JP4) a 2.0 16V (XU10J4R) sú rovnaké ako v Peugeot 306 / 406 a Citroën Xsara – motorové diely sú dostupné; hydraulika je špecifická pre Citroën.",
+  "fora": "Auto.cz (Citroën Xantia – komfort, krása, kvalita) píše, že hydropneumatika nie je taká poruchová, ako má povesť, ak je udržiavaná. Auto Świat chváli komfort a priestor, ale zdôrazňuje pravidelný servis hydrauliky; ako najlepší motor odporúča diesel. Facelift (koniec 1997) priniesol novú masku, nárazníky a prístrojovú dosku.",
+  "lpg": "Zdroje sa LPG pri Xantii nevenujú. Pri 2.0 16V pozor na hydraulické zdvíhadlá a kvalitný olej; LPG musí byť zapísané v TP.",
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Citroën Xantia: komfort, krása, kvalita",
+    "url": "https://www.auto.cz/citroen-xantia-komfort-krasa-kvalita-802"
+   },
+   {
+    "nazov": "auto-swiat.pl – Citroën Xantia: zawieszenie, komfort, serwis",
+    "url": "https://www.auto-swiat.pl/uzywane/citroen-xantia-zawieszenie-komfort-serwis-ile-pali-citroen-xantia/6xxns78"
+   },
+   {
+    "nazov": "mymotorlist.com – motor XU10J4R (poruchy)",
+    "url": "https://mymotorlist.com/engines/peugeot/xu10j4r/"
+   }
+  ],
+  "aktualizovane": "2026-12-29"
+ },
+ {
+  "vzor": "lexus\\W*rx|(?<![a-z0-9])rx ?(300|350|400 ?h)(?![0-9])",
+  "model": "Lexus RX (XU30)",
+  "vyhody": [
+   "Motor 3.0 V6 aj automat sú podľa čitateľov Auto Bildu veľmi odolné – autá prešli 150 000 km bez väčších porúch",
+   "Tichý a pohodlný, bohatá výbava (ESP, automatická klíma, tempomat)",
+   "Veľký a variabilný interiér, posuvná deliteľná zadná lavica"
+  ],
+  "nevyhody": [
+   "Vysoká spotreba – test auto.cz namerial 14,6 l/100 km, Auto Bild uvádza 12–13 l",
+   "Drahé opravy motora a výfuku (aj keď sa kazia zriedka)",
+   "Malá svetlá výška (175 mm) a brodivosť – do terénu sa nehodí",
+   "Zlý výhľad dozadu pri cúvaní"
+  ],
+  "poruchy": [
+   "Predné brzdové kotúče sa opotrebujú rýchlo (asi 30–80 tis. km)",
+   "Po jazde v teréne: poškodený spodok a utrhnutý výfuk; voda v diferenciáloch a prevodovke – vytie alebo hučanie pohonu je varovanie",
+   "RX 300: rozvody remeňom – pýtaj sa na poslednú výmenu"
+  ],
+  "diely": "Motor 1MZ-FE (RX 300) je aj v Lexus ES 300 a Toyote Camry V6 – rozvodová sada je spoločná.",
+  "fora": "Auto Bild (ojazdený RX 300) nenašiel systematické slabiny a hodnotí ho ako veľmi spoľahlivý; pri kúpe skontrolovať spodok, výfuk a zvuky pohonu. Auto.cz v teste RX 300 (2003) chváli tichý chod a jemný 5-st. automat, slabinou je spotreba.",
+  "lpg": "Zdroje sa LPG pri RX nevenujú – pri dorobenom LPG pýtaj doklady o montáži a zápis v TP.",
+  "zdroje": [
+   {
+    "nazov": "autobild.de – Lexus RX 300 im Gebrauchtwagen-Test",
+    "url": "https://www.autobild.de/artikel/lexus-rx-300-im-gebrauchtwagen-test-57307.html"
+   },
+   {
+    "nazov": "auto.cz – TEST Lexus RX 300 – Jezděte lexusně (11/2003)",
+    "url": "https://www.auto.cz/lexus-rx-300-jezdete-lexusne-11-2003-353"
+   }
+  ],
+  "aktualizovane": "2026-12-29"
  }
 ]
