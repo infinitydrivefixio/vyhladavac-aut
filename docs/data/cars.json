@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-30T21:38:12+00:00",
+ "aktualizovane": "2026-12-30T23:51:53+00:00",
  "auta": [
   {
    "id": "bazos-198960365",
@@ -224,8 +224,7 @@
     "foto/bazos-198960365/07.jpg"
    ],
    "nahlad": "foto/bazos-198960365/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198960365/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198953244",
@@ -272,8 +271,120 @@
    "model_kluc": "subaru outback",
    "km_od_ba": 150,
    "farba": "zelena",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Subaru Outback III (BP, 2003–2009)",
+    "vyhody": [
+     "Stály pohon 4x4 a vyššia svetlá výška (asi 20 cm) – istý na snehu a poľnej ceste",
+     "Manuál má redukciu (Dual-Range) – ľahký terén, ťahanie prívesu",
+     "Kvalitný interiér, dobrá bezpečnosť a výbava už v základe",
+     "2.5i jazdí na LPG bez výrazného rozdielu oproti benzínu (testy auto.cz a novinky.cz z 2007)"
+    ],
+    "nevyhody": [
+     "Vyššia spotreba – 2.5i okolo 9–10 l/100 km benzínu, v meste viac; na LPG asi 11 l",
+     "Rozvodový remeň je dlhý s viacerými napínačmi – výmena drahšia ako pri bežných autách",
+     "Opravy a diely drahšie, potrebný servis, ktorý Subaru pozná",
+     "Malý kufor (459 l) a pri LPG sa nádrž dáva namiesto rezervy",
+     "Menej miesta vzadu; 2.5i nemá stabilizačný systém ESP"
+    ],
+    "poruchy": [
+     "Tesnenie pod hlavou pri 2.5 – pri vyššom nájazde presakuje chladiaca kvapalina alebo olej; oprava je drahá (obe strany boxera)",
+     "Spojka a dvojhmotový zotrvačník pri manuáli, hlavne po ťahaní prívesu",
+     "Hrdza – lem strechy a strešného okna, okolo predného skla, prahy, podlaha, brzdové trubky vzadu",
+     "Ložiská kolies (hučanie s rýchlosťou), roztrhnuté manžety poloosí",
+     "Vynechávanie valcov – sviečky, káble, olej v jamkách sviečok; katalyzátor a hrkajúce kryty výfuku"
+    ],
+    "diely": "Mechanika je zhodná so Subaru Legacy IV (BL/BP). Pri výmene rozvodov sa oplatí meniť aj vodné čerpadlo. Nerovnako ojazdené pneumatiky na prednej a zadnej náprave škodia pohonu 4x4 – meniť všetky štyri naraz.",
+    "fora": "Recenzenti a predajcovia ojazdených áut (Parkers, carsales, autonavigator.hu) hovoria to isté: motor 2.5 je jednoduchý a vydrží, ak sa robí servis, ale pri kúpe treba skontrolovať tesnenie pod hlavou (strata kvapaliny, prehrievanie), spojku a hlavne hrdzu na spodku. Slovenské a české fóra o tejto generácii veľa nepíšu, autohled.cz zatiaľ nemá ku generácii BP špecifické údaje o poruchách.",
+    "lpg": "2.5i sa v Česku predával aj s LPG od importéra (Vialle, nádrž 61 l namiesto rezervy). V testoch auto.cz a novinky.cz (2007) je jazda na plyn takmer rovnaká, len pri rozjazde treba pridať viac plynu. Životnosť ventilov pri LPG sa v týchto zdrojoch nespomína – pri kúpe sa pýtaj na servis LPG a kontrolu ventilov.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Subaru Outback 2.5i LPG (test 2007)",
+      "url": "https://www.auto.cz/subaru-outback-2-5i-lpg-1565"
+     },
+     {
+      "nazov": "novinky.cz – Test Subaru Outback 2.5i LPG",
+      "url": "https://www.novinky.cz/clanek/auto-automoto-testy-test-subaru-outback-2-5i-lpg-nekolik-velkych-plus-40165259"
+     },
+     {
+      "nazov": "autonavigator.hu – kúpny poradca Subaru Outback (2003–2009)",
+      "url": "https://www.autonavigator.hu/vt/subaru/outback/"
+     },
+     {
+      "nazov": "Parkers – Subaru Outback 2003–2009 used review (hrdza, spojka)",
+      "url": "https://parkers.co.uk/subaru/outback/estate-2003/used-review"
+     },
+     {
+      "nazov": "carsales.com.au – Buying used Subaru Outback 2003–2009",
+      "url": "https://www.carsales.com.au/editorial/details/buying-used-subaru-outback-2003-2009-32222"
+     },
+     {
+      "nazov": "samarins.com – Subaru Outback 2005–2009: problémy a spoľahlivosť",
+      "url": "https://www.samarins.com/reviews/outback_05.html"
+     },
+     {
+      "nazov": "auto-swiat.pl – Legacy/Outback 2.5 predchádzajúcej generácie: nerovnaké pneumatiky škodia viskóznej spojke 4x4",
+      "url": "https://www.auto-swiat.pl/uzywane/subaru-legacy-outback-25-bez-problemow-ale-drogo/17zffc9"
+     }
+    ],
+    "aktualizovane": "2026-12-31"
+   },
+   "vseobecne": {
+    "id": "subaru-outback-bp",
+    "nazov": "Subaru Outback III (BP) pred faceliftom",
+    "generacia": "3. generácia (BP), v Európe 09/2003 – 09/2006 (potom facelift, výroba do 2009)",
+    "karoseria": "zvýšené kombi 5d, stály pohon 4x4",
+    "benzin": [
+     {
+      "motor": "2.5i 16V boxer",
+      "kw": 121,
+      "ps": 165,
+      "kod": "EJ253",
+      "rozvody": "remeň",
+      "pozn": "manuál 5-st. s redukciou (Dual-Range) alebo automat; niektoré katalógy dielov uvádzajú kód EJ252 – over na štítku motora",
+      "tento": true
+     },
+     {
+      "motor": "3.0R 24V boxer (6-valec)",
+      "kw": 180,
+      "ps": 245,
+      "kod": "EZ30",
+      "rozvody": "reťaz",
+      "pozn": "len automat"
+     }
+    ],
+    "nafta": "v tejto verzii nebola – 2.0D boxer (110 kW) prišiel až po facelifte (cenník 2008)",
+    "podobne": "Technicky je to zvýšený Subaru Legacy IV (BL sedan / BP kombi) – motory, prevodovky, pohon 4x4 a väčšina mechanických dielov sú rovnaké. Po facelifte (od 09/2006) má 2.5i 127 kW (173 k).",
+    "zdroje": [
+     {
+      "nazov": "Subaru Deutschland – cenník a technické údaje Outback MJ2005 (2.5i 121 kW, 3.0R 180 kW)",
+      "url": "https://subaru.de/hubfs/Service%20und%20Zubeh%C3%B6r/Prospektarchiv/Outback/OUTBACK_MJ2005_PTA.pdf?hsLang=de"
+     },
+     {
+      "nazov": "Subaru Deutschland – cenník Outback MJ2006 (2.5i 121 kW manuál/automat, 3.0R automat)",
+      "url": "https://subaru.de/hubfs/Service%20und%20Zubeh%C3%B6r/Prospektarchiv/Outback/OUTBACK_MJ2006_PTA.pdf?hsLang=de"
+     },
+     {
+      "nazov": "Subaru Deutschland – cenník Outback MJ2009 (2.0D 110 kW, 2.5i 127 kW, 3.0R)",
+      "url": "https://subaru.de/hubfs/Service%20und%20Zubeh%C3%B6r/Prospektarchiv/Outback/OUTBACK_MJ2009_PTA.pdf?hsLang=de"
+     },
+     {
+      "nazov": "auto-data.net – Outback III (BL,BP) 2.5i 165 k AWD, motor EJ253",
+      "url": "https://www.auto-data.net/en/subaru-outback-iii-bl-bp-2.5i-165hp-awd-16144"
+     },
+     {
+      "nazov": "autopartspro.co.uk – Outback BP 2.5 AWD 121 kW EJ253 (od 11/2003), sady rozvodového remeňa",
+      "url": "https://www.autopartspro.co.uk/subaru-carparts/outback-bl-bp/17658/10553/water-pump-timing-belt-kit"
+     },
+     {
+      "nazov": "ADAC Autokatalog – Outback 3.0R (09/03–09/06): 180 kW, EZ30, rozvodová reťaz",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii/997041/"
+     }
+    ],
+    "motor": "2.5i 16V boxer – 121 kW (≈ 165 k), kód EJ253",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Outback, rok 2005, 2.5 121 kW, 5-st. manuál s redukciou) a fotiek – kombi pred faceliftom: maska s vodorovnými rebrami a oválnym logom, strieborné spodné plasty, nápis OUTBACK na piatych dverách",
+    "poznamka": "Rok 2005 aj výkon 121 kW sedia s verziou pred faceliftom (do 09/2006). Kód motora je podľa katalógov EJ253, niektoré uvádzajú EJ252 – over na štítku alebo v TP. Pri 424 000 km over, kedy bol menený rozvodový remeň. Pozor: je to kombi s pohonom 4x4 – takéto typy Filip v nastaveniach nechce."
+   },
    "vyhody_inzerat": [
     "Platná STK (04/2028)"
    ],
@@ -401,7 +512,73 @@
     ],
     "aktualizovane": "2026-12-20"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "hyundai-i30-fd-fl",
+    "nazov": "Hyundai i30 (FD) po facelifte",
+    "generacia": "1. generácia (FD, kombi i30 cw), facelift 2010, výroba do 2012",
+    "karoseria": "hatchback 5d, kombi (i30 cw)",
+    "benzin": [
+     {
+      "motor": "1.4 CVVT",
+      "kw": 80,
+      "ps": 109,
+      "kod": "G4FA",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 CVVT",
+      "kw": 93,
+      "ps": 126,
+      "kod": "G4FC",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "2.0 CVVT",
+      "kw": 105,
+      "ps": 143,
+      "kod": "G4GC",
+      "rozvody": "remeň",
+      "pozn": "podľa autohled.cz len vo výbave Style; auto-data ho pri i30 cw po facelifte neuvádza – zriedkavý"
+     }
+    ],
+    "nafta": "1.6 CRDi (66 a 85 kW), 2.0 CRDi (103 kW)",
+    "podobne": "Kia cee'd (ED) – rovnaká platforma a motory. Motory 1.4 G4FA a 1.6 G4FC sú aj v Hyundai i20 (PB) a ix20 / Kia Venga.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Hyundai i30 I CW (facelift 2010) 1.4 109 k, motor G4FA",
+      "url": "https://auto-data.net/en/hyundai-i30-i-cw-facelift-2010-1.4-109hp-31800"
+     },
+     {
+      "nazov": "auto-data.net – Hyundai i30 I CW (facelift 2010) 1.6 126 k, motor G4FC",
+      "url": "https://www.auto-data.net/en/compare?carId1=31801"
+     },
+     {
+      "nazov": "autohled.cz – Hyundai i30 1. generácia facelift (motory a výkony v kW)",
+      "url": "https://www.autohled.cz/wiki/hyundai/i30/1generation-facelift-2010/"
+     },
+     {
+      "nazov": "cars-data.com – i30 CW Facelift 2010 1.6i CVVT 93 kW",
+      "url": "https://cars-data.com/cs/hyundai/i30/2010-wagon/cw-1-6i-cvvt-blue-i-motion-58460--58460"
+     },
+     {
+      "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC: rozvodová reťaz, i30 FD)",
+      "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
+     },
+     {
+      "nazov": "mymotorlist.com – motor G4FA (reťaz, bez hydraulických zdvíhadiel)",
+      "url": "https://mymotorlist.com/engines/hyundai/g4fa/"
+     },
+     {
+      "nazov": "autopartspro.co.uk – i30 (FD) 2.0 105 kW G4GC, sada rozvodového remeňa",
+      "url": "https://www.autopartspro.co.uk/hyundai-carparts/i30-fd/23435/10505/timing-belt-set"
+     }
+    ],
+    "motor": "1.4 CVVT – 80 kW (≈ 109 k), kód G4FA",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (i30 CW, rok 2011, 1.4 80 kW) a fotiek – kombi i30 cw (nápis na piatych dverách) po facelifte 2010: nová maska s chrómovou lištou a väčší spodný otvor v nárazníku",
+    "poznamka": "1.4 80 kW zodpovedá motoru 1.4 CVVT G4FA (rozvodová reťaz). Nájazd je v inzeráte len „196xx km“ – presnú hodnotu over. Pozor: je to kombi – tento typ Filip v nastaveniach nechce (filter „CW“ nezachytil)."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
     "STK treba urobiť",
@@ -3733,7 +3910,7 @@
     "https://www.bazos.sk/img/7/766/198835766.jpg?t=1798283458",
     "https://www.bazos.sk/img/8/766/198835766.jpg?t=1798283458"
    ],
-   "datum": "30.12.2026",
+   "datum": "31.12.2026",
    "top": true,
    "kategoria": "bmw",
    "popis": "Zdravím, predám e90 320i 110kw ročník 2006\nStk platí do 12/2027\nNájazd 430xxx\nV aute je aj lpg\nAuto funguje, no začalo mať problémy s motorom, ktoré rád zodpoviem v telefóne. Pravdepodobne ho bude treba vymeniť/repasovať\nKaroséria je veľmi zachovalá na svoj vek , jediné chyby sú odfotené na fotkách (prasklina na zadnom svetle, prasklina od kytu, kapota od kamienkov)\nMá nové brzdy,alternátor,sviečky,cievky,vstreky,chladič,termostat,tyčky stabilizátora, solenoidy , palivové čerpadlá atď.\nPri vážnom záujme sa vieme dohodnúť na cene",
@@ -3993,7 +4170,7 @@
     "https://www.bazos.sk/img/3/417/198312417.jpg?t=1798225981",
     "https://www.bazos.sk/img/4/417/198312417.jpg?t=1798225981"
    ],
-   "datum": "30.12.2026",
+   "datum": "31.12.2026",
    "top": true,
    "kategoria": "mazda",
    "popis": "Predám mazdu 4x4 manual nájazd 317000 km má aj LPG nádrž na LPG plátna ešte 8 rokov na LPG trhá, stk ek 8.2028 nové zimné gumy.",
@@ -5755,7 +5932,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "30.12.2026",
+   "datum": "31.12.2026",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -8191,8 +8368,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 55,
-  "stiahnute_stranky": 20,
+  "trvanie_s": 42,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -8204,7 +8381,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 16,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -8230,18 +8407,16 @@
    "mimo Slovenska": 17,
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
-   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 5,
    "nechcený model (fabia combi)": 5,
+   "nechcený model (renault)": 5,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
-   "nechcený model (dacia)": 3,
+   "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -8254,7 +8429,8 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1
+   "nechcený model (altea)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -9410,62 +9586,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
-    "cena": 2000,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
-    "dovod": "nechcený model (dacia)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 309,
     "miesto": "BA kraj",
@@ -9540,14 +9660,15 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 1,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
-   "Letné 18\" pneu na Volvo EX30",
-   "Subaru Outback"
+   "Letné 18\" pneu na Volvo EX30"
   ]
  }
 }
