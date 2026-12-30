@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-29T21:54:25+00:00",
+ "aktualizovane": "2026-12-30T00:13:21+00:00",
  "auta": [
   {
    "id": "bazos-198930892",
@@ -748,7 +748,7 @@
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-29T10:35:01+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198916177/01.jpg",
     "foto/bazos-198916177/02.jpg"
@@ -3192,7 +3192,7 @@
     "https://www.bazos.sk/img/7/766/198835766.jpg?t=1798283458",
     "https://www.bazos.sk/img/8/766/198835766.jpg?t=1798283458"
    ],
-   "datum": "29.12.2026",
+   "datum": "30.12.2026",
    "top": true,
    "kategoria": "bmw",
    "popis": "Zdravím, predám e90 320i 110kw ročník 2006\nStk platí do 12/2027\nNájazd 430xxx\nV aute je aj lpg\nAuto funguje, no začalo mať problémy s motorom, ktoré rád zodpoviem v telefóne. Pravdepodobne ho bude treba vymeniť/repasovať\nKaroséria je veľmi zachovalá na svoj vek , jediné chyby sú odfotené na fotkách (prasklina na zadnom svetle, prasklina od kytu, kapota od kamienkov)\nMá nové brzdy,alternátor,sviečky,cievky,vstreky,chladič,termostat,tyčky stabilizátora, solenoidy , palivové čerpadlá atď.\nPri vážnom záujme sa vieme dohodnúť na cene",
@@ -3452,7 +3452,7 @@
     "https://www.bazos.sk/img/3/417/198312417.jpg?t=1798225981",
     "https://www.bazos.sk/img/4/417/198312417.jpg?t=1798225981"
    ],
-   "datum": "29.12.2026",
+   "datum": "30.12.2026",
    "top": true,
    "kategoria": "mazda",
    "popis": "Predám mazdu 4x4 manual nájazd 317000 km má aj LPG nádrž na LPG plátna ešte 8 rokov na LPG trhá, stk ek 8.2028 nové zimné gumy.",
@@ -4150,7 +4150,7 @@
    "fotky": [
     "https://www.bazos.sk/obrazky/empty.gif"
    ],
-   "datum": "29.12.2026",
+   "datum": "30.12.2026",
    "top": true,
    "kategoria": "skoda",
    "popis": "Predám Škodu Roomster Scout, rocník 2009, stk a ek platné do 7/2027, najazdené 260 000 km, po ciastocnej GO motora, komplet nové brzdy, tlmice, pruziny, katalizator\nAuto momentálne nepojazdne, treba spravit rozvody",
@@ -5961,7 +5961,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "29.12.2026",
+   "datum": "30.12.2026",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -8236,7 +8236,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
+  "trvanie_s": 37,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -8280,8 +8280,8 @@
    "nechcený model (fabia combi)": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
+   "nechcený model (passat)": 3,
    "cena je len záloha/splátka": 3,
-   "nechcený model (passat)": 2,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
@@ -9131,6 +9131,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198616986/turbo-johndeere-s200-hybrid.php",
     "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Predám passat b5,5 4motion 1.9tdi 96kw",
+    "cena": 1300,
+    "miesto": "Stará Ľubovňa",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198602607/predam-passat-b55-4motion-19tdi-96kw.php",
+    "dovod": "nechcený model (passat)"
    },
    {
     "nazov": "Letná sada VW Loen 5x112 R20 VW ID.4 a ID.5 Dvojrozmer",
