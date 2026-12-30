@@ -2025,5 +2025,56 @@
    }
   ],
   "aktualizovane": "2026-12-29"
+ },
+ {
+  "vzor": "hyundai\\W*coupe|tiburon",
+  "model": "Hyundai Coupé (GK, 2002–2009)",
+  "vyhody": [
+   "Pekný športový vzhľad a bohatá výbava za málo peňazí",
+   "2.7 V6 ide dobre a príjemne znie; vo verzii V6 bolo štandardne ESP (podľa testu auto.cz z 2005)",
+   "Karoséria väčšinou bez veľkej hrdze",
+   "Pri dobrej údržbe spoľahlivé auto"
+  ],
+  "nevyhody": [
+   "2.7 V6 je smädný – počítaj s výrazne vyššou spotrebou ako pri 2.0",
+   "Málo miesta vzadu, je to skôr 2+2",
+   "Karosárske diely a diely interiéru sa zháňajú ťažšie",
+   "Lacné kusy mávajú často zanedbaný servis"
+  ],
+  "poruchy": [
+   "2.7 V6 (G6BA): rozvodový remeň s hydraulickým napínačom – chybný napínač alebo olej na remeni ho zničí skôr; pri pretrhnutí sa ohnú ventily. Interval remeňa: mymotorlist uvádza 60 tis. km, britské príručky 5 rokov / 80 tis. km – meniť skôr",
+   "2.7 V6: uvoľnené skrutky klapiek v sacom potrubí môžu spadnúť do valca; kolísanie voľnobehu od špinavej škrtiacej klapky / ventilu voľnobehu",
+   "2.7 V6: od cca 200 tis. km mierna spotreba oleja (tesnenia driekov ventilov, krúžky)",
+   "Riadiaca jednotka karosérie (BCM) nemá rada vodu a prepätie – typický príznak: smerovky svietia a neblikajú",
+   "Spojka vydrží okolo 130 tis. km, výmena je drahšia (vyberá sa predný rám)",
+   "Pri autách 2002–2003 skontrolovať hrdzavé zadné brzdové trubky; opotrebované silentbloky zadného stabilizátora a tyčky vpredu",
+   "Biely kal pod viečkom oleja môže znamenať tesnenie hlavy (alebo len jazdu na krátke trasy)"
+  ],
+  "diely": "Motor 2.7 V6 G6BA zdieľa Coupé so Sonatou EF, Santa Fe I, Tucsonom I, Trajetom a Kia Magentis / Sportage II, takže mechanické diely motora sa dajú zohnať. Karoséria, svetlá a interiér sú špecifické pre Coupé.",
+  "fora": "Britské príručky ojazdeniek (Autocar, Honest John) hovoria, že Coupé je spoľahlivé, ak má doloženú servisnú knižku – väčšina problémov pochádza zo zanedbanej údržby; V6 sa chváli za jazdu. Najviac sa odporúča 2.0, V6 je pre spotrebu a dane drahšie. Konkrétne skúsenosti majiteľov Coupé z SK/CZ fór sa mi nepodarilo dohľadať.",
+  "lpg": "Na 2.7 V6 sa LPG dáva, ale overené skúsenosti z SK/CZ fór priamo k tomuto motoru som nenašiel. V českých diskusiách sa o kórejských benzínoch píše, že majú mäkšie sedlá ventilov, preto pri LPG chcieť doklad o servise plynu a dobrom nastavení zmesi.",
+  "zdroje": [
+   {
+    "nazov": "Autocar – Used car buying guide: Hyundai Coupe",
+    "url": "https://www.autocar.co.uk/car-news/used-cars-used-car-buying-guides/used-car-buying-guide-hyundai-coupe"
+   },
+   {
+    "nazov": "Honest John – Hyundai Coupe (2002–2009) Review",
+    "url": "https://www.honestjohn.co.uk/hyundai/coupe"
+   },
+   {
+    "nazov": "mymotorlist.com – motor G6BA (problémy, interval remeňa)",
+    "url": "https://mymotorlist.com/engines/hyundai/g6ba/"
+   },
+   {
+    "nazov": "auto.cz – TEST Hyundai Coupe 2.0i CVVT (2005)",
+    "url": "https://www.auto.cz/hyundai-coupe-2-0i-cvvt-maranellsky-dorost-1183"
+   },
+   {
+    "nazov": "auto.cz – diskusia o LPG (kórejské motory a ventily)",
+    "url": "https://www.auto.cz/diskuse/30534/1"
+   }
+  ],
+  "aktualizovane": "2026-12-30"
  }
 ]

@@ -3146,5 +3146,101 @@
     "url": "https://mymotorlist.com/engines/peugeot/xu7jp4/"
    }
   ]
+ },
+ {
+  "id": "hyundai-coupe-gk",
+  "vzor": "hyundai\\W*coupe|tiburon",
+  "nevzor": "genesis",
+  "rok_od": 2002,
+  "rok_do": 2009,
+  "nazov": "Hyundai Coupé (Tiburon)",
+  "generacia": "Coupé II – GK (v Európe 2002–2009; facelift na jar 2005 – nové svetlomety a predok, 2007 „SIII“ – užšie svetlomety, modré podsvietenie budíkov)",
+  "karoseria": "3-dverové kupé (liftback)",
+  "benzin": [
+   {
+    "motor": "1.6 16V",
+    "kw": 77,
+    "ps": 105,
+    "kod": "G4ED (Alpha II)",
+    "rozvody": "remeň (+ krátka reťaz medzi vačkovými hriadeľmi)",
+    "pozn": "najslabší, v ČR/SR zriedkavý"
+   },
+   {
+    "motor": "2.0 16V",
+    "kw": 100,
+    "ps": 136,
+    "kod": "G4GC (Beta II)",
+    "rozvody": "remeň",
+    "pozn": "pôvodná verzia bez CVVT, cca 2002–2005"
+   },
+   {
+    "motor": "2.0 16V CVVT",
+    "kw": 105,
+    "ps": 143,
+    "kod": "G4GC (Beta II, CVVT)",
+    "rozvody": "remeň",
+    "pozn": "s premenlivým časovaním ventilov; auto-data a Parkers uvádzajú od 2003, auto.cz pri jarnom facelifte 2005"
+   },
+   {
+    "motor": "2.7 V6 24V",
+    "kw": 123,
+    "ps": 167,
+    "kod": "G6BA (Delta)",
+    "rozvody": "remeň (poháňa sacie vačky) + reťaze k výfukovým vačkám",
+    "pozn": "manuál 6-st. alebo automat 4-st.; podľa auto-data do 2007"
+   }
+  ],
+  "nafta": "nebola – Coupé GK sa predávalo len s benzínovými motormi",
+  "podobne": "Motor 2.7 V6 G6BA je aj v Hyundai Sonata EF, Santa Fe I, Tucson I, Trajet, Kia Magentis a Kia Sportage II (rozvody, zapaľovanie, snímače sa dajú zohnať aj „z nich“). Motor 2.0 G4GC majú aj Hyundai Elantra, Tucson a Kia Cerato. Karosárske diely a výbava sú špecifické pre Coupé a zháňajú sa ťažšie.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Hyundai Coupe II (GK), zoznam motorov 2001–2009",
+    "url": "https://www.auto-data.net/en/hyundai-coupe-ii-gk-generation-2991"
+   },
+   {
+    "nazov": "auto-data.net – Coupe II (GK) 2.7 i V6 24V 167 k (Delta G6BA)",
+    "url": "https://www.auto-data.net/en/hyundai-coupe-ii-gk-2.7-i-v6-24v-167hp-13841"
+   },
+   {
+    "nazov": "auto-data.net – Coupe II (GK) 2.0 i 16V 136 k (G4GC)",
+    "url": "https://www.auto-data.net/pl/hyundai-coupe-ii-gk-2.0-i-16v-136hp-13838"
+   },
+   {
+    "nazov": "auto-data.net – Coupe II (GK) 2.0 i 16V 143 k (G4GC)",
+    "url": "https://www.auto-data.net/en/hyundai-coupe-ii-gk-2.0-i-16v-143hp-13839"
+   },
+   {
+    "nazov": "auto-data.net – Coupe II (GK) 1.6 i 16V 105 k (Alpha II G4ED)",
+    "url": "https://www.auto-data.net/pl/hyundai-coupe-ii-gk-1.6-i-16v-105hp-13837"
+   },
+   {
+    "nazov": "autohled.cz – Hyundai Coupé 4. generácia: 2.0 100/105 kW, 2.7 V6 123 kW",
+    "url": "https://www.autohled.cz/wiki/hyundai/coupe/4generation-2002/"
+   },
+   {
+    "nazov": "auto.cz – TEST Hyundai Coupe 2.0i CVVT (2005): 105 kW, facelift",
+    "url": "https://www.auto.cz/hyundai-coupe-2-0i-cvvt-maranellsky-dorost-1183"
+   },
+   {
+    "nazov": "Autocar – Used car buying guide: Hyundai Coupe (motory, facelifty 2005 a 2007)",
+    "url": "https://www.autocar.co.uk/car-news/used-cars-used-car-buying-guides/used-car-buying-guide-hyundai-coupe"
+   },
+   {
+    "nazov": "Parkers – Hyundai Coupe 2002–2009, motory (2.0 s CVVT od 2003)",
+    "url": "https://parkers.co.uk/hyundai/coupe/review/engines"
+   },
+   {
+    "nazov": "mymotorlist.com – motor G6BA (remeň + reťaz, autá s týmto motorom)",
+    "url": "https://mymotorlist.com/engines/hyundai/g6ba/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor G4ED (remeň + reťaz medzi vačkami)",
+    "url": "https://mymotorlist.com/engines/hyundai/g4ed/"
+   },
+   {
+    "nazov": "avtotachki.com – výmena rozvodového remeňa G4GC",
+    "url": "https://en.avtotachki.com/menyaem-remen-grm-g4gc/"
+   }
+  ]
  }
 ]
