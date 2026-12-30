@@ -2076,5 +2076,63 @@
    }
   ],
   "aktualizovane": "2026-12-30"
+ },
+ {
+  "vzor": "outback",
+  "model": "Subaru Outback III (BP, 2003–2009)",
+  "vyhody": [
+   "Stály pohon 4x4 a vyššia svetlá výška (asi 20 cm) – istý na snehu a poľnej ceste",
+   "Manuál má redukciu (Dual-Range) – ľahký terén, ťahanie prívesu",
+   "Kvalitný interiér, dobrá bezpečnosť a výbava už v základe",
+   "2.5i jazdí na LPG bez výrazného rozdielu oproti benzínu (testy auto.cz a novinky.cz z 2007)"
+  ],
+  "nevyhody": [
+   "Vyššia spotreba – 2.5i okolo 9–10 l/100 km benzínu, v meste viac; na LPG asi 11 l",
+   "Rozvodový remeň je dlhý s viacerými napínačmi – výmena drahšia ako pri bežných autách",
+   "Opravy a diely drahšie, potrebný servis, ktorý Subaru pozná",
+   "Malý kufor (459 l) a pri LPG sa nádrž dáva namiesto rezervy",
+   "Menej miesta vzadu; 2.5i nemá stabilizačný systém ESP"
+  ],
+  "poruchy": [
+   "Tesnenie pod hlavou pri 2.5 – pri vyššom nájazde presakuje chladiaca kvapalina alebo olej; oprava je drahá (obe strany boxera)",
+   "Spojka a dvojhmotový zotrvačník pri manuáli, hlavne po ťahaní prívesu",
+   "Hrdza – lem strechy a strešného okna, okolo predného skla, prahy, podlaha, brzdové trubky vzadu",
+   "Ložiská kolies (hučanie s rýchlosťou), roztrhnuté manžety poloosí",
+   "Vynechávanie valcov – sviečky, káble, olej v jamkách sviečok; katalyzátor a hrkajúce kryty výfuku"
+  ],
+  "diely": "Mechanika je zhodná so Subaru Legacy IV (BL/BP). Pri výmene rozvodov sa oplatí meniť aj vodné čerpadlo. Nerovnako ojazdené pneumatiky na prednej a zadnej náprave škodia pohonu 4x4 – meniť všetky štyri naraz.",
+  "fora": "Recenzenti a predajcovia ojazdených áut (Parkers, carsales, autonavigator.hu) hovoria to isté: motor 2.5 je jednoduchý a vydrží, ak sa robí servis, ale pri kúpe treba skontrolovať tesnenie pod hlavou (strata kvapaliny, prehrievanie), spojku a hlavne hrdzu na spodku. Slovenské a české fóra o tejto generácii veľa nepíšu, autohled.cz zatiaľ nemá ku generácii BP špecifické údaje o poruchách.",
+  "lpg": "2.5i sa v Česku predával aj s LPG od importéra (Vialle, nádrž 61 l namiesto rezervy). V testoch auto.cz a novinky.cz (2007) je jazda na plyn takmer rovnaká, len pri rozjazde treba pridať viac plynu. Životnosť ventilov pri LPG sa v týchto zdrojoch nespomína – pri kúpe sa pýtaj na servis LPG a kontrolu ventilov.",
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Subaru Outback 2.5i LPG (test 2007)",
+    "url": "https://www.auto.cz/subaru-outback-2-5i-lpg-1565"
+   },
+   {
+    "nazov": "novinky.cz – Test Subaru Outback 2.5i LPG",
+    "url": "https://www.novinky.cz/clanek/auto-automoto-testy-test-subaru-outback-2-5i-lpg-nekolik-velkych-plus-40165259"
+   },
+   {
+    "nazov": "autonavigator.hu – kúpny poradca Subaru Outback (2003–2009)",
+    "url": "https://www.autonavigator.hu/vt/subaru/outback/"
+   },
+   {
+    "nazov": "Parkers – Subaru Outback 2003–2009 used review (hrdza, spojka)",
+    "url": "https://parkers.co.uk/subaru/outback/estate-2003/used-review"
+   },
+   {
+    "nazov": "carsales.com.au – Buying used Subaru Outback 2003–2009",
+    "url": "https://www.carsales.com.au/editorial/details/buying-used-subaru-outback-2003-2009-32222"
+   },
+   {
+    "nazov": "samarins.com – Subaru Outback 2005–2009: problémy a spoľahlivosť",
+    "url": "https://www.samarins.com/reviews/outback_05.html"
+   },
+   {
+    "nazov": "auto-swiat.pl – Legacy/Outback 2.5 predchádzajúcej generácie: nerovnaké pneumatiky škodia viskóznej spojke 4x4",
+    "url": "https://www.auto-swiat.pl/uzywane/subaru-legacy-outback-25-bez-problemow-ale-drogo/17zffc9"
+   }
+  ],
+  "aktualizovane": "2026-12-31"
  }
 ]

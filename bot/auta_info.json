@@ -296,5 +296,15 @@
   "generacia": "hyundai-coupe-gk",
   "urcenie": "z inzerátu (Hyundai Coupé, rok 2003, 2.7 V6) – V6 mala až generácia GK, rok 2003 je pred faceliftom z 2005; inzerát nemá fotky",
   "poznamka": "Motor je 2.7 V6 G6BA. Inzerát píše 170 PS / 125 kW, výrobca a katalógy uvádzajú 167 k / 123 kW – rozdiel je asi len zaokrúhlenie predajcu, over v TP. Bez fotiek sa nedá overiť prevodovka (6-st. manuál alebo 4-st. automat), výbava ani stav karosérie. Auto od 3/2026 nemá STK a treba ho spojazdniť. Rozvody sú na remeň (+ reťaze) – pýtaj doklad o výmene, pri pretrhnutí sa ohnú ventily."
+ },
+ "bazos-198953244": {
+  "generacia": "subaru-outback-bp",
+  "urcenie": "z inzerátu (Outback, rok 2005, 2.5 121 kW, 5-st. manuál s redukciou) a fotiek – kombi pred faceliftom: maska s vodorovnými rebrami a oválnym logom, strieborné spodné plasty, nápis OUTBACK na piatych dverách",
+  "poznamka": "Rok 2005 aj výkon 121 kW sedia s verziou pred faceliftom (do 09/2006). Kód motora je podľa katalógov EJ253, niektoré uvádzajú EJ252 – over na štítku alebo v TP. Pri 424 000 km over, kedy bol menený rozvodový remeň. Pozor: je to kombi s pohonom 4x4 – takéto typy Filip v nastaveniach nechce."
+ },
+ "bazos-198951726": {
+  "generacia": "hyundai-i30-fd-fl",
+  "urcenie": "z inzerátu (i30 CW, rok 2011, 1.4 80 kW) a fotiek – kombi i30 cw (nápis na piatych dverách) po facelifte 2010: nová maska s chrómovou lištou a väčší spodný otvor v nárazníku",
+  "poznamka": "1.4 80 kW zodpovedá motoru 1.4 CVVT G4FA (rozvodová reťaz). Nájazd je v inzeráte len „196xx km“ – presnú hodnotu over. Pozor: je to kombi – tento typ Filip v nastaveniach nechce (filter „CW“ nezachytil)."
  }
 }

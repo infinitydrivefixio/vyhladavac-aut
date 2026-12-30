@@ -3242,5 +3242,126 @@
     "url": "https://en.avtotachki.com/menyaem-remen-grm-g4gc/"
    }
   ]
+ },
+ {
+  "id": "subaru-outback-bp",
+  "vzor": "outback",
+  "rok_od": 2003,
+  "rok_do": 2006,
+  "nazov": "Subaru Outback III (BP) pred faceliftom",
+  "generacia": "3. generácia (BP), v Európe 09/2003 – 09/2006 (potom facelift, výroba do 2009)",
+  "karoseria": "zvýšené kombi 5d, stály pohon 4x4",
+  "benzin": [
+   {
+    "motor": "2.5i 16V boxer",
+    "kw": 121,
+    "ps": 165,
+    "kod": "EJ253",
+    "rozvody": "remeň",
+    "pozn": "manuál 5-st. s redukciou (Dual-Range) alebo automat; niektoré katalógy dielov uvádzajú kód EJ252 – over na štítku motora"
+   },
+   {
+    "motor": "3.0R 24V boxer (6-valec)",
+    "kw": 180,
+    "ps": 245,
+    "kod": "EZ30",
+    "rozvody": "reťaz",
+    "pozn": "len automat"
+   }
+  ],
+  "nafta": "v tejto verzii nebola – 2.0D boxer (110 kW) prišiel až po facelifte (cenník 2008)",
+  "podobne": "Technicky je to zvýšený Subaru Legacy IV (BL sedan / BP kombi) – motory, prevodovky, pohon 4x4 a väčšina mechanických dielov sú rovnaké. Po facelifte (od 09/2006) má 2.5i 127 kW (173 k).",
+  "zdroje": [
+   {
+    "nazov": "Subaru Deutschland – cenník a technické údaje Outback MJ2005 (2.5i 121 kW, 3.0R 180 kW)",
+    "url": "https://subaru.de/hubfs/Service%20und%20Zubeh%C3%B6r/Prospektarchiv/Outback/OUTBACK_MJ2005_PTA.pdf?hsLang=de"
+   },
+   {
+    "nazov": "Subaru Deutschland – cenník Outback MJ2006 (2.5i 121 kW manuál/automat, 3.0R automat)",
+    "url": "https://subaru.de/hubfs/Service%20und%20Zubeh%C3%B6r/Prospektarchiv/Outback/OUTBACK_MJ2006_PTA.pdf?hsLang=de"
+   },
+   {
+    "nazov": "Subaru Deutschland – cenník Outback MJ2009 (2.0D 110 kW, 2.5i 127 kW, 3.0R)",
+    "url": "https://subaru.de/hubfs/Service%20und%20Zubeh%C3%B6r/Prospektarchiv/Outback/OUTBACK_MJ2009_PTA.pdf?hsLang=de"
+   },
+   {
+    "nazov": "auto-data.net – Outback III (BL,BP) 2.5i 165 k AWD, motor EJ253",
+    "url": "https://www.auto-data.net/en/subaru-outback-iii-bl-bp-2.5i-165hp-awd-16144"
+   },
+   {
+    "nazov": "autopartspro.co.uk – Outback BP 2.5 AWD 121 kW EJ253 (od 11/2003), sady rozvodového remeňa",
+    "url": "https://www.autopartspro.co.uk/subaru-carparts/outback-bl-bp/17658/10553/water-pump-timing-belt-kit"
+   },
+   {
+    "nazov": "ADAC Autokatalog – Outback 3.0R (09/03–09/06): 180 kW, EZ30, rozvodová reťaz",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii/997041/"
+   }
+  ]
+ },
+ {
+  "id": "hyundai-i30-fd-fl",
+  "vzor": "(?<![a-z0-9])i ?30(?![0-9])",
+  "nevzor": "(?<![a-z0-9])gd(?![a-z0-9])|i30 ?ii|2\\. ?gener",
+  "rok_od": 2010,
+  "rok_do": 2012,
+  "nazov": "Hyundai i30 (FD) po facelifte",
+  "generacia": "1. generácia (FD, kombi i30 cw), facelift 2010, výroba do 2012",
+  "karoseria": "hatchback 5d, kombi (i30 cw)",
+  "benzin": [
+   {
+    "motor": "1.4 CVVT",
+    "kw": 80,
+    "ps": 109,
+    "kod": "G4FA",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "1.6 CVVT",
+    "kw": 93,
+    "ps": 126,
+    "kod": "G4FC",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "2.0 CVVT",
+    "kw": 105,
+    "ps": 143,
+    "kod": "G4GC",
+    "rozvody": "remeň",
+    "pozn": "podľa autohled.cz len vo výbave Style; auto-data ho pri i30 cw po facelifte neuvádza – zriedkavý"
+   }
+  ],
+  "nafta": "1.6 CRDi (66 a 85 kW), 2.0 CRDi (103 kW)",
+  "podobne": "Kia cee'd (ED) – rovnaká platforma a motory. Motory 1.4 G4FA a 1.6 G4FC sú aj v Hyundai i20 (PB) a ix20 / Kia Venga.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Hyundai i30 I CW (facelift 2010) 1.4 109 k, motor G4FA",
+    "url": "https://auto-data.net/en/hyundai-i30-i-cw-facelift-2010-1.4-109hp-31800"
+   },
+   {
+    "nazov": "auto-data.net – Hyundai i30 I CW (facelift 2010) 1.6 126 k, motor G4FC",
+    "url": "https://www.auto-data.net/en/compare?carId1=31801"
+   },
+   {
+    "nazov": "autohled.cz – Hyundai i30 1. generácia facelift (motory a výkony v kW)",
+    "url": "https://www.autohled.cz/wiki/hyundai/i30/1generation-facelift-2010/"
+   },
+   {
+    "nazov": "cars-data.com – i30 CW Facelift 2010 1.6i CVVT 93 kW",
+    "url": "https://cars-data.com/cs/hyundai/i30/2010-wagon/cw-1-6i-cvvt-blue-i-motion-58460--58460"
+   },
+   {
+    "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC: rozvodová reťaz, i30 FD)",
+    "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
+   },
+   {
+    "nazov": "mymotorlist.com – motor G4FA (reťaz, bez hydraulických zdvíhadiel)",
+    "url": "https://mymotorlist.com/engines/hyundai/g4fa/"
+   },
+   {
+    "nazov": "autopartspro.co.uk – i30 (FD) 2.0 105 kW G4GC, sada rozvodového remeňa",
+    "url": "https://www.autopartspro.co.uk/hyundai-carparts/i30-fd/23435/10505/timing-belt-set"
+   }
+  ]
  }
 ]
