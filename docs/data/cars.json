@@ -1,6 +1,206 @@
 {
- "aktualizovane": "2026-12-30T00:13:21+00:00",
+ "aktualizovane": "2026-12-30T07:01:29+00:00",
  "auta": [
+  {
+   "id": "bazos-198938330",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198938330/hyundai-coupe-27-l-170-ps-v6-lpg.php",
+   "nazov": "Hyundai Coupe 2.7 l 170 PS. V6-LPG",
+   "cena": 999,
+   "miesto": "Zvolen",
+   "psc": "962 33",
+   "popis_kratky": "Hyundai Coupé 2.7 V6 | 2003 | \r\nPredám Hyundai Coupé, rok výroby 2003, s benzínovým motorom 2.7 V6 a lpg . Vozidlo bolo využívané aj na každodenné jazdenie od 3/2026 nemá STK, stojí  Technický stav a výbava: Nutné spojazdnenie, pridám sadu zimných elektronových kolies. Včera som prebral pokutu za ST ...",
+   "fotky": [
+    "https://www.bazos.sk/obrazky/empty.gif"
+   ],
+   "datum": "30.12.2026",
+   "top": false,
+   "kategoria": "hyundai",
+   "popis": "Hyundai Coupé 2.7 V6 | 2003 |\nPredám Hyundai Coupé, rok výroby 2003, s benzínovým motorom 2.7 V6 a LPG . Vozidlo bolo využívané aj na každodenné jazdenie od 3/2026 nemá STK, stojí  Technický stav a výbava: Nutné spojazdnenie, pridám sadu zimných elektronových kolies. Včera som prebral pokutu za STK 165 x 2 Eur. Pokutu platím ja, len chcem k nej 999 Eur za športiačik s originálnymi nálepkami MacLaren z Anglicka",
+   "predajca": "Marian",
+   "lat": 48.574399,
+   "lon": 19.070041,
+   "videlo": 43,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-30T07:01:20+00:00",
+   "rok": 2003,
+   "km": null,
+   "motor": "2.7, 125 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "hyundai coupe",
+   "km_od_ba": 195,
+   "farba": "zlta",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-30T07:01:22+00:00",
+   "nove": true,
+   "foto_lokal": [],
+   "nahlad": null,
+   "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-198936454",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198936454/chevrolet-aveo-12-lpg-193-000km.php",
+   "nazov": "Chevrolet Aveo 1.2 LPG - 193 000KM",
+   "cena": 500,
+   "miesto": "Michalovce",
+   "psc": "071 01",
+   "popis_kratky": "Predám Chevrolet Aveo 1,2 benzín + lpg r. v 2009 . Platné STK do 2028. Najazdené 193657 km. Momentálne nepojazdne (prasknuté tesnenie pod hlavou valcov). Naštartuje aj teraz. Nový predny aj zadny výfuk. Cena pevna 500 eur.\n\nPRE VIAC INFO VOLAŤ NA ČÍSLO 0905 718 684",
+   "fotky": [
+    "https://www.bazos.sk/img/1/454/198936454.jpg",
+    "https://www.bazos.sk/img/2/454/198936454.jpg",
+    "https://www.bazos.sk/img/3/454/198936454.jpg",
+    "https://www.bazos.sk/img/4/454/198936454.jpg",
+    "https://www.bazos.sk/img/5/454/198936454.jpg",
+    "https://www.bazos.sk/img/6/454/198936454.jpg",
+    "https://www.bazos.sk/img/7/454/198936454.jpg",
+    "https://www.bazos.sk/img/8/454/198936454.jpg"
+   ],
+   "datum": "30.12.2026",
+   "top": false,
+   "kategoria": "chevrolet",
+   "popis": "Predám Chevrolet Aveo 1,2 benzín +LpG r. v 2009 . Platné STK do 2028. Najazdené 193657 km. Momentálne nepojazdne (prasknuté tesnenie pod hlavou valcov). Naštartuje aj teraz. Nový predny aj zadny výfuk. Cena pevna 500 eur.\nPRE VIAC INFO VOLAŤ NA ČÍSLO 0905 718 684",
+   "predajca": "Aveo",
+   "lat": 48.755995,
+   "lon": 21.914858,
+   "videlo": 107,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-30T07:01:22+00:00",
+   "rok": 2009,
+   "km": 193000,
+   "motor": "1.2",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "2028",
+   "ek": null,
+   "zavady": [
+    "nepojazdné"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "chevrolet aveo",
+   "km_od_ba": 460,
+   "farba": "cervena",
+   "model": {
+    "model": "Chevrolet Aveo / Daewoo Kalos",
+    "vyhody": [
+     "Veľmi lacné diely",
+     "Často už s LPG z výroby/od predajcu",
+     "Jednoduchá konštrukcia, motory bežne vydržia 200–250 tisíc km",
+     "Pohodlné sedadlá a slušná výbava"
+    ],
+    "nevyhody": [
+     "Slabšia kvalita materiálov",
+     "1.4 16V: rozvody a tesnenie hlavy",
+     "Korózia",
+     "Slabá pasívna bezpečnosť (EuroNCAP 2 hviezdičky v roku 2006), často bez ESP",
+     "Malý kufor (hatchback okolo 220 l), mäkký podvozok",
+     "Brzdy na hranici – kotúče sa často krivia"
+    ],
+    "poruchy": [
+     "1.4 16V: presakujúci olej spod plastového veka ventilov do jamiek sviečok – ničí drahé zapaľovacie cievky",
+     "1.4 16V (staršie motory F14D3): zle nastavená vôľa ventilov vo vodítkach, ventily zostanú visieť a prepália sa – bola na to zvolávacia akcia – overiť, či sa na aute robila",
+     "Ventil EGR, škrtiaca klapka a klapky v sacom potrubí sa zanášajú – motor nejde naplno, nepravidelný voľnobeh",
+     "Praskajúce hadice chladenia, expanzná nádobka a termostat (v zime slabo kúri)",
+     "Opotrebované spojky, presakujúce tlmiče, hrdza na piatych dverách, parujúce sa svetlá"
+    ],
+    "diely": "Chevrolet Aveo T200/T250 = Daewoo Kalos; motory podobné ako Lacetti.",
+    "fora": "Lacné na prevádzku, ale rozvodový remeň meniť načas (pri pretrhnutí ničí motor). Poľské portály (autocentrum.pl) odporúčajú 1.4 – 1.2 je slabý; majitelia uvádzajú spotrebu okolo 6,5–7 l a s LPG vysoké nájazdy. Ruské recenzie upozorňujú na všadeprítomné úniky oleja a nutnosť čistiť sanie a EGR.",
+    "lpg": "Bežné, ide dobre. Chevrolet dodával aj LPG z výroby a majitelia s ním najazdia veľa.",
+    "zdroje": [
+     {
+      "nazov": "autocentrum.pl – Czy warto kupić: używany Chevrolet Aveo (2002–2011)",
+      "url": "https://www.autocentrum.pl/publikacje/testy-aut-uzywanych/czy-warto-kupic-uzywany-chevrolet-aveo-od-2002-do-2011/"
+     },
+     {
+      "nazov": "kolesa.ru – Chevrolet Aveo T200-250 s probegom (motory)",
+      "url": "https://www.kolesa.ru/article/chevrolet-aveo-t200-250-s-probegom-avtomat-luchshe-mehaniki-i-motory-s-nemetskimi-kornyami"
+     },
+     {
+      "nazov": "auto.cz – TEST Chevrolet Aveo 1,4 LT (2008)",
+      "url": "https://www.auto.cz/test-chevrolet-aveo-1-4-lt-chytra-horakyne-1816"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": {
+    "id": "chevrolet-aveo-t250",
+    "nazov": "Chevrolet Aveo (T250)",
+    "generacia": "1. generácia po faceliftu (T250), 2006–2011",
+    "karoseria": "sedan / hatchback",
+    "benzin": [
+     {
+      "motor": "1.2 8V",
+      "kw": 53,
+      "ps": 72,
+      "kod": "B12S1",
+      "tento": true
+     },
+     {
+      "motor": "1.2 16V",
+      "kw": 62,
+      "ps": 84,
+      "kod": "B12D1",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 69,
+      "ps": 94,
+      "pozn": "do 2008"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "F14D4",
+      "rozvody": "remeň",
+      "pozn": "od 2008"
+     }
+    ],
+    "nafta": "—",
+    "podobne": "Daewoo Kalos – takmer rovnaké auto.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "Jeden z týchto: 1.2 8V 53 kW, 1.2 16V 62 kW",
+    "motor_isty": false,
+    "urcenie": "podľa názvu a roku z inzerátu",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (2028)"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 460 km cesta",
+    "Nepojazdné"
+   ],
+   "prvy_krat": "2026-12-30T07:01:22+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198936454/01.jpg",
+    "foto/bazos-198936454/02.jpg",
+    "foto/bazos-198936454/03.jpg",
+    "foto/bazos-198936454/04.jpg",
+    "foto/bazos-198936454/05.jpg",
+    "foto/bazos-198936454/06.jpg",
+    "foto/bazos-198936454/07.jpg",
+    "foto/bazos-198936454/08.jpg"
+   ],
+   "nahlad": "foto/bazos-198936454/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198936454/01.jpg"
+  },
   {
    "id": "bazos-198930892",
    "zdroj": "Bazoš.sk",
@@ -237,7 +437,7 @@
     "Dočasne vyradené / odhlásené"
    ],
    "prvy_krat": "2026-12-29T18:37:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198930892/01.jpg",
     "foto/bazos-198930892/02.jpg",
@@ -410,7 +610,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2026-12-29T18:37:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198928603/01.jpg",
     "foto/bazos-198928603/02.jpg",
@@ -586,7 +786,7 @@
     "Ďaleko – cca 405 km cesta"
    ],
    "prvy_krat": "2026-12-29T18:37:08+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198925264/01.jpg",
     "foto/bazos-198925264/02.jpg",
@@ -8236,20 +8436,20 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 37,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 47,
+  "stiahnute_stranky": 20,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 184,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 45
+    "najdene": 47
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 16,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -8270,21 +8470,23 @@
   ],
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
-   "mimo Slovenska": 22,
    "nie je auto (diely/dopyt)": 22,
+   "mimo Slovenska": 20,
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
+   "nechcený model (renault)": 7,
    "bez ceny / dohodou": 7,
-   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 5,
    "nechcený model (fabia combi)": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "nechcený model (passat)": 3,
+   "nechcený model (dacia)": 3,
    "cena je len záloha/splátka": 3,
-   "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
@@ -8296,8 +8498,7 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1,
-   "karoséria Combi": 1
+   "nechcený model (altea)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -8450,22 +8651,6 @@
     "miesto": "Česká republika",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198450353/motor-20-tdi-100kw-typ-azv-kompletni-top.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Motor 1,9 TDI 96kw Typ: ASZ super stav dovoz",
-    "cena": 667,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198450446/motor-19-tdi-96kw-typ-asz-super-stav-dovoz.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Motor 1,2 HTP 40KW TYP: AVY top stav",
-    "cena": 667,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198450487/motor-12-htp-40kw-typ-avy-top-stav.php",
     "dovod": "mimo Slovenska"
    },
    {
@@ -9141,19 +9326,19 @@
     "dovod": "nechcený model (passat)"
    },
    {
-    "nazov": "Letná sada VW Loen 5x112 R20 VW ID.4 a ID.5 Dvojrozmer",
-    "cena": 1499,
-    "miesto": "Námestovo",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197163396/letna-sada-vw-loen-5x112-r20-vw-id4-a-id5-dvojrozmer.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
     "nazov": "Letná sada Škoda Enyaq - Vega 5x112 R20 Dvojrozmer",
     "cena": 1149,
     "miesto": "Námestovo",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198917501/letna-sada-skoda-enyaq-vega-5x112-r20-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Letná sada VW Loen 5x112 R20 VW ID.4 a ID.5 Dvojrozmer",
+    "cena": 1499,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197163396/letna-sada-vw-loen-5x112-r20-vw-id4-a-id5-dvojrozmer.php",
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
@@ -9493,6 +9678,62 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
+    "cena": 2000,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
+    "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 309,
     "miesto": "BA kraj",
@@ -9567,14 +9808,13 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "4 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 2,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
+   "Hyundai Coupe 2.7 l 170 PS. V6-LPG",
    "Letné 18\" pneu na Volvo EX30"
   ]
  }
