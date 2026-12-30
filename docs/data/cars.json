@@ -1,6 +1,79 @@
 {
- "aktualizovane": "2026-12-30T13:55:16+00:00",
+ "aktualizovane": "2026-12-30T15:30:26+00:00",
  "auta": [
+  {
+   "id": "bazos-198953244",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198953244/subaru-outback.php",
+   "nazov": "Subaru Outback",
+   "cena": 1000,
+   "miesto": "Ilava",
+   "psc": "018 51",
+   "popis_kratky": "Predám Subaru Outback ročník 2005, najazdené 424000km, motor 2.5 121kw benzín + lpg , prevodovka 5 stupňový manuál + redukcia, pohon 4x4 symetricial awd 4wd, ťažné zariadenie, strešné okno, multifunkčný volant, tempomat, vyhrievané predné sedačky, všetko funkčné, priestranné, pohodlné a bezpečné auto ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/244/198953244.jpg",
+    "https://www.bazos.sk/img/2/244/198953244.jpg",
+    "https://www.bazos.sk/img/3/244/198953244.jpg",
+    "https://www.bazos.sk/img/4/244/198953244.jpg",
+    "https://www.bazos.sk/img/5/244/198953244.jpg",
+    "https://www.bazos.sk/img/6/244/198953244.jpg",
+    "https://www.bazos.sk/img/7/244/198953244.jpg",
+    "https://www.bazos.sk/img/8/244/198953244.jpg",
+    "https://www.bazos.sk/img/9/244/198953244.jpg",
+    "https://www.bazos.sk/img/10/244/198953244.jpg",
+    "https://www.bazos.sk/img/11/244/198953244.jpg",
+    "https://www.bazos.sk/img/12/244/198953244.jpg"
+   ],
+   "datum": "30.12.2026",
+   "top": false,
+   "kategoria": "ostatni",
+   "popis": "Predám Subaru Outback ročník 2005, najazdené 424000km, motor 2.5 121kw benzín + LPG, prevodovka 5 stupňový manuál + redukcia, pohon 4x4 symetricial awd 4wd, ťažné zariadenie, strešné okno, multifunkčný volant, tempomat, vyhrievané predné sedačky, všetko funkčné, priestranné, pohodlné a bezpečné auto, po sklopení sedačiek vznikne veľký rovný kufor, stav úmerný veku a opotrebením, hlučnejšia prevodovka, STK platná do 8.4.2028",
+   "predajca": "M",
+   "lat": 48.936596,
+   "lon": 18.145421,
+   "videlo": 62,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-30T15:30:19+00:00",
+   "rok": 2005,
+   "km": 424000,
+   "motor": "2.5, 121 kW",
+   "prevodovka": "manuál 5-st.",
+   "pohon": "benzín + LPG",
+   "stk": "04/2028",
+   "ek": null,
+   "zavady": [],
+   "pohlavie": null,
+   "model_kluc": "subaru outback",
+   "km_od_ba": 150,
+   "farba": "zelena",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (04/2028)"
+   ],
+   "nevyhody_inzerat": [
+    "Veľa najazdené (424 000 km)"
+   ],
+   "prvy_krat": "2026-12-30T15:30:19+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198953244/01.jpg",
+    "foto/bazos-198953244/02.jpg",
+    "foto/bazos-198953244/03.jpg",
+    "foto/bazos-198953244/04.jpg",
+    "foto/bazos-198953244/05.jpg",
+    "foto/bazos-198953244/06.jpg",
+    "foto/bazos-198953244/07.jpg",
+    "foto/bazos-198953244/08.jpg",
+    "foto/bazos-198953244/09.jpg",
+    "foto/bazos-198953244/10.jpg",
+    "foto/bazos-198953244/11.jpg",
+    "foto/bazos-198953244/12.jpg"
+   ],
+   "nahlad": "foto/bazos-198953244/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198953244/01.jpg"
+  },
   {
    "id": "bazos-198951726",
    "zdroj": "Bazoš.sk",
@@ -130,8 +203,7 @@
     "foto/bazos-198951726/15.jpg"
    ],
    "nahlad": "foto/bazos-198951726/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198951726/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198938330",
@@ -2553,240 +2625,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-198896419",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198896419/peugeot-207-14-70kw-outdoor.php",
-   "nazov": "Peugeot 207 1.4 70kw Outdoor",
-   "cena": 1650,
-   "miesto": "Brezno",
-   "psc": "977 01",
-   "popis_kratky": "Predám Peugeot 207 Outdoor 1.4 70 kW Benzín + lpg BRC\n\n✅ Rok výroby: 2009\n✅ Najazdené: 117 000 km (originál)\n✅ Benzín + lpg BRC – veľmi nízka spotreba, lpg platné do 06/2033\n✅ STK/EK platná do 03/2028\n✅ Auto jazdené iba ženou\n✅ Motor vo výbornom stave, plne pojazdné\n✅ Interiér maximálne zachovalý\n✅  ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/419/198896419.jpg",
-    "https://www.bazos.sk/img/2/419/198896419.jpg",
-    "https://www.bazos.sk/img/3/419/198896419.jpg",
-    "https://www.bazos.sk/img/4/419/198896419.jpg",
-    "https://www.bazos.sk/img/5/419/198896419.jpg",
-    "https://www.bazos.sk/img/6/419/198896419.jpg",
-    "https://www.bazos.sk/img/7/419/198896419.jpg",
-    "https://www.bazos.sk/img/8/419/198896419.jpg",
-    "https://www.bazos.sk/img/9/419/198896419.jpg",
-    "https://www.bazos.sk/img/10/419/198896419.jpg",
-    "https://www.bazos.sk/img/11/419/198896419.jpg",
-    "https://www.bazos.sk/img/12/419/198896419.jpg",
-    "https://www.bazos.sk/img/13/419/198896419.jpg",
-    "https://www.bazos.sk/img/14/419/198896419.jpg",
-    "https://www.bazos.sk/img/15/419/198896419.jpg",
-    "https://www.bazos.sk/img/16/419/198896419.jpg",
-    "https://www.bazos.sk/img/17/419/198896419.jpg",
-    "https://www.bazos.sk/img/18/419/198896419.jpg",
-    "https://www.bazos.sk/img/19/419/198896419.jpg"
-   ],
-   "datum": "28.12.2026",
-   "top": false,
-   "kategoria": "peugeot",
-   "popis": "Predám Peugeot 207 Outdoor 1.4 70 kW Benzín + LPG BRC\n✅ Rok výroby: 2009\n✅ Najazdené: 117 000 km (originál)\n✅ Benzín + LPG BRC – veľmi nízka spotreba, LPG platné do 06/2033\n✅ STK/EK platná do 03/2028\n✅ Auto jazdené iba ženou\n✅ Motor vo výbornom stave, plne pojazdné\n✅ Interiér maximálne zachovalý\n✅ Pevné nápravy, nič nebúcha, jazdí ticho a plynulo\n✅ Posledný servis: nová spojka, brzdy, olej, filtre, všetky náplne a sviečky\nVeľmi zachovalé a spoľahlivé auto s úspornou prevádzkou, pripravené bez ďalších investícií. Viac informácií rád poskytnem telefonicky\nCena 1650€\nViac info:0948199476",
-   "predajca": "Filip",
-   "lat": 48.806356,
-   "lon": 19.643888,
-   "videlo": 120,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-28T19:51:59+00:00",
-   "rok": 2009,
-   "km": 117000,
-   "motor": "1.4, 70 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "03/2028",
-   "ek": "03/2028",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "peugeot 207",
-   "km_od_ba": 255,
-   "farba": "zlta",
-   "model": {
-    "model": "Peugeot 206 / 207 / 307 / 308",
-    "vyhody": [
-     "Pohodlný podvozok",
-     "1.4 8V a 1.6 8V (TU) odolné",
-     "307: priestranný interiér a pohodlné sedadlá",
-     "307: karoséria dobre odoláva hrdzi, ak nebola po nehode",
-     "308 T7: oproti 307 výrazne lepší – tuhá karoséria, dobrá ochrana proti hrdzi, pohodlný a tichý"
-    ],
-    "nevyhody": [
-     "207/308 1.4/1.6 VTi (motor Prince): reťaz a spotreba oleja",
-     "Elektrika",
-     "307: ojazdené kusy rýchlo strácajú cenu",
-     "308 T7: slabé svetlá bez xenónu, priemerná 5-stupňová prevodovka, vysoká hrana kufra"
-    ],
-    "poruchy": [
-     "307 1.6 16V (80 kW): visiace ventily – motor vynecháva za studena, oprava stojí veľa",
-     "307 1.4 16V (66 kW): môže sa predčasne opotrebovať a brať olej",
-     "307: slabé uloženie náprav a skoro hučiace ložiská kolies",
-     "307: zložitá elektrika – v prvých rokoch veľa falošných chýb a často prasknuté žiarovky; modul páčok pod volantom je drahý",
-     "308 1.4/1.6 VTi: berie olej (asi 0,3–0,4 l na 1000 km)",
-     "308 VTi: plastový kryt ventilov sa teplom deformuje, posunú sa snímače vačiek – motor ide nerovnomerne",
-     "308 VTi: reťaz nie je večná – hluk a nerovný chod po studenom štarte = podozrenie na natiahnutú reťaz",
-     "308 VTi: motor chodí teplejšie (okolo 103 °C) – aj malá chyba chladenia ho rýchlo zničí",
-     "308: elektrohydraulický posilňovač – upchatá hadica zničí elektrické čerpadlo (drahé)",
-     "308 prvé kusy: zatekanie do kufra a hrdza na piatych dverách pri spínači zámku"
-    ],
-    "diely": "Motory TU (1.1/1.4/1.6) sú rovnaké ako v Citroën C2/C3/Xsara; 307 = Citroën C4 (podvozok).",
-    "fora": "206 1.4 + LPG je klasika – lacné a odolné. VTi motory na LPG neodporúčajú. Auto.cz (Bazar: Peugeot 307) z benzínov odporúča 1.4 16V; pri 1.6 16V treba počúvať studený štart (vynechávanie = visiace ventily). Auto.cz (Ojetý Peugeot 308 T7) hodnotí 308 lepšie ako 307, ale pri benzínoch VTi a THP je opatrný – chce to servisnú históriu a správny olej.",
-    "lpg": "TU motory áno, VTi radšej nie.",
-    "zdroje": [
-     {
-      "nazov": "auto.cz – Bazar: Peugeot 307 – Pýcha předešla pád",
-      "url": "https://www.auto.cz/bazar-peugeot-307-pycha-predesla-pad-62300"
-     },
-     {
-      "nazov": "auto.cz – Ojetý Peugeot 308 (T7): Mnohem lepší, až na jednu výjimku",
-      "url": "https://www.auto.cz/ojety-peugeot-308-t7-mnohem-lepsi-az-na-jednu-vyjimku-112739"
-     }
-    ],
-    "aktualizovane": "2026-12-24"
-   },
-   "vseobecne": {
-    "id": "peugeot-207",
-    "nazov": "Peugeot 207",
-    "generacia": "2006–2012 (facelift v polovici 2009)",
-    "karoseria": "hatchback 3d / 5d / SW (kombi, aj SW Outdoor) / CC",
-    "benzin": [
-     {
-      "motor": "1.4 8V",
-      "kw": 54,
-      "ps": 75,
-      "kod": "TU3A (KFV)",
-      "rozvody": "remeň",
-      "pozn": "do 2009"
-     },
-     {
-      "motor": "1.4 8V",
-      "kw": 54,
-      "ps": 73,
-      "pozn": "po facelifte"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 65,
-      "ps": 88,
-      "kod": "ET3J4 (KFU)",
-      "rozvody": "remeň",
-      "pozn": "do 2009"
-     },
-     {
-      "motor": "1.4 VTi 16V",
-      "kw": 70,
-      "ps": 95,
-      "kod": "EP3 (8FS)",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 80,
-      "ps": 109,
-      "kod": "TU5JP4 (NFU)",
-      "rozvody": "remeň",
-      "pozn": "2006–2007"
-     },
-     {
-      "motor": "1.6 VTi 16V",
-      "kw": 88,
-      "ps": 120,
-      "kod": "EP6 (5FW)",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.6 THP 16V",
-      "kw": 110,
-      "ps": 150,
-      "kod": "EP6DT (5FX)",
-      "rozvody": "reťaz",
-      "pozn": "turbo"
-     },
-     {
-      "motor": "1.6 THP 16V",
-      "kw": 129,
-      "ps": 175,
-      "kod": "EP6DTS (5FY)",
-      "rozvody": "reťaz",
-      "pozn": "turbo, 207 RC"
-     }
-    ],
-    "nafta": "1.4 HDi (70 k), 1.6 HDi (90 a 110 k)",
-    "podobne": "Motory TU a ET3 sú rovnaké ako v Citroën C3 I a Peugeot 206 / 307; 1.4 VTi (EP3) a 1.6 VTi / THP (EP6) sú aj v Peugeot 308 I, 3008 a Citroën C4.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – 207 SW 1.4 VTi 95 k (8FS EP3, 2007–2009)",
-      "url": "https://www.auto-data.net/en/peugeot-207-sw-1.4-vti-95hp-34055"
-     },
-     {
-      "nazov": "auto-data.net – 207 1.4 75 k (KFV TU3A) a zoznam motorov",
-      "url": "https://www.auto-data.net/en/peugeot-207-1.4-i-75hp-5351"
-     },
-     {
-      "nazov": "auto-data.net – 207 1.4 16V (KFU ET3J4)",
-      "url": "https://auto-data.net/en/peugeot-207-1.4-i-16v-90hp-5352"
-     },
-     {
-      "nazov": "auto-data.net – 207 RC 1.6 (5FY EP6DTS)",
-      "url": "https://auto-data.net/en/peugeot-207-rc-1.6-174hp-33994"
-     },
-     {
-      "nazov": "auto-data.net – 207 SW facelift 2009 1.4 (73 k)",
-      "url": "https://www.auto-data.net/en/compare?carId1=17616"
-     },
-     {
-      "nazov": "ADAC Autokatalog – 207 95 VTi (70 kW, 8FS, reťaz); séria 06/06–06/09",
-      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/207/1generation/219021/"
-     },
-     {
-      "nazov": "ADAC Autokatalog – 207 110 (80 kW, NFU, remeň, 06/06–08/07)",
-      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/207/1generation/205587/"
-     },
-     {
-      "nazov": "L'argus – 207 SW Premium Outdoor 1.4 VTi",
-      "url": "https://www.largus.fr/actualite-automobile/peugeot-207-sw-premium-outdoor-14-vti-135333.html"
-     }
-    ],
-    "motor": "1.4 VTi 16V – 70 kW (≈ 95 k), kód EP3 (8FS)",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (207 Outdoor, 1.4 70 kW, r. v. 2009) a podľa fotiek – 207 SW Outdoor (kombi) s predkom pred faceliftom",
-    "poznamka": "70 kW = 1.4 VTi 16V (95 k, kód EP3 / 8FS, rozvody reťazou). Rok 2009 s generáciou sedí; facelift prišiel v polovici 2009 a toto auto má ešte predok pred faceliftom. LPG BRC je dorobené – na VTi motory sa LPG neodporúča, sleduj spotrebu oleja a stav ventilov. Outdoor je kombi (SW), ktoré Filip inak nechce."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (03/2028)",
-    "Na svoj vek menej km (117 000 km)"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198896419/01.jpg",
-    "foto/bazos-198896419/02.jpg",
-    "foto/bazos-198896419/03.jpg",
-    "foto/bazos-198896419/04.jpg",
-    "foto/bazos-198896419/05.jpg",
-    "foto/bazos-198896419/06.jpg",
-    "foto/bazos-198896419/07.jpg",
-    "foto/bazos-198896419/08.jpg",
-    "foto/bazos-198896419/09.jpg",
-    "foto/bazos-198896419/10.jpg",
-    "foto/bazos-198896419/11.jpg",
-    "foto/bazos-198896419/12.jpg",
-    "foto/bazos-198896419/13.jpg",
-    "foto/bazos-198896419/14.jpg",
-    "foto/bazos-198896419/15.jpg",
-    "foto/bazos-198896419/16.jpg",
-    "foto/bazos-198896419/17.jpg",
-    "foto/bazos-198896419/18.jpg",
-    "foto/bazos-198896419/19.jpg"
-   ],
-   "nahlad": "foto/bazos-198896419/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198876903",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198876903/letne-18-pneu-na-volvo-ex30.php",
@@ -4223,225 +4061,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-198795518",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198795518/e46-320d.php",
-   "nazov": "E46 320d",
-   "cena": 1100,
-   "miesto": "Snina",
-   "psc": "069 01",
-   "popis_kratky": "Predám BMW E46 320d 110 kW – ľahký chip, hybrid turbo\n\nPredám BMW E46 320d 110 kW v stave primeranom veku a kilometrom.\n\nAuto má ľahký chip a hybrid né turbo. Je to spoľahlivé auto, ktoré využívam aj na každodenné jazdenie. Týždenne najazdím približne 1 000 km a nikdy ma nikde nenechalo.\n\nVýbava a úp ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/518/198795518.jpg",
-    "https://www.bazos.sk/img/2/518/198795518.jpg",
-    "https://www.bazos.sk/img/3/518/198795518.jpg",
-    "https://www.bazos.sk/img/4/518/198795518.jpg",
-    "https://www.bazos.sk/img/5/518/198795518.jpg",
-    "https://www.bazos.sk/img/6/518/198795518.jpg",
-    "https://www.bazos.sk/img/7/518/198795518.jpg",
-    "https://www.bazos.sk/img/8/518/198795518.jpg",
-    "https://www.bazos.sk/img/9/518/198795518.jpg",
-    "https://www.bazos.sk/img/10/518/198795518.jpg",
-    "https://www.bazos.sk/img/11/518/198795518.jpg"
-   ],
-   "datum": "24.12.2026",
-   "top": false,
-   "kategoria": "bmw",
-   "popis": "Predám BMW E46 320d 110 kW – ľahký chip, hybrid turbo\nPredám BMW E46 320d 110 kW v stave primeranom veku a kilometrom.\nAuto má ľahký chip a hybridné turbo. Je to spoľahlivé auto, ktoré využívam aj na každodenné jazdenie. Týždenne najazdím približne 1 000 km a nikdy ma nikde nenechalo.\nVýbava a úpravy:\n* Funkčná klimatizácia\n* Vyhrievané sedačky\n* Šíber\n* Výškovo a tuhostne nastaviteľný podvozok\n* Hydraulická ručná brzda (hydra)\n* Hybridné turbo\n* Ľahký chip\nStav karosérie:\n* Predné zdvíhacie body v poriadku\n* Vzadu chytený jeden lem\n* Zadné zdvíhacie body sú už vo veľmi zlom stave\n* Chýbajú predné hmlovky\n* Predný nárazník má svoje najlepšie časy za sebou, ale zatiaľ drží 😁\nAuto nie je žiadna leštenka ani výstavný kus. Je vhodné na každodenné jazdenie (daily) alebo ako základ na ďalší projekt.\nSpotreba približne 5,5 l/100 km.\nPredávam úprimne, bez prikrášľovania. Kto hľadá zachovalú sériovku, nech hľadá ďalej. Kto chce E46 na jazdenie alebo projekt, môže prísť pozrieť. Auto predavam bez letnych r18 tie su možne za priplatok 300€",
-   "predajca": "Richard",
-   "lat": 48.987516,
-   "lon": 22.151957,
-   "videlo": 621,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-24T13:47:02+00:00",
-   "rok": null,
-   "km": 1000,
-   "motor": "110 kW",
-   "prevodovka": "manuál",
-   "pohon": "hybrid",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "uvedené chyby (pozri popis)"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "e46 320d",
-   "km_od_ba": 490,
-   "farba": "cervena",
-   "model": {
-    "model": "BMW radu 3 E46",
-    "vyhody": [
-     "Výborné jazdné vlastnosti, pohon zadných kolies",
-     "Šesťvalce M54 (320i/325i/330i) sú kultivované a pružné",
-     "318i 2.0 (143 k) majitelia na fórach odporúčajú ako najrozumnejší štvorvalec – okolo 7,5 l benzínu",
-     "320d (110 kW) je úsporný, okolo 6 l nafty",
-     "Veľa dielov a servisov, Compact a predfaceliftové E46 majú väčšinu dielov rovnakú"
-    ],
-    "nevyhody": [
-     "Diely a práca sú drahšie ako pri Škode či VW, štvorvalec N42 je zle prístupný",
-     "Plastové diely chladenia (nádržka, príruby, vodná pumpa) vydržia zhruba 100 tis. km",
-     "Štvorvalce N42/N46 majú slabšie rozvody – reťaz môže potrebovať opravu aj okolo 100 tis. km",
-     "Hrdza na lemoch zadných blatníkov a na prahoch",
-     "Veľa kusov má veľmi vysoký nájazd a nejasnú históriu – overiť rok výroby podľa VIN"
-    ],
-    "poruchy": [
-     "Praskanie úchytov zadnej nápravnice v podlahe kufra – klepanie vzadu pri rozjazde a brzdení; pozrieť zospodu, či sa už zvárali alebo spevňovali",
-     "N42/N46 (316i/318i): reťaz, napínač a vodiace lišty (chrastenie pár sekúnd po studenom štarte), krokový motorček Valvetronicu, úniky oleja (veko ventilov, filter a chladič oleja) a vákua",
-     "M54 (320i/325i/330i): VANOS (slabší ťah, chrčanie za studena), upchaté odvetranie kľukovej skrine – spotreba alebo únik oleja, chrastiaca klapka DISA v sání",
-     "320d M47: vírivé klapky v sání – pri starších verziách sa môžu odlomiť a zničiť motor (dajú sa vymontovať); ďalej turbo a vstrekovače",
-     "Chladenie: nádržka, chladič, vodná pumpa, hadice, na starších kusoch viskospojka ventilátora",
-     "Predná náprava: guľové čapy a silentbloky ramien",
-     "Elektrika: kontrolka airbagu (snímač obsadenia sedadla spolujazdca), regulátor ventilátora kúrenia, centrálne zamykanie, plastové úchyty sťahovačiek okien"
-    ],
-    "diely": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW 5 E39 po facelifte. Väčšina podvozku a karosérie je spoločná s E46 pred faceliftom.",
-    "fora": "Na českom fóre tipcars majitelia 318i 2.0 píšu o spotrebe 7–8 l, spoľahlivom chode pri výmene oleja každých 10 tis. km a skôr drobných únikoch oleja a vody; radia občas motor vytočiť a sviečky meniť skôr (cca 60 tis. km). Šesťvalce chvália za kultivovanosť. Auto.cz radí meniť olej častejšie, ako ukazuje palubný počítač, kvôli reťazi. Cebia radí pozrieť auto na zdviháku a porovnať rok výroby z VIN s inzerátom.",
-    "lpg": "Na českom fóre majitelia píšu, že šesťvalec s LPG problém nemá, len na plyne míňa viac a najlepšie ide na benzín. Pri štvorvalcoch N42/N46 s Valvetronicom treba skúsenú dielňu – na poľskom fóre elektroda sa po prestavbe riešia chybové hlásenia zmesi, väčšinou kvôli zlej montáži alebo nastaveniu. Chcieť doklad o montáži a platnú revíziu nádrže.",
-    "zdroje": [
-     {
-      "nazov": "Cebia – průvodce BMW E46 (závady, na čo sa pozrieť)",
-      "url": "https://www.cebia.cz/pruvodce/bmw-e46"
-     },
-     {
-      "nazov": "auto.cz – Ojeté BMW E46 Compact (2000–2004)",
-      "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
-     },
-     {
-      "nazov": "autohled.cz – BMW řada 3 E46",
-      "url": "https://www.autohled.cz/wiki/bmw/3er-reihe/e46-1998/"
-     },
-     {
-      "nazov": "tipcars.com fórum – štvorvalec 318i do E46",
-      "url": "https://www.tipcars.com/forum/bmw-rada-3/doporucime-ctyrvalec-318i-do-rady-e46-84489.html"
-     },
-     {
-      "nazov": "tipcars.com fórum – výber motora E46",
-      "url": "https://www.tipcars.com/forum/bmw-rada-3/bmw-e46-vyber-motoru-100849.html"
-     },
-     {
-      "nazov": "elektroda.com – LPG na motore N46 Valvetronic (chyby po prestavbe)",
-      "url": "https://www.elektroda.com/rtvforum/topic3390070.html"
-     },
-     {
-      "nazov": "unixnerd.co.uk – BMW E46 problems and common faults",
-      "url": "https://www.unixnerd.co.uk/e46problems.html"
-     }
-    ],
-    "aktualizovane": "2026-12-23"
-   },
-   "vseobecne": {
-    "id": "bmw-3-e46-fl",
-    "nazov": "BMW radu 3 (E46) po facelifte",
-    "generacia": "facelift sedanu a Touringu 09/2001, výroba do 2005 (autá z 2001 môžu byť ešte pred faceliftom)",
-    "karoseria": "sedan, kombi (Touring); Compact, kupé a kabriolet majú vlastné verzie",
-    "benzin": [
-     {
-      "motor": "1.8 (316i) N42",
-      "kw": 85,
-      "ps": 116,
-      "kod": "N42B18",
-      "rozvody": "reťaz",
-      "pozn": "2001–2004, Valvetronic"
-     },
-     {
-      "motor": "1.8 (316i) N46",
-      "kw": 85,
-      "ps": 116,
-      "kod": "N46B18",
-      "rozvody": "reťaz",
-      "pozn": "2004–2005, nástupca N42B18"
-     },
-     {
-      "motor": "2.0 (318i)",
-      "kw": 105,
-      "ps": 143,
-      "kod": "N42B20",
-      "rozvody": "reťaz",
-      "pozn": "2001–2004, Valvetronic; v posledných rokoch výroby ho nahradil N46B20 – ten som pri E46 sedane/Touringu s istotou neoveril, over v TP"
-     },
-     {
-      "motor": "2.2 R6 (320i)",
-      "kw": 125,
-      "ps": 170,
-      "kod": "M54B22",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "2.5 R6 (325i)",
-      "kw": 141,
-      "ps": 192,
-      "kod": "M54B25",
-      "rozvody": "reťaz",
-      "pozn": "aj 325xi s pohonom 4x4"
-     },
-     {
-      "motor": "3.0 R6 (330i)",
-      "kw": 170,
-      "ps": 231,
-      "kod": "M54B30",
-      "rozvody": "reťaz",
-      "pozn": "aj 330xi s pohonom 4x4"
-     }
-    ],
-    "nafta": "318d (85 kW), 320d M47TU (110 kW / 150 k, 2001–2005), 330d (135 kW, od 2003 M57TU 150 kW)",
-    "podobne": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW radu 5 E39 po facelifte (520i/525i/530i). Väčšina dielov je spoločná aj s E46 pred faceliftom.",
-    "zdroje": [
-     {
-      "nazov": "Wikipedia (handwiki) – BMW 3 Series (E46): motory a roky výroby",
-      "url": "https://handwiki.org/wiki/Engineering:BMW_3_Series_(E46)"
-     },
-     {
-      "nazov": "auto-data.net – BMW 3 Touring (E46, facelift 2001) 320d 150 k",
-      "url": "https://www.auto-data.net/en/bmw-3-series-touring-e46-facelift-2001-320d-150hp-10010"
-     },
-     {
-      "nazov": "BMW Group Classic – 318i Touring (E46): N42, 105 kW",
-      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1017-1.bmw-318i-touring-e46.html"
-     },
-     {
-      "nazov": "Wikiwand – BMW N42 (N42B18 / N42B20 v E46)",
-      "url": "https://www.wikiwand.com/en/articles/BMW_N42"
-     },
-     {
-      "nazov": "Wikiwand – BMW N46 (N46B18 85 kW, 2004)",
-      "url": "https://wikiwand.com/en/articles/BMW_N46"
-     },
-     {
-      "nazov": "auto.cz – Ojeté BMW E46 Compact: motory N42/N46/M54/M47, všetky s reťazou",
-      "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
-     }
-    ],
-    "motor": null,
-    "motor_isty": false,
-    "urcenie": "podľa názvu z inzerátu",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Na svoj vek menej km (1 000 km)",
-    "Klimatizácia"
-   ],
-   "nevyhody_inzerat": [
-    "Ďaleko – cca 490 km cesta",
-    "Uvedené chyby (pozri popis)"
-   ],
-   "prvy_krat": "2026-12-24T13:47:02+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198795518/01.jpg",
-    "foto/bazos-198795518/02.jpg",
-    "foto/bazos-198795518/03.jpg",
-    "foto/bazos-198795518/04.jpg",
-    "foto/bazos-198795518/05.jpg",
-    "foto/bazos-198795518/06.jpg",
-    "foto/bazos-198795518/07.jpg",
-    "foto/bazos-198795518/08.jpg",
-    "foto/bazos-198795518/09.jpg",
-    "foto/bazos-198795518/10.jpg",
-    "foto/bazos-198795518/11.jpg"
-   ],
-   "nahlad": "foto/bazos-198795518/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198788095",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198788095/subaru-impreza.php",
@@ -4951,353 +4570,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-198776740",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198776740/predam-seat-exeo-16-benzin-6kvalt-lpg-rok-vyroby-200.php",
-   "nazov": "Predám Seat Exeo 1.6 – benzín (6kvalt) + LPG, rok výroby 200",
-   "cena": 1300,
-   "miesto": "Partizánske",
-   "psc": "958 01",
-   "popis_kratky": "Predám Seat Exeo 1.6 – benzín (6kvalt) + lpg , rok výroby 2009\r\n\r\nPredám Seat Exeo s pohonom benzín + lpg , rok výroby 2009. Vozidlo má najazdených 347 322 km.\r\n\r\nAuto je po technickej stránke v poriadku, jazdí bez problémov. Vďaka lpg má nízke prevádzkové náklady. Namontovaný je systém Vialle, ktorý  ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/740/198776740.jpg",
-    "https://www.bazos.sk/img/2/740/198776740.jpg",
-    "https://www.bazos.sk/img/3/740/198776740.jpg",
-    "https://www.bazos.sk/img/4/740/198776740.jpg",
-    "https://www.bazos.sk/img/5/740/198776740.jpg",
-    "https://www.bazos.sk/img/6/740/198776740.jpg",
-    "https://www.bazos.sk/img/7/740/198776740.jpg"
-   ],
-   "datum": "23.12.2026",
-   "top": false,
-   "kategoria": "volkswagen",
-   "popis": "Predám Seat Exeo 1.6 – benzín (6kvalt) + LPG, rok výroby 2009\nPredám Seat Exeo s pohonom benzín + LPG, rok výroby 2009. Vozidlo má najazdených 347 322 km.\nAuto je po technickej stránke v poriadku, jazdí bez problémov. Vďaka LPG má nízke prevádzkové náklady. Namontovaný je systém Vialle, ktorý umožňuje okamžitú jazdu na LPG bez potreby zahrievania na benzín.\nNedostatky vozidla:\nKozmetické vady karosérie.\nInteriér má svoje nedostatky, niektoré časti chýbajú.\nPoťah/sedadlo vodiča je prederavené.\nAuto má vzhľadom na svoj vek a nájazd aj určité nedokonalosti, ktoré zohľadňujem v ponuke\nVSSZZZ3RZAR007243",
-   "predajca": "AUTOBAZÁR Partizánske",
-   "lat": 48.624257,
-   "lon": 18.371667,
-   "videlo": 30,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-23T10:28:50+00:00",
-   "rok": 2009,
-   "km": 347322,
-   "motor": "1.6",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "uvedené chyby (pozri popis)"
-   ],
-   "pohlavie": "firma",
-   "model_kluc": "seat exeo",
-   "km_od_ba": 135,
-   "farba": "zelena",
-   "model": {
-    "model": "Seat Exeo",
-    "vyhody": [
-     "Technika Audi A4 B7 – kvalitnejší interiér, pohodlný a presný podvozok",
-     "Mechanici auto poznajú, diely mechaniky z A4 B6/B7 sú bežné a lacné",
-     "1.6 MPI (75 kW) je jednoduchý atmosférický 8-ventilový motor s remeňom, ľahko sa prestavuje na LPG"
-    ],
-    "nevyhody": [
-     "1.6 je na auto tejto veľkosti slabý – pomalé zrýchlenie, pri vyššom nájazde rastie spotreba oleja",
-     "Diely karosérie len pre Exeo (nárazníky, predné blatníky, svetlá) sú drahšie a horšie zohnateľné",
-     "Vzadu málo miesta na kolená"
-    ],
-    "poruchy": [
-     "1.6 ALZ: nepravidelný voľnobeh a vibrácie (pomáha vyčistiť škrtiacu klapku a vstrekovače), staré tesnenia sacieho potrubia, odvetranie kľukovej skrine",
-     "Predná náprava: 4 ramená na každej strane – vôle sú bežné, počítať s výmenou",
-     "Hrdza na predných blatníkoch a hranách dverí pri autách s vysokým nájazdom",
-     "Vlhkosť pri batérii a pod kobercami – upchaté odtoky pod čelným sklom",
-     "Kombi ST: zámok, kľučka a spínač piatych dverí, kabeláž v dverách",
-     "Pískanie posilňovača riadenia – často len prešmykujúci remeň alebo napínač"
-    ],
-    "diely": "Väčšina mechaniky je z Audi A4 B7 (8E); motor 1.6 ALZ je aj v Audi A4 B6/B7 a VW Passat B5. Len pre Exeo sú nárazníky, predné blatníky a svetlá.",
-    "fora": "Poľský magazín Otomoto berie Exeo ako lacnejšiu cestu k technike A4 B7; 1.6 chváli za jednoduchosť a vhodnosť na LPG, ale upozorňuje na slabý výkon a spotrebu oleja pri vysokom nájazde. V diskusii na auto.cz pri uvedení na trh ľudia 1.6 MPI (75 kW, 8V) kritizovali ako starý a slabý motor. Auto.cz písalo, že 1.6 sa prestal vyrábať koncom 2010.",
-    "lpg": "Otomoto uvádza benzínové 1.6 a 1.8 ako ľahko prestaviteľné na LPG. Pri staršom 1.6 s LPG pravidelne nastavovať a meniť filtre plynu; chcieť doklad o montáži a platnú revíziu nádrže.",
-    "zdroje": [
-     {
-      "nazov": "otomoto.pl – Używany Seat Exeo: opinie, usterki",
-      "url": "https://www.otomoto.pl/news/uzywany-seat-exeo-opinie-usterki"
-     },
-     {
-      "nazov": "mymotorlist.com – motor VW ALZ: problémy",
-      "url": "https://mymotorlist.com/engines/volkswagen/ea113/alz/"
-     },
-     {
-      "nazov": "auto.cz – SEAT Exeo: Španěl s geny Audi",
-      "url": "https://www.auto.cz/seat-exeo-spanel-s-geny-audi-1976"
-     },
-     {
-      "nazov": "auto.cz – diskusia k Seat Exeo (2009)",
-      "url": "https://www.auto.cz/diskuse/4099/1"
-     },
-     {
-      "nazov": "auto.cz – SEAT Exeo: Konec 1,6 (75 kW)",
-      "url": "https://www.auto.cz/seat-exeo-diody-53022"
-     }
-    ],
-    "aktualizovane": "2026-12-23"
-   },
-   "vseobecne": {
-    "id": "seat-exeo-3r",
-    "nazov": "Seat Exeo (3R)",
-    "generacia": "jediná generácia, 2008–2013 (kombi ST od 2009, facelift 2011 – LED denné svietenie v predných svetlách)",
-    "karoseria": "sedan, kombi (ST)",
-    "benzin": [
-     {
-      "motor": "1.6 MPI 8V",
-      "kw": 75,
-      "ps": 102,
-      "kod": "ALZ",
-      "rozvody": "remeň",
-      "pozn": "2009–2010, 6-st. manuál; koncom 2010 ho nahradil 1.8 TSI 88 kW",
-      "tento": true
-     },
-     {
-      "motor": "1.8 T 20V",
-      "kw": 110,
-      "ps": 150,
-      "pozn": "len začiatok výroby, v lete 2010 ho nahradil 1.8 TSI 118 kW"
-     },
-     {
-      "motor": "1.8 TSI",
-      "kw": 88,
-      "ps": 120,
-      "pozn": "od konca 2010"
-     },
-     {
-      "motor": "1.8 TSI",
-      "kw": 118,
-      "ps": 160,
-      "pozn": "od leta 2010"
-     },
-     {
-      "motor": "2.0 TSI",
-      "kw": 147,
-      "ps": 200
-     }
-    ],
-    "nafta": "2.0 TDI (88, 105 a 125 kW)",
-    "podobne": "Technicky Audi A4 B7 (8E) – podvozok, palubná doska, pozdĺžne uložený motor; 1.6 ALZ je aj v Audi A4 B6/B7 a VW Passat B5. Vlastné diely Exea sú nárazníky, predné blatníky a svetlá.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – Seat Exeo ST 1.6 (102 k): kód ALZ, 8V, 6-st. manuál",
-      "url": "https://www.auto-data.net/en/seat-exeo-st-1.6-t-102hp-13593"
-     },
-     {
-      "nazov": "mymotorlist.com – motor VW ALZ (Exeo 3R, A4 B6/B7, Passat B5), rozvody remeňom",
-      "url": "https://mymotorlist.com/engines/volkswagen/ea113/alz/"
-     },
-     {
-      "nazov": "auto.cz – SEAT Exeo: Španěl s geny Audi (motory v kW, základ A4 B7)",
-      "url": "https://www.auto.cz/seat-exeo-spanel-s-geny-audi-1976"
-     },
-     {
-      "nazov": "auto.cz – SEAT Exeo: Konec 1,6 (75 kW), přichází 1,8T (88 kW)",
-      "url": "https://www.auto.cz/seat-exeo-diody-53022"
-     },
-     {
-      "nazov": "HonestJohn – SEAT Exeo (2009–2013): facelift 08/2011",
-      "url": "https://honestjohn.co.uk/seat/exeo"
-     }
-    ],
-    "motor": "1.6 MPI 8V – 75 kW (≈ 102 k), kód ALZ",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (Seat Exeo, rok 2009, 1.6, VIN …3R…) + podľa fotiek – kombi Exeo ST pred faceliftom (bez LED denného svietenia)",
-    "poznamka": "Na fotkách je kombi (Exeo ST), inzerát to nepíše – kombi Filip nechce. Výkon v inzeráte chýba; benzínový 1.6 v Exeo bol len 75 kW (ALZ), over v TP. VIN má 10. znak „A“ = modelový rok 2010, inzerát píše rok výroby 2009 – môže sedieť (výroba koncom 2009), over v TP."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Veľa najazdené (347 322 km)",
-    "Uvedené chyby (pozri popis)"
-   ],
-   "prvy_krat": "2026-12-23T10:28:54+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198776740/01.jpg",
-    "foto/bazos-198776740/02.jpg",
-    "foto/bazos-198776740/03.jpg",
-    "foto/bazos-198776740/04.jpg",
-    "foto/bazos-198776740/05.jpg",
-    "foto/bazos-198776740/06.jpg",
-    "foto/bazos-198776740/07.jpg"
-   ],
-   "nahlad": "foto/bazos-198776740/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198776051",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198776051/kia-rio-14-benzin-lpg.php",
-   "nazov": "KIA Rio 1.4 benzín + LPG",
-   "cena": 1800,
-   "miesto": "Zvolen",
-   "psc": "960 01",
-   "popis_kratky": "Dobrý deň predám túto Kiu Rio rok výroby 7/2008 po výmene predných/zadných bŕzd . O auto bolo pravidelne starane vždy dostalo čo potrebovalo . Najazdených ma 275000 . Auto vhodne pre začiatočníka mala spotreba . Momentálne bez investícii .",
-   "fotky": [
-    "https://www.bazos.sk/img/1/051/198776051.jpg",
-    "https://www.bazos.sk/img/2/051/198776051.jpg",
-    "https://www.bazos.sk/img/3/051/198776051.jpg",
-    "https://www.bazos.sk/img/4/051/198776051.jpg",
-    "https://www.bazos.sk/img/5/051/198776051.jpg",
-    "https://www.bazos.sk/img/6/051/198776051.jpg",
-    "https://www.bazos.sk/img/7/051/198776051.jpg",
-    "https://www.bazos.sk/img/8/051/198776051.jpg",
-    "https://www.bazos.sk/img/9/051/198776051.jpg"
-   ],
-   "datum": "23.12.2026",
-   "top": false,
-   "kategoria": "kia",
-   "popis": "Dobrý deň predám túto Kiu Rio rok výroby 7/2008 po výmene predných/zadných bŕzd . O auto bolo pravidelne starane vždy dostalo čo potrebovalo . Najazdených ma 275000 . Auto vhodne pre začiatočníka mala spotreba . Momentálne bez investícii .",
-   "predajca": "Jan",
-   "lat": 48.574963,
-   "lon": 19.126864,
-   "videlo": 40,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-23T10:28:51+00:00",
-   "rok": 2008,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "kia rio",
-   "km_od_ba": 200,
-   "farba": "zlta",
-   "model": {
-    "model": "Hyundai i20 / Getz / Accent, Kia Rio",
-    "vyhody": [
-     "Spoľahlivé motory",
-     "Lacné diely",
-     "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
-     "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
-     "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP",
-     "Rio JB 1.4 (71 kW): v teste auto.cz silný a kultivovaný motor, spotreba okolo 6–8 l, priestranný interiér a kufor"
-    ],
-    "nevyhody": [
-     "Getz/Accent: korózia prahov a podbehov",
-     "Slabšia výbava",
-     "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
-     "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie",
-     "Rio JB: lacno pôsobiaci interiér, drobné plasty sa lámu, vŕzganie a rachotenie (RAC)",
-     "Rio JB: majitelia sa sťažujú na rýchle opotrebenie predných pneumatík (HonestJohn)"
-    ],
-    "poruchy": [
-     "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
-     "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
-     "i20: motorčeky stieračov a sťahovačky okien",
-     "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče",
-     "Rio JB: mechanika je jednoduchá a vážne poruchy sa uvádzajú zriedka; motory 1.4/1.6 majú rozvody remeňom – pýtať doklad o výmene"
-    ],
-    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio. Rio JB 1.4 (G4EE) má rovnakú rozvodovú sadu ako Hyundai Getz 1.4 a Accent MC.",
-    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
-    "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Hyundai i20: niezłe auto, ale koroduje",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
-     },
-     {
-      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
-      "url": "https://www.auto.cz/test-hyundai-i20-1987"
-     },
-     {
-      "nazov": "autocentrum.pl – opinie LPG Hyundai i20",
-      "url": "https://www.autocentrum.pl/opinie-lpg/hyundai/i20/"
-     },
-     {
-      "nazov": "autohled.cz – Hyundai i20 1. generácia",
-      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
-     },
-     {
-      "nazov": "auto.cz – TEST Kia Rio Sedan 1,4 (JB)",
-      "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
-     },
-     {
-      "nazov": "RAC – Kia Rio (2005–2011) used car review",
-      "url": "https://rac.co.uk/drive/car-reviews/kia/rio/209398"
-     },
-     {
-      "nazov": "HonestJohn – Kia Rio (2005–2011)",
-      "url": "https://honestjohn.co.uk/kia/rio/2005"
-     }
-    ],
-    "aktualizovane": "2026-12-23"
-   },
-   "vseobecne": {
-    "id": "kia-rio-jb",
-    "nazov": "Kia Rio (JB)",
-    "generacia": "2. generácia, 2005–2011 (facelift 2009 – nová maska v štýle cee'd)",
-    "karoseria": "5-dverový hatchback, sedan",
-    "benzin": [
-     {
-      "motor": "1.4 16V",
-      "kw": 71,
-      "ps": 97,
-      "kod": "G4EE",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "1.6 16V CVVT",
-      "kw": 82,
-      "ps": 112,
-      "kod": "G4ED",
-      "rozvody": "remeň"
-     }
-    ],
-    "nafta": "1.5 CRDi (110 k)",
-    "podobne": "Technické dvojča Hyundai Accent (MC); motor 1.4 G4EE a jeho rozvodová sada sú aj v Hyundai Getz 1.4 a Accent.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – Kia Rio II Hatchback (JB) 1.4 i 16V (97 k), G4EE",
-      "url": "https://www.auto-data.net/en/kia-rio-ii-hatchback-jb-1.4-i-16v-97hp-2681"
-     },
-     {
-      "nazov": "auto.cz – TEST Kia Rio Sedan 1,4: 71 kW, 1399 cm³",
-      "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
-     },
-     {
-      "nazov": "cochesconcadena.com – Kia Rio: benzínové motory JB majú rozvodový remeň",
-      "url": "https://cochesconcadena.com/en/kia/rio/"
-     },
-     {
-      "nazov": "Bunnings – rozvodová sada pre Getz TB, Accent MC, Rio JB (G4ED/G4EE)",
-      "url": "https://www.bunnings.com.au/timing-belt-kit-for-hyundai-getz-tb-accent-lc-mc-excel-x3-kia-rio-jb-g4ec-g4ed-g4ee-g4fk_p1069771"
-     },
-     {
-      "nazov": "auto.cz – Kia Rio JB (2005–2011): facelift 2009",
-      "url": "https://www.auto.cz/kia/rio/de-2005-2011"
-     }
-    ],
-    "motor": "1.4 16V – 71 kW (≈ 97 k), kód G4EE",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (Kia Rio, 7/2008, 1.4) + podľa fotiek – 5-dverový hatchback JB pred faceliftom",
-    "poznamka": "Výkon v inzeráte chýba; 1.4 v tejto generácii mal 71 kW (97 k), over v TP. Kilometre sú len v texte (275 000)."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-23T10:28:54+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198776051/01.jpg",
-    "foto/bazos-198776051/02.jpg",
-    "foto/bazos-198776051/03.jpg",
-    "foto/bazos-198776051/04.jpg",
-    "foto/bazos-198776051/05.jpg",
-    "foto/bazos-198776051/06.jpg",
-    "foto/bazos-198776051/07.jpg",
-    "foto/bazos-198776051/08.jpg",
-    "foto/bazos-198776051/09.jpg"
-   ],
-   "nahlad": "foto/bazos-198776051/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198772803",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198772803/skoda-fabia-12-lpg-na-plyn.php",
@@ -5796,187 +5068,6 @@
     "foto/bazos-198741541/09.jpg"
    ],
    "nahlad": "foto/bazos-198741541/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198604027",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198604027/hyundai-i20-12i-benzin-55kw.php",
-   "nazov": "Hyundai i20 1.2i benzín + LPG",
-   "cena": 899,
-   "miesto": "Košice",
-   "psc": "040 01",
-   "popis_kratky": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\r\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\r\nZákladné informácie:\r\nrok výroby: 2010\r\nNajazdené: 290 000 km\r\nPalivo: benzín ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/2/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/3/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/4/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/5/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/6/027/198604027.jpg?t=1797852374",
-    "https://www.bazos.sk/img/7/027/198604027.jpg?t=1797852374"
-   ],
-   "datum": "17.12.2026",
-   "top": false,
-   "kategoria": "hyundai",
-   "popis": "Predám Hyundai i20 s úsporným benzínovým motorom 1.2i a pohonom na LPG. Auto má nízku spotrebu, lacnú prevádzku a spoľahlivý motor.\nMotor má pekný, tichý a kultivovaný chod. Vozidlo je plne funkčné a pripravené na jazdu.\nZákladné informácie:\nrok výroby: 2010\nNajazdené: 290 000 km\nPalivo: benzín + plyn\nSTK/EK platná do 06/2027\nÚsporná a spoľahlivá motorizácia\nVýbava:\nPosilňovač riadenia\nElektrické okná\nManuálna klimatizácia\nCentrálne zamykanie na diaľkové ovládanie\nCertifikované tónované fólie\nAuto je vhodné na každodenné jazdenie, ideálne aj ako nenáročné a úsporné vozidlo do mesta.\nviac info na tč: 0940 369 797\nKošice-železniky",
-   "predajca": "i20",
-   "lat": 48.722396,
-   "lon": 21.251593,
-   "videlo": 694,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-21T13:49:34+00:00",
-   "rok": 2010,
-   "km": 290000,
-   "motor": "1.2",
-   "prevodovka": "manuál",
-   "pohon": "benzín + LPG",
-   "stk": "06/2027",
-   "ek": "06/2027",
-   "zavady": [],
-   "pohlavie": "firma",
-   "model_kluc": "hyundai i20",
-   "km_od_ba": 400,
-   "farba": "oranzova",
-   "model": {
-    "model": "Hyundai i20 / Getz / Accent, Kia Rio",
-    "vyhody": [
-     "Spoľahlivé motory",
-     "Lacné diely",
-     "i20 1.2 (57 kW): kultivovaný a úsporný motor – v teste auto.cz okolo 6 l/100 km",
-     "i20: rozvody 1.2 reťazou, bez pravidelnej výmeny",
-     "i20: priestranný interiér a kufor 295 l, 5 hviezd Euro NCAP",
-     "Rio JB 1.4 (71 kW): v teste auto.cz silný a kultivovaný motor, spotreba okolo 6–8 l, priestranný interiér a kufor"
-    ],
-    "nevyhody": [
-     "Getz/Accent: korózia prahov a podbehov",
-     "Slabšia výbava",
-     "i20 pred faceliftom (do 2012): korózia okolo kľučiek dverí a na piatych dverách (pri zámku a treťom brzdovom svetle)",
-     "i20: motor hlučný nad 3500 ot./min, tvrdé plasty, vŕzganie v zime, menej presné radenie",
-     "Rio JB: lacno pôsobiaci interiér, drobné plasty sa lámu, vŕzganie a rachotenie (RAC)",
-     "Rio JB: majitelia sa sťažujú na rýchle opotrebenie predných pneumatík (HonestJohn)"
-    ],
-    "poruchy": [
-     "i20: podvozok – vôle, tečúce tlmiče, koncovky riadenia, ložiská kolies",
-     "i20: prevodovka – hlučné ložiská, ťažšie zaraďovanie spiatočky",
-     "i20: motorčeky stieračov a sťahovačky okien",
-     "i20: pri STK (TÜV/ADAC) najčastejšie stretávacie svetlá, osvetlenie a brzdové kotúče",
-     "Rio JB: mechanika je jednoduchá a vážne poruchy sa uvádzajú zriedka; motory 1.4/1.6 majú rozvody remeňom – pýtať doklad o výmene"
-    ],
-    "diely": "Kia Rio a Hyundai Accent sú dvojčatá; i20 1.4/1.6 zdieľa motory s ix20/Venga, 1.2 G4LA je aj v i10 a Kia Picanto/Rio. Rio JB 1.4 (G4EE) má rovnakú rozvodovú sadu ako Hyundai Getz 1.4 a Accent MC.",
-    "fora": "Getz 1.1/1.3 s LPG je obľúbený na rozvoz – lacný a odolný. Auto Świat hodnotí i20 1. generácie ako odolnú mechaniku, slabinou je hlavne hrdza pred faceliftom; auto.cz chváli 1.2 ako najlepšiu voľbu do mesta.",
-    "lpg": "Bežne s LPG bez problémov. i20 1.2 (78 k): majitelia na autocentrum.pl s LPG (napr. BRC Sequent, až ~145 000 km) bez problémov, filtre LPG menia každý rok. Existovala aj verzia s LPG z výroby.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Hyundai i20: niezłe auto, ale koroduje",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
-     },
-     {
-      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
-      "url": "https://www.auto.cz/test-hyundai-i20-1987"
-     },
-     {
-      "nazov": "autocentrum.pl – opinie LPG Hyundai i20",
-      "url": "https://www.autocentrum.pl/opinie-lpg/hyundai/i20/"
-     },
-     {
-      "nazov": "autohled.cz – Hyundai i20 1. generácia",
-      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
-     },
-     {
-      "nazov": "auto.cz – TEST Kia Rio Sedan 1,4 (JB)",
-      "url": "https://www.auto.cz/test-kia-rio-sedan-1-4-samba-samba-v-riu-1810"
-     },
-     {
-      "nazov": "RAC – Kia Rio (2005–2011) used car review",
-      "url": "https://rac.co.uk/drive/car-reviews/kia/rio/209398"
-     },
-     {
-      "nazov": "HonestJohn – Kia Rio (2005–2011)",
-      "url": "https://honestjohn.co.uk/kia/rio/2005"
-     }
-    ],
-    "aktualizovane": "2026-12-23"
-   },
-   "vseobecne": {
-    "id": "hyundai-i20-pb",
-    "nazov": "Hyundai i20 (PB) pred faceliftom",
-    "generacia": "1. generácia, 2008–2012 (facelift 2012, výroba do 2014)",
-    "karoseria": "hatchback 3- a 5-dverový",
-    "benzin": [
-     {
-      "motor": "1.2 Kappa (1248 cm³)",
-      "kw": 57,
-      "ps": 78,
-      "kod": "G4LA",
-      "rozvody": "reťaz",
-      "pozn": "aj verzia s LPG z výroby (na plyn 54 kW); po facelifte 63 kW",
-      "tento": true
-     },
-     {
-      "motor": "1.4 CVVT",
-      "kw": 74,
-      "ps": 100,
-      "kod": "G4FA",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.6 CVVT",
-      "kw": 93,
-      "ps": 126,
-      "kod": "G4FC",
-      "rozvody": "reťaz",
-      "pozn": "len pred faceliftom, zriedkavý"
-     }
-    ],
-    "nafta": "1.4 CRDi, 1.6 CRDi",
-    "podobne": "Motor 1.2 G4LA je aj v Hyundai i10 a Kia Picanto/Rio; 1.4 a 1.6 Gamma sú aj v Hyundai ix20 / Kia Venga.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – Hyundai i20 I (PB) 1.2 78 k (G4LA)",
-      "url": "https://www.auto-data.net/en/hyundai-i20-i-pb-1.2-78hp-13926"
-     },
-     {
-      "nazov": "autohled.cz – Hyundai i20 1. generácia (motory a výkony)",
-      "url": "https://www.autohled.cz/wiki/hyundai/i20/1generation-2009/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używany Hyundai i20 (PB)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-hyundai-i20-niezle-auto-ale-koroduje/70n2ydt"
-     },
-     {
-      "nazov": "Wikipedia – Hyundai Gamma engine (G4FA, G4FC)",
-      "url": "https://www.wikiwand.com/en/articles/Hyundai_Gamma_engine"
-     },
-     {
-      "nazov": "auto.cz – TEST Hyundai i20 1,2i (57 kW)",
-      "url": "https://www.auto.cz/test-hyundai-i20-1987"
-     }
-    ],
-    "motor": "1.2 Kappa (1248 cm³) – 57 kW (≈ 78 k), kód G4LA",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (rok 2010, 1.2) a fotky – i20 1. generácie (PB) pred faceliftom",
-    "poznamka": "Výkon v inzeráte nie je; 1.2 mal pred faceliftom 57 kW (78 k) – over v TP. Či je LPG z výroby alebo dodatočné, sa z inzerátu nedá zistiť."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (06/2027)",
-    "Klimatizácia"
-   ],
-   "nevyhody_inzerat": [
-    "Ďaleko – cca 400 km cesta"
-   ],
-   "prvy_krat": "2026-12-21T13:49:34+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198604027/01.jpg",
-    "foto/bazos-198604027/02.jpg",
-    "foto/bazos-198604027/03.jpg",
-    "foto/bazos-198604027/04.jpg",
-    "foto/bazos-198604027/05.jpg",
-    "foto/bazos-198604027/06.jpg",
-    "foto/bazos-198604027/07.jpg"
-   ],
-   "nahlad": "foto/bazos-198604027/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -8711,16 +7802,16 @@
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 51,
-  "stiahnute_stranky": 19,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 129,
+  "stiahnute_stranky": 67,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 184,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 48
+    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "najdene": 44
    },
    {
     "nazov": "Autobazar.sk",
@@ -8747,7 +7838,7 @@
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
    "nie je auto (diely/dopyt)": 22,
-   "mimo Slovenska": 20,
+   "mimo Slovenska": 19,
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
    "nechcený model (renault)": 7,
@@ -8778,6 +7869,14 @@
   },
   "vyradene_inzeraty": [
    {
+    "nazov": "Citroen Berlingo 1.6i 16V 80kW LPG klima STK 11/2028 2007",
+    "cena": 1900,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198953420/citroen-berlingo-16i-16v-80kw-lpg-klima-stk-112028-2007.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
     "nazov": "0915713470",
     "cena": 567,
     "miesto": "Nitra",
@@ -8791,14 +7890,6 @@
     "miesto": "Česká republika",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198928432/suzuki-jimny-13i-na-opravu.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Citroen Berlingo 1.6i 16V 80kW LPG klima STK 11/2028 2007",
-    "cena": 1900,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198916634/citroen-berlingo-16i-16v-80kw-lpg-klima-stk-112028-2007.php",
     "dovod": "mimo Slovenska"
    },
    {
@@ -8919,14 +8010,6 @@
     "miesto": "Česká republika",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198450328/motor-12-44kw-typ-cgp-top-stav-komplet.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Motor 2,0 tdi 100kw TYP: AZV kompletní top",
-    "cena": 792,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198450353/motor-20-tdi-100kw-typ-azv-kompletni-top.php",
     "dovod": "mimo Slovenska"
    },
    {
@@ -10090,7 +9173,8 @@
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
-   "Letné 18\" pneu na Volvo EX30"
+   "Letné 18\" pneu na Volvo EX30",
+   "Subaru Outback"
   ]
  }
 }
