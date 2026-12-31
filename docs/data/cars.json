@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T09:45:28+00:00",
+ "aktualizovane": "2026-12-31T14:03:15+00:00",
  "auta": [
   {
    "id": "bazos-198965584",
@@ -45,17 +45,144 @@
     "vyhody": [
      "Dobre sa jazdí",
      "Lacné diely",
-     "1.25/1.4 Duratec s LPG OK"
+     "1.25/1.4 Duratec s LPG OK",
+     "1.3 Duratec 8V (Rocam, 2002–2008): jednoduchý motor s rozvodovou reťazou, málo citlivý na kvalitu paliva"
     ],
     "nevyhody": [
      "Korózia (podbehy, prahy)",
-     "Fiesta Mk6 1.25: cievky a termostat"
+     "Fiesta Mk6 1.25: cievky a termostat",
+     "Fiesta 2002–2008: hrdza hlavne na prahoch, podbehoch a výfuku – autá po facelifte (od 10/2005) sú chránené lepšie"
+    ],
+    "poruchy": [
+     "1.3 Rocam: hlučnejší chod a horšie štarty za studena; reťaz býva treba meniť okolo 200–250 tis. km; zlým olejom trpia hydraulické zdvihátka",
+     "1.3: občas chladenie (termostat) a zapaľovanie",
+     "Fiesta 2002–2008: drahšie opravy elektriky – alternátor, ukazovateľ paliva, okná a centrál",
+     "Prevodovka: hlučné ložiská a sťažené radenie 3. stupňa (opotrebované synchróny 3./4.)",
+     "Podvozok: koncovky riadenia, ložiská kolies, vôľa v riadení a klepajúce poloosi; hučanie vpredu býva stredové ložisko poloosi",
+     "Klíma prestane chladiť alebo kompresor beží stále – často tlakový spínač alebo kabeláž",
+     "Over spätné akcie: zvar zadnej nápravy, remeň posilňovača riadenia, kĺb stĺpika riadenia"
     ],
     "diely": "Fiesta Mk5 = Ford Fusion = Mazda 2 (DY) – rovnaká platforma a čiastočne motory.",
-    "fora": "Najčastejšie problémy: hrdza a spojka; motory 1.25/1.4 sú v pohode.",
-    "lpg": "1.25/1.4 Duratec bez problémov."
+    "fora": "Najčastejšie problémy: hrdza a spojka; motory 1.25/1.4 sú v pohode. Auto Świat pri Fieste 2002–2008 chváli jazdu a dáva 4/5, varuje pred hrdzou na starších kusoch a slabšou elektrikou; pri 1.3 spomína chladenie a zapaľovanie. Majitelia 1.3 Rocam píšu, že motor je odolný, ale hlučnejší a za studena štartuje horšie.",
+    "lpg": "1.25/1.4 Duratec bez problémov. K 1.3 Rocam s LPG sa overený zdroj nenašiel – motor má hydraulické zdvihátka (vôle sa nenastavujú), dôležitý je kvalitný olej a dobre nastavená plynová jednotka.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Ford Fiesta opinie, awaryjność (aj generácia 2002–2008)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ford-fiesta-opinie-awaryjnosc-w-tych-pieniadzach-nie-kupisz-nic-co-jezdzi-jak-ten/x00kkyg"
+     },
+     {
+      "nazov": "Haynes – Ford Fiesta Mk6 common problems 2002–2008",
+      "url": "https://uk.haynes.com/de/blogs/tips-tutorials/ford-fiesta-mk6-common-problems-2002-2008"
+     },
+     {
+      "nazov": "mymotorlist.com – motor 1.3 A9JA/A9JB: problémy a životnosť reťaze",
+      "url": "https://mymotorlist.com/engines/ford/a9ja-a9jb/"
+     },
+     {
+      "nazov": "autocentrum.pl – poruchy Ford Fiesta (hlásenia majiteľov)",
+      "url": "https://www.autocentrum.pl/usterki/ford/fiesta/"
+     }
+    ],
+    "aktualizovane": "2026-12-31"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "ford-fiesta-mk6-fl",
+    "nazov": "Ford Fiesta Mk6 (v Británii Mk5), facelift",
+    "generacia": "generácia 2002–2008 po facelifte (10/2005–2008)",
+    "karoseria": "hatchback 3d / 5d",
+    "benzin": [
+     {
+      "motor": "1.25 Duratec 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "FUJA / FUJB",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.3 Duratec 8V (Rocam)",
+      "kw": 51,
+      "ps": 70,
+      "kod": "A9JA / A9JB",
+      "rozvody": "reťaz",
+      "pozn": "katalógy uvádzajú 70 k, Ford dielenská príručka 50 kW / 68 k – v TP môže byť 50 alebo 51 kW; 8-ventilový motor s jedným vačkovým hriadeľom (SOHC)",
+      "tento": true
+     },
+     {
+      "motor": "1.4 Duratec 16V",
+      "kw": 59,
+      "ps": 80,
+      "kod": "FXJA / FXJB",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 Duratec 16V",
+      "kw": 74,
+      "ps": 100,
+      "kod": "FYJA / FYJB",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "2.0 Duratec-HE 16V",
+      "kw": 110,
+      "ps": 150,
+      "kod": "N4JA / N4JB",
+      "rozvody": "reťaz",
+      "pozn": "Fiesta ST, len 3-dverová"
+     }
+    ],
+    "nafta": "1.4 TDCi (68 k), 1.6 TDCi (90 k)",
+    "podobne": "Rovnaká platforma ako Ford Fusion (2002–2012) a Mazda 2 (DY, 2003–2007); motory 1.25/1.4/1.6 Duratec 16V (Sigma) sú aj vo Fusion, 1.6 aj vo Focuse. 1.3 Rocam je aj vo Fusion a Ka.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Fiesta VI (Mk6, facelift 2005) 5d 1.25 Duratec 75 k (FUJA / FUJB) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/ford-fiesta-vi-mk6-facelift-2005-5-door-1.25-duratec-75hp-56317"
+     },
+     {
+      "nazov": "auto-data.net – Fiesta VI (Mk6, facelift 2005) 5d 1.4 Duratec 80 k (FXJA / FXJB)",
+      "url": "https://www.auto-data.net/en/ford-fiesta-vi-mk6-facelift-2005-5-door-1.4-duratec-80hp-42086"
+     },
+     {
+      "nazov": "auto-data.net – Fiesta VI (Mk6) 3d 1.3 Duratec 8V 70 k (A9JA / A9JB)",
+      "url": "https://www.auto-data.net/en/ford-fiesta-vi-mk6-3-door-1.3-duratec-8v-70hp-44908"
+     },
+     {
+      "nazov": "auto-abc.eu – Fiesta 2005 1.3 (A9JA, 10/2005–08/2008, reťaz)",
+      "url": "https://www.auto-abc.eu/ford-fiesta/v4292-2005"
+     },
+     {
+      "nazov": "cars-data.com – Fiesta facelift 2005: zoznam motorov",
+      "url": "https://cars-data.com/en/ford/fiesta/2005-hatchback-facelift-4399/engines"
+     },
+     {
+      "nazov": "Ford dielenská príručka – 1.3 Duratec-8V (Rocam): rozvodová reťaz, A9JA/BAJA",
+      "url": "https://workshop-manuals.com/ford/fiesta_2002.25_11.2001/mechanical_repairs/3_powertrain/303_engine/303-01c_engine_1.3l_duratec-8v_(rocam)/description_and_operation/engine/"
+     },
+     {
+      "nazov": "Ford dielenská príručka – 2.0 Duratec-HE: 110 kW, N4JA/N4JB, reťaz",
+      "url": "https://workshop-manuals.com/ford/fiesta_2002.25_11.2001/mechanical_repairs/3_powertrain/303_engine/303-01d_engine_2.0l_duratec-he_(mi4)/specifications/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor A9JA/A9JB (reťaz)",
+      "url": "https://mymotorlist.com/engines/ford/a9ja-a9jb/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor FYJA a rodina 1.25/1.4/1.6 (remeň)",
+      "url": "https://mymotorlist.com/engines/ford/fyja/"
+     },
+     {
+      "nazov": "cararac.com – rozvodové remene Fiesta (FUJA, FXJA, FYJA)",
+      "url": "https://cararac.com/timing-belts/ford/fiesta.html"
+     },
+     {
+      "nazov": "rolling.hu – Fiesta V ST150: N4JB, 110 kW",
+      "url": "https://shop.rolling.hu/catalog/SCHAEFFLER/ford-fiesta-v-jh-jd-st150"
+     }
+    ],
+    "motor": "1.3 Duratec 8V (Rocam) – 51 kW (≈ 70 k), kód A9JA / A9JB",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (Fiesta 1.3, r.v. 2007) a fotiek – 5-dverový hatchback po facelifte 2005: maska s voštinovou mriežkou, svetlomety s oranžovým smerovkovým dielom, zadné svetlá s dvomi okrúhlymi prvkami, nárazníky vo farbe karosérie",
+    "poznamka": "V roku 2007 sa 1.3 predávala už len ako 1.3 Duratec 8V 70 k (A9JA/A9JB) – katalógy uvádzajú 51 kW, Ford príručka 50 kW, over v TP. Nájazd v inzeráte chýba, na lístku za oknom je „245xxx km“. Motor je 8-ventilový s rozvodovou reťazou. Do 2005 existovala aj slabšia 1.3 60 k (BAJA) – pri r.v. 2007 je nepravdepodobná, ale presne to ukáže TP."
+   },
    "vyhody_inzerat": [
     "Platná STK (2028)"
    ],
@@ -73,8 +200,7 @@
     "foto/bazos-198965584/06.jpg"
    ],
    "nahlad": "foto/bazos-198965584/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198965584/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198968143",
@@ -121,17 +247,136 @@
     "model": "Mazda 2 / 3",
     "vyhody": [
      "Dobre sa jazdí",
-     "Spoľahlivé benzínové motory"
+     "Spoľahlivé benzínové motory",
+     "Mazda 2 (DE, 2007–2014): v testoch spoľahlivosti TÜV vysoko, vážne poruchy zriedkavé",
+     "Mazda 2 (DE): proti hrdzi odolná – na rozdiel od Mazdy 3 a 6 z tých rokov",
+     "1.3 MZR: rozvodová reťaz, jednoduchá mechanika"
     ],
     "nevyhody": [
      "Mazda 3 (BK): silná korózia zadných blatníkov",
-     "Drahšie diely"
+     "Drahšie diely",
+     "Mazda 2 (DE): málo miesta nad hlavou vzadu, slabé svetlá H4",
+     "Mazda 2 (DE): spiatočka nie je synchronizovaná – ťažšie sa zaraďuje",
+     "Nemá snímač hladiny oleja – kontrolovať ručne"
+    ],
+    "poruchy": [
+     "1.3 MZR (ZJ-VE): nemá hydraulické zdvihátka – vôle ventilov kontrolovať do 120 tis. km; nastavujú sa výmenou hrníčkov, zanedbanie poškodí vačkový hriadeľ (drahé). Tikanie z hlavy = veľké vôle",
+     "1.3 MZR: karbón a špinavá škrtiaca klapka/EGR – kolísanie voľnobehu, pokles výkonu",
+     "Mazda 2 (DE): klepanie zadných tlmičov (uloženie), vŕzganie zadnej nápravy, klepanie stĺpika riadenia (upravené od 9/2010), tyčky stabilizátora",
+     "Mazda 2 (DE): prvé kusy – porucha diaľkového centrálu (servisná akcia)"
     ],
     "diely": "Mazda 2 (DY) = Ford Fiesta Mk5 / Fusion; Mazda 3 (BK) = Ford Focus Mk2.",
-    "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné.",
-    "lpg": "Vhodné."
+    "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné. Auto.cz (ojetá Mazda2 2. gen.): spoľahlivé auto, 1.3 MZR stačí, pozor na vôle ventilov a servisnú históriu; korózia pri tejto generácii nie je problém.",
+    "lpg": "Vhodné. Pri 1.3 MZR s LPG je dôležitá pravidelná kontrola vôlí ventilov (motor nemá hydraulické zdvihátka).",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – Ojetá Mazda2: Méně kil odolnost nesnižuje",
+      "url": "https://www.auto.cz/ojeta-mazda2-mene-kil-odolnost-nesnizuje-90915"
+     },
+     {
+      "nazov": "mymotorlist.com – motor ZJ-VE: problémy",
+      "url": "https://mymotorlist.com/engines/mazda/zj-ve/"
+     }
+    ],
+    "aktualizovane": "2026-12-31"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "mazda-2-de",
+    "nazov": "Mazda 2 (DE)",
+    "generacia": "2. generácia (DE), 2007–2014 (facelift 2010)",
+    "karoseria": "hatchback 3d / 5d (sedan sa v Európe nepredával)",
+    "benzin": [
+     {
+      "motor": "1.3 MZR 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "ZJ-VE",
+      "rozvody": "reťaz",
+      "pozn": "2007–2010"
+     },
+     {
+      "motor": "1.3 MZR 16V",
+      "kw": 63,
+      "ps": 86,
+      "kod": "ZJ-VE",
+      "rozvody": "reťaz",
+      "pozn": "2007–2010"
+     },
+     {
+      "motor": "1.5 MZR 16V",
+      "kw": 76,
+      "ps": 103,
+      "kod": "ZY-VE",
+      "rozvody": "reťaz",
+      "pozn": "2007–2010"
+     },
+     {
+      "motor": "1.3 MZR 16V",
+      "kw": 55,
+      "ps": 75,
+      "rozvody": "reťaz",
+      "pozn": "po facelifte 2010–2014"
+     },
+     {
+      "motor": "1.3 MZR 16V",
+      "kw": 62,
+      "ps": 84,
+      "rozvody": "reťaz",
+      "pozn": "po facelifte 2010–2014"
+     },
+     {
+      "motor": "1.5 MZR 16V",
+      "kw": 75,
+      "ps": 102,
+      "rozvody": "reťaz",
+      "pozn": "po facelifte 2010–2014"
+     }
+    ],
+    "nafta": "1.4 MZ-CD (68 k, 2008–2010), 1.6 MZ-CD (90 k, od 2009; po facelifte 95 k) – oba od PSA",
+    "podobne": "Platforma Ford B (rovnaká ako Ford Fiesta Mk7 2008–2017), motory však má vlastné Mazda MZR. Motor 1.3 ZJ-VE bol aj v Mazde 2 (DY) a v základnej Mazde 3 (BK).",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Mazda 2 II (DE) 1.3i 75 k a zoznam motorov",
+      "url": "https://www.auto-data.net/en/mazda-2-ii-de-1.3i-75hp-11446"
+     },
+     {
+      "nazov": "auto-data.net – Mazda 2 II (DE) – generácia, motory 2007–2010",
+      "url": "https://www.auto-data.net/en/mazda-2-ii-de-generation-2425"
+     },
+     {
+      "nazov": "auto-data.net – Mazda 2 II (DE, facelift 2010) 1.3i 75 k a zoznam motorov",
+      "url": "https://www.auto-data.net/en/mazda-2-ii-de-facelift-2010-1.3i-75hp-17493"
+     },
+     {
+      "nazov": "auto-abc.eu – Mazda 2 2007 1.3 75 k (ZJ-VE, reťaz)",
+      "url": "https://www.auto-abc.eu/Mazda-2/v5874-2007"
+     },
+     {
+      "nazov": "auto-abc.eu – Mazda 2 2007 1.3 86 k (ZJ-VE, reťaz)",
+      "url": "https://www.auto-abc.eu/Mazda-2/v5876-2007"
+     },
+     {
+      "nazov": "auto-abc.eu – Mazda 2 2007 1.5 103 k (ZY-VE, reťaz)",
+      "url": "https://www.auto-abc.eu/Mazda-2/v5879-2007"
+     },
+     {
+      "nazov": "ADAC – Mazda 2 1.5 (DE): 76 kW, motor ZY, reťaz",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/211221/"
+     },
+     {
+      "nazov": "mymotorlist.com – motor ZJ-VE (reťaz, bez hydraulických zdvihátok)",
+      "url": "https://mymotorlist.com/engines/mazda/zj-ve/"
+     },
+     {
+      "nazov": "auto.cz – Ojetá Mazda2: Méně kil odolnost nesnižuje (1.3 MZR 55/63 kW)",
+      "url": "https://www.auto.cz/ojeta-mazda2-mene-kil-odolnost-nesnizuje-90915"
+     }
+    ],
+    "motor": null,
+    "motor_isty": false,
+    "urcenie": "z fotky TP v inzeráte (typ DE/14K/2, VIN JMZDE14K28…, 1349 cm³, 55 kW, benzín+LPG, Euro 4) a fotiek – 5-dverový hatchback 2. generácie (DE) pred faceliftom",
+    "poznamka": "Motor je 1.3 MZR 75 k (55 kW), kód ZJ-VE, rozvodová reťaz. Inzerát neuvádza rok – 10. znak VIN „8“ znamená modelový rok 2008, takže je to verzia pred faceliftom 2010 (sedí aj Euro 4). Na STK 24.10.2025 bolo 278 365 km, STK/EK platí do 24.10.2027. Predajca píše, že motor štartuje, ale nemá výkon – príčina neznáma (môže byť zapaľovanie, LPG, vôle ventilov aj kompresia), počítaj s opravou."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
     "Ďaleko – cca 460 km cesta"
@@ -149,8 +394,7 @@
     "foto/bazos-198968143/08.jpg"
    ],
    "nahlad": "foto/bazos-198968143/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198968143/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198960365",
@@ -8519,13 +8763,13 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 51,
-  "stiahnute_stranky": 22,
+  "trvanie_s": 39,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 181,
+    "inzeraty": 180,
     "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 48
    },
@@ -8580,7 +8824,6 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1,
    "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
@@ -8599,6 +8842,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197782208/toyota-rav4-ii-20-benzin-lpg-260000km-neprihlasene-4x4.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Škoda Fabia combi 1.4 LPG",
+    "cena": 999,
+    "miesto": "Nitra",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198971585/skoda-fabia-combi-14-lpg.php",
+    "dovod": "nechcený model (fabia combi)"
    },
    {
     "nazov": "Ford Focus 1.6 16v LPG  Rok 2011  Mozna vymena",
@@ -8634,7 +8885,7 @@
    },
    {
     "nazov": "Škoda Fabia combi 1.2 HTP LPG",
-    "cena": 400,
+    "cena": 350,
     "miesto": "Prievidza",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198954881/skoda-fabia-combi-12-htp-lpg.php",
@@ -8663,14 +8914,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198928432/suzuki-jimny-13i-na-opravu.php",
     "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Škoda Fabia combi 1.4 LPG",
-    "cena": 1000,
-    "miesto": "Nitra",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198914294/skoda-fabia-combi-14-lpg.php",
-    "dovod": "nechcený model (fabia combi)"
    },
    {
     "nazov": "Predám Hyundai i30 SW, rok výroby 2011, na náhradné diely. .",
@@ -8706,7 +8949,7 @@
    },
    {
     "nazov": "Renault Thalia",
-    "cena": 1100,
+    "cena": 900,
     "miesto": "Svidník",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198889218/renault-thalia.php",
@@ -9081,14 +9324,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Altea XL",
-    "cena": 1590,
-    "miesto": "Galanta",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198121496/altea-xl.php",
-    "dovod": "nechcený model (altea)"
-   },
-   {
     "nazov": "Skoda octavia 2",
     "cena": 450,
     "miesto": "Trebišov",
@@ -9111,6 +9346,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197789645/kupim.php",
     "dovod": "bez ceny / dohodou"
+   },
+   {
+    "nazov": "BMW X6 E71 20\" Styling 297 Streamline",
+    "cena": 585,
+    "miesto": "Hurbanovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198973473/bmw-x6-e71-20-styling-297-streamline.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Predám návesovú pneumatiku Continenal",
@@ -9279,14 +9522,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198700426/invertor-menic-hybrid-e-208-peugeot-corsa-f-9839383180.php",
     "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
-    "nazov": "BMW X6 E71 20\" Styling 297 Streamline",
-    "cena": 585,
-    "miesto": "Hurbanovo",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198660135/bmw-x6-e71-20-styling-297-streamline.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Pneumatiky BRIDGESTONE 225/55/R80/98V",
@@ -9799,7 +10034,7 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 2,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
