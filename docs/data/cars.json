@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-30T23:51:53+00:00",
+ "aktualizovane": "2026-12-31T02:16:50+00:00",
  "auta": [
   {
    "id": "bazos-198960365",
@@ -586,7 +586,7 @@
     "Prepadnutá STK/EK"
    ],
    "prvy_krat": "2026-12-30T13:55:05+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198951726/01.jpg",
     "foto/bazos-198951726/02.jpg",
@@ -8368,7 +8368,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 42,
+  "trvanie_s": 39,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -8381,7 +8381,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 16,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -8402,21 +8402,23 @@
   ],
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 31,
-   "nie je auto (diely/dopyt)": 21,
-   "nie je auto (kategória pneumatiky)": 18,
+   "nie je auto (diely/dopyt)": 23,
    "mimo Slovenska": 17,
+   "nie je auto (kategória pneumatiky)": 16,
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
+   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 5,
    "nechcený model (fabia combi)": 5,
-   "nechcený model (renault)": 5,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
-   "nechcený model (dacia)": 2,
+   "nechcený model (dacia)": 3,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -8429,8 +8431,7 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1,
-   "karoséria Combi": 1
+   "nechcený model (altea)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -9330,22 +9331,6 @@
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
-    "nazov": "Letná sada 5x112 R20 - VW ID.4 ID.5 - Drammen Dvojrozmer",
-    "cena": 1399,
-    "miesto": "Námestovo",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197027417/letna-sada-5x112-r20-vw-id4-id5-drammen-dvojrozmer.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
-    "nazov": "Nepoužitá letná sada VW ID.7 Mataró 5x112 R21 Dvojrozmer",
-    "cena": 1999,
-    "miesto": "Námestovo",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197027416/nepouzita-letna-sada-vw-id7-mataro-5x112-r21-dvojrozmer.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
     "nazov": "Letné pneu Hankook Ventus S1 evo3 EV 255/45 R20 + 235/50 R20",
     "cena": 450,
     "miesto": "Košice-okolie",
@@ -9538,6 +9523,22 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
+    "nazov": "Prémiové letné pneumatiky Bridgestone Potenza Sport Enliten",
+    "cena": 350,
+    "miesto": "Bytča",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197476016/premiove-letne-pneumatiky-bridgestone-potenza-sport-enliten.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
+    "nazov": "Pneumatiky",
+    "cena": 320,
+    "miesto": "Bratislava",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197457549/pneumatiky.php",
+    "dovod": "nie je auto (diely/dopyt)"
+   },
+   {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
     "cena": 800,
     "miesto": "NR kraj",
@@ -9584,6 +9585,62 @@
     "zdroj": "Autobazar.sk",
     "url": "https://www.autobazar.sk/28477283/skoda-fabia-combi-1-2mpi-51kw-lpg/",
     "dovod": "nechcený model (fabia combi)"
+   },
+   {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
+    "cena": 2000,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
+    "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
    },
    {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
@@ -9660,9 +9717,7 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
   "nove_teraz": 0,
   "modely_bez_info": [
