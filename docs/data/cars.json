@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T14:03:15+00:00",
+ "aktualizovane": "2026-12-31T17:45:05+00:00",
  "auta": [
   {
    "id": "bazos-198965584",
@@ -8763,13 +8763,13 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 39,
+  "trvanie_s": 35,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 180,
+    "inzeraty": 182,
     "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 48
    },
@@ -8798,8 +8798,8 @@
   "vyradene": {
    "veľké auto / SUV / kombi / dodávka": 30,
    "nie je auto (diely/dopyt)": 21,
+   "mimo Slovenska": 20,
    "nie je auto (kategória pneumatiky)": 18,
-   "mimo Slovenska": 17,
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
    "nechcený model (octavia)": 5,
@@ -8808,7 +8808,7 @@
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
    "cena je len záloha/splátka": 3,
-   "nechcený model (passat)": 3,
+   "nechcený model (passat)": 2,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
@@ -9348,6 +9348,30 @@
     "dovod": "bez ceny / dohodou"
    },
    {
+    "nazov": "Škoda Fabia combi II 1.2 HTP, 2011, 136 tis. km",
+    "cena": 1960,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198976664/skoda-fabia-combi-ii-12-htp-2011-136-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Škoda Fabia II 1.2 HTP Classic, 2011, 128 tis. km",
+    "cena": 1350,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198976633/skoda-fabia-ii-12-htp-classic-2011-128-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Škoda Superb II 2.0 TDI, 2011, 270 tis. km",
+    "cena": 1840,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198976587/skoda-superb-ii-20-tdi-2011-270-tis-km.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
     "nazov": "BMW X6 E71 20\" Styling 297 Streamline",
     "cena": 585,
     "miesto": "Hurbanovo",
@@ -9596,22 +9620,6 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Predám passat b5,5 4motion 1.9tdi 96kw",
-    "cena": 1300,
-    "miesto": "Stará Ľubovňa",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198602607/predam-passat-b55-4motion-19tdi-96kw.php",
-    "dovod": "nechcený model (passat)"
-   },
-   {
-    "nazov": "Pirelli Scorpion 235/50 R20 Elect Seal Inside",
-    "cena": 400,
-    "miesto": "Košice",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198575337/pirelli-scorpion-23550-r20-elect-seal-inside.php",
-    "dovod": "nie je auto (kategória pneumatiky)"
-   },
-   {
     "nazov": "Letná sada Škoda Enyaq - Vega 5x112 R20 Dvojrozmer",
     "cena": 1149,
     "miesto": "Námestovo",
@@ -9721,6 +9729,14 @@
     "miesto": "Košice-okolie",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198646145/letne-pneu-hankook-ventus-s1-evo3-ev-25545-r20-23550-r20.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Pirelli Scorpion 235/50 R20 Elect Seal Inside",
+    "cena": 400,
+    "miesto": "Košice",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198575337/pirelli-scorpion-23550-r20-elect-seal-inside.php",
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
