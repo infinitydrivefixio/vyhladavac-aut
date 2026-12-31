@@ -3363,5 +3363,199 @@
     "url": "https://www.autopartspro.co.uk/hyundai-carparts/i30-fd/23435/10505/timing-belt-set"
    }
   ]
+ },
+ {
+  "id": "ford-fiesta-mk6-fl",
+  "vzor": "fiesta",
+  "nevzor": "fusion|courier|mk ?[4578](?![0-9])|fiesta\\W+(iv|vii|4|7|8)(?![0-9a-z.,])",
+  "rok_od": 2005,
+  "rok_do": 2008,
+  "nazov": "Ford Fiesta Mk6 (v Británii Mk5), facelift",
+  "generacia": "generácia 2002–2008 po facelifte (10/2005–2008)",
+  "karoseria": "hatchback 3d / 5d",
+  "benzin": [
+   {
+    "motor": "1.25 Duratec 16V",
+    "kw": 55,
+    "ps": 75,
+    "kod": "FUJA / FUJB",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.3 Duratec 8V (Rocam)",
+    "kw": 51,
+    "ps": 70,
+    "kod": "A9JA / A9JB",
+    "rozvody": "reťaz",
+    "pozn": "katalógy uvádzajú 70 k, Ford dielenská príručka 50 kW / 68 k – v TP môže byť 50 alebo 51 kW; 8-ventilový motor s jedným vačkovým hriadeľom (SOHC)"
+   },
+   {
+    "motor": "1.4 Duratec 16V",
+    "kw": 59,
+    "ps": 80,
+    "kod": "FXJA / FXJB",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.6 Duratec 16V",
+    "kw": 74,
+    "ps": 100,
+    "kod": "FYJA / FYJB",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "2.0 Duratec-HE 16V",
+    "kw": 110,
+    "ps": 150,
+    "kod": "N4JA / N4JB",
+    "rozvody": "reťaz",
+    "pozn": "Fiesta ST, len 3-dverová"
+   }
+  ],
+  "nafta": "1.4 TDCi (68 k), 1.6 TDCi (90 k)",
+  "podobne": "Rovnaká platforma ako Ford Fusion (2002–2012) a Mazda 2 (DY, 2003–2007); motory 1.25/1.4/1.6 Duratec 16V (Sigma) sú aj vo Fusion, 1.6 aj vo Focuse. 1.3 Rocam je aj vo Fusion a Ka.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Fiesta VI (Mk6, facelift 2005) 5d 1.25 Duratec 75 k (FUJA / FUJB) a zoznam motorov",
+    "url": "https://www.auto-data.net/en/ford-fiesta-vi-mk6-facelift-2005-5-door-1.25-duratec-75hp-56317"
+   },
+   {
+    "nazov": "auto-data.net – Fiesta VI (Mk6, facelift 2005) 5d 1.4 Duratec 80 k (FXJA / FXJB)",
+    "url": "https://www.auto-data.net/en/ford-fiesta-vi-mk6-facelift-2005-5-door-1.4-duratec-80hp-42086"
+   },
+   {
+    "nazov": "auto-data.net – Fiesta VI (Mk6) 3d 1.3 Duratec 8V 70 k (A9JA / A9JB)",
+    "url": "https://www.auto-data.net/en/ford-fiesta-vi-mk6-3-door-1.3-duratec-8v-70hp-44908"
+   },
+   {
+    "nazov": "auto-abc.eu – Fiesta 2005 1.3 (A9JA, 10/2005–08/2008, reťaz)",
+    "url": "https://www.auto-abc.eu/ford-fiesta/v4292-2005"
+   },
+   {
+    "nazov": "cars-data.com – Fiesta facelift 2005: zoznam motorov",
+    "url": "https://cars-data.com/en/ford/fiesta/2005-hatchback-facelift-4399/engines"
+   },
+   {
+    "nazov": "Ford dielenská príručka – 1.3 Duratec-8V (Rocam): rozvodová reťaz, A9JA/BAJA",
+    "url": "https://workshop-manuals.com/ford/fiesta_2002.25_11.2001/mechanical_repairs/3_powertrain/303_engine/303-01c_engine_1.3l_duratec-8v_(rocam)/description_and_operation/engine/"
+   },
+   {
+    "nazov": "Ford dielenská príručka – 2.0 Duratec-HE: 110 kW, N4JA/N4JB, reťaz",
+    "url": "https://workshop-manuals.com/ford/fiesta_2002.25_11.2001/mechanical_repairs/3_powertrain/303_engine/303-01d_engine_2.0l_duratec-he_(mi4)/specifications/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor A9JA/A9JB (reťaz)",
+    "url": "https://mymotorlist.com/engines/ford/a9ja-a9jb/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor FYJA a rodina 1.25/1.4/1.6 (remeň)",
+    "url": "https://mymotorlist.com/engines/ford/fyja/"
+   },
+   {
+    "nazov": "cararac.com – rozvodové remene Fiesta (FUJA, FXJA, FYJA)",
+    "url": "https://cararac.com/timing-belts/ford/fiesta.html"
+   },
+   {
+    "nazov": "rolling.hu – Fiesta V ST150: N4JB, 110 kW",
+    "url": "https://shop.rolling.hu/catalog/SCHAEFFLER/ford-fiesta-v-jh-jd-st150"
+   }
+  ]
+ },
+ {
+  "id": "mazda-2-de",
+  "vzor": "mazda\\W*2(?![0-9]|\\.[0-9])|demio",
+  "nevzor": "(?<![a-z0-9])dy(?![a-z0-9])",
+  "rok_od": 2007,
+  "rok_do": 2014,
+  "nazov": "Mazda 2 (DE)",
+  "generacia": "2. generácia (DE), 2007–2014 (facelift 2010)",
+  "karoseria": "hatchback 3d / 5d (sedan sa v Európe nepredával)",
+  "benzin": [
+   {
+    "motor": "1.3 MZR 16V",
+    "kw": 55,
+    "ps": 75,
+    "kod": "ZJ-VE",
+    "rozvody": "reťaz",
+    "pozn": "2007–2010"
+   },
+   {
+    "motor": "1.3 MZR 16V",
+    "kw": 63,
+    "ps": 86,
+    "kod": "ZJ-VE",
+    "rozvody": "reťaz",
+    "pozn": "2007–2010"
+   },
+   {
+    "motor": "1.5 MZR 16V",
+    "kw": 76,
+    "ps": 103,
+    "kod": "ZY-VE",
+    "rozvody": "reťaz",
+    "pozn": "2007–2010"
+   },
+   {
+    "motor": "1.3 MZR 16V",
+    "kw": 55,
+    "ps": 75,
+    "rozvody": "reťaz",
+    "pozn": "po facelifte 2010–2014"
+   },
+   {
+    "motor": "1.3 MZR 16V",
+    "kw": 62,
+    "ps": 84,
+    "rozvody": "reťaz",
+    "pozn": "po facelifte 2010–2014"
+   },
+   {
+    "motor": "1.5 MZR 16V",
+    "kw": 75,
+    "ps": 102,
+    "rozvody": "reťaz",
+    "pozn": "po facelifte 2010–2014"
+   }
+  ],
+  "nafta": "1.4 MZ-CD (68 k, 2008–2010), 1.6 MZ-CD (90 k, od 2009; po facelifte 95 k) – oba od PSA",
+  "podobne": "Platforma Ford B (rovnaká ako Ford Fiesta Mk7 2008–2017), motory však má vlastné Mazda MZR. Motor 1.3 ZJ-VE bol aj v Mazde 2 (DY) a v základnej Mazde 3 (BK).",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Mazda 2 II (DE) 1.3i 75 k a zoznam motorov",
+    "url": "https://www.auto-data.net/en/mazda-2-ii-de-1.3i-75hp-11446"
+   },
+   {
+    "nazov": "auto-data.net – Mazda 2 II (DE) – generácia, motory 2007–2010",
+    "url": "https://www.auto-data.net/en/mazda-2-ii-de-generation-2425"
+   },
+   {
+    "nazov": "auto-data.net – Mazda 2 II (DE, facelift 2010) 1.3i 75 k a zoznam motorov",
+    "url": "https://www.auto-data.net/en/mazda-2-ii-de-facelift-2010-1.3i-75hp-17493"
+   },
+   {
+    "nazov": "auto-abc.eu – Mazda 2 2007 1.3 75 k (ZJ-VE, reťaz)",
+    "url": "https://www.auto-abc.eu/Mazda-2/v5874-2007"
+   },
+   {
+    "nazov": "auto-abc.eu – Mazda 2 2007 1.3 86 k (ZJ-VE, reťaz)",
+    "url": "https://www.auto-abc.eu/Mazda-2/v5876-2007"
+   },
+   {
+    "nazov": "auto-abc.eu – Mazda 2 2007 1.5 103 k (ZY-VE, reťaz)",
+    "url": "https://www.auto-abc.eu/Mazda-2/v5879-2007"
+   },
+   {
+    "nazov": "ADAC – Mazda 2 1.5 (DE): 76 kW, motor ZY, reťaz",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/211221/"
+   },
+   {
+    "nazov": "mymotorlist.com – motor ZJ-VE (reťaz, bez hydraulických zdvihátok)",
+    "url": "https://mymotorlist.com/engines/mazda/zj-ve/"
+   },
+   {
+    "nazov": "auto.cz – Ojetá Mazda2: Méně kil odolnost nesnižuje (1.3 MZR 55/63 kW)",
+    "url": "https://www.auto.cz/ojeta-mazda2-mene-kil-odolnost-nesnizuje-90915"
+   }
+  ]
  }
 ]

@@ -306,5 +306,15 @@
   "generacia": "hyundai-i30-fd-fl",
   "urcenie": "z inzerátu (i30 CW, rok 2011, 1.4 80 kW) a fotiek – kombi i30 cw (nápis na piatych dverách) po facelifte 2010: nová maska s chrómovou lištou a väčší spodný otvor v nárazníku",
   "poznamka": "1.4 80 kW zodpovedá motoru 1.4 CVVT G4FA (rozvodová reťaz). Nájazd je v inzeráte len „196xx km“ – presnú hodnotu over. Pozor: je to kombi – tento typ Filip v nastaveniach nechce (filter „CW“ nezachytil)."
+ },
+ "bazos-198965584": {
+  "generacia": "ford-fiesta-mk6-fl",
+  "urcenie": "z inzerátu (Fiesta 1.3, r.v. 2007) a fotiek – 5-dverový hatchback po facelifte 2005: maska s voštinovou mriežkou, svetlomety s oranžovým smerovkovým dielom, zadné svetlá s dvomi okrúhlymi prvkami, nárazníky vo farbe karosérie",
+  "poznamka": "V roku 2007 sa 1.3 predávala už len ako 1.3 Duratec 8V 70 k (A9JA/A9JB) – katalógy uvádzajú 51 kW, Ford príručka 50 kW, over v TP. Nájazd v inzeráte chýba, na lístku za oknom je „245xxx km“. Motor je 8-ventilový s rozvodovou reťazou. Do 2005 existovala aj slabšia 1.3 60 k (BAJA) – pri r.v. 2007 je nepravdepodobná, ale presne to ukáže TP."
+ },
+ "bazos-198968143": {
+  "generacia": "mazda-2-de",
+  "urcenie": "z fotky TP v inzeráte (typ DE/14K/2, VIN JMZDE14K28…, 1349 cm³, 55 kW, benzín+LPG, Euro 4) a fotiek – 5-dverový hatchback 2. generácie (DE) pred faceliftom",
+  "poznamka": "Motor je 1.3 MZR 75 k (55 kW), kód ZJ-VE, rozvodová reťaz. Inzerát neuvádza rok – 10. znak VIN „8“ znamená modelový rok 2008, takže je to verzia pred faceliftom 2010 (sedí aj Euro 4). Na STK 24.10.2025 bolo 278 365 km, STK/EK platí do 24.10.2027. Predajca píše, že motor štartuje, ale nemá výkon – príčina neznáma (môže byť zapaľovanie, LPG, vôle ventilov aj kompresia), počítaj s opravou."
  }
 }

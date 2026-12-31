@@ -705,15 +705,45 @@
   "vyhody": [
    "Dobre sa jazdí",
    "Lacné diely",
-   "1.25/1.4 Duratec s LPG OK"
+   "1.25/1.4 Duratec s LPG OK",
+   "1.3 Duratec 8V (Rocam, 2002–2008): jednoduchý motor s rozvodovou reťazou, málo citlivý na kvalitu paliva"
   ],
   "nevyhody": [
    "Korózia (podbehy, prahy)",
-   "Fiesta Mk6 1.25: cievky a termostat"
+   "Fiesta Mk6 1.25: cievky a termostat",
+   "Fiesta 2002–2008: hrdza hlavne na prahoch, podbehoch a výfuku – autá po facelifte (od 10/2005) sú chránené lepšie"
   ],
   "diely": "Fiesta Mk5 = Ford Fusion = Mazda 2 (DY) – rovnaká platforma a čiastočne motory.",
-  "fora": "Najčastejšie problémy: hrdza a spojka; motory 1.25/1.4 sú v pohode.",
-  "lpg": "1.25/1.4 Duratec bez problémov."
+  "fora": "Najčastejšie problémy: hrdza a spojka; motory 1.25/1.4 sú v pohode. Auto Świat pri Fieste 2002–2008 chváli jazdu a dáva 4/5, varuje pred hrdzou na starších kusoch a slabšou elektrikou; pri 1.3 spomína chladenie a zapaľovanie. Majitelia 1.3 Rocam píšu, že motor je odolný, ale hlučnejší a za studena štartuje horšie.",
+  "lpg": "1.25/1.4 Duratec bez problémov. K 1.3 Rocam s LPG sa overený zdroj nenašiel – motor má hydraulické zdvihátka (vôle sa nenastavujú), dôležitý je kvalitný olej a dobre nastavená plynová jednotka.",
+  "poruchy": [
+   "1.3 Rocam: hlučnejší chod a horšie štarty za studena; reťaz býva treba meniť okolo 200–250 tis. km; zlým olejom trpia hydraulické zdvihátka",
+   "1.3: občas chladenie (termostat) a zapaľovanie",
+   "Fiesta 2002–2008: drahšie opravy elektriky – alternátor, ukazovateľ paliva, okná a centrál",
+   "Prevodovka: hlučné ložiská a sťažené radenie 3. stupňa (opotrebované synchróny 3./4.)",
+   "Podvozok: koncovky riadenia, ložiská kolies, vôľa v riadení a klepajúce poloosi; hučanie vpredu býva stredové ložisko poloosi",
+   "Klíma prestane chladiť alebo kompresor beží stále – často tlakový spínač alebo kabeláž",
+   "Over spätné akcie: zvar zadnej nápravy, remeň posilňovača riadenia, kĺb stĺpika riadenia"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto-swiat.pl – Ford Fiesta opinie, awaryjność (aj generácia 2002–2008)",
+    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ford-fiesta-opinie-awaryjnosc-w-tych-pieniadzach-nie-kupisz-nic-co-jezdzi-jak-ten/x00kkyg"
+   },
+   {
+    "nazov": "Haynes – Ford Fiesta Mk6 common problems 2002–2008",
+    "url": "https://uk.haynes.com/de/blogs/tips-tutorials/ford-fiesta-mk6-common-problems-2002-2008"
+   },
+   {
+    "nazov": "mymotorlist.com – motor 1.3 A9JA/A9JB: problémy a životnosť reťaze",
+    "url": "https://mymotorlist.com/engines/ford/a9ja-a9jb/"
+   },
+   {
+    "nazov": "autocentrum.pl – poruchy Ford Fiesta (hlásenia majiteľov)",
+    "url": "https://www.autocentrum.pl/usterki/ford/fiesta/"
+   }
+  ],
+  "aktualizovane": "2026-12-31"
  },
  {
   "vzor": "focus",
@@ -1221,15 +1251,38 @@
   "model": "Mazda 2 / 3",
   "vyhody": [
    "Dobre sa jazdí",
-   "Spoľahlivé benzínové motory"
+   "Spoľahlivé benzínové motory",
+   "Mazda 2 (DE, 2007–2014): v testoch spoľahlivosti TÜV vysoko, vážne poruchy zriedkavé",
+   "Mazda 2 (DE): proti hrdzi odolná – na rozdiel od Mazdy 3 a 6 z tých rokov",
+   "1.3 MZR: rozvodová reťaz, jednoduchá mechanika"
   ],
   "nevyhody": [
    "Mazda 3 (BK): silná korózia zadných blatníkov",
-   "Drahšie diely"
+   "Drahšie diely",
+   "Mazda 2 (DE): málo miesta nad hlavou vzadu, slabé svetlá H4",
+   "Mazda 2 (DE): spiatočka nie je synchronizovaná – ťažšie sa zaraďuje",
+   "Nemá snímač hladiny oleja – kontrolovať ručne"
   ],
   "diely": "Mazda 2 (DY) = Ford Fiesta Mk5 / Fusion; Mazda 3 (BK) = Ford Focus Mk2.",
-  "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné.",
-  "lpg": "Vhodné."
+  "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné. Auto.cz (ojetá Mazda2 2. gen.): spoľahlivé auto, 1.3 MZR stačí, pozor na vôle ventilov a servisnú históriu; korózia pri tejto generácii nie je problém.",
+  "lpg": "Vhodné. Pri 1.3 MZR s LPG je dôležitá pravidelná kontrola vôlí ventilov (motor nemá hydraulické zdvihátka).",
+  "poruchy": [
+   "1.3 MZR (ZJ-VE): nemá hydraulické zdvihátka – vôle ventilov kontrolovať do 120 tis. km; nastavujú sa výmenou hrníčkov, zanedbanie poškodí vačkový hriadeľ (drahé). Tikanie z hlavy = veľké vôle",
+   "1.3 MZR: karbón a špinavá škrtiaca klapka/EGR – kolísanie voľnobehu, pokles výkonu",
+   "Mazda 2 (DE): klepanie zadných tlmičov (uloženie), vŕzganie zadnej nápravy, klepanie stĺpika riadenia (upravené od 9/2010), tyčky stabilizátora",
+   "Mazda 2 (DE): prvé kusy – porucha diaľkového centrálu (servisná akcia)"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz – Ojetá Mazda2: Méně kil odolnost nesnižuje",
+    "url": "https://www.auto.cz/ojeta-mazda2-mene-kil-odolnost-nesnizuje-90915"
+   },
+   {
+    "nazov": "mymotorlist.com – motor ZJ-VE: problémy",
+    "url": "https://mymotorlist.com/engines/mazda/zj-ve/"
+   }
+  ],
+  "aktualizovane": "2026-12-31"
  },
  {
   "vzor": "swift|ignis|sx4|baleno|liana",
