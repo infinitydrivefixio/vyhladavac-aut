@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T17:45:05+00:00",
+ "aktualizovane": "2026-12-31T21:49:12+00:00",
  "auta": [
   {
    "id": "bazos-198965584",
@@ -190,7 +190,7 @@
     "Ďaleko – cca 435 km cesta"
    ],
    "prvy_krat": "2026-12-31T09:45:20+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198965584/01.jpg",
     "foto/bazos-198965584/02.jpg",
@@ -382,7 +382,7 @@
     "Ďaleko – cca 460 km cesta"
    ],
    "prvy_krat": "2026-12-31T09:45:20+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198968143/01.jpg",
     "foto/bazos-198968143/02.jpg",
@@ -597,8 +597,8 @@
     ],
     "motor": null,
     "motor_isty": false,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (Golf V, 2.0 TDI 16V s kódom BKD, pôvodne 103 kW, r. v. 2004) a fotiek – 3-dverový Golf V s nárazníkmi v štýle GTI",
+    "poznamka": "Je to naftové auto (2.0 TDI BKD), preto sa v zozname benzínových motorov nič neoznačí. Výkon je podľa predajcu upravený na 220 k (hybridné turbo) – to nie je výrobný stav, over, či je úprava zapísaná v TP. Na fotkách je manuálna radiaca páka a aj v texte je 6-stupňový manuál, takže údaj „automat“ v appke nesedí. Predajca sám píše o úbytku chladiacej kvapaliny pri záťaži (tesnenie alebo hlava valcov) – pred kúpou dať spraviť test CO2 v chladiacej kvapaline."
    },
    "vyhody_inzerat": [
     "Platná STK (11/2028)",
@@ -1321,8 +1321,8 @@
     ],
     "motor": "Jeden z týchto: 1.2 8V 53 kW, 1.2 16V 62 kW",
     "motor_isty": false,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (Aveo 1.2, r. v. 2009) a fotiek – sedan T250 (4 dvere, maska s chrómovým rámom)",
+    "poznamka": "Motor 1.2 mohol byť 8V 53 kW (B12S1) alebo 16V 62 kW (B12D1, ponúkaný od 2008); z inzerátu ani z fotky motora sa to spoľahlivo určiť nedá – over v TP. Auto je podľa predajcu nepojazdné (prasknuté tesnenie pod hlavou valcov)."
    },
    "vyhody_inzerat": [
     "Platná STK (2028)"
@@ -1745,8 +1745,8 @@
     ],
     "motor": "Jeden z týchto: 1.2 16V 59 kW, 1.2 16V 63 kW",
     "motor_isty": false,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (Corsa D, 1.2, r. v. 2009, 3 dvere) a fotiek – 3-dverová Corsa D pred faceliftom",
+    "poznamka": "1.2 16V 59 kW (Z12XEP) sa podľa auto-data.net vyrábal do 10/2009, potom ho nahradil 1.2 16V 63 kW (A12XER) – pri roku 2009 je pravdepodobnejší Z12XEP, ale istotu dá len TP. Oba motory majú rozvodovú reťaz, takže „nové rozvody“ v inzeráte znamenajú výmenu reťaze – pýtaj sa na faktúru."
    },
    "vyhody_inzerat": [
     "Platná STK (nová)",
@@ -1920,8 +1920,8 @@
     ],
     "motor": "1.2 Kappa (1248 cm³) – 57 kW (≈ 78 k), kód G4LA",
     "motor_isty": true,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (i20 1.2i, r. v. 2010) a fotiek – 5-dverová i20 pred faceliftom",
+    "poznamka": "1.2 bol v i20 pred faceliftom len jeden (Kappa G4LA, 57 kW, reťaz). Či je LPG z výroby alebo dodatočné, inzerát nepíše – over v TP."
    },
    "vyhody_inzerat": [
     "Platná STK (06/2027)",
@@ -2634,8 +2634,8 @@
     ],
     "motor": "2.4 20V – 103 kW (≈ 140 k), kód B5244S2",
     "motor_isty": true,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (S60 2.4i 103 kW, r. v. 2001) a fotiek – sedan S60 I pred faceliftom",
+    "poznamka": "Na fotkách je automatická prevodovka (volič v strednom tuneli), inzerát to nepíše. Slová „4x4 lpg ofrooad“ na konci inzerátu sú len kľúčové slová pre vyhľadávanie – LPG ani pohon 4x4 predajca ako výbavu tohto auta neuvádza, over pri obhliadke."
    },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
@@ -3173,8 +3173,8 @@
     ],
     "motor": "1.6 16V – 80 kW (≈ 109 k), kód TU5JP4 (NFU)",
     "motor_isty": true,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (1.6 16V, 80 kW, typ motora NFU, VIN VF33C…) a fotiek – 5-dverový hatchback pred faceliftom",
+    "poznamka": "Motor je istý (TU5JP4 / NFU, rozvody remeňom). Rok je v inzeráte uvedený ako 1. 1. 2002 v SR – presný dátum prvej evidencie over v TP; vzhľad (pred faceliftom 2005) s tým sedí."
    },
    "vyhody_inzerat": [
     "Platná STK (05/2027)",
@@ -4265,8 +4265,8 @@
     ],
     "motor": null,
     "motor_isty": false,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (320d 110 kW, M47N, r. v. 2003) a fotiek – E46 Touring (kombi) po facelifte",
+    "poznamka": "Je to naftové auto (320d M47TU 110 kW), preto sa v zozname benzínových motorov nič neoznačí. Na fotkách je kombi (Touring) s nárazníkmi v štýle M, nie sedan. Predajca píše o „hybridnej turbíne“ – výkon môže byť upravený, over v TP."
    },
    "vyhody_inzerat": [
     "Platná STK (09/2027)",
@@ -5163,8 +5163,8 @@
     ],
     "motor": null,
     "motor_isty": false,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (Roomster Scout, r. v. 2009, LPG) – fotky v inzeráte nie sú",
+    "poznamka": "Motor inzerát neuvádza. Roomster Scout sa v roku 2009 s benzínom ponúkal len ako 1.4 16V 63 kW (rozvody remeňom) alebo 1.6 16V 77 kW (reťaz) – over v TP. Auto je nepojazdné a treba spraviť rozvody; pri 1.6 ide o reťaz a napínač, čo je drahšia oprava."
    },
    "vyhody_inzerat": [
     "Platná STK (07/2027)"
@@ -5545,8 +5545,8 @@
     ],
     "motor": "1.2 HTP 6V – 40 kW (≈ 54 k), kód AWY / BMD",
     "motor_isty": true,
-    "urcenie": "podľa názvu a roku z inzerátu",
-    "poznamka": null
+    "urcenie": "z inzerátu (1.2 HTP 40 kW, r. v. 2003, VIN TMB…6Y…3…) a fotiek – 5-dverový hatchback Fabia I pred faceliftom",
+    "poznamka": "Motor je istý (1.2 HTP 6V 40 kW, reťaz); 10. znak VIN (3) zodpovedá modelovému roku 2003. Či sa už menila rozvodová reťaz, inzerát nepíše – pri 215 000 km sa na to pýtaj."
    },
    "vyhody_inzerat": [
     "Platná STK (11/2027)",
@@ -8763,7 +8763,7 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 35,
+  "trvanie_s": 38,
   "stiahnute_stranky": 18,
   "zdroje": [
    {
@@ -8776,7 +8776,7 @@
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 9,
+    "inzeraty": 16,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -8802,16 +8802,18 @@
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
+   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 5,
-   "nechcený model (renault)": 5,
    "nechcený model (fabia combi)": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
+   "karoséria SUV": 4,
    "cena je len záloha/splátka": 3,
+   "nechcený model (dacia)": 3,
    "nechcený model (passat)": 2,
-   "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
+   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -8823,8 +8825,7 @@
    "nechcený model (astra 1.6)": 1,
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
-   "nechcený model (felicia)": 1,
-   "karoséria Combi": 1
+   "nechcený model (felicia)": 1
   },
   "vyradene_inzeraty": [
    {
@@ -9972,6 +9973,62 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
+    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
+    "cena": 1600,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
+    "dovod": "nechcený model (renault)"
+   },
+   {
+    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
+    "cena": 2000,
+    "miesto": null,
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
+    "dovod": "nechcený model (dacia)"
+   },
+   {
+    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
+    "cena": 2000,
+    "miesto": "KE kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
+    "dovod": "karoséria Combi"
+   },
+   {
+    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 309,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
+    "cena": 349,
+    "miesto": "PO kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
+    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
+    "cena": 389,
+    "miesto": "BA kraj",
+    "zdroj": "Autobazar.sk",
+    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
+    "dovod": "karoséria SUV"
+   },
+   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 309,
     "miesto": "BA kraj",
@@ -10046,9 +10103,7 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
-   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
   ],
   "nove_teraz": 0,
   "modely_bez_info": [
