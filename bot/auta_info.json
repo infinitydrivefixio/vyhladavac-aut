@@ -316,5 +316,50 @@
   "generacia": "mazda-2-de",
   "urcenie": "z fotky TP v inzeráte (typ DE/14K/2, VIN JMZDE14K28…, 1349 cm³, 55 kW, benzín+LPG, Euro 4) a fotiek – 5-dverový hatchback 2. generácie (DE) pred faceliftom",
   "poznamka": "Motor je 1.3 MZR 75 k (55 kW), kód ZJ-VE, rozvodová reťaz. Inzerát neuvádza rok – 10. znak VIN „8“ znamená modelový rok 2008, takže je to verzia pred faceliftom 2010 (sedí aj Euro 4). Na STK 24.10.2025 bolo 278 365 km, STK/EK platí do 24.10.2027. Predajca píše, že motor štartuje, ale nemá výkon – príčina neznáma (môže byť zapaľovanie, LPG, vôle ventilov aj kompresia), počítaj s opravou."
+ },
+ "bazos-198960365": {
+  "generacia": "vw-golf-5",
+  "urcenie": "z inzerátu (Golf V, 2.0 TDI 16V s kódom BKD, pôvodne 103 kW, r. v. 2004) a fotiek – 3-dverový Golf V s nárazníkmi v štýle GTI",
+  "poznamka": "Je to naftové auto (2.0 TDI BKD), preto sa v zozname benzínových motorov nič neoznačí. Výkon je podľa predajcu upravený na 220 k (hybridné turbo) – to nie je výrobný stav, over, či je úprava zapísaná v TP. Na fotkách je manuálna radiaca páka a aj v texte je 6-stupňový manuál, takže údaj „automat“ v appke nesedí. Predajca sám píše o úbytku chladiacej kvapaliny pri záťaži (tesnenie alebo hlava valcov) – pred kúpou dať spraviť test CO2 v chladiacej kvapaline."
+ },
+ "bazos-198936454": {
+  "generacia": "chevrolet-aveo-t250",
+  "urcenie": "z inzerátu (Aveo 1.2, r. v. 2009) a fotiek – sedan T250 (4 dvere, maska s chrómovým rámom)",
+  "poznamka": "Motor 1.2 mohol byť 8V 53 kW (B12S1) alebo 16V 62 kW (B12D1, ponúkaný od 2008); z inzerátu ani z fotky motora sa to spoľahlivo určiť nedá – over v TP. Auto je podľa predajcu nepojazdné (prasknuté tesnenie pod hlavou valcov)."
+ },
+ "bazos-198928603": {
+  "generacia": "opel-corsa-d",
+  "urcenie": "z inzerátu (Corsa D, 1.2, r. v. 2009, 3 dvere) a fotiek – 3-dverová Corsa D pred faceliftom",
+  "poznamka": "1.2 16V 59 kW (Z12XEP) sa podľa auto-data.net vyrábal do 10/2009, potom ho nahradil 1.2 16V 63 kW (A12XER) – pri roku 2009 je pravdepodobnejší Z12XEP, ale istotu dá len TP. Oba motory majú rozvodovú reťaz, takže „nové rozvody“ v inzeráte znamenajú výmenu reťaze – pýtaj sa na faktúru."
+ },
+ "bazos-198925264": {
+  "generacia": "hyundai-i20-pb",
+  "urcenie": "z inzerátu (i20 1.2i, r. v. 2010) a fotiek – 5-dverová i20 pred faceliftom",
+  "poznamka": "1.2 bol v i20 pred faceliftom len jeden (Kappa G4LA, 57 kW, reťaz). Či je LPG z výroby alebo dodatočné, inzerát nepíše – over v TP."
+ },
+ "bazos-198898509": {
+  "generacia": "volvo-s60-1",
+  "urcenie": "z inzerátu (S60 2.4i 103 kW, r. v. 2001) a fotiek – sedan S60 I pred faceliftom",
+  "poznamka": "Na fotkách je automatická prevodovka (volič v strednom tuneli), inzerát to nepíše. Slová „4x4 lpg ofrooad“ na konci inzerátu sú len kľúčové slová pre vyhľadávanie – LPG ani pohon 4x4 predajca ako výbavu tohto auta neuvádza, over pri obhliadke."
+ },
+ "bazos-198891285": {
+  "generacia": "peugeot-307",
+  "urcenie": "z inzerátu (1.6 16V, 80 kW, typ motora NFU, VIN VF33C…) a fotiek – 5-dverový hatchback pred faceliftom",
+  "poznamka": "Motor je istý (TU5JP4 / NFU, rozvody remeňom). Rok je v inzeráte uvedený ako 1. 1. 2002 v SR – presný dátum prvej evidencie over v TP; vzhľad (pred faceliftom 2005) s tým sedí."
+ },
+ "bazos-198846907": {
+  "generacia": "bmw-3-e46-fl",
+  "urcenie": "z inzerátu (320d 110 kW, M47N, r. v. 2003) a fotiek – E46 Touring (kombi) po facelifte",
+  "poznamka": "Je to naftové auto (320d M47TU 110 kW), preto sa v zozname benzínových motorov nič neoznačí. Na fotkách je kombi (Touring) s nárazníkmi v štýle M, nie sedan. Predajca píše o „hybridnej turbíne“ – výkon môže byť upravený, over v TP."
+ },
+ "bazos-197855372": {
+  "generacia": "skoda-roomster-5j",
+  "urcenie": "z inzerátu (Roomster Scout, r. v. 2009, LPG) – fotky v inzeráte nie sú",
+  "poznamka": "Motor inzerát neuvádza. Roomster Scout sa v roku 2009 s benzínom ponúkal len ako 1.4 16V 63 kW (rozvody remeňom) alebo 1.6 16V 77 kW (reťaz) – over v TP. Auto je nepojazdné a treba spraviť rozvody; pri 1.6 ide o reťaz a napínač, čo je drahšia oprava."
+ },
+ "bazos-198772803": {
+  "generacia": "skoda-fabia-1",
+  "urcenie": "z inzerátu (1.2 HTP 40 kW, r. v. 2003, VIN TMB…6Y…3…) a fotiek – 5-dverový hatchback Fabia I pred faceliftom",
+  "poznamka": "Motor je istý (1.2 HTP 6V 40 kW, reťaz); 10. znak VIN (3) zodpovedá modelovému roku 2003. Či sa už menila rozvodová reťaz, inzerát nepíše – pri 215 000 km sa na to pýtaj."
  }
 }
