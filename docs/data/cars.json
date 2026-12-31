@@ -1,6 +1,157 @@
 {
- "aktualizovane": "2026-12-31T02:16:50+00:00",
+ "aktualizovane": "2026-12-31T09:45:28+00:00",
  "auta": [
+  {
+   "id": "bazos-198965584",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198965584/ford-fiesta-13-benzin-lpg-2007.php",
+   "nazov": "Ford Fiesta 1.3 benzin + LPG 2007",
+   "cena": 1800,
+   "miesto": "Trebišov",
+   "psc": "076 32",
+   "popis_kratky": "Predam Ford Fiesta 1.3 benzin + lpg Tartarini, r.v. 2007, LED denne svietenie, cuvacie senzory,elektrice predne okna, nove zimne pneu, letne na ALU diskoch, posledne roky robena predna a zadna naprava, menena spojka, predne tlmice, zapalovanie so svieckami.STK EK do 2028. rychle jednanie= zlava.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/584/198965584.jpg?t=1798699745",
+    "https://www.bazos.sk/img/2/584/198965584.jpg?t=1798699745",
+    "https://www.bazos.sk/img/3/584/198965584.jpg?t=1798699745",
+    "https://www.bazos.sk/img/4/584/198965584.jpg?t=1798699745",
+    "https://www.bazos.sk/img/5/584/198965584.jpg?t=1798699745",
+    "https://www.bazos.sk/img/6/584/198965584.jpg?t=1798699745"
+   ],
+   "datum": "31.12.2026",
+   "top": false,
+   "kategoria": "ford",
+   "popis": "Predam Ford Fiesta 1.3 benzin + LPG Tartarini, r.v. 2007, LED denne svietenie, cuvacie senzory,elektrice predne okna, nove zimne pneu, letne na ALU diskoch, posledne roky robena predna a zadna naprava, menena spojka, predne tlmice, zapalovanie so svieckami.STK EK do 2028. rychle jednanie= zlava.",
+   "predajca": "Vojto",
+   "lat": 48.395929,
+   "lon": 21.706924,
+   "videlo": 68,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-31T09:45:15+00:00",
+   "rok": 2007,
+   "km": null,
+   "motor": "1.3",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "2028",
+   "ek": "2028",
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "ford fiesta",
+   "km_od_ba": 435,
+   "farba": "cervena",
+   "model": {
+    "model": "Ford Fiesta / Fusion",
+    "vyhody": [
+     "Dobre sa jazdí",
+     "Lacné diely",
+     "1.25/1.4 Duratec s LPG OK"
+    ],
+    "nevyhody": [
+     "Korózia (podbehy, prahy)",
+     "Fiesta Mk6 1.25: cievky a termostat"
+    ],
+    "diely": "Fiesta Mk5 = Ford Fusion = Mazda 2 (DY) – rovnaká platforma a čiastočne motory.",
+    "fora": "Najčastejšie problémy: hrdza a spojka; motory 1.25/1.4 sú v pohode.",
+    "lpg": "1.25/1.4 Duratec bez problémov."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (2028)"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 435 km cesta"
+   ],
+   "prvy_krat": "2026-12-31T09:45:20+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198965584/01.jpg",
+    "foto/bazos-198965584/02.jpg",
+    "foto/bazos-198965584/03.jpg",
+    "foto/bazos-198965584/04.jpg",
+    "foto/bazos-198965584/05.jpg",
+    "foto/bazos-198965584/06.jpg"
+   ],
+   "nahlad": "foto/bazos-198965584/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198965584/01.jpg"
+  },
+  {
+   "id": "bazos-198968143",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198968143/mazda-2lpg.php",
+   "nazov": "Mazda 2,LPG,450€",
+   "cena": 450,
+   "miesto": "Humenné",
+   "psc": "067 22",
+   "popis_kratky": "Predám mazdu benzín - plyn .\r\nAktuálne motor štartuje,ale nemá výkon. STK,EK PLATNÁ ešte rok.\r\n450€",
+   "fotky": [
+    "https://www.bazos.sk/img/1/143/198968143.jpg?t=1798705753",
+    "https://www.bazos.sk/img/2/143/198968143.jpg?t=1798705753",
+    "https://www.bazos.sk/img/3/143/198968143.jpg?t=1798705753",
+    "https://www.bazos.sk/img/4/143/198968143.jpg?t=1798705753",
+    "https://www.bazos.sk/img/5/143/198968143.jpg?t=1798705753",
+    "https://www.bazos.sk/img/6/143/198968143.jpg?t=1798705753",
+    "https://www.bazos.sk/img/7/143/198968143.jpg?t=1798705753",
+    "https://www.bazos.sk/img/8/143/198968143.jpg?t=1798705753"
+   ],
+   "datum": "31.12.2026",
+   "top": false,
+   "kategoria": "mazda",
+   "popis": "Predám mazdu benzín - plyn.\nAktuálne motor štartuje,ale nemá výkon. STK,EK PLATNÁ ešte rok.\n450€",
+   "predajca": "Marcel",
+   "lat": 48.997662,
+   "lon": 21.84002,
+   "videlo": 55,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-31T09:45:17+00:00",
+   "rok": null,
+   "km": null,
+   "motor": null,
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "mazda 2",
+   "km_od_ba": 460,
+   "farba": "cervena",
+   "model": {
+    "model": "Mazda 2 / 3",
+    "vyhody": [
+     "Dobre sa jazdí",
+     "Spoľahlivé benzínové motory"
+    ],
+    "nevyhody": [
+     "Mazda 3 (BK): silná korózia zadných blatníkov",
+     "Drahšie diely"
+    ],
+    "diely": "Mazda 2 (DY) = Ford Fiesta Mk5 / Fusion; Mazda 3 (BK) = Ford Focus Mk2.",
+    "fora": "Najčastejšia sťažnosť: hrdza. Motory 1.6/2.0 sú odolné.",
+    "lpg": "Vhodné."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 460 km cesta"
+   ],
+   "prvy_krat": "2026-12-31T09:45:20+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198968143/01.jpg",
+    "foto/bazos-198968143/02.jpg",
+    "foto/bazos-198968143/03.jpg",
+    "foto/bazos-198968143/04.jpg",
+    "foto/bazos-198968143/05.jpg",
+    "foto/bazos-198968143/06.jpg",
+    "foto/bazos-198968143/07.jpg",
+    "foto/bazos-198968143/08.jpg"
+   ],
+   "nahlad": "foto/bazos-198968143/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198968143/01.jpg"
+  },
   {
    "id": "bazos-198960365",
    "zdroj": "Bazoš.sk",
@@ -213,7 +364,7 @@
     "Hrdza / korózia"
    ],
    "prvy_krat": "2026-12-30T21:38:04+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198960365/01.jpg",
     "foto/bazos-198960365/02.jpg",
@@ -392,7 +543,7 @@
     "Veľa najazdené (424 000 km)"
    ],
    "prvy_krat": "2026-12-30T15:30:19+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198953244/01.jpg",
     "foto/bazos-198953244/02.jpg",
@@ -5620,7 +5771,7 @@
    "cena": 1290,
    "miesto": "KE kraj",
    "psc": null,
-   "popis_kratky": "12 Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 0... r. 2014 Manuál 5-st. 101 000 km KE kraj 1 290 € elektrické zrkadlá, airbag 4x, deaktivácia airbagov, hmlovky, palubný počítač, multifunkčný volant, klimatizácia, elektrické okná, diaľkové ovládanie zamykania, ASR, ABS, airbagy, centrálne zamykanie, ESP, imob... 27.12.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
+   "popis_kratky": "12 Opel Corsa 1.2 16V Cosmo 2014, Benzín + LPG, 101 0... r. 2014 Manuál 5-st. 101 000 km KE kraj 1 290 € elektrické zrkadlá, airbag 4x, deaktivácia airbagov, hmlovky, palubný počítač, multifunkčný volant, klimatizácia, elektrické okná, diaľkové ovládanie zamykania, ASR, ABS, airbagy, centrálne zamykanie, ESP, imob... 31.12.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYXNr/vq08RJevN_fss?st=v8K9dGwdvYZ6f3c7tvCsW5aDt7wvW-VyU9bVlK-19eM&ts=1669829768&e=0"
    ],
@@ -6826,167 +6977,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-197500839",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
-   "nazov": "Astra gtc 1.4 benzín plyn",
-   "cena": 400,
-   "miesto": "Topoľčany",
-   "psc": "955 01",
-   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "fotky": [
-    "https://www.bazos.sk/img/1/839/197500839.jpg"
-   ],
-   "datum": "14.11.2026",
-   "top": false,
-   "kategoria": "opel",
-   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "predajca": "Jan",
-   "lat": 48.558444,
-   "lon": 18.171697,
-   "videlo": 461,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:47+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "astra gtc",
-   "km_od_ba": 115,
-   "farba": "zelena",
-   "model": {
-    "model": "Opel Astra G / H",
-    "vyhody": [
-     "Lacné diely",
-     "1.4 a 1.8 s LPG bežné",
-     "Astra H: dobrý podvozok, tuhá karoséria a priestranný interiér"
-    ],
-    "nevyhody": [
-     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
-     "Korózia pri Astra G",
-     "Astra H: Easytronic (robotizovaná prevodovka) – pomalé radenie a trhané rozbiehanie, neodporúča sa"
-    ],
-    "poruchy": [
-     "Astra H 1.4: reťazový rozvod – pri dlhých intervaloch oleja trpí napínač; olej meniť asi každých 15 tis. km",
-     "Astra H: zanesený ventil EGR, občas lambda sonda, termostat a zapaľovacia cievka (najmä pri zriedkavej výmene sviečok)",
-     "Astra H: podľa ADAC/TÜV hlavne úniky oleja z motora a zlomené pružiny",
-     "Astra H: hrdza na horných uloženiach predných tlmičov, pätkách zrkadiel, krytoch zadných bŕzd a predných pružinách; prehrdzavený zadný tlmič výfuku a praskajúci flexibilný spoj",
-     "Astra H: vôľa tyčí riadenia a tyčiek stabilizátora, potiace sa zadné tlmiče, rozpadnuté dorazy zadných tlmičov",
-     "Astra H: klapka kúrenia, zahmlené svetlomety, pri starších kusoch únik z kompresora klímy"
-    ],
-    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
-    "fora": "České a poľské testy ojazdeniek opisujú Astru H ako lacnú, no prehliadanú voľbu: v štatistike porúch ADAC je v strede, diely a opravy podvozku sú lacné. Pri 1.4 Twinport je hlavné pravidelne meniť olej kvôli reťazi a vyhnúť sa Easytronicu.",
-    "lpg": "1.4/1.8 OK.",
-    "zdroje": [
-     {
-      "nazov": "autojournal.cz – Test ojetiny: Opel Astra H",
-      "url": "https://www.autojournal.cz/test-ojetiny-opel-astra-h-levna-ale-prehlizena-volba-2/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Opel Astra H: niezły pomysł na niedrogi kompakt",
-      "url": "https://www.auto-swiat.pl/uzywane/opel-astra-h-niezly-pomysl-na-niedrogi-kompakt/9wk6e28"
-     },
-     {
-      "nazov": "ADAC – Opel Astra (2004–2010) benzín, správa o ojazdenom aute",
-      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0009-opel-astra-2004-2010-benziner-bericht.pdf"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "opel-astra-h",
-    "nazov": "Opel Astra H",
-    "generacia": "3. generácia (H), 2004–2010 (aj GTC 3-dverová)",
-    "karoseria": "hatchback / sedan / GTC / combi",
-    "benzin": [
-     {
-      "motor": "1.4 16V Twinport",
-      "kw": 66,
-      "ps": 90,
-      "kod": "Z14XEP",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.6 16V Twinport",
-      "kw": 77,
-      "ps": 105,
-      "kod": "Z16XEP"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 85,
-      "ps": 116,
-      "kod": "Z16XER"
-     },
-     {
-      "motor": "1.8 16V",
-      "kw": 92,
-      "ps": 125,
-      "kod": "Z18XE"
-     },
-     {
-      "motor": "1.8 16V",
-      "kw": 103,
-      "ps": 140,
-      "kod": "Z18XER"
-     },
-     {
-      "motor": "1.6 Turbo",
-      "kw": 132,
-      "ps": 180,
-      "kod": "Z16LET"
-     },
-     {
-      "motor": "2.0 Turbo",
-      "kw": 125,
-      "ps": 170,
-      "kod": "Z20LEL"
-     },
-     {
-      "motor": "2.0 Turbo",
-      "kw": 147,
-      "ps": 200,
-      "kod": "Z20LER"
-     },
-     {
-      "motor": "2.0 Turbo OPC",
-      "kw": 177,
-      "ps": 241,
-      "kod": "Z20LEH"
-     }
-    ],
-    "nafta": "1.3 CDTI, 1.7 CDTI, 1.9 CDTI",
-    "podobne": "Opel Zafira B – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.4 16V Twinport – 66 kW (≈ 90 k), kód Z14XEP",
-    "motor_isty": true,
-    "urcenie": "podľa fotiek – Astra H (GTC je 3-dverová verzia)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197500839/01.jpg"
-   ],
-   "nahlad": "foto/bazos-197500839/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198111142",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198111142/skoda-fabia-hatchback.php",
@@ -7503,162 +7493,6 @@
     "foto/bazos-197347409/11.jpg"
    ],
    "nahlad": "foto/bazos-197347409/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197248739",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197248739/citroen-c3-lpg.php",
-   "nazov": "Citroen C3 LPG",
-   "cena": 1333,
-   "miesto": "Prešov",
-   "psc": "082 16",
-   "popis_kratky": "Citroen C3 1.1i\r\nHybrid benzín+lpg 234tis km\r\n2007\r\nTK/EK 5/2028\r\nNová nádrž LPG\r\nNové prahy\r\nNové pružiny\r\nBez hrdze!\r\nDruhý agregát k nemu, na diely.\r\n\r\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\r\n\r\nCena 1234 rozumnej dohode na mieste sa  ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/739/197248739.jpg",
-    "https://www.bazos.sk/img/2/739/197248739.jpg",
-    "https://www.bazos.sk/img/3/739/197248739.jpg"
-   ],
-   "datum": "6.11.2026",
-   "top": false,
-   "kategoria": "citroen",
-   "popis": "Citroen C3 1.1i\nHybrid benzín+LPG\n234tis km\n2007\nTK/EK 5/2028\nNová nádrž LPG\nNové prahy\nNové pružiny\nBez hrdze!\nDruhý agregát k nemu, na diely.\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\nCena 1333 rozumnej dohode na mieste sa nebránim.\nAk nemáš záujem, neotravuj!!",
-   "predajca": "Dominik",
-   "lat": 49.051918,
-   "lon": 21.286258,
-   "videlo": 702,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:00+00:00",
-   "rok": 2007,
-   "km": 234000,
-   "motor": "1.1",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "05/2028",
-   "ek": "05/2028",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "citroen c3",
-   "km_od_ba": 415,
-   "farba": "oranzova",
-   "model": {
-    "model": "Citroën C2 / C3 / Xsara / C4",
-    "vyhody": [
-     "Pohodlné",
-     "Lacné diely (PSA)",
-     "C3 I: priestranná na malé auto, kufor okolo 305 l",
-     "C3 I: karoséria bez väčších problémov s hrdzou",
-     "Grand C4 Picasso I: veľmi pohodlné, praktický interiér, 7 miest a veľa odkladacích priestorov"
-    ],
-    "nevyhody": [
-     "Elektrika",
-     "C4 1.6 je vysoká spotreba (vyradené)",
-     "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
-     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave",
-     "Grand C4 Picasso I: Auto Świat mu dáva slabé hodnotenie – veľa porúch a drahé opravy, plasty v interiéri zle starnú",
-     "Grand C4 Picasso I 1.8 16V: môže míňať olej (až okolo 1 l na 1 000 km), rýchlejšie odchádzajú sviečky, lambda sondy a katalyzátor"
-    ],
-    "poruchy": [
-     "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
-     "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
-     "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
-     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí",
-     "Grand C4 Picasso I: hrdzavejúce prahy, korodujúce zadné brzdy (strmene)",
-     "Grand C4 Picasso I: elektronika – jednotky BSI a BSM (BSM často zatečie spod čelného skla), modul ABS/ESP",
-     "Grand C4 Picasso I: pneumatické zadné odpruženie (hlavne výbava Exclusive) – snímače výšky, mechy, kompresor",
-     "Grand C4 Picasso I: robotizovaná prevodovka EGS – trhanie od cca 100 000 km, treba kalibráciu, inak skôr odíde spojka; radšej manuál"
-    ],
-    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307. Grand C4 Picasso 1.8 16V (EW7A) má motor spoločný s Peugeot 407 a Citroën C5 II.",
-    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť. Grand C4 Picasso I: Auto Świat chváli pohodlie a priestor, ale upozorňuje na elektroniku, prahy a robotizovanú prevodovku; mechanik opisuje 1.8 16V ako relatívne jednoduchý motor, ktorý ale môže brať olej.",
-    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše. Grand C4 Picasso I 1.8 16V: majitelia na autocentrum.pl hlásia bezproblémovú jazdu na LPG (Stag, Stella Polare, BRC); pri motore s remeňom a spotrebou oleja sleduj stav motora.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Citroën C3: ryzyko w granicach normy",
-      "url": "https://www.auto-swiat.pl/uzywane/uzywany-citroen-c3-ryzyko-w-granicach-normy/gt3crfk"
-     },
-     {
-      "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
-      "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używany Citroën C4 Picasso I / Grand C4 Picasso I: za wygodę trzeba płacić",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-citroen-c4-picasso-igrand-c4-picasso-i-za-wygode-trzeba-placic/m1qb43s"
-     },
-     {
-      "nazov": "auto-swiat.pl – Citroën C4 Picasso (2006–13): niektoré motory radšej vynechať",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/citroen-c4-picasso-2006-13-niektore-silniki-lepiej-sobie-darowac/mde4k6v"
-     },
-     {
-      "nazov": "autocentrum.pl – názory na LPG v C4 Picasso",
-      "url": "https://www.autocentrum.pl/opinie-lpg/citroen/c4-picasso/"
-     }
-    ],
-    "aktualizovane": "2026-12-21"
-   },
-   "vseobecne": {
-    "id": "citroen-c3-1",
-    "nazov": "Citroën C3 (1. generácia)",
-    "generacia": "1. generácia, 2002–2009",
-    "karoseria": "hatchback",
-    "benzin": [
-     {
-      "motor": "1.1i 8V",
-      "kw": 44,
-      "ps": 60,
-      "kod": "TU1JP (HFX)",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "1.4i 8V",
-      "kw": 54,
-      "ps": 73,
-      "kod": "TU3JP (KFV)",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 65,
-      "ps": 88,
-      "kod": "ET3J4 (KFU)",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 80,
-      "ps": 109,
-      "kod": "TU5JP4 (NFU)",
-      "rozvody": "remeň"
-     }
-    ],
-    "nafta": "1.4 HDi, 1.6 HDi",
-    "podobne": "Peugeot 206 a 207 majú rovnaké motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.1i 8V – 44 kW (≈ 60 k), kód TU1JP (HFX)",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (rok 2007, 1.1i)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Platná STK (05/2028)",
-    "Nová LPG nádrž"
-   ],
-   "nevyhody_inzerat": [
-    "Ďaleko – cca 415 km cesta"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197248739/02.jpg",
-    "foto/bazos-197248739/01.jpg",
-    "foto/bazos-197248739/03.jpg"
-   ],
-   "nahlad": "foto/bazos-197248739/nahlad.jpg",
    "foto_auta_v_inzerate": false
   },
   {
@@ -8364,24 +8198,341 @@
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
    "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-197500839",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
+   "nazov": "Astra gtc 1.4 benzín plyn",
+   "cena": 400,
+   "miesto": "Topoľčany",
+   "psc": "955 01",
+   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
+   "fotky": [
+    "https://www.bazos.sk/img/1/839/197500839.jpg"
+   ],
+   "datum": "14.11.2026",
+   "top": false,
+   "kategoria": "opel",
+   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
+   "predajca": "Jan",
+   "lat": 48.558444,
+   "lon": 18.171697,
+   "videlo": 461,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:49:47+00:00",
+   "rok": null,
+   "km": null,
+   "motor": "1.4",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "astra gtc",
+   "km_od_ba": 115,
+   "farba": "zelena",
+   "model": {
+    "model": "Opel Astra G / H",
+    "vyhody": [
+     "Lacné diely",
+     "1.4 a 1.8 s LPG bežné",
+     "Astra H: dobrý podvozok, tuhá karoséria a priestranný interiér"
+    ],
+    "nevyhody": [
+     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
+     "Korózia pri Astra G",
+     "Astra H: Easytronic (robotizovaná prevodovka) – pomalé radenie a trhané rozbiehanie, neodporúča sa"
+    ],
+    "poruchy": [
+     "Astra H 1.4: reťazový rozvod – pri dlhých intervaloch oleja trpí napínač; olej meniť asi každých 15 tis. km",
+     "Astra H: zanesený ventil EGR, občas lambda sonda, termostat a zapaľovacia cievka (najmä pri zriedkavej výmene sviečok)",
+     "Astra H: podľa ADAC/TÜV hlavne úniky oleja z motora a zlomené pružiny",
+     "Astra H: hrdza na horných uloženiach predných tlmičov, pätkách zrkadiel, krytoch zadných bŕzd a predných pružinách; prehrdzavený zadný tlmič výfuku a praskajúci flexibilný spoj",
+     "Astra H: vôľa tyčí riadenia a tyčiek stabilizátora, potiace sa zadné tlmiče, rozpadnuté dorazy zadných tlmičov",
+     "Astra H: klapka kúrenia, zahmlené svetlomety, pri starších kusoch únik z kompresora klímy"
+    ],
+    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
+    "fora": "České a poľské testy ojazdeniek opisujú Astru H ako lacnú, no prehliadanú voľbu: v štatistike porúch ADAC je v strede, diely a opravy podvozku sú lacné. Pri 1.4 Twinport je hlavné pravidelne meniť olej kvôli reťazi a vyhnúť sa Easytronicu.",
+    "lpg": "1.4/1.8 OK.",
+    "zdroje": [
+     {
+      "nazov": "autojournal.cz – Test ojetiny: Opel Astra H",
+      "url": "https://www.autojournal.cz/test-ojetiny-opel-astra-h-levna-ale-prehlizena-volba-2/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Opel Astra H: niezły pomysł na niedrogi kompakt",
+      "url": "https://www.auto-swiat.pl/uzywane/opel-astra-h-niezly-pomysl-na-niedrogi-kompakt/9wk6e28"
+     },
+     {
+      "nazov": "ADAC – Opel Astra (2004–2010) benzín, správa o ojazdenom aute",
+      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0009-opel-astra-2004-2010-benziner-bericht.pdf"
+     }
+    ],
+    "aktualizovane": "2026-12-19"
+   },
+   "vseobecne": {
+    "id": "opel-astra-h",
+    "nazov": "Opel Astra H",
+    "generacia": "3. generácia (H), 2004–2010 (aj GTC 3-dverová)",
+    "karoseria": "hatchback / sedan / GTC / combi",
+    "benzin": [
+     {
+      "motor": "1.4 16V Twinport",
+      "kw": 66,
+      "ps": 90,
+      "kod": "Z14XEP",
+      "rozvody": "reťaz",
+      "tento": true
+     },
+     {
+      "motor": "1.6 16V Twinport",
+      "kw": 77,
+      "ps": 105,
+      "kod": "Z16XEP"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 85,
+      "ps": 116,
+      "kod": "Z16XER"
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 92,
+      "ps": 125,
+      "kod": "Z18XE"
+     },
+     {
+      "motor": "1.8 16V",
+      "kw": 103,
+      "ps": 140,
+      "kod": "Z18XER"
+     },
+     {
+      "motor": "1.6 Turbo",
+      "kw": 132,
+      "ps": 180,
+      "kod": "Z16LET"
+     },
+     {
+      "motor": "2.0 Turbo",
+      "kw": 125,
+      "ps": 170,
+      "kod": "Z20LEL"
+     },
+     {
+      "motor": "2.0 Turbo",
+      "kw": 147,
+      "ps": 200,
+      "kod": "Z20LER"
+     },
+     {
+      "motor": "2.0 Turbo OPC",
+      "kw": 177,
+      "ps": 241,
+      "kod": "Z20LEH"
+     }
+    ],
+    "nafta": "1.3 CDTI, 1.7 CDTI, 1.9 CDTI",
+    "podobne": "Opel Zafira B – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.4 16V Twinport – 66 kW (≈ 90 k), kód Z14XEP",
+    "motor_isty": true,
+    "urcenie": "podľa fotiek – Astra H (GTC je 3-dverová verzia)",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": false,
+   "foto_lokal": [
+    "foto/bazos-197500839/01.jpg"
+   ],
+   "nahlad": "foto/bazos-197500839/nahlad.jpg",
+   "foto_auta_v_inzerate": false
+  },
+  {
+   "id": "bazos-197248739",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/197248739/citroen-c3-lpg.php",
+   "nazov": "Citroen C3 LPG",
+   "cena": 1333,
+   "miesto": "Prešov",
+   "psc": "082 16",
+   "popis_kratky": "Citroen C3 1.1i\r\nHybrid benzín+lpg 234tis km\r\n2007\r\nTK/EK 5/2028\r\nNová nádrž LPG\r\nNové prahy\r\nNové pružiny\r\nBez hrdze!\r\nDruhý agregát k nemu, na diely.\r\n\r\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\r\n\r\nCena 1234 rozumnej dohode na mieste sa  ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/739/197248739.jpg",
+    "https://www.bazos.sk/img/2/739/197248739.jpg",
+    "https://www.bazos.sk/img/3/739/197248739.jpg"
+   ],
+   "datum": "6.11.2026",
+   "top": false,
+   "kategoria": "citroen",
+   "popis": "Citroen C3 1.1i\nHybrid benzín+LPG\n234tis km\n2007\nTK/EK 5/2028\nNová nádrž LPG\nNové prahy\nNové pružiny\nBez hrdze!\nDruhý agregát k nemu, na diely.\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\nCena 1333 rozumnej dohode na mieste sa nebránim.\nAk nemáš záujem, neotravuj!!",
+   "predajca": "Dominik",
+   "lat": 49.051918,
+   "lon": 21.286258,
+   "videlo": 702,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:50:00+00:00",
+   "rok": 2007,
+   "km": 234000,
+   "motor": "1.1",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": "05/2028",
+   "ek": "05/2028",
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "citroen c3",
+   "km_od_ba": 415,
+   "farba": "oranzova",
+   "model": {
+    "model": "Citroën C2 / C3 / Xsara / C4",
+    "vyhody": [
+     "Pohodlné",
+     "Lacné diely (PSA)",
+     "C3 I: priestranná na malé auto, kufor okolo 305 l",
+     "C3 I: karoséria bez väčších problémov s hrdzou",
+     "Grand C4 Picasso I: veľmi pohodlné, praktický interiér, 7 miest a veľa odkladacích priestorov"
+    ],
+    "nevyhody": [
+     "Elektrika",
+     "C4 1.6 je vysoká spotreba (vyradené)",
+     "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
+     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave",
+     "Grand C4 Picasso I: Auto Świat mu dáva slabé hodnotenie – veľa porúch a drahé opravy, plasty v interiéri zle starnú",
+     "Grand C4 Picasso I 1.8 16V: môže míňať olej (až okolo 1 l na 1 000 km), rýchlejšie odchádzajú sviečky, lambda sondy a katalyzátor"
+    ],
+    "poruchy": [
+     "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
+     "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
+     "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
+     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí",
+     "Grand C4 Picasso I: hrdzavejúce prahy, korodujúce zadné brzdy (strmene)",
+     "Grand C4 Picasso I: elektronika – jednotky BSI a BSM (BSM často zatečie spod čelného skla), modul ABS/ESP",
+     "Grand C4 Picasso I: pneumatické zadné odpruženie (hlavne výbava Exclusive) – snímače výšky, mechy, kompresor",
+     "Grand C4 Picasso I: robotizovaná prevodovka EGS – trhanie od cca 100 000 km, treba kalibráciu, inak skôr odíde spojka; radšej manuál"
+    ],
+    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307. Grand C4 Picasso 1.8 16V (EW7A) má motor spoločný s Peugeot 407 a Citroën C5 II.",
+    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť. Grand C4 Picasso I: Auto Świat chváli pohodlie a priestor, ale upozorňuje na elektroniku, prahy a robotizovanú prevodovku; mechanik opisuje 1.8 16V ako relatívne jednoduchý motor, ktorý ale môže brať olej.",
+    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše. Grand C4 Picasso I 1.8 16V: majitelia na autocentrum.pl hlásia bezproblémovú jazdu na LPG (Stag, Stella Polare, BRC); pri motore s remeňom a spotrebou oleja sleduj stav motora.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Używany Citroën C3: ryzyko w granicach normy",
+      "url": "https://www.auto-swiat.pl/uzywane/uzywany-citroen-c3-ryzyko-w-granicach-normy/gt3crfk"
+     },
+     {
+      "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
+      "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Citroën C4 Picasso I / Grand C4 Picasso I: za wygodę trzeba płacić",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-citroen-c4-picasso-igrand-c4-picasso-i-za-wygode-trzeba-placic/m1qb43s"
+     },
+     {
+      "nazov": "auto-swiat.pl – Citroën C4 Picasso (2006–13): niektoré motory radšej vynechať",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/citroen-c4-picasso-2006-13-niektore-silniki-lepiej-sobie-darowac/mde4k6v"
+     },
+     {
+      "nazov": "autocentrum.pl – názory na LPG v C4 Picasso",
+      "url": "https://www.autocentrum.pl/opinie-lpg/citroen/c4-picasso/"
+     }
+    ],
+    "aktualizovane": "2026-12-21"
+   },
+   "vseobecne": {
+    "id": "citroen-c3-1",
+    "nazov": "Citroën C3 (1. generácia)",
+    "generacia": "1. generácia, 2002–2009",
+    "karoseria": "hatchback",
+    "benzin": [
+     {
+      "motor": "1.1i 8V",
+      "kw": 44,
+      "ps": 60,
+      "kod": "TU1JP (HFX)",
+      "rozvody": "remeň",
+      "tento": true
+     },
+     {
+      "motor": "1.4i 8V",
+      "kw": 54,
+      "ps": 73,
+      "kod": "TU3JP (KFV)",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 65,
+      "ps": 88,
+      "kod": "ET3J4 (KFU)",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 80,
+      "ps": 109,
+      "kod": "TU5JP4 (NFU)",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "1.4 HDi, 1.6 HDi",
+    "podobne": "Peugeot 206 a 207 majú rovnaké motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     }
+    ],
+    "motor": "1.1i 8V – 44 kW (≈ 60 k), kód TU1JP (HFX)",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (rok 2007, 1.1i)",
+    "poznamka": null
+   },
+   "vyhody_inzerat": [
+    "Platná STK (05/2028)",
+    "Nová LPG nádrž"
+   ],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 415 km cesta"
+   ],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": false,
+   "foto_lokal": [
+    "foto/bazos-197248739/02.jpg",
+    "foto/bazos-197248739/01.jpg",
+    "foto/bazos-197248739/03.jpg"
+   ],
+   "nahlad": "foto/bazos-197248739/nahlad.jpg",
+   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 39,
-  "stiahnute_stranky": 18,
+  "trvanie_s": 51,
+  "stiahnute_stranky": 22,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 183,
+    "inzeraty": 181,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 46
+    "najdene": 48
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 16,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -8401,24 +8552,22 @@
    }
   ],
   "vyradene": {
-   "veľké auto / SUV / kombi / dodávka": 31,
-   "nie je auto (diely/dopyt)": 23,
+   "veľké auto / SUV / kombi / dodávka": 30,
+   "nie je auto (diely/dopyt)": 21,
+   "nie je auto (kategória pneumatiky)": 18,
    "mimo Slovenska": 17,
-   "nie je auto (kategória pneumatiky)": 16,
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
-   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 5,
-   "nechcený model (fabia combi)": 5,
+   "nechcený model (renault)": 5,
+   "nechcený model (fabia combi)": 4,
    "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "cena je len záloha/splátka": 3,
    "nechcený model (passat)": 3,
-   "nechcený model (dacia)": 3,
+   "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
@@ -8431,7 +8580,8 @@
    "nechcený model (mercedes c)": 1,
    "nechcený model (magentis 2.0)": 1,
    "nechcený model (felicia)": 1,
-   "nechcený model (altea)": 1
+   "nechcený model (altea)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -8441,6 +8591,14 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198869494/motor-20-tfsi-147kw-typ-axx-kompletni-motor.php",
     "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Toyota Rav4 II 2.0 Benzin + Lpg 265000km Neprihlasene 4x4",
+    "cena": 2000,
+    "miesto": "Bardejov",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/197782208/toyota-rav4-ii-20-benzin-lpg-260000km-neprihlasene-4x4.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Ford Focus 1.6 16v LPG  Rok 2011  Mozna vymena",
@@ -8569,22 +8727,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198869930/mercedes-benz-e-280-4matic-w210-204-koni-v6-lpg.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Peugeot 207 sw 1.4i + LPG / 2009 rok / manual",
-    "cena": 1650,
-    "miesto": "Košice",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198848452/peugeot-206-sw-14hdi-lpg-2009-rok.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Škoda Fabia 2 combi 1,2 htp LPG r.v.2013",
-    "cena": 1700,
-    "miesto": "Prievidza",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198830943/skoda-fabia-2-combi-12-htp-lpg-rv2013.php",
-    "dovod": "nechcený model (fabia combi)"
    },
    {
     "nazov": "Hyundai tucson 2,0 Benzin plyn",
@@ -8800,14 +8942,6 @@
     "miesto": "Bardejov",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197604561/peugeot-partner-16i.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Lincoln navigator 5.4",
-    "cena": 1200,
-    "miesto": "Martin",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197534262/lincoln-navigator-54.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
@@ -9259,6 +9393,22 @@
     "dovod": "nie je auto (kategória pneumatiky)"
    },
    {
+    "nazov": "Nepoužitá letná sada VW ID.7 Mataró 5x112 R21 Dvojrozmer",
+    "cena": 1999,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198963839/nepouzita-letna-sada-vw-id7-mataro-5x112-r21-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
+    "nazov": "Letná sada 5x112 R20 - VW ID.4 ID.5 - Drammen Dvojrozmer",
+    "cena": 1399,
+    "miesto": "Námestovo",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198963837/letna-sada-5x112-r20-vw-id4-id5-drammen-dvojrozmer.php",
+    "dovod": "nie je auto (kategória pneumatiky)"
+   },
+   {
     "nazov": "Zimné pneumatiky Nokian 225/50 R18",
     "cena": 350,
     "miesto": "Michalovce",
@@ -9523,22 +9673,6 @@
     "dovod": "nie je auto (diely/dopyt)"
    },
    {
-    "nazov": "Prémiové letné pneumatiky Bridgestone Potenza Sport Enliten",
-    "cena": 350,
-    "miesto": "Bytča",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197476016/premiove-letne-pneumatiky-bridgestone-potenza-sport-enliten.php",
-    "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
-    "nazov": "Pneumatiky",
-    "cena": 320,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/197457549/pneumatiky.php",
-    "dovod": "nie je auto (diely/dopyt)"
-   },
-   {
     "nazov": "Volkswagen Sharan 4motion vr6 (150kw) + LPG",
     "cena": 800,
     "miesto": "NR kraj",
@@ -9585,62 +9719,6 @@
     "zdroj": "Autobazar.sk",
     "url": "https://www.autobazar.sk/28477283/skoda-fabia-combi-1-2mpi-51kw-lpg/",
     "dovod": "nechcený model (fabia combi)"
-   },
-   {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
-    "cena": 2000,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
-    "dovod": "nechcený model (dacia)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
    },
    {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
@@ -9717,9 +9795,11 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "3 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 2,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
