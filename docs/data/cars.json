@@ -1,6 +1,264 @@
 {
- "aktualizovane": "2027-01-01T03:56:48+00:00",
+ "aktualizovane": "2027-01-01T12:21:08+00:00",
  "auta": [
+  {
+   "id": "bazos-198992875",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198992875/kia-opirus-35-v6-lpg.php",
+   "nazov": "Kia Opirus 3.5 V6 LPG",
+   "cena": 1000,
+   "miesto": "Prešov",
+   "psc": "082 16",
+   "popis_kratky": "Predám Kia Opirus r.v.2006 legálne lpg -priame vstrekovanie v plne pojazdnom stave a však potrebuje trochu lásky.\r\n0917312916",
+   "fotky": [
+    "https://www.bazos.sk/img/1/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/2/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/3/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/4/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/5/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/6/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/7/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/8/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/9/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/10/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/11/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/12/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/13/875/198992875.jpg?t=1798805560",
+    "https://www.bazos.sk/img/14/875/198992875.jpg?t=1798805560"
+   ],
+   "datum": "1.1.2027",
+   "top": false,
+   "kategoria": "kia",
+   "popis": "Predám Kia Opirus r.v.2006 legálne LPG-priame vstrekovanie v plne pojazdnom stave a však potrebuje trochu lásky.\n0917312916",
+   "predajca": "Stanislav",
+   "lat": 49.051918,
+   "lon": 21.286258,
+   "videlo": 4,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2027-01-01T12:20:50+00:00",
+   "rok": 2006,
+   "km": null,
+   "motor": "3.5",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "kia opirus",
+   "km_od_ba": 415,
+   "farba": "oranzova",
+   "model": null,
+   "vseobecne": null,
+   "vyhody_inzerat": [],
+   "nevyhody_inzerat": [
+    "Ďaleko – cca 415 km cesta"
+   ],
+   "prvy_krat": "2027-01-01T12:20:53+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198992875/01.jpg",
+    "foto/bazos-198992875/02.jpg",
+    "foto/bazos-198992875/03.jpg",
+    "foto/bazos-198992875/04.jpg",
+    "foto/bazos-198992875/05.jpg",
+    "foto/bazos-198992875/06.jpg",
+    "foto/bazos-198992875/07.jpg",
+    "foto/bazos-198992875/08.jpg",
+    "foto/bazos-198992875/09.jpg",
+    "foto/bazos-198992875/10.jpg",
+    "foto/bazos-198992875/11.jpg",
+    "foto/bazos-198992875/12.jpg",
+    "foto/bazos-198992875/13.jpg",
+    "foto/bazos-198992875/14.jpg"
+   ],
+   "nahlad": "foto/bazos-198992875/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198992875/01.jpg"
+  },
+  {
+   "id": "bazos-198992382",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198992382/punto-14-77-evo-lpg.php",
+   "nazov": "Punto 1.4 77 EVO LPG",
+   "cena": 450,
+   "miesto": "Bratislava",
+   "psc": "821 06",
+   "popis_kratky": "predám ako súbor náhradných dielov\r\nMV vyradené z evidencie\r\n\r\nMV dlhodobo odstavené z dôvodu že niekto rozbil zadné kufrové sklo, pred odstavením plne pojazdné - neručím za momentálny STAV.\r\n\r\n\r\n\r\npotrebný odvoz na vozíku / odťahovke v MV nieje Akumulátor, treba si doniesť\r\n\r\nmotor 350a1000 1368cm3 ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/382/198992382.jpg?t=1798804425",
+    "https://www.bazos.sk/img/2/382/198992382.jpg?t=1798804425",
+    "https://www.bazos.sk/img/3/382/198992382.jpg?t=1798804425",
+    "https://www.bazos.sk/img/4/382/198992382.jpg?t=1798804425",
+    "https://www.bazos.sk/img/5/382/198992382.jpg?t=1798804425",
+    "https://www.bazos.sk/img/6/382/198992382.jpg?t=1798804425"
+   ],
+   "datum": "1.1.2027",
+   "top": false,
+   "kategoria": "fiat",
+   "popis": "predám ako súbor náhradných dielov\nMV vyradené z evidencie\nMV dlhodobo odstavené z dôvodu že niekto rozbil zadné kufrové sklo, pred odstavením plne pojazdné - neručím za momentálny STAV.\npotrebný odvoz na vozíku / odťahovke v MV nieje Akumulátor, treba si doniesť\nmotor 350a1000 1368cm3, 57kW + fabrické LPG / manuál 5 rýchlostný\nr.v. 2011",
+   "predajca": ".",
+   "lat": 48.133752,
+   "lon": 17.206232,
+   "videlo": 40,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2027-01-01T12:20:52+00:00",
+   "rok": 2011,
+   "km": null,
+   "motor": "1.4, 57 kW",
+   "prevodovka": "manuál",
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "dočasne vyradené / odhlásené"
+   ],
+   "pohlavie": null,
+   "model_kluc": "punto 1",
+   "km_od_ba": 10,
+   "farba": "zelena",
+   "model": {
+    "model": "Fiat Punto / Grande Punto",
+    "vyhody": [
+     "Lacné diely",
+     "1.2 8V FIRE je veľmi odolný",
+     "Fiat mal aj LPG z výroby",
+     "Punto II: jednoduchá konštrukcia, opraví ho každý mechanik",
+     "Punto II: dobrá ochrana karosérie proti hrdzi – hrdza na karosérii zvyčajne znamená nehodu"
+    ],
+    "nevyhody": [
+     "Elektrika",
+     "Slabšia kvalita interiéru",
+     "Punto II 1.2 8V (44 kW): v meste v pohode, na diaľnici slabý",
+     "Slabšia predná náprava"
+    ],
+    "poruchy": [
+     "Punto II: riadiaca jednotka motora (najmä autá pred 2003) – často stačí opraviť zapaľovací modul vo vnútri, nie meniť celú jednotku",
+     "Posilňovač Dualdrive: prestane fungovať režim City (snímač uhla volantu / elektronika)",
+     "Alternátor: praská kryt a po prejazde kaluží ho zničí voda",
+     "Predná náprava: guľové čapy, silentbloky ramien, tyčky a gumy stabilizátora; zadné tlmiče nevydržia dlho",
+     "Spojka niekedy odíde skoro, vodné čerpadlo; hrdzavie výfuk (koncový tlmič) a ramená stieračov"
+    ],
+    "diely": "Grande Punto / Punto Evo = Opel Corsa D (platforma SCCS); motor 1.2/1.4 FIRE je aj v Paande, 500, Doble.",
+    "fora": "1.2 a 1.4 8V FIRE chvália; 1.4 16V je citlivejší. Auto Świat hodnotí Punto II ako lacné a trvanlivé, s chybami hlavne v elektronike; 1.2 8V aj 16V sú jednoduché a dlhoveké. Pri kúpe skúsiť tlačidlo City, spojku a prevodovku.",
+    "lpg": "Výborné, FIRE motory LPG znášajú dobre.",
+    "zdroje": [
+     {
+      "nazov": "auto-swiat.pl – Fiat Punto II: elektryka może spłatać figla",
+      "url": "https://www.auto-swiat.pl/uzywane/fiat-punto-ii-elektryka-moze-splatac-figla/wdw1m62"
+     },
+     {
+      "nazov": "auto-swiat.pl – Fiat Punto II: niedrogo i kropka",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/fiat-punto-ii-niedrogo-i-kropka/n13ysbm"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [
+    "Dočasne vyradené / odhlásené"
+   ],
+   "prvy_krat": "2027-01-01T12:20:53+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198992382/01.jpg",
+    "foto/bazos-198992382/02.jpg",
+    "foto/bazos-198992382/03.jpg",
+    "foto/bazos-198992382/04.jpg",
+    "foto/bazos-198992382/05.jpg",
+    "foto/bazos-198992382/06.jpg"
+   ],
+   "nahlad": "foto/bazos-198992382/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198992382/01.jpg"
+  },
+  {
+   "id": "bazos-198988641",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/198988641/suzuki-swift-13-vvt-glx-lpg.php",
+   "nazov": "Suzuki Swift 1.3 VVT GLX + LPG",
+   "cena": 1800,
+   "miesto": "Galanta",
+   "psc": "925 09",
+   "popis_kratky": "Ponúkam na predaj osobné vozidlo Suzuki Swift s motorizáciou 1.3 (M13A) so zástavbou na spaľovanie lpg . Auto bolo na Slovensko dovezené v roku 2018 z Talianska a odvtedy malo iba jedného majiteľa.\r\n\r\nZákladné údaje:\r\n> Rok výroby: 2009\r\n> Palivo: Benzín + lpg > Výkon: 67,5 kW (90,5 HP)\r\n> Prevodovk ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/641/198988641.jpg",
+    "https://www.bazos.sk/img/2/641/198988641.jpg",
+    "https://www.bazos.sk/img/3/641/198988641.jpg",
+    "https://www.bazos.sk/img/4/641/198988641.jpg",
+    "https://www.bazos.sk/img/5/641/198988641.jpg",
+    "https://www.bazos.sk/img/6/641/198988641.jpg",
+    "https://www.bazos.sk/img/7/641/198988641.jpg",
+    "https://www.bazos.sk/img/8/641/198988641.jpg",
+    "https://www.bazos.sk/img/9/641/198988641.jpg",
+    "https://www.bazos.sk/img/10/641/198988641.jpg",
+    "https://www.bazos.sk/img/11/641/198988641.jpg"
+   ],
+   "datum": "1.1.2027",
+   "top": false,
+   "kategoria": "suzuki",
+   "popis": "Ponúkam na predaj osobné vozidlo Suzuki Swift s motorizáciou 1.3 (M13A) so zástavbou na spaľovanie LPG. Auto bolo na Slovensko dovezené v roku 2018 z Talianska a odvtedy malo iba jedného majiteľa.\nZákladné údaje:\n> Rok výroby: 2009\n> Palivo: Benzín + LPG\n> Výkon: 67,5 kW (90,5 HP)\n> Prevodovka: 5-stupňová manuálna\n> Farba: Červená metalíza\n> TK/EK: do 07/2028\nVýbava:\n> ABS, posilovač riadenia\n> Palubný počítač\n> Manuálna klimatizácia\n> Elektrické predné okná\n> Originálne rádio s CD/MP3\n> Multifunkčný volant\n> Hmlové svetlomety\n> Centrálne zamykanie na diaľkové ovládanie (2x kľúč)\n> ISOFIX (uchytenie detskej sedačky)\nStav vozidla:\nAuto je v dobrom technickom stave, plne funkčné a pojazdné. Vzhľadom na vek vozidla sa nájdu primerané nedostatky na karosérií a interiéri. Auto prekonalo v roku 2019 menšiu nehodu, opravovaný bol LZ blatník a zadný nárazník. Na prevádzku auta to však nemalo vplyv a každodenne sa využívalo. Vzhľadom na vek a aj na to, že auto prekonalo nehodu, sa na karosérií nenachádza takmer žiadna korózia. Jazdili sa s ním aj dlhšie trasy a využívalo sa aj ako rodinné auto. Aj napriek menšiemu výkonu je auto veľmi svižné a živé.\nMomentálne je auto obuté na zimných pneumatikách FALKEN Eurowinter 185/60 R15 84T, ktoré boli kupované na jeseň 2024. K autu je aj sada letných pneumatík.\nNa jar roku 2024 bola menená nádrž na LPG, čiže má platnosť do roku 2034.\nV lete tohto roku bol robený väčší servis, ktorý záhrňal:\n> výmenu oleja a filtrov (olejový, vzduchový a kabínový)\n> výmenu a nastavenie rozvodovej reťaze\n> nastavenie ventilov motora\n> výmena lambda sondy\n> výmena MAF senzora\n> výmena snímača kľukového hriadeľa\nSpolu s autom sa predáva aj pár náhradných dielov (prevodový olej CASTROL, guferá poloosí, tyčky riadenia,...)\nAuto sme využívali pravidelne, momentálne však zastáva pozíciu tretieho auta v domácnosti. S ťažkým srdcom sme sa ho teda rozhodli predať.\nVIN: TSMMZC11S00738730\nNajazdené km: 225302",
+   "predajca": "Miroslav",
+   "lat": 48.171824,
+   "lon": 17.659242,
+   "videlo": 104,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2027-01-01T12:20:53+00:00",
+   "rok": 2009,
+   "km": null,
+   "motor": "1.3, 67 kW",
+   "prevodovka": "manuál 5-st.",
+   "pohon": "benzín + LPG",
+   "stk": "07/2028",
+   "ek": "07/2028",
+   "zavady": [],
+   "pohlavie": "muž",
+   "model_kluc": "suzuki swift",
+   "km_od_ba": 50,
+   "farba": "zelena",
+   "model": {
+    "model": "Suzuki Swift / Ignis / SX4",
+    "vyhody": [
+     "Spoľahlivé a jednoduché",
+     "Nízka spotreba"
+    ],
+    "nevyhody": [
+     "Malý kufor (Swift)",
+     "Hlučné na diaľnici"
+    ],
+    "diely": "Suzuki SX4 = Fiat Sedici.",
+    "fora": "Swift 1.3 má povesť bezproblémového auta.",
+    "lpg": "Bežne s LPG."
+   },
+   "vseobecne": null,
+   "vyhody_inzerat": [
+    "Platná STK (07/2028)",
+    "Klimatizácia",
+    "Blízko Bratislavy"
+   ],
+   "nevyhody_inzerat": [],
+   "prvy_krat": "2027-01-01T12:20:53+00:00",
+   "nove": true,
+   "foto_lokal": [
+    "foto/bazos-198988641/01.jpg",
+    "foto/bazos-198988641/02.jpg",
+    "foto/bazos-198988641/03.jpg",
+    "foto/bazos-198988641/04.jpg",
+    "foto/bazos-198988641/05.jpg",
+    "foto/bazos-198988641/06.jpg",
+    "foto/bazos-198988641/07.jpg",
+    "foto/bazos-198988641/08.jpg",
+    "foto/bazos-198988641/09.jpg",
+    "foto/bazos-198988641/10.jpg",
+    "foto/bazos-198988641/11.jpg"
+   ],
+   "nahlad": "foto/bazos-198988641/nahlad.jpg",
+   "foto_auta_v_inzerate": false,
+   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198988641/01.jpg"
+  },
   {
    "id": "bazos-198965584",
    "zdroj": "Bazoš.sk",
@@ -6162,7 +6420,7 @@
    "cena": 1400,
    "miesto": "KE kraj",
    "psc": null,
-   "popis_kratky": "12 Chevrolet Aveo LPG r. 2009 Manuál 5-st. 203 283 km KE kraj 1 400 € ABS, android Auto, apple CarPlay, airbag 4x, deaktivácia airbagov, dotykový displej, bluetooth handsfree, parkovacia kamera, hliníkové disky, navigačný systém, klimatizácia, fólie, elektrické okná, autorádio, i... 04.12.2026 Topovať / Zvýrazniť Nahlásiť Zaparkovať",
+   "popis_kratky": "Chevrolet Aveo LPG r. 2009 Manuál 5-st. 203 283 km KE kraj 1 400 € ABS, android Auto, apple CarPlay, airbag 4x, deaktivácia airbagov, dotykový displej, bluetooth handsfree, parkovacia kamera, ...",
    "fotky": [
     "https://img.autobazar.sk/foto/Zml0LWluLzEwMjR4NzY4L2ZpbHRlcnM6cXVhbGl0eSg5MCkvYWV1/vkv9Zz67P_fss?st=oBZp1CnYVF8PvdKDcOTzo5IxWFAcCKkqZknlBrVBj5c&ts=1796381329&e=0"
    ],
@@ -8743,15 +9001,15 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 38,
-  "stiahnute_stranky": 19,
+  "trvanie_s": 52,
+  "stiahnute_stranky": 21,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
-    "inzeraty": 180,
+    "inzeraty": 181,
     "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 48
+    "najdene": 51
    },
    {
     "nazov": "Autobazar.sk",
@@ -8785,9 +9043,9 @@
    "nechcený model (octavia)": 5,
    "nechcený model (renault)": 5,
    "nechcený model (fabia combi)": 4,
-   "nechcený model (c-max)": 4,
    "nie je auto (kategória tuning)": 4,
    "cena je len záloha/splátka": 3,
+   "nechcený model (c-max)": 3,
    "nechcený model (passat)": 2,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
@@ -8873,7 +9131,7 @@
    },
    {
     "nazov": "Škoda Fabia combi 1.2 HTP LPG",
-    "cena": 350,
+    "cena": 300,
     "miesto": "Prievidza",
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198954881/skoda-fabia-combi-12-htp-lpg.php",
@@ -8942,22 +9200,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198889218/renault-thalia.php",
     "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Ford C max 1.8 + LPG",
-    "cena": 500,
-    "miesto": "Trenčín",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198873061/ford-c-max-18-lpg.php",
-    "dovod": "nechcený model (c-max)"
-   },
-   {
-    "nazov": "Mercedes-Benz E 280 4MATIC W210 Avantgarde LPG",
-    "cena": 1199,
-    "miesto": "Bratislava",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198869930/mercedes-benz-e-280-4matic-w210-204-koni-v6-lpg.php",
-    "dovod": "veľké auto / SUV / kombi / dodávka"
    },
    {
     "nazov": "Hyundai tucson 2,0 Benzin plyn",
@@ -9168,6 +9410,14 @@
     "dovod": "nie je auto (kategória karavany)"
    },
    {
+    "nazov": "Audi A6 C5 na ND",
+    "cena": 500,
+    "miesto": "Krupina",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198988733/audi-a6-c5-na-nd.php",
+    "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
     "nazov": "Mercedes ML 320 benzín+LPG",
     "cena": 1700,
     "miesto": "Česká republika",
@@ -9320,6 +9570,22 @@
     "dovod": "bez ceny / dohodou"
    },
    {
+    "nazov": "Zimni nepoužitá sada Toyota RAV 4 5.generace 225/60R18",
+    "cena": 1396,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198992859/zimni-nepouzita-sada-toyota-rav-4-5generace-22560r18.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
+    "nazov": "Originální zimní sada Toyota RAV4 225/60R18",
+    "cena": 1308,
+    "miesto": "Česká republika",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198992257/originalni-zimni-sada-toyota-rav4-22560r18.php",
+    "dovod": "mimo Slovenska"
+   },
+   {
     "nazov": "Škoda Fabia combi II 1.2 HTP, 2011, 136 tis. km",
     "cena": 1960,
     "miesto": "Česká republika",
@@ -9446,22 +9712,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198865256/bmw-g30-g31-530e-hybridny-nabijaci-modul.php",
     "dovod": "nie je auto (kategória nahradnidily)"
-   },
-   {
-    "nazov": "Zimni nepoužitá sada Toyota RAV 4 5.generace 225/60R18",
-    "cena": 1396,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198818396/zimni-nepouzita-sada-toyota-rav-4-5generace-22560r18.php",
-    "dovod": "mimo Slovenska"
-   },
-   {
-    "nazov": "Originální zimní sada Toyota RAV4 225/60R18",
-    "cena": 1308,
-    "miesto": "Česká republika",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198818001/originalni-zimni-sada-toyota-rav4-22560r18.php",
-    "dovod": "mimo Slovenska"
    },
    {
     "nazov": "🔥 Maxhaust Active Sound 🔥 Kompletný aktívny výfuk",
@@ -10022,10 +10272,11 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 0,
+  "nove_teraz": 3,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
+   "Kia Opirus 3.5 V6 LPG",
    "Letné 18\" pneu na Volvo EX30"
   ]
  }
