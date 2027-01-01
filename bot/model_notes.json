@@ -1289,15 +1289,58 @@
   "model": "Suzuki Swift / Ignis / SX4",
   "vyhody": [
    "Spoľahlivé a jednoduché",
-   "Nízka spotreba"
+   "Nízka spotreba",
+   "Swift 2005–2010: benzínové motory 1.3/1.5/1.6 majú rozvodovú reťaz, ktorá robí problémy zriedka (auto.cz)",
+   "Swift 2005–2010: oproti predchodcovi oveľa tuhšia karoséria, 4 hviezdičky Euro NCAP",
+   "Ľahké riadenie a živý, dobre sa držiaci podvozok; 1.3 ťahá aj z nízkych otáčok (HonestJohn)",
+   "Jednoduchý servis – väčšinu prác zvládne bežná dielňa (Auto Świat)"
   ],
   "nevyhody": [
    "Malý kufor (Swift)",
-   "Hlučné na diaľnici"
+   "Hlučné na diaľnici",
+   "Swift 2005–2010: malý kufor (213 l) a podpriemerne priestranné zadné sedadlá",
+   "Slabé svetlá H4",
+   "Tvrdší podvozok a hluk na diaľnici; 3-dverová verzia je len 4-miestna"
   ],
-  "diely": "Suzuki SX4 = Fiat Sedici.",
-  "fora": "Swift 1.3 má povesť bezproblémového auta.",
-  "lpg": "Bežne s LPG."
+  "diely": "Suzuki SX4 = Fiat Sedici. Motory M13A/M15A/M16A sú aj v SX4, Liane a Vitare (spoločná sada reťaze); 1.3 DDiS je Fiat MultiJet.",
+  "fora": "Swift 1.3 má povesť bezproblémového auta. Auto.cz ho volá jedným z najlepších malých áut svojej triedy so spoľahlivými benzínmi; HonestJohn chváli podvozok a riadenie, majitelia sa sťažujú hlavne na ložiská prevodovky a kolies. Auto Świat radí meniť olej každých 15 000 km a kontrolovať olej v prevodovke.",
+  "lpg": "Bežne s LPG. Na autocentrum.pl majiteľ Swiftu 1.3 s LPG hlási 157 000 km bez problémov. Pri LPG treba častejšie kontrolovať vôľu ventilov (bez LPG sa podľa Auto Świat nastavuje zriedka pred 100 000 km). Auto Świat pripomína, že pri úspornom motore sa LPG vracia pomalšie.",
+  "poruchy": [
+   "Manuálna prevodovka: po ~100 000 km hučia ložiská (oprava okolo 15 000 Kč), niekedy ťažšie zaraďovanie jednotky",
+   "Spojka: tečúci hydraulický valček na prevodovke (zavzdušnenie)",
+   "Vôľa ventilov sa nastavuje podložkami – Suzuki radí kontrolu každých 30 000 km; zanedbaná vôľa môže poškodiť motor",
+   "Predné ložiská kolies, klepanie pri cúvaní s plným rejdom (náboje), rachot palubnej dosky (hlavne 2005–2006)",
+   "Nerovnomerné opotrebenie zadných pneumatík – nesprávne nastavená zadná náprava",
+   "1.3: kolísanie voľnobehu po zahriatí, blikajúca kontrolka motora (katalyzátor), centrál otvára len dvere vodiča (autocentrum.pl)",
+   "Automatizovaná prevodovka MTA: zatuhne riadiaca jednotka – väčšinou pomôže reštart v servise"
+  ],
+  "zdroje": [
+   {
+    "nazov": "auto.cz (PDF na suzuki.cz) – Ojetiny: Suzuki Swift 2004–2010",
+    "url": "https://www.suzuki.cz/auto/svet_suzuki/o-nas/napsali-o-nas/ojetiny/auto.cz_ojetiny_swift.pdf"
+   },
+   {
+    "nazov": "HonestJohn – Suzuki Swift (2005–2010): časté problémy",
+    "url": "https://honestjohn.co.uk/suzuki/swift/2005"
+   },
+   {
+    "nazov": "auto-swiat.pl – Suzuki Swift 1.3: auto łatwe i tanie w serwisie",
+    "url": "https://www.auto-swiat.pl/porady/eksploatacja/suzuki-swift-13-auto-latwe-i-tanie-w-serwisie/w2dp3gg"
+   },
+   {
+    "nazov": "auto-swiat.pl – Gaz w Suzuki Swift",
+    "url": "https://www.auto-swiat.pl/porady/wszystko-o-lpg/gaz-w-suzuki-swift/r6l3rln"
+   },
+   {
+    "nazov": "autocentrum.pl – usterki Suzuki Swift",
+    "url": "https://www.autocentrum.pl/usterki/suzuki/swift/"
+   },
+   {
+    "nazov": "autocentrum.pl – opinie LPG Suzuki Swift",
+    "url": "https://www.autocentrum.pl/opinie-lpg/suzuki/swift/"
+   }
+  ],
+  "aktualizovane": "2027-01-01"
  },
  {
   "vzor": "colt|lancer",
@@ -2187,5 +2230,54 @@
    }
   ],
   "aktualizovane": "2026-12-31"
+ },
+ {
+  "vzor": "opirus|amanti",
+  "model": "Kia Opirus (2003–2009)",
+  "vyhody": [
+   "Veľmi tichý a pohodlný, mäkký podvozok",
+   "Bohatá výbava (koža, elektrika, vyhrievané aj zadné sedadlá) za malé peniaze",
+   "Veľa miesta vpredu aj vzadu",
+   "3.5 V6 je kultivovaný a s automatom ladí"
+  ],
+  "nevyhody": [
+   "Vysoká spotreba – auto.cz nameralo v Prahe 17,5 l, mimo mesta cez 10 l/100 km",
+   "Ťažké auto, v rýchlych zákrutách sa nakláňa; 3.5 ťahá až od ~3000 ot./min",
+   "Slabá zostatková hodnota, málo predávaný model",
+   "Zadné sedadlá sa nedajú sklopiť, vŕzgajúce plasty, interiér sa rýchlejšie opotrebuje"
+  ],
+  "poruchy": [
+   "3.5 V6 má rozvody remeňom – auto-abc uvádza výmenu každých 90 000 km, pýtať doklad",
+   "Klepanie vnútorných homokinetických kĺbov / poloosí; diely sa ťažšie zháňajú",
+   "Únik oleja cez tesnenia motora, opotrebované uloženia motora, zadné tlmiče",
+   "Hrdza na pomocnom ráme motora a na zadných podbehoch",
+   "Pri veľkom nájazde: riadenie (hrebeň, čerpadlo posilňovača), kontrolka ABS; jeden majiteľ hlási nefunkčný otáčkomer a vybíjanie batérie"
+  ],
+  "diely": "Motor 3.5 V6 G6CU je aj v Hyundai Grandeur XG, Terracan a Kia Sorento (BL) 3.5 – rozvodové sady sú spoločné. Diely podvozku sa podľa majiteľov niekedy ťažšie presne priraďujú.",
+  "fora": "Majitelia na autocentrum.pl dávajú priemerne 4,5/5 – chvália priestor, pohodlie a výbavu za cenu ojazdeného auta; taxikár s 570 000 km chváli podvozok. Sťažujú sa na spotrebu v meste a hrdzu. Auto Bild aj auto.cz chvália ticho a pohodlie, kritizujú spotrebu a slabší dojem z dynamiky.",
+  "lpg": "S LPG sa jazdí – na spritmonitor.de majiteľ 3.5 V6 (2006) hlási priemer okolo 11,3 l LPG/100 km.",
+  "zdroje": [
+   {
+    "nazov": "auto.cz – TEST Kia Opirus: Povrchní soudy",
+    "url": "https://www.auto.cz/test-kia-opirus-povrchni-soudy-936"
+   },
+   {
+    "nazov": "autobild.de – Kaufberatung Kia Opirus 3.5 V6",
+    "url": "https://www.autobild.de/artikel/kaufberatung-kia-opirus-3.5-v6-43071.html"
+   },
+   {
+    "nazov": "autocentrum.pl – oceny Kia Opirus",
+    "url": "https://www.autocentrum.pl/oceny/kia/opirus/oceny/"
+   },
+   {
+    "nazov": "autocentrum.pl – usterki Kia Opirus",
+    "url": "https://www.autocentrum.pl/usterki/kia/opirus/"
+   },
+   {
+    "nazov": "spritmonitor.de – Kia Opirus 3.5 (2006) na LPG",
+    "url": "https://www.spritmonitor.de/de/detailansicht/1191542.html?cdetail=2"
+   }
+  ],
+  "aktualizovane": "2027-01-01"
  }
 ]

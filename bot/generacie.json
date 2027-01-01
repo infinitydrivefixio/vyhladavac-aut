@@ -3557,5 +3557,190 @@
     "url": "https://www.auto.cz/ojeta-mazda2-mene-kil-odolnost-nesnizuje-90915"
    }
   ]
+ },
+ {
+  "id": "kia-opirus-gh",
+  "vzor": "opirus|amanti",
+  "rok_od": 2003,
+  "rok_do": 2009,
+  "nazov": "Kia Opirus (GH)",
+  "generacia": "1. generácia (GH), 2003–2009 (facelift: predaj od januára 2007)",
+  "karoseria": "sedan 4d",
+  "benzin": [
+   {
+    "motor": "3.5 V6 24V",
+    "kw": 149,
+    "ps": 203,
+    "kod": "G6CU",
+    "rozvody": "remeň",
+    "pozn": "pred faceliftom, 08/2003–12/2006, len 5-st. automat"
+   },
+   {
+    "motor": "3.8 V6 24V",
+    "kw": 196,
+    "ps": 266,
+    "kod": "G6DA",
+    "rozvody": "reťaz",
+    "pozn": "po facelifte, 03/2007–12/2009, len 5-st. automat"
+   }
+  ],
+  "nafta": "Naftový motor Opirus nemal – auto-data.net uvádza len benzínové V6.",
+  "podobne": "Motor 3.5 V6 G6CU mali aj Hyundai Grandeur XG, Hyundai Terracan a Kia Sorento (BL) 3.5 V6 – rozvodová sada je spoločná. Facelift (od 2007) sa pozná podľa inej masky, iných svetlometov a zvislých zadných svetiel.",
+  "zdroje": [
+   {
+    "nazov": "ADAC – Kia Opirus 3.5 EX Automatik (08/03–12/06): 149 kW, ozubený remeň",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/opirus/ld/996195/"
+   },
+   {
+    "nazov": "ADAC – Kia Opirus 3.8 Automatik (03/07–12/09): 196 kW, G6DA, reťaz",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/opirus/ld-facelift/207616"
+   },
+   {
+    "nazov": "auto-abc.eu – Kia Opirus 2003 3.5 V6 (G6CU, remeň, interval 90 000 km)",
+    "url": "https://www.auto-abc.eu/Kia-Opirus/v15415-2003"
+   },
+   {
+    "nazov": "auto-data.net – Kia Opirus 3.5 V6 a zoznam motorov",
+    "url": "https://www.auto-data.net/en/kia-opirus-3.5-i-v6-24v-198hp-2676"
+   },
+   {
+    "nazov": "autobild.de – Der neue Kia Opirus (facelift, 3.8 V6, predaj od 01/2007)",
+    "url": "https://www.autobild.de/artikel/der-neue-kia-opirus-56801.html"
+   },
+   {
+    "nazov": "Bunnings – rozvodová sada G6CU 3.5 V6 (Grandeur XG, Terracan, Sorento BL)",
+    "url": "https://www.bunnings.com.au/timing-belt-kit-for-hyundai-terracan-hp-grandeur-xg-kia-sorento-bl-g6cu-3-5l-v6_p1069520"
+   }
+  ]
+ },
+ {
+  "id": "fiat-punto-evo",
+  "vzor": "punto.{0,25}\\bevo\\b|\\bevo\\b.{0,10}punto",
+  "nevzor": "abarth",
+  "rok_od": 2009,
+  "rok_do": 2012,
+  "nazov": "Fiat Punto Evo (199)",
+  "generacia": "Punto Evo (199) – modernizované Grande Punto, 2009–2012",
+  "karoseria": "hatchback 3d / 5d",
+  "benzin": [
+   {
+    "motor": "1.2 8V",
+    "kw": 48,
+    "ps": 65,
+    "kod": "169A4000",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.2 8V Start&Stop",
+    "kw": 51,
+    "ps": 69,
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.4 8V",
+    "kw": 57,
+    "ps": 77,
+    "kod": "350A1000",
+    "rozvody": "remeň",
+    "pozn": "aj z výroby s LPG (GPL) alebo CNG (Natural Power)"
+   },
+   {
+    "motor": "1.4 16V MultiAir",
+    "kw": 77,
+    "ps": 105,
+    "kod": "955A6000",
+    "rozvody": "remeň"
+   },
+   {
+    "motor": "1.4 16V MultiAir Turbo",
+    "kw": 99,
+    "ps": 135,
+    "kod": "955A2000",
+    "rozvody": "remeň"
+   }
+  ],
+  "nafta": "1.3 MultiJet 55 kW (75 k), 1.3 MultiJet 66/70 kW (90/95 k), 1.6 MultiJet 88 kW (120 k)",
+  "podobne": "Karoséria je skoro rovnaká ako Grande Punto (2005–2009) a Punto 2012–2018 – všetky tri sú typ 199 (VIN ZFA199…), preto sa Evo a Punto 2012 na fotkách ťažko rozlišujú.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Fiat Punto Evo 1.4 8V 77 k GPL (350A1000, 2009–2010) a zoznam motorov",
+    "url": "https://www.auto-data.net/en/fiat-punto-evo-199-1.4-8v-77hp-gpl-16752"
+   },
+   {
+    "nazov": "mobile.de – Fiat Punto Evo (199): motory a výkony",
+    "url": "https://www.mobile.de/auto/fiat/punto-evo/2009/schraegheck/modell/daten-fakten/"
+   },
+   {
+    "nazov": "auto.cz – Fiat Punto Evo: české ceny a motory (11/2009)",
+    "url": "https://www.auto.cz/fiat-punto-evo-ceny-3340"
+   },
+   {
+    "nazov": "cararac.com – rozvodové remene Fiat Punto Evo (kódy motorov)",
+    "url": "https://cararac.com/timing-belts/fiat/punto-evo.html"
+   },
+   {
+    "nazov": "ADAC – Fiat Punto EVO (199 facelift), 10/09–01/11",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/220430"
+   }
+  ]
+ },
+ {
+  "id": "suzuki-swift-mz",
+  "vzor": "swift",
+  "nevzor": "(?<![a-z0-9])(dualjet|boosterjet|k12b)(?![a-z0-9])",
+  "rok_od": 2005,
+  "rok_do": 2010,
+  "nazov": "Suzuki Swift (MZ/EZ, RS)",
+  "generacia": "Swift 2005–2010 (u nás 2. generácia „nového“ Swiftu, auto-data ju volá Swift IV)",
+  "karoseria": "hatchback 3d / 5d",
+  "benzin": [
+   {
+    "motor": "1.3 16V",
+    "kw": 68,
+    "ps": 92,
+    "kod": "M13A",
+    "rozvody": "reťaz",
+    "pozn": "aj 4x4; niektoré zdroje uvádzajú 67 kW (91 k)"
+   },
+   {
+    "motor": "1.5 16V VVT",
+    "kw": 75,
+    "ps": 102,
+    "kod": "M15A",
+    "rozvody": "reťaz"
+   },
+   {
+    "motor": "1.6 16V VVT Sport",
+    "kw": 92,
+    "ps": 125,
+    "kod": "M16A",
+    "rozvody": "reťaz",
+    "pozn": "Swift Sport, od 2006"
+   }
+  ],
+  "nafta": "1.3 DDiS (od Fiatu) 51 kW (69 k), od konca 2007 55 kW (75 k)",
+  "podobne": "Motory M13A/M15A/M16A majú aj Suzuki SX4, Liana a Vitara (spoločná rozvodová sada reťaze), 1.3 DDiS je Fiat MultiJet.",
+  "zdroje": [
+   {
+    "nazov": "auto-data.net – Suzuki Swift IV 1.3 16V 92 k (M13A, 2004–2010) a zoznam motorov",
+    "url": "https://www.auto-data.net/en/suzuki-swift-iv-1.3-i-16v-92hp-16523"
+   },
+   {
+    "nazov": "autobild.de – Suzuki Swift MZ (04/2005–08/2010), motory 92–125 k",
+    "url": "https://www.autobild.de/marken-modelle/suzuki/swift/mz/"
+   },
+   {
+    "nazov": "cochesconcadena.com – Suzuki Swift: všetky benzínové motory majú reťaz",
+    "url": "https://cochesconcadena.com/en/suzuki/swift/"
+   },
+   {
+    "nazov": "auto.cz (PDF na suzuki.cz) – Ojetiny: Suzuki Swift",
+    "url": "https://www.suzuki.cz/auto/svet_suzuki/o-nas/napsali-o-nas/ojetiny/auto.cz_ojetiny_swift.pdf"
+   },
+   {
+    "nazov": "HonestJohn – Suzuki Swift (2005–2010)",
+    "url": "https://honestjohn.co.uk/suzuki/swift/2005"
+   }
+  ]
  }
 ]

@@ -361,5 +361,20 @@
   "generacia": "skoda-fabia-1",
   "urcenie": "z inzerátu (1.2 HTP 40 kW, r. v. 2003, VIN TMB…6Y…3…) a fotiek – 5-dverový hatchback Fabia I pred faceliftom",
   "poznamka": "Motor je istý (1.2 HTP 6V 40 kW, reťaz); 10. znak VIN (3) zodpovedá modelovému roku 2003. Či sa už menila rozvodová reťaz, inzerát nepíše – pri 215 000 km sa na to pýtaj."
+ },
+ "bazos-198992875": {
+  "generacia": "kia-opirus-gh",
+  "urcenie": "z inzerátu (3.5 V6, r. v. 2006) a fotiek – sedan pred faceliftom: dvojice okrúhlych svetlometov, vodorovné zadné svetlá s okrúhlym prvkom, automat",
+  "poznamka": "Motor je istý: 3.5 V6 G6CU, 149 kW, rozvody remeňom – pýtaj doklad o poslednej výmene remeňa (auto-abc uvádza interval 90 000 km). Rok 2006 sedí s verziou pred faceliftom (facelift s 3.8 V6 sa predával od januára 2007). Nájazd v inzeráte nie je, na budíkoch je 272 890 km. LPG je dorobené – systém (predajca píše „priame vstrekovanie“) a zápis v TP over."
+ },
+ "bazos-198992382": {
+  "generacia": "fiat-punto-evo",
+  "urcenie": "z inzerátu (názov „Punto EVO“, motor 350A1000 1368 cm³ 57 kW, LPG z výroby, r. v. 2011) a fotiek – 5-dverový hatchback s karosériou Punto Evo",
+  "poznamka": "Motor je istý: 1.4 8V 350A1000, 57 kW, rozvody remeňom. Punto Evo (2009–2012) a Punto 2012–2018 vyzerajú na fotkách skoro rovnako, takže generácia je z názvu a roku – presný typ a dátum výroby over v TP. Auto je vyradené z evidencie a predáva sa ako súbor dielov; v inzeráte nie je nájazd ani VIN."
+ },
+ "bazos-198988641": {
+  "generacia": "suzuki-swift-mz",
+  "urcenie": "z inzerátu (1.3 M13A, 67,5 kW, r. v. 2009, VIN TSMMZC11S…) a fotiek – 5-dverový Swift 2005–2010",
+  "poznamka": "Motor je istý: 1.3 16V M13A, rozvody reťazou (podľa predajcu v lete menená a ventily nastavené). Výkon sa v zdrojoch uvádza 67 alebo 68 kW – v TP over. Na LPG je dôležité pravidelne kontrolovať vôľu ventilov (nastavuje sa podložkami)."
  }
 }
