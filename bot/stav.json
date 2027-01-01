@@ -100,7 +100,9 @@
   "bazos-198968143": "2026-12-31T09:45:20+00:00",
   "bazos-198992875": "2027-01-01T12:20:53+00:00",
   "bazos-198992382": "2027-01-01T12:20:53+00:00",
-  "bazos-198988641": "2027-01-01T12:20:53+00:00"
+  "bazos-198988641": "2027-01-01T12:20:53+00:00",
+  "bazos-198997081": "2027-01-01T20:18:12+00:00",
+  "bazos-199000024": "2027-01-01T20:18:12+00:00"
  },
  "detaily": {
   "bazos-198354386": {
@@ -4061,6 +4063,92 @@
    "videlo": 104,
    "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
    "stiahnute": "2027-01-01T12:20:53+00:00"
+  },
+  "bazos-199000378": {
+   "nazov": "Škoda Fabia",
+   "kategoria": "skoda",
+   "popis": "Ponúkame na predaj spoľahlivú Škodu Fabia, obľúbený hatchback z roku 2008. Toto vozidlo je ideálne pre mestskú prevádzku aj dlhšie trasy vďaka úspornému pohonu na benzín a LPG, ktorý výrazne znižuje prevádzkové náklady. Napriek vyššiemu nájazdu je auto udržiavané a je deklarované v TOP stave, pripravené slúžiť novému majiteľovi. S bohatou výbavou a priestorom pre piatich pasažierov predstavuje praktické a ekonomické riešenie pre každodenné potreby.\nZnačka: Škoda\nModel: Fabia\nVIN: TMBBC25J893047091\nRok výroby: 2008\nNajazdené: 286000 km\nPalivo: Benzín + Plyn\nPrevodovka: Manuálna\nObjem motora: 1390 cm3\nVýkon: 63 kW\nKaroséria: Hatchback\nPočet miest: 5\nFarba: Tmavomodrá\nPohon: Predných kolies\nVýbava:\nAirbagy: 10X\nDeaktivácia airbagov: Áno\nPosilňovač riadenia: Áno\nDisky z ľahkej zliatiny: Áno\nFólie: Áno\nDiaľkové ovládanie: Áno\nMultifunkčný volant: Áno\nHmlové svetlomety: Áno\nParkovacie senzory vzadu: Áno\nSvetelný senzor: Áno\nVonkajší teplomer: Áno\nRádio: Áno\nKlimatizovaná priehradka: Áno\nManuálna klimatizácia: Áno\nCentrálne uzamykanie: Áno\nImobilizér: Áno\nLakťová opierka: Áno\nIsofix: Áno\ncena bez prihlasenia\nV prípade záujmu o obhliadku alebo pre ďalšie informácie nás neváhajte kontaktovať. Vozidlo je možné financovať aj prostredníctvom leasingu.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/378/199000378.jpg",
+    "https://www.bazos.sk/img/2/378/199000378.jpg",
+    "https://www.bazos.sk/img/3/378/199000378.jpg",
+    "https://www.bazos.sk/img/4/378/199000378.jpg",
+    "https://www.bazos.sk/img/5/378/199000378.jpg",
+    "https://www.bazos.sk/img/6/378/199000378.jpg",
+    "https://www.bazos.sk/img/7/378/199000378.jpg",
+    "https://www.bazos.sk/img/8/378/199000378.jpg",
+    "https://www.bazos.sk/img/9/378/199000378.jpg",
+    "https://www.bazos.sk/img/10/378/199000378.jpg",
+    "https://www.bazos.sk/img/11/378/199000378.jpg",
+    "https://www.bazos.sk/img/12/378/199000378.jpg",
+    "https://www.bazos.sk/img/13/378/199000378.jpg",
+    "https://www.bazos.sk/img/14/378/199000378.jpg",
+    "https://www.bazos.sk/img/15/378/199000378.jpg",
+    "https://www.bazos.sk/img/16/378/199000378.jpg",
+    "https://www.bazos.sk/img/17/378/199000378.jpg"
+   ],
+   "predajca": "Dalibor",
+   "lat": 48.206886,
+   "lon": 19.347868,
+   "psc": "990 01",
+   "miesto": "Veľký Krtíš",
+   "cena": 1900,
+   "videlo": 81,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2027-01-01T20:18:08+00:00"
+  },
+  "bazos-198997081": {
+   "nazov": "Wolswagen polo",
+   "kategoria": "volkswagen",
+   "popis": "Predám Wolswagen polo LPG.",
+   "fotky": [
+    "https://www.bazos.sk/img/1/081/198997081.jpg",
+    "https://www.bazos.sk/img/2/081/198997081.jpg",
+    "https://www.bazos.sk/img/3/081/198997081.jpg",
+    "https://www.bazos.sk/img/4/081/198997081.jpg"
+   ],
+   "predajca": "Ľuboš",
+   "lat": 49.343493,
+   "lon": 21.502072,
+   "psc": "090 11",
+   "miesto": "Svidník",
+   "cena": 1500,
+   "videlo": 107,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2027-01-01T20:18:10+00:00"
+  },
+  "bazos-199000024": {
+   "nazov": "OPEL ASTRA H 1.4 16V 66KW (90PS) BENZÍN+LPG 2009 NEPOJADZDNÉ",
+   "kategoria": "opel",
+   "popis": "Palivo : Benzín/LPG\nRok výroby : 3/2009\nPrevodovka : 5-st. manuálna\nObjem motora : 1598 cm³\nVýkon motora : 66kW (90 PS)\nNajazdené km : 298 895 KM\nPohon : Predny\nDiaľkové ovládanie zamykania\nElektrické okná\nElektrické zrkadlá\nKlimatizácia Automatická\nKlimatizovaná priehradka\nLakťová opierka\nMultifunkčný volant\nNavigačný systém\nPalubný počítač\nRádio + CD + MP3\nVyhrievané zrkadlá\nBluetooth handsfree\nDažďový senzor\nHmlovky\nSvetelný senzor\nTempomat\nABS\nAirbag 8x\nAlarm\nASR (TC)\nBrzdový asistent (BAS)\nCentrálne zamykanie\nDeaktivácia airbagov\nEBD/EBV\nESP\nImobilizér\nInteriér top stav takmer bez škrabancov.\nSTK/EK Platné do 19.5.2027\nVIN: W0L0AHL4898075017\nNajazdené km: 298 895\nAuto je nepojadzné , ide na 3valce vhodné pre oprávara alebo niekoho zručného čo si to opravý auto nám je nadbytočné na koľko máme druhé viď foto servis s bločkami .\nVIN: W0L0AHL4898075017\nNajazdené km: 298895",
+   "fotky": [
+    "https://www.bazos.sk/img/1/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/2/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/3/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/4/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/5/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/6/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/7/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/8/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/9/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/10/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/11/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/12/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/13/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/14/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/15/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/16/024/199000024.jpg?t=1798824784",
+    "https://www.bazos.sk/img/17/024/199000024.jpg?t=1798824784"
+   ],
+   "predajca": "MARTIN",
+   "lat": 48.206886,
+   "lon": 19.347868,
+   "psc": "990 01",
+   "miesto": "Veľký Krtíš",
+   "cena": 599,
+   "videlo": 96,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2027-01-01T20:18:12+00:00"
   }
  },
  "vyradene": {
@@ -4070,7 +4158,7 @@
   ],
   "bazos-198529789": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:10+00:00"
   ],
   "bazos-198524337": [
    "veľké auto / SUV / kombi / dodávka",
@@ -4078,15 +4166,15 @@
   ],
   "bazos-198410618": [
    "nie je auto (kategória voziky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:10+00:00"
   ],
   "bazos-197665114": [
    "nie je auto (kategória karavany)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:10+00:00"
   ],
   "bazos-198650344": [
    "nie je auto (kategória tuning)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198646827": [
    "nie je auto (kategória pneumatiky)",
@@ -4094,11 +4182,11 @@
   ],
   "bazos-198624910": [
    "nie je auto (kategória tuning)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198575337": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198568389": [
    "nie je auto (kategória pneumatiky)",
@@ -4106,7 +4194,7 @@
   ],
   "bazos-198563943": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198531647": [
    "nie je auto (kategória nahradnidily)",
@@ -4126,7 +4214,7 @@
   ],
   "bazos-198431877": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198109094": [
    "nie je auto (kategória pneumatiky)",
@@ -4138,7 +4226,7 @@
   ],
   "bazos-197163396": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197027417": [
    "nie je auto (kategória pneumatiky)",
@@ -4154,7 +4242,7 @@
   ],
   "bazos-198646145": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198632130": [
    "nie je auto (kategória pneumatiky)",
@@ -4170,11 +4258,11 @@
   ],
   "bazos-198562475": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198037479": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197891936": [
    "nie je auto (kategória pneumatiky)",
@@ -4182,15 +4270,15 @@
   ],
   "bazos-198420671": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198303373": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198256364": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198231956": [
    "nie je auto (kategória pneumatiky)",
@@ -4198,23 +4286,23 @@
   ],
   "bazos-197853071": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197846410": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197775794": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197710122": [
    "nie je auto (kategória tuning)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197650636": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197344774": [
    "nie je auto (kategória pneumatiky)",
@@ -4222,11 +4310,11 @@
   ],
   "autobazarsk-28189860": [
    "karoséria Combi",
-   "2026-12-31T23:15:50+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "autobazarsk-25976936": [
    "karoséria Combi",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198570438": [
    "veľké auto / SUV / kombi / dodávka",
@@ -4234,11 +4322,11 @@
   ],
   "bazos-197675545": [
    "veľké auto / SUV / kombi / dodávka",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:10+00:00"
   ],
   "bazos-198683608": [
    "veľké auto / SUV / kombi / dodávka",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:10+00:00"
   ],
   "bazos-198688160": [
    "veľké auto / SUV / kombi / dodávka",
@@ -4246,7 +4334,7 @@
   ],
   "bazos-198706472": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-197338445": [
    "nie je auto (kategória nahradnidilyuzitkova)",
@@ -4258,11 +4346,11 @@
   ],
   "bazos-198751786": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198749205": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198759698": [
    "cena je len záloha/splátka",
@@ -4274,11 +4362,11 @@
   ],
   "bazos-198788114": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198787885": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198801314": [
    "cena je len záloha/splátka",
@@ -4286,15 +4374,15 @@
   ],
   "bazos-198804926": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198811336": [
    "nie je auto (kategória tuning)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198828931": [
    "nie je auto (kategória prislusenstvo)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198843733": [
    "cena je len záloha/splátka",
@@ -4302,19 +4390,19 @@
   ],
   "bazos-198855891": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198865256": [
    "nie je auto (kategória nahradnidily)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198870258": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198901570": [
    "veľké auto / SUV / kombi / dodávka",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:10+00:00"
   ],
   "bazos-198901353": [
    "cena je len záloha/splátka",
@@ -4322,11 +4410,11 @@
   ],
   "bazos-198902628": [
    "nie je auto (kategória nahradnidily)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198917501": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198957443": [
    "cena je len záloha/splátka",
@@ -4334,15 +4422,19 @@
   ],
   "bazos-198963839": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198963837": [
    "nie je auto (kategória pneumatiky)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:12+00:00"
   ],
   "bazos-198982008": [
    "drahé (3500 €)",
-   "2027-01-01T13:58:20+00:00"
+   "2027-01-01T20:18:10+00:00"
+  ],
+  "bazos-199000378": [
+   "cena je len záloha/splátka",
+   "2027-01-01T20:18:08+00:00"
   ]
  },
  "prehlady": [
