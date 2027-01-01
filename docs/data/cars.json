@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T12:21:08+00:00",
+ "aktualizovane": "2027-01-01T13:58:21+00:00",
  "auta": [
   {
    "id": "bazos-198992875",
@@ -48,8 +48,111 @@
    "model_kluc": "kia opirus",
    "km_od_ba": 415,
    "farba": "oranzova",
-   "model": null,
-   "vseobecne": null,
+   "model": {
+    "model": "Kia Opirus (2003–2009)",
+    "vyhody": [
+     "Veľmi tichý a pohodlný, mäkký podvozok",
+     "Bohatá výbava (koža, elektrika, vyhrievané aj zadné sedadlá) za malé peniaze",
+     "Veľa miesta vpredu aj vzadu",
+     "3.5 V6 je kultivovaný a s automatom ladí"
+    ],
+    "nevyhody": [
+     "Vysoká spotreba – auto.cz nameralo v Prahe 17,5 l, mimo mesta cez 10 l/100 km",
+     "Ťažké auto, v rýchlych zákrutách sa nakláňa; 3.5 ťahá až od ~3000 ot./min",
+     "Slabá zostatková hodnota, málo predávaný model",
+     "Zadné sedadlá sa nedajú sklopiť, vŕzgajúce plasty, interiér sa rýchlejšie opotrebuje"
+    ],
+    "poruchy": [
+     "3.5 V6 má rozvody remeňom – auto-abc uvádza výmenu každých 90 000 km, pýtať doklad",
+     "Klepanie vnútorných homokinetických kĺbov / poloosí; diely sa ťažšie zháňajú",
+     "Únik oleja cez tesnenia motora, opotrebované uloženia motora, zadné tlmiče",
+     "Hrdza na pomocnom ráme motora a na zadných podbehoch",
+     "Pri veľkom nájazde: riadenie (hrebeň, čerpadlo posilňovača), kontrolka ABS; jeden majiteľ hlási nefunkčný otáčkomer a vybíjanie batérie"
+    ],
+    "diely": "Motor 3.5 V6 G6CU je aj v Hyundai Grandeur XG, Terracan a Kia Sorento (BL) 3.5 – rozvodové sady sú spoločné. Diely podvozku sa podľa majiteľov niekedy ťažšie presne priraďujú.",
+    "fora": "Majitelia na autocentrum.pl dávajú priemerne 4,5/5 – chvália priestor, pohodlie a výbavu za cenu ojazdeného auta; taxikár s 570 000 km chváli podvozok. Sťažujú sa na spotrebu v meste a hrdzu. Auto Bild aj auto.cz chvália ticho a pohodlie, kritizujú spotrebu a slabší dojem z dynamiky.",
+    "lpg": "S LPG sa jazdí – na spritmonitor.de majiteľ 3.5 V6 (2006) hlási priemer okolo 11,3 l LPG/100 km.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz – TEST Kia Opirus: Povrchní soudy",
+      "url": "https://www.auto.cz/test-kia-opirus-povrchni-soudy-936"
+     },
+     {
+      "nazov": "autobild.de – Kaufberatung Kia Opirus 3.5 V6",
+      "url": "https://www.autobild.de/artikel/kaufberatung-kia-opirus-3.5-v6-43071.html"
+     },
+     {
+      "nazov": "autocentrum.pl – oceny Kia Opirus",
+      "url": "https://www.autocentrum.pl/oceny/kia/opirus/oceny/"
+     },
+     {
+      "nazov": "autocentrum.pl – usterki Kia Opirus",
+      "url": "https://www.autocentrum.pl/usterki/kia/opirus/"
+     },
+     {
+      "nazov": "spritmonitor.de – Kia Opirus 3.5 (2006) na LPG",
+      "url": "https://www.spritmonitor.de/de/detailansicht/1191542.html?cdetail=2"
+     }
+    ],
+    "aktualizovane": "2027-01-01"
+   },
+   "vseobecne": {
+    "id": "kia-opirus-gh",
+    "nazov": "Kia Opirus (GH)",
+    "generacia": "1. generácia (GH), 2003–2009 (facelift: predaj od januára 2007)",
+    "karoseria": "sedan 4d",
+    "benzin": [
+     {
+      "motor": "3.5 V6 24V",
+      "kw": 149,
+      "ps": 203,
+      "kod": "G6CU",
+      "rozvody": "remeň",
+      "pozn": "pred faceliftom, 08/2003–12/2006, len 5-st. automat",
+      "tento": true
+     },
+     {
+      "motor": "3.8 V6 24V",
+      "kw": 196,
+      "ps": 266,
+      "kod": "G6DA",
+      "rozvody": "reťaz",
+      "pozn": "po facelifte, 03/2007–12/2009, len 5-st. automat"
+     }
+    ],
+    "nafta": "Naftový motor Opirus nemal – auto-data.net uvádza len benzínové V6.",
+    "podobne": "Motor 3.5 V6 G6CU mali aj Hyundai Grandeur XG, Hyundai Terracan a Kia Sorento (BL) 3.5 V6 – rozvodová sada je spoločná. Facelift (od 2007) sa pozná podľa inej masky, iných svetlometov a zvislých zadných svetiel.",
+    "zdroje": [
+     {
+      "nazov": "ADAC – Kia Opirus 3.5 EX Automatik (08/03–12/06): 149 kW, ozubený remeň",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/opirus/ld/996195/"
+     },
+     {
+      "nazov": "ADAC – Kia Opirus 3.8 Automatik (03/07–12/09): 196 kW, G6DA, reťaz",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/opirus/ld-facelift/207616"
+     },
+     {
+      "nazov": "auto-abc.eu – Kia Opirus 2003 3.5 V6 (G6CU, remeň, interval 90 000 km)",
+      "url": "https://www.auto-abc.eu/Kia-Opirus/v15415-2003"
+     },
+     {
+      "nazov": "auto-data.net – Kia Opirus 3.5 V6 a zoznam motorov",
+      "url": "https://www.auto-data.net/en/kia-opirus-3.5-i-v6-24v-198hp-2676"
+     },
+     {
+      "nazov": "autobild.de – Der neue Kia Opirus (facelift, 3.8 V6, predaj od 01/2007)",
+      "url": "https://www.autobild.de/artikel/der-neue-kia-opirus-56801.html"
+     },
+     {
+      "nazov": "Bunnings – rozvodová sada G6CU 3.5 V6 (Grandeur XG, Terracan, Sorento BL)",
+      "url": "https://www.bunnings.com.au/timing-belt-kit-for-hyundai-terracan-hp-grandeur-xg-kia-sorento-bl-g6cu-3-5l-v6_p1069520"
+     }
+    ],
+    "motor": "3.5 V6 24V – 149 kW (≈ 203 k), kód G6CU",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (3.5 V6, r. v. 2006) a fotiek – sedan pred faceliftom: dvojice okrúhlych svetlometov, vodorovné zadné svetlá s okrúhlym prvkom, automat",
+    "poznamka": "Motor je istý: 3.5 V6 G6CU, 149 kW, rozvody remeňom – pýtaj doklad o poslednej výmene remeňa (auto-abc uvádza interval 90 000 km). Rok 2006 sedí s verziou pred faceliftom (facelift s 3.8 V6 sa predával od januára 2007). Nájazd v inzeráte nie je, na budíkoch je 272 890 km. LPG je dorobené – systém (predajca píše „priame vstrekovanie“) a zápis v TP over."
+   },
    "vyhody_inzerat": [],
    "nevyhody_inzerat": [
     "Ďaleko – cca 415 km cesta"
@@ -73,8 +176,7 @@
     "foto/bazos-198992875/14.jpg"
    ],
    "nahlad": "foto/bazos-198992875/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198992875/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198992382",
@@ -154,7 +256,78 @@
     ],
     "aktualizovane": "2026-12-20"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "fiat-punto-evo",
+    "nazov": "Fiat Punto Evo (199)",
+    "generacia": "Punto Evo (199) – modernizované Grande Punto, 2009–2012",
+    "karoseria": "hatchback 3d / 5d",
+    "benzin": [
+     {
+      "motor": "1.2 8V",
+      "kw": 48,
+      "ps": 65,
+      "kod": "169A4000",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.2 8V Start&Stop",
+      "kw": 51,
+      "ps": 69,
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 8V",
+      "kw": 57,
+      "ps": 77,
+      "kod": "350A1000",
+      "rozvody": "remeň",
+      "pozn": "aj z výroby s LPG (GPL) alebo CNG (Natural Power)",
+      "tento": true
+     },
+     {
+      "motor": "1.4 16V MultiAir",
+      "kw": 77,
+      "ps": 105,
+      "kod": "955A6000",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 16V MultiAir Turbo",
+      "kw": 99,
+      "ps": 135,
+      "kod": "955A2000",
+      "rozvody": "remeň"
+     }
+    ],
+    "nafta": "1.3 MultiJet 55 kW (75 k), 1.3 MultiJet 66/70 kW (90/95 k), 1.6 MultiJet 88 kW (120 k)",
+    "podobne": "Karoséria je skoro rovnaká ako Grande Punto (2005–2009) a Punto 2012–2018 – všetky tri sú typ 199 (VIN ZFA199…), preto sa Evo a Punto 2012 na fotkách ťažko rozlišujú.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Fiat Punto Evo 1.4 8V 77 k GPL (350A1000, 2009–2010) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/fiat-punto-evo-199-1.4-8v-77hp-gpl-16752"
+     },
+     {
+      "nazov": "mobile.de – Fiat Punto Evo (199): motory a výkony",
+      "url": "https://www.mobile.de/auto/fiat/punto-evo/2009/schraegheck/modell/daten-fakten/"
+     },
+     {
+      "nazov": "auto.cz – Fiat Punto Evo: české ceny a motory (11/2009)",
+      "url": "https://www.auto.cz/fiat-punto-evo-ceny-3340"
+     },
+     {
+      "nazov": "cararac.com – rozvodové remene Fiat Punto Evo (kódy motorov)",
+      "url": "https://cararac.com/timing-belts/fiat/punto-evo.html"
+     },
+     {
+      "nazov": "ADAC – Fiat Punto EVO (199 facelift), 10/09–01/11",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/220430"
+     }
+    ],
+    "motor": "1.4 8V – 57 kW (≈ 77 k), kód 350A1000",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (názov „Punto EVO“, motor 350A1000 1368 cm³ 57 kW, LPG z výroby, r. v. 2011) a fotiek – 5-dverový hatchback s karosériou Punto Evo",
+    "poznamka": "Motor je istý: 1.4 8V 350A1000, 57 kW, rozvody remeňom. Punto Evo (2009–2012) a Punto 2012–2018 vyzerajú na fotkách skoro rovnako, takže generácia je z názvu a roku – presný typ a dátum výroby over v TP. Auto je vyradené z evidencie a predáva sa ako súbor dielov; v inzeráte nie je nájazd ani VIN."
+   },
    "vyhody_inzerat": [
     "Blízko Bratislavy"
    ],
@@ -172,8 +345,7 @@
     "foto/bazos-198992382/06.jpg"
    ],
    "nahlad": "foto/bazos-198992382/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198992382/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198988641",
@@ -223,17 +395,119 @@
     "model": "Suzuki Swift / Ignis / SX4",
     "vyhody": [
      "Spoľahlivé a jednoduché",
-     "Nízka spotreba"
+     "Nízka spotreba",
+     "Swift 2005–2010: benzínové motory 1.3/1.5/1.6 majú rozvodovú reťaz, ktorá robí problémy zriedka (auto.cz)",
+     "Swift 2005–2010: oproti predchodcovi oveľa tuhšia karoséria, 4 hviezdičky Euro NCAP",
+     "Ľahké riadenie a živý, dobre sa držiaci podvozok; 1.3 ťahá aj z nízkych otáčok (HonestJohn)",
+     "Jednoduchý servis – väčšinu prác zvládne bežná dielňa (Auto Świat)"
     ],
     "nevyhody": [
      "Malý kufor (Swift)",
-     "Hlučné na diaľnici"
+     "Hlučné na diaľnici",
+     "Swift 2005–2010: malý kufor (213 l) a podpriemerne priestranné zadné sedadlá",
+     "Slabé svetlá H4",
+     "Tvrdší podvozok a hluk na diaľnici; 3-dverová verzia je len 4-miestna"
     ],
-    "diely": "Suzuki SX4 = Fiat Sedici.",
-    "fora": "Swift 1.3 má povesť bezproblémového auta.",
-    "lpg": "Bežne s LPG."
+    "poruchy": [
+     "Manuálna prevodovka: po ~100 000 km hučia ložiská (oprava okolo 15 000 Kč), niekedy ťažšie zaraďovanie jednotky",
+     "Spojka: tečúci hydraulický valček na prevodovke (zavzdušnenie)",
+     "Vôľa ventilov sa nastavuje podložkami – Suzuki radí kontrolu každých 30 000 km; zanedbaná vôľa môže poškodiť motor",
+     "Predné ložiská kolies, klepanie pri cúvaní s plným rejdom (náboje), rachot palubnej dosky (hlavne 2005–2006)",
+     "Nerovnomerné opotrebenie zadných pneumatík – nesprávne nastavená zadná náprava",
+     "1.3: kolísanie voľnobehu po zahriatí, blikajúca kontrolka motora (katalyzátor), centrál otvára len dvere vodiča (autocentrum.pl)",
+     "Automatizovaná prevodovka MTA: zatuhne riadiaca jednotka – väčšinou pomôže reštart v servise"
+    ],
+    "diely": "Suzuki SX4 = Fiat Sedici. Motory M13A/M15A/M16A sú aj v SX4, Liane a Vitare (spoločná sada reťaze); 1.3 DDiS je Fiat MultiJet.",
+    "fora": "Swift 1.3 má povesť bezproblémového auta. Auto.cz ho volá jedným z najlepších malých áut svojej triedy so spoľahlivými benzínmi; HonestJohn chváli podvozok a riadenie, majitelia sa sťažujú hlavne na ložiská prevodovky a kolies. Auto Świat radí meniť olej každých 15 000 km a kontrolovať olej v prevodovke.",
+    "lpg": "Bežne s LPG. Na autocentrum.pl majiteľ Swiftu 1.3 s LPG hlási 157 000 km bez problémov. Pri LPG treba častejšie kontrolovať vôľu ventilov (bez LPG sa podľa Auto Świat nastavuje zriedka pred 100 000 km). Auto Świat pripomína, že pri úspornom motore sa LPG vracia pomalšie.",
+    "zdroje": [
+     {
+      "nazov": "auto.cz (PDF na suzuki.cz) – Ojetiny: Suzuki Swift 2004–2010",
+      "url": "https://www.suzuki.cz/auto/svet_suzuki/o-nas/napsali-o-nas/ojetiny/auto.cz_ojetiny_swift.pdf"
+     },
+     {
+      "nazov": "HonestJohn – Suzuki Swift (2005–2010): časté problémy",
+      "url": "https://honestjohn.co.uk/suzuki/swift/2005"
+     },
+     {
+      "nazov": "auto-swiat.pl – Suzuki Swift 1.3: auto łatwe i tanie w serwisie",
+      "url": "https://www.auto-swiat.pl/porady/eksploatacja/suzuki-swift-13-auto-latwe-i-tanie-w-serwisie/w2dp3gg"
+     },
+     {
+      "nazov": "auto-swiat.pl – Gaz w Suzuki Swift",
+      "url": "https://www.auto-swiat.pl/porady/wszystko-o-lpg/gaz-w-suzuki-swift/r6l3rln"
+     },
+     {
+      "nazov": "autocentrum.pl – usterki Suzuki Swift",
+      "url": "https://www.autocentrum.pl/usterki/suzuki/swift/"
+     },
+     {
+      "nazov": "autocentrum.pl – opinie LPG Suzuki Swift",
+      "url": "https://www.autocentrum.pl/opinie-lpg/suzuki/swift/"
+     }
+    ],
+    "aktualizovane": "2027-01-01"
    },
-   "vseobecne": null,
+   "vseobecne": {
+    "id": "suzuki-swift-mz",
+    "nazov": "Suzuki Swift (MZ/EZ, RS)",
+    "generacia": "Swift 2005–2010 (u nás 2. generácia „nového“ Swiftu, auto-data ju volá Swift IV)",
+    "karoseria": "hatchback 3d / 5d",
+    "benzin": [
+     {
+      "motor": "1.3 16V",
+      "kw": 68,
+      "ps": 92,
+      "kod": "M13A",
+      "rozvody": "reťaz",
+      "pozn": "aj 4x4; niektoré zdroje uvádzajú 67 kW (91 k)",
+      "tento": true
+     },
+     {
+      "motor": "1.5 16V VVT",
+      "kw": 75,
+      "ps": 102,
+      "kod": "M15A",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.6 16V VVT Sport",
+      "kw": 92,
+      "ps": 125,
+      "kod": "M16A",
+      "rozvody": "reťaz",
+      "pozn": "Swift Sport, od 2006"
+     }
+    ],
+    "nafta": "1.3 DDiS (od Fiatu) 51 kW (69 k), od konca 2007 55 kW (75 k)",
+    "podobne": "Motory M13A/M15A/M16A majú aj Suzuki SX4, Liana a Vitara (spoločná rozvodová sada reťaze), 1.3 DDiS je Fiat MultiJet.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – Suzuki Swift IV 1.3 16V 92 k (M13A, 2004–2010) a zoznam motorov",
+      "url": "https://www.auto-data.net/en/suzuki-swift-iv-1.3-i-16v-92hp-16523"
+     },
+     {
+      "nazov": "autobild.de – Suzuki Swift MZ (04/2005–08/2010), motory 92–125 k",
+      "url": "https://www.autobild.de/marken-modelle/suzuki/swift/mz/"
+     },
+     {
+      "nazov": "cochesconcadena.com – Suzuki Swift: všetky benzínové motory majú reťaz",
+      "url": "https://cochesconcadena.com/en/suzuki/swift/"
+     },
+     {
+      "nazov": "auto.cz (PDF na suzuki.cz) – Ojetiny: Suzuki Swift",
+      "url": "https://www.suzuki.cz/auto/svet_suzuki/o-nas/napsali-o-nas/ojetiny/auto.cz_ojetiny_swift.pdf"
+     },
+     {
+      "nazov": "HonestJohn – Suzuki Swift (2005–2010)",
+      "url": "https://honestjohn.co.uk/suzuki/swift/2005"
+     }
+    ],
+    "motor": "1.3 16V – 68 kW (≈ 92 k), kód M13A",
+    "motor_isty": true,
+    "urcenie": "z inzerátu (1.3 M13A, 67,5 kW, r. v. 2009, VIN TSMMZC11S…) a fotiek – 5-dverový Swift 2005–2010",
+    "poznamka": "Motor je istý: 1.3 16V M13A, rozvody reťazou (podľa predajcu v lete menená a ventily nastavené). Výkon sa v zdrojoch uvádza 67 alebo 68 kW – v TP over. Na LPG je dôležité pravidelne kontrolovať vôľu ventilov (nastavuje sa podložkami)."
+   },
    "vyhody_inzerat": [
     "Platná STK (07/2028)",
     "Klimatizácia",
@@ -256,8 +530,7 @@
     "foto/bazos-198988641/11.jpg"
    ],
    "nahlad": "foto/bazos-198988641/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198988641/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198965584",
@@ -2512,7 +2785,7 @@
    "cena": 500,
    "miesto": "Košice",
    "psc": "040 01",
-   "popis_kratky": "Predam Fabiu vo vybave Elegance \r\n4x ele. Okna, ele. Vyhrievane Spetaky, vyskovo nastavitelna sedacka, 10x reproduktor, radio JVC, \r\nPo motorickej stranke super\r\nMomentalne Nepojazdne, rozpadla sa prevodovka \r\nDalsie chyby: vybite silenbloky\r\nHrdza, deravy vyfuk, ukazuje chybu motora,( EGR ) je to l ...",
+   "popis_kratky": "NEPOJAZDNE !\r\nPredam Fabiu vo vybave Elegance \r\n4x ele. Okna, ele. Vyhrievane Spetaky, vyskovo nastavitelna sedacka, 10x reproduktor, radio JVC, \r\nPo motorickej stranke super\r\nMomentalne Nepojazdne, rozpadla sa prevodovka \r\nDalsie chyby: vybite silenbloky\r\nHrdza, deravy vyfuk, ukazuje chybu motora,( ...",
    "fotky": [
     "https://www.bazos.sk/img/1/358/198901358.jpg",
     "https://www.bazos.sk/img/2/358/198901358.jpg",
@@ -3300,7 +3573,7 @@
    "cena": 990,
    "miesto": "Sabinov",
    "psc": "082 71",
-   "popis_kratky": "​Predám Peugeot 307 1.6 16V (80 kW) – Benzín + lpg ​Predám spoľahlivý 5-dverový hatchback Peugeot 307 vo svetlej modrej metalíze. Auto je plne funkčné a v stave primeranom k svojmu veku. Vďaka systému lpg ponúka veľmi úsporné jazdenie – plyn funguje, no občas štrajkuje prepínanie, takže si ho bude p ...",
+   "popis_kratky": "​Predám Peugeot 307 1.6 16V (80 kW) – Benzín + LPG\n​Predám spoľahlivý 5-dverový hatchback Peugeot 307 vo svetlej modrej metalíze. Auto je plne funkčné a v stave primeranom k svojmu veku. Vďaka systému LPG ponúka veľmi úsporné jazdenie – plyn funguje, no občas štrajkuje prepínanie, takže si ho bude p ...",
    "fotky": [
     "https://www.bazos.sk/img/1/285/198891285.jpg?t=1798459343",
     "https://www.bazos.sk/img/2/285/198891285.jpg?t=1798459343",
@@ -7281,189 +7554,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-197654245",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197654245/volkswagen-polo-gti.php",
-   "nazov": "Volkswagen Polo GTI",
-   "cena": 2000,
-   "miesto": "Púchov",
-   "psc": "020 54",
-   "popis_kratky": "Predám Volkswagen Polo GTI v čiernej farbe, päťdverový hatchback \r\nMotor 1.8T 110kw +chip\r\nV aute je aj namontovany plyn a je aj v technicaku zapisany  \r\nSvieti tam kontrolka motora_chybny kod odvetravanie nadrze \r\nNa aute sa jazdi kazdy den\r\nCena 2000 Pri rychlom jednani zlava \r\nPodobne ako fabia r ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/2/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/3/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/4/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/5/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/6/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/7/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/8/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/9/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/10/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/11/245/197654245.jpg?t=1795348260"
-   ],
-   "datum": "18.11.2026",
-   "top": false,
-   "kategoria": "volkswagen",
-   "popis": "Predám Volkswagen Polo GTI v čiernej farbe, päťdverový hatchback\nMotor 1.8T 110kw +chip\nV aute je aj namontovany plyn a je aj v technicaku zapisany\nSvieti tam kontrolka motora_chybny kod odvetravanie nadrze\nNa aute sa jazdi kazdy den\nCena 2000 Pri rychlom jednani zlava\nPodobne ako fabia rs suzuki swift volkswagen golf",
-   "predajca": "Martin",
-   "lat": 49.197301,
-   "lon": 18.195017,
-   "videlo": 2293,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:43+00:00",
-   "rok": 2000,
-   "km": null,
-   "motor": "110 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "svieti kontrolka"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "volkswagen polo",
-   "km_od_ba": 180,
-   "farba": "zlta",
-   "model": {
-    "model": "Volkswagen Polo (9N / 6R)",
-    "vyhody": [
-     "Kvalitné spracovanie",
-     "Diely zhodné s Fabiou a Ibizou – lacné",
-     "Veľa kusov na trhu a dobrá dostupnosť servisu",
-     "GTI 1.8 T (110 kW) je vzácna a žiadaná verzia"
-    ],
-    "nevyhody": [
-     "1.2 3-valec – reťaz",
-     "1.4 16V môže brať olej",
-     "Pred faceliftom (2005) mäkký podvozok",
-     "GTI 1.8 T reálne míňa okolo 10 l/100 km"
-    ],
-    "poruchy": [
-     "1.2 HTP: naťahovanie rozvodovej reťaze, hrkot po studenom štarte – pri preskočení hrozí stret ventilov s piestami",
-     "1.2 HTP 6V (40 kW): prepálené výfukové ventily (nestabilný voľnobeh) – rizikovejší ako 12V (47 kW)",
-     "1.2 HTP: občas cievky, zanesená škrtiaca klapka a EGR",
-     "Predné zavesenie – najčastejšia typická porucha podľa nemeckých kupných rád"
-    ],
-    "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
-    "fora": "České weby o 1.2 HTP: šesťventil je najrizikovejší, lepší je 12V; motor beží horúco, preto servisy radia meniť olej častejšie a pýtať sa na výmenu reťaze. Poľské testy odporúčajú skôr 1.4 a za 3-valec dávajú mínus. Nemecké rady: po facelifte (2005) je tuhší podvozok, GTI je vzácne a drží cenu.",
-    "lpg": "1.4 16V s LPG bežne; kontrola ventilov.",
-    "zdroje": [
-     {
-      "nazov": "autotrip.cz – Motor 1.2 HTP: prečo má zlú povesť",
-      "url": "https://autotrip.cz/?p=54206"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używany Volkswagen Polo IV (2001–09)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-polo-iv-2001-09-nasza-ocena/0cjv57p"
-     },
-     {
-      "nazov": "autoscout24.de – Gebrauchtwagen-Kaufberater VW Polo (2001–2009)",
-      "url": "https://www.autoscout24.de/informieren/testberichte/volkswagen/polo/gebrauchtwagen-kaufberater-vw-polo-2001-2009/"
-     }
-    ],
-    "aktualizovane": "2026-12-20"
-   },
-   "vseobecne": {
-    "id": "vw-polo-9n",
-    "nazov": "Volkswagen Polo (9N / 9N3)",
-    "generacia": "4. generácia (9N 2001–2005, facelift 9N3 2005–2009)",
-    "karoseria": "hatchback / sedan",
-    "benzin": [
-     {
-      "motor": "1.2 6V",
-      "kw": 40,
-      "ps": 54,
-      "kod": "AWY / BMD",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.2 12V",
-      "kw": 47,
-      "ps": 64,
-      "kod": "AZQ / BME",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 55,
-      "ps": 75,
-      "kod": "BBY / BKY",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 FSI",
-      "kw": 63,
-      "ps": 86,
-      "kod": "BKR"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 74,
-      "ps": 101,
-      "kod": "BBZ",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 77,
-      "ps": 105,
-      "kod": "BTS",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.8 T GTI",
-      "kw": 110,
-      "ps": 150,
-      "kod": "BJX",
-      "rozvody": "remeň",
-      "pozn": "9N3 GTI 2006–2009",
-      "tento": true
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
-    "podobne": "Škoda Fabia I a Seat Ibiza 6L – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     },
-     {
-      "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
-      "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
-     }
-    ],
-    "motor": "1.8 T GTI – 110 kW (≈ 150 k), kód BJX",
-    "motor_isty": true,
-    "urcenie": "podľa fotiek – Polo 9N3 GTI (2006–2009)",
-    "poznamka": "V inzeráte je rok 2000, ale na fotkách je Polo GTI 9N3 vyrábané 2006–2009 – s ním sedí aj motor 1.8 T 110 kW. Polo z roku 2000 vyzerá inak, tak si rok over v TP."
-   },
-   "vyhody_inzerat": [
-    "LPG zapísané v technickom preukaze"
-   ],
-   "nevyhody_inzerat": [
-    "Svieti kontrolka"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197654245/01.jpg",
-    "foto/bazos-197654245/02.jpg",
-    "foto/bazos-197654245/03.jpg",
-    "foto/bazos-197654245/04.jpg",
-    "foto/bazos-197654245/05.jpg",
-    "foto/bazos-197654245/06.jpg",
-    "foto/bazos-197654245/07.jpg",
-    "foto/bazos-197654245/08.jpg",
-    "foto/bazos-197654245/09.jpg",
-    "foto/bazos-197654245/10.jpg",
-    "foto/bazos-197654245/11.jpg"
-   ],
-   "nahlad": "foto/bazos-197654245/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198111142",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198111142/skoda-fabia-hatchback.php",
@@ -8682,6 +8772,189 @@
    "foto_auta_v_inzerate": false
   },
   {
+   "id": "bazos-197654245",
+   "zdroj": "Bazoš.sk",
+   "url": "https://auto.bazos.sk/inzerat/197654245/volkswagen-polo-gti.php",
+   "nazov": "Volkswagen Polo GTI",
+   "cena": 2000,
+   "miesto": "Púchov",
+   "psc": "020 54",
+   "popis_kratky": "Predám Volkswagen Polo GTI v čiernej farbe, päťdverový hatchback \r\nMotor 1.8T 110kw +chip\r\nV aute je aj namontovany plyn a je aj v technicaku zapisany  \r\nSvieti tam kontrolka motora_chybny kod odvetravanie nadrze \r\nNa aute sa jazdi kazdy den\r\nCena 2000 Pri rychlom jednani zlava \r\nPodobne ako fabia r ...",
+   "fotky": [
+    "https://www.bazos.sk/img/1/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/2/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/3/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/4/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/5/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/6/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/7/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/8/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/9/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/10/245/197654245.jpg?t=1795348260",
+    "https://www.bazos.sk/img/11/245/197654245.jpg?t=1795348260"
+   ],
+   "datum": "18.11.2026",
+   "top": false,
+   "kategoria": "volkswagen",
+   "popis": "Predám Volkswagen Polo GTI v čiernej farbe, päťdverový hatchback\nMotor 1.8T 110kw +chip\nV aute je aj namontovany plyn a je aj v technicaku zapisany\nSvieti tam kontrolka motora_chybny kod odvetravanie nadrze\nNa aute sa jazdi kazdy den\nCena 2000 Pri rychlom jednani zlava\nPodobne ako fabia rs suzuki swift volkswagen golf",
+   "predajca": "Martin",
+   "lat": 49.197301,
+   "lon": 18.195017,
+   "videlo": 2293,
+   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
+   "stiahnute": "2026-12-19T06:49:43+00:00",
+   "rok": 2000,
+   "km": null,
+   "motor": "110 kW",
+   "prevodovka": null,
+   "pohon": "benzín + LPG",
+   "stk": null,
+   "ek": null,
+   "zavady": [
+    "svieti kontrolka"
+   ],
+   "pohlavie": "muž",
+   "model_kluc": "volkswagen polo",
+   "km_od_ba": 180,
+   "farba": "zlta",
+   "model": {
+    "model": "Volkswagen Polo (9N / 6R)",
+    "vyhody": [
+     "Kvalitné spracovanie",
+     "Diely zhodné s Fabiou a Ibizou – lacné",
+     "Veľa kusov na trhu a dobrá dostupnosť servisu",
+     "GTI 1.8 T (110 kW) je vzácna a žiadaná verzia"
+    ],
+    "nevyhody": [
+     "1.2 3-valec – reťaz",
+     "1.4 16V môže brať olej",
+     "Pred faceliftom (2005) mäkký podvozok",
+     "GTI 1.8 T reálne míňa okolo 10 l/100 km"
+    ],
+    "poruchy": [
+     "1.2 HTP: naťahovanie rozvodovej reťaze, hrkot po studenom štarte – pri preskočení hrozí stret ventilov s piestami",
+     "1.2 HTP 6V (40 kW): prepálené výfukové ventily (nestabilný voľnobeh) – rizikovejší ako 12V (47 kW)",
+     "1.2 HTP: občas cievky, zanesená škrtiaca klapka a EGR",
+     "Predné zavesenie – najčastejšia typická porucha podľa nemeckých kupných rád"
+    ],
+    "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
+    "fora": "České weby o 1.2 HTP: šesťventil je najrizikovejší, lepší je 12V; motor beží horúco, preto servisy radia meniť olej častejšie a pýtať sa na výmenu reťaze. Poľské testy odporúčajú skôr 1.4 a za 3-valec dávajú mínus. Nemecké rady: po facelifte (2005) je tuhší podvozok, GTI je vzácne a drží cenu.",
+    "lpg": "1.4 16V s LPG bežne; kontrola ventilov.",
+    "zdroje": [
+     {
+      "nazov": "autotrip.cz – Motor 1.2 HTP: prečo má zlú povesť",
+      "url": "https://autotrip.cz/?p=54206"
+     },
+     {
+      "nazov": "auto-swiat.pl – Używany Volkswagen Polo IV (2001–09)",
+      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-polo-iv-2001-09-nasza-ocena/0cjv57p"
+     },
+     {
+      "nazov": "autoscout24.de – Gebrauchtwagen-Kaufberater VW Polo (2001–2009)",
+      "url": "https://www.autoscout24.de/informieren/testberichte/volkswagen/polo/gebrauchtwagen-kaufberater-vw-polo-2001-2009/"
+     }
+    ],
+    "aktualizovane": "2026-12-20"
+   },
+   "vseobecne": {
+    "id": "vw-polo-9n",
+    "nazov": "Volkswagen Polo (9N / 9N3)",
+    "generacia": "4. generácia (9N 2001–2005, facelift 9N3 2005–2009)",
+    "karoseria": "hatchback / sedan",
+    "benzin": [
+     {
+      "motor": "1.2 6V",
+      "kw": 40,
+      "ps": 54,
+      "kod": "AWY / BMD",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.2 12V",
+      "kw": 47,
+      "ps": 64,
+      "kod": "AZQ / BME",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 55,
+      "ps": 75,
+      "kod": "BBY / BKY",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.4 FSI",
+      "kw": 63,
+      "ps": 86,
+      "kod": "BKR"
+     },
+     {
+      "motor": "1.4 16V",
+      "kw": 74,
+      "ps": 101,
+      "kod": "BBZ",
+      "rozvody": "remeň"
+     },
+     {
+      "motor": "1.6 16V",
+      "kw": 77,
+      "ps": 105,
+      "kod": "BTS",
+      "rozvody": "reťaz"
+     },
+     {
+      "motor": "1.8 T GTI",
+      "kw": 110,
+      "ps": 150,
+      "kod": "BJX",
+      "rozvody": "remeň",
+      "pozn": "9N3 GTI 2006–2009",
+      "tento": true
+     }
+    ],
+    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
+    "podobne": "Škoda Fabia I a Seat Ibiza 6L – rovnaká platforma a motory.",
+    "zdroje": [
+     {
+      "nazov": "auto-data.net – technické údaje",
+      "url": "https://www.auto-data.net/"
+     },
+     {
+      "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
+      "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
+     }
+    ],
+    "motor": "1.8 T GTI – 110 kW (≈ 150 k), kód BJX",
+    "motor_isty": true,
+    "urcenie": "podľa fotiek – Polo 9N3 GTI (2006–2009)",
+    "poznamka": "V inzeráte je rok 2000, ale na fotkách je Polo GTI 9N3 vyrábané 2006–2009 – s ním sedí aj motor 1.8 T 110 kW. Polo z roku 2000 vyzerá inak, tak si rok over v TP."
+   },
+   "vyhody_inzerat": [
+    "LPG zapísané v technickom preukaze"
+   ],
+   "nevyhody_inzerat": [
+    "Svieti kontrolka"
+   ],
+   "prvy_krat": "2026-12-19T06:51:03+00:00",
+   "nove": false,
+   "foto_lokal": [
+    "foto/bazos-197654245/01.jpg",
+    "foto/bazos-197654245/02.jpg",
+    "foto/bazos-197654245/03.jpg",
+    "foto/bazos-197654245/04.jpg",
+    "foto/bazos-197654245/05.jpg",
+    "foto/bazos-197654245/06.jpg",
+    "foto/bazos-197654245/07.jpg",
+    "foto/bazos-197654245/08.jpg",
+    "foto/bazos-197654245/09.jpg",
+    "foto/bazos-197654245/10.jpg",
+    "foto/bazos-197654245/11.jpg"
+   ],
+   "nahlad": "foto/bazos-197654245/nahlad.jpg",
+   "foto_auta_v_inzerate": false
+  },
+  {
    "id": "bazos-197500839",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
@@ -9001,8 +9274,8 @@
  ],
  "report": {
   "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 52,
-  "stiahnute_stranky": 21,
+  "trvanie_s": 39,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
@@ -9041,21 +9314,22 @@
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
    "nechcený model (octavia)": 5,
-   "nechcený model (renault)": 5,
    "nechcený model (fabia combi)": 4,
+   "nechcený model (renault)": 4,
    "nie je auto (kategória tuning)": 4,
    "cena je len záloha/splátka": 3,
    "nechcený model (c-max)": 3,
+   "nechcený model (vaz)": 2,
    "nechcený model (passat)": 2,
    "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
    "nechcený model (v50)": 2,
+   "nechcený model (felicia)": 1,
    "drahé (3500 €)": 1,
    "nechcený model (focus 1.6)": 1,
    "nie je auto (kategória voziky)": 1,
    "nechcený model (mazda 6)": 1,
-   "nechcený model (vaz)": 1,
    "nechcený model (c4 1.6)": 1,
    "nie je auto (kategória karavany)": 1,
    "nechcený model (golf 1.6)": 1,
@@ -9080,6 +9354,22 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/197782208/toyota-rav4-ii-20-benzin-lpg-260000km-neprihlasene-4x4.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
+   },
+   {
+    "nazov": "Škoda Felicia pickup 1.3 benzín plyn",
+    "cena": 500,
+    "miesto": "Svidník",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198995356/skoda-felicia-pickup-13-benzin-plyn.php",
+    "dovod": "nechcený model (felicia)"
+   },
+   {
+    "nazov": "Lada Niva 1.7 LPG",
+    "cena": 1400,
+    "miesto": "Martin",
+    "zdroj": "Bazoš.sk",
+    "url": "https://auto.bazos.sk/inzerat/198994058/lada-niva-17-lpg.php",
+    "dovod": "nechcený model (vaz)"
    },
    {
     "nazov": "Mistusbishi Grandis 2.4 MIVEC",
@@ -9192,14 +9482,6 @@
     "zdroj": "Bazoš.sk",
     "url": "https://auto.bazos.sk/inzerat/198898447/skoda-kodiaq-15-tsi-lpg-dsg-style-122377km-402989.php",
     "dovod": "veľké auto / SUV / kombi / dodávka"
-   },
-   {
-    "nazov": "Renault Thalia",
-    "cena": 900,
-    "miesto": "Svidník",
-    "zdroj": "Bazoš.sk",
-    "url": "https://auto.bazos.sk/inzerat/198889218/renault-thalia.php",
-    "dovod": "nechcený model (renault)"
    },
    {
     "nazov": "Hyundai tucson 2,0 Benzin plyn",
@@ -10272,11 +10554,10 @@
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
    "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 3,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
-   "Kia Opirus 3.5 V6 LPG",
    "Letné 18\" pneu na Volvo EX30"
   ]
  }
