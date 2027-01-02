@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-02T01:30:12+00:00",
+ "aktualizovane": "2027-01-02T08:21:58+00:00",
  "auta": [
   {
    "id": "bazos-198997081",
@@ -155,7 +155,7 @@
     "Ďaleko – cca 445 km cesta"
    ],
    "prvy_krat": "2027-01-01T20:18:12+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198997081/01.jpg",
     "foto/bazos-198997081/02.jpg",
@@ -335,7 +335,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2027-01-01T20:18:12+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-199000024/01.jpg",
     "foto/bazos-199000024/02.jpg",
@@ -8351,15 +8351,15 @@
   }
  ],
  "report": {
-  "rezim": "plný prehľad (všetky strany)",
-  "trvanie_s": 130,
-  "stiahnute_stranky": 66,
+  "rezim": "rýchla kontrola (prvé strany)",
+  "trvanie_s": 42,
+  "stiahnute_stranky": 18,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 182,
-    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "poznamka": "6 hľadaných výrazov, 14 strán",
     "najdene": 46
    },
    {
