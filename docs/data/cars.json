@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T20:18:25+00:00",
+ "aktualizovane": "2027-01-02T01:30:12+00:00",
  "auta": [
   {
    "id": "bazos-198997081",
@@ -163,8 +163,7 @@
     "foto/bazos-198997081/04.jpg"
    ],
    "nahlad": "foto/bazos-198997081/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-198997081/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-199000024",
@@ -357,8 +356,7 @@
     "foto/bazos-199000024/17.jpg"
    ],
    "nahlad": "foto/bazos-199000024/nahlad.jpg",
-   "foto_auta_v_inzerate": false,
-   "foto_notifikacia": "https://infinitydrivefixio.github.io/vyhladavac-aut/foto/bazos-199000024/01.jpg"
+   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198992875",
@@ -517,7 +515,7 @@
     "Ďaleko – cca 415 km cesta"
    ],
    "prvy_krat": "2027-01-01T12:20:53+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198992875/01.jpg",
     "foto/bazos-198992875/02.jpg",
@@ -694,7 +692,7 @@
     "Dočasne vyradené / odhlásené"
    ],
    "prvy_krat": "2027-01-01T12:20:53+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198992382/01.jpg",
     "foto/bazos-198992382/02.jpg",
@@ -874,7 +872,7 @@
    ],
    "nevyhody_inzerat": [],
    "prvy_krat": "2027-01-01T12:20:53+00:00",
-   "nove": true,
+   "nove": false,
    "foto_lokal": [
     "foto/bazos-198988641/01.jpg",
     "foto/bazos-198988641/02.jpg",
@@ -1904,7 +1902,7 @@
    "fotky": [
     "https://www.bazos.sk/img/1t/330/198938330.jpg?t=1798833091"
    ],
-   "datum": "1.1.2027",
+   "datum": "2.1.2027",
    "top": true,
    "kategoria": "hyundai",
    "popis": "Hyundai Coupé 2.7 V6 | 2003 |\nPredám Hyundai Coupé, rok výroby 2003, s benzínovým motorom 2.7 V6 a LPG . Vozidlo bolo využívané aj na každodenné jazdenie od 3/2026 nemá STK, stojí  Technický stav a výbava: Nutné spojazdnenie, pridám sadu zimných elektronových kolies. Včera som prebral pokutu za STK 165 x 2 Eur. Pokutu platím ja, len chcem k nej 999 Eur za športiačik s originálnymi nálepkami MacLaren z Anglicka",
@@ -4109,208 +4107,6 @@
    "foto_auta_v_inzerate": false
   },
   {
-   "id": "bazos-198893973",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198893973/citroen-xantia.php",
-   "nazov": "Citroen Xantia",
-   "cena": 800,
-   "miesto": "Košice-okolie",
-   "psc": "045 01",
-   "popis_kratky": "330tis.\n2.0i 16V 97kW RFV\nPodvozok bez hydractive iba jednoduchý\nMotor ide ako hodinky bol menený predošlým majiteľom\nHrdza sa nájde ale diery v podlahe nie sú\nLak má škrabance na počet kilometrov sedí\nAuto má nezapisané lpg s dnešnými cenami lpg spraví na 56l nádrž asi 330-380km \nV prípade záujmu a ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/973/198893973.jpg",
-    "https://www.bazos.sk/img/2/973/198893973.jpg",
-    "https://www.bazos.sk/img/3/973/198893973.jpg",
-    "https://www.bazos.sk/img/4/973/198893973.jpg",
-    "https://www.bazos.sk/img/5/973/198893973.jpg",
-    "https://www.bazos.sk/img/6/973/198893973.jpg",
-    "https://www.bazos.sk/img/7/973/198893973.jpg"
-   ],
-   "datum": "28.12.2026",
-   "top": false,
-   "kategoria": "citroen",
-   "popis": "330tis.\n2.0i 16V 97kW RFV\nPodvozok bez hydractive iba jednoduchý\nMotor ide ako hodinky bol menený predošlým majiteľom\nHrdza sa nájde ale diery v podlahe nie sú\nLak má škrabance na počet kilometrov sedí\nAuto má nezapisané LPG s dnešnými cenami LPG spraví na 56l nádrž asi 330-380km\nV prípade záujmu alebo otázok volajte na 0917934309",
-   "predajca": "Peter",
-   "lat": 48.612554,
-   "lon": 21.000876,
-   "videlo": 112,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-28T19:52:03+00:00",
-   "rok": null,
-   "km": 330000,
-   "motor": "2.0, 97 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "hrdza / korózia"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "citroen xantia",
-   "km_od_ba": 375,
-   "farba": "oranzova",
-   "model": {
-    "model": "Citroën Xantia",
-    "vyhody": [
-     "Veľmi pohodlná vďaka hydropneumatickému pruženiu, ktoré drží svetlú výšku bez ohľadu na náklad",
-     "Priestranný interiér a veľký, dobre prístupný kufor",
-     "V nemeckom TÜV Reporte 2003 vyšla ako najspoľahlivejšie francúzske auto"
-    ],
-    "nevyhody": [
-     "Hydraulika potrebuje servis, ktorý jej rozumie – kvapalina LHM je drahá a treba ju kontrolovať a meniť",
-     "Vysokotlakové čerpadlo napája aj brzdy a riadenie – keď odíde, auto je nepojazdné",
-     "Opravy po nehode sú náročné (presné vedenie vysokotlakových trubiek)",
-     "Staré auto – počítaj s opotrebením všetkého (gumy, hadice, elektrika)",
-     "Slabé hodnotenie v Euro NCAP (1997), horší výhľad dozadu"
-    ],
-    "poruchy": [
-     "Elektrika: batéria, alternátor (hlavne prvé roky výroby), imobilizér, nepresný palivomer, stierače a ostrekovače, relé palivového čerpadla",
-     "Úniky oleja, hrdzavý výfuk, pri ročníkoch 1993–1995 netesné hadice chladenia a kúrenia",
-     "Rozvodový remeň: pri ročníku 1996 praskal – over, kedy sa menil; pri 2.0 16V (XU10J4R) môže prasknúť aj pred 120 000 km",
-     "2.0 16V (XU10J4R): lacný olej ničí hydraulické zdvíhadlá, nestabilný voľnobeh (regulátor voľnobehu), praská plastové sacie potrubie, mierna spotreba oleja",
-     "Hydraulické gule pruženia časom strácajú tlak a auto stvrdne – sú drahšie, ale vymeniteľné"
-    ],
-    "diely": "Motory 1.8 16V (XU7JP4) a 2.0 16V (XU10J4R) sú rovnaké ako v Peugeot 306 / 406 a Citroën Xsara – motorové diely sú dostupné; hydraulika je špecifická pre Citroën.",
-    "fora": "Auto.cz (Citroën Xantia – komfort, krása, kvalita) píše, že hydropneumatika nie je taká poruchová, ako má povesť, ak je udržiavaná. Auto Świat chváli komfort a priestor, ale zdôrazňuje pravidelný servis hydrauliky; ako najlepší motor odporúča diesel. Facelift (koniec 1997) priniesol novú masku, nárazníky a prístrojovú dosku.",
-    "lpg": "Zdroje sa LPG pri Xantii nevenujú. Pri 2.0 16V pozor na hydraulické zdvíhadlá a kvalitný olej; LPG musí byť zapísané v TP.",
-    "zdroje": [
-     {
-      "nazov": "auto.cz – Citroën Xantia: komfort, krása, kvalita",
-      "url": "https://www.auto.cz/citroen-xantia-komfort-krasa-kvalita-802"
-     },
-     {
-      "nazov": "auto-swiat.pl – Citroën Xantia: zawieszenie, komfort, serwis",
-      "url": "https://www.auto-swiat.pl/uzywane/citroen-xantia-zawieszenie-komfort-serwis-ile-pali-citroen-xantia/6xxns78"
-     },
-     {
-      "nazov": "mymotorlist.com – motor XU10J4R (poruchy)",
-      "url": "https://mymotorlist.com/engines/peugeot/xu10j4r/"
-     }
-    ],
-    "aktualizovane": "2026-12-29"
-   },
-   "vseobecne": {
-    "id": "citroen-xantia",
-    "nazov": "Citroën Xantia",
-    "generacia": "X1 (1993–1997) a X2 (facelift na konci 1997, modelový rok 1998–2001)",
-    "karoseria": "liftback 5d / Break (kombi)",
-    "benzin": [
-     {
-      "motor": "1.8i 8V",
-      "kw": 66,
-      "ps": 90,
-      "kod": "XU7JB (LFX)",
-      "pozn": "X2"
-     },
-     {
-      "motor": "1.8i 16V",
-      "kw": 81,
-      "ps": 110,
-      "kod": "XU7JP4 (LFY)",
-      "rozvody": "remeň",
-      "pozn": "od 1995"
-     },
-     {
-      "motor": "2.0i 8V",
-      "kw": 89,
-      "ps": 121,
-      "kod": "XU10J2C (RFX)",
-      "pozn": "v X2 len v roku 1998"
-     },
-     {
-      "motor": "2.0i 16V",
-      "kw": 97,
-      "ps": 132,
-      "kod": "XU10J4R (RFV)",
-      "rozvody": "remeň",
-      "pozn": "od 1995",
-      "tento": true
-     },
-     {
-      "motor": "2.0 Turbo CT",
-      "kw": 110,
-      "ps": 150,
-      "kod": "XU10J2TE (RGX)",
-      "pozn": "turbo"
-     },
-     {
-      "motor": "3.0 V6 24V",
-      "kw": 140,
-      "ps": 190,
-      "kod": "ES9J4 (XFZ)",
-      "pozn": "X2"
-     }
-    ],
-    "nafta": "1.9 D / 1.9 TD, 2.1 TD, 2.0 HDi (od 1998)",
-    "podobne": "Motory XU7JP4 a XU10J4R sú aj v Peugeot 306 / 406 a Citroën Xsara. Benzínov z X1 pred faceliftom je v zozname len časť (overené sú hlavne motory X2).",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – Xantia (X2) 2.0i 16V 132 k (RFV XU10J4R, 1998–2001)",
-      "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-i-16v-132hp-14945"
-     },
-     {
-      "nazov": "auto-data.net – Xantia (X2) 1.8i 16V 110 k (LFY XU7JP4)",
-      "url": "https://www.auto-data.net/en/citroen-xantia-x2-1.8-i-16v-110hp-14940"
-     },
-     {
-      "nazov": "auto-data.net – Xantia (X2) 1.8i 90 k (LFX XU7JB)",
-      "url": "https://www.auto-data.net/en/citroen-xantia-x2-1.8-i-90hp-14939"
-     },
-     {
-      "nazov": "auto-data.net – Xantia (X2) 2.0i 121 k (RFX XU10J2C)",
-      "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-i-121hp-14944"
-     },
-     {
-      "nazov": "auto-data.net – Xantia (X2) 2.0 Turbo CT (RGX XU10J2TE)",
-      "url": "https://auto-data.net/en/citroen-xantia-x2-2.0-turbo-ct-147hp-14946"
-     },
-     {
-      "nazov": "auto-data.net – Xantia (X2) 3.0 V6 190 k (XFZ ES9J4)",
-      "url": "https://www.auto-data.net/en/citroen-xantia-x2-3.0-v6-s-190hp-14948"
-     },
-     {
-      "nazov": "autohled.cz – Xantia 1. facelift: 1.8 66 kW, 1.8 16V 81 kW, 2.0 16V 97 kW, 3.0 V6 140 kW",
-      "url": "https://www.autohled.cz/wiki/citroen/xantia/1generation-facelift-1998/"
-     },
-     {
-      "nazov": "cararac.com – Xantia hatchback 1998–2001 (2.0 Turbo 110 kW)",
-      "url": "https://cararac.com/spec/citroen/xantia/hatchback-1998/"
-     },
-     {
-      "nazov": "mymotorlist.com – motor XU10J4R (remeň, Xantia 1995–2000)",
-      "url": "https://mymotorlist.com/engines/peugeot/xu10j4r/"
-     },
-     {
-      "nazov": "mymotorlist.com – motor XU7JP4 (remeň)",
-      "url": "https://mymotorlist.com/engines/peugeot/xu7jp4/"
-     }
-    ],
-    "motor": "2.0i 16V – 97 kW (≈ 132 k), kód XU10J4R (RFV)",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (Xantia 2.0i 16V 97 kW, kód RFV) a podľa fotiek – liftback 5 dverí s nápisom 2.0i 16V",
-    "poznamka": "Rok v inzeráte nie je. Motor RFV (XU10J4R, rozvody remeňom) sa montoval od 1995, teda do X1 aj X2 (facelift na konci 1997) – z fotiek s istotou neurčím, ktorá fáza to je, rok over v TP. Predajca píše, že auto nemá Hydractive, len základnú hydropneumatiku. LPG nie je zapísané v TP."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Veľa najazdené (330 000 km)",
-    "Hrdza / korózia"
-   ],
-   "prvy_krat": "2026-12-28T19:52:08+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198893973/01.jpg",
-    "foto/bazos-198893973/02.jpg",
-    "foto/bazos-198893973/03.jpg",
-    "foto/bazos-198893973/04.jpg",
-    "foto/bazos-198893973/05.jpg",
-    "foto/bazos-198893973/06.jpg",
-    "foto/bazos-198893973/07.jpg"
-   ],
-   "nahlad": "foto/bazos-198893973/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198876903",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198876903/letne-18-pneu-na-volvo-ex30.php",
@@ -4362,384 +4158,6 @@
    ],
    "nahlad": null,
    "foto_auta_v_inzerate": true
-  },
-  {
-   "id": "bazos-198870496",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198870496/volkswagen-golf-v-14-benzin-59kwlpg.php",
-   "nazov": "Volkswagen Golf V 1.4  benzín 59kw+LPG",
-   "cena": 1500,
-   "miesto": "Rožňava",
-   "psc": "048 01",
-   "popis_kratky": "Predám Volkswagen Golf 1.4 benzín 59kw + lpg r.v.2007 naj.270tisic km\r\nVo výbave GOOAL\r\nservo centrál na DO ABS,ESP 4x el.okna el.zrkadla palubný PC tempomat digitálna dvojzonova klimatizácia vyhrievane predné sedadlá rádio cd denné svietenie hmlovky vyh.spetne zrkadlá 2x vys.nast sedadla 2x lakťova ...",
-   "fotky": [
-    "https://www.bazos.sk/obrazky/empty.gif"
-   ],
-   "datum": "27.12.2026",
-   "top": false,
-   "kategoria": "volkswagen",
-   "popis": "Predám Volkswagen Golf 1.4 benzín 59kw + LPG r.v.2007 naj.270tisic km\nVo výbave GOOAL\nservo centrál na DO ABS,ESP 4x el.okna el.zrkadla palubný PC tempomat digitálna dvojzonova klimatizácia vyhrievane predné sedadlá rádio cd denné svietenie hmlovky vyh.spetne zrkadlá 2x vys.nast sedadla 2x lakťova opierka fólie cuvaci senzor...\nNová TK, EK\nPOZNAMKA: Boli menené komplet brzdy kotúče platničky, tlmice\nVolať iba vážny záujem DOHODA",
-   "predajca": "...",
-   "lat": 48.662829,
-   "lon": 20.533863,
-   "videlo": 69,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-27T21:17:51+00:00",
-   "rok": 2007,
-   "km": 270000,
-   "motor": "1.4, 59 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "nová",
-   "ek": null,
-   "zavady": [],
-   "pohlavie": null,
-   "model_kluc": "volkswagen golf",
-   "km_od_ba": 330,
-   "farba": "oranzova",
-   "model": {
-    "model": "Volkswagen Golf IV / V",
-    "vyhody": [
-     "Diely všade",
-     "1.6 8V (AKL/AEE/BFQ) je na LPG výborný",
-     "Golf V: karoséria dobre chránená proti hrdzi, zadná viacprvková náprava je odolná",
-     "Golf V 1.4 16V: pre pokojnú jazdu stačí, odporúča sa skôr novšia 80-koňová verzia (59 kW, od 2006)"
-    ],
-    "nevyhody": [
-     "Pri tejto cene vysoké km",
-     "1.6 FSI / 1.4 FSI (priamy vstrek) nie sú na LPG vhodné",
-     "Golf V 1.4 16V (55/59 kW): na takéto auto slabý, spotreba okolo 7 l/100 km",
-     "Golf V: lak náchylný na odprýskanie, olupuje sa lak na kľučkách, vypínači svetiel a tlačidlách okien"
-    ],
-    "poruchy": [
-     "1.4 16V (BCA/BUD): rozvody remeňom – výrobca predpisuje výmenu po 90 000 km, potom kontrolu; pri pretrhnutí sa ohnú ventily. Opotrebúva sa plastový napínač – pýtať doklad o výmene",
-     "1.4 16V: zanesená škrtiaca klapka a EGR ventil = nestabilné voľnobehy (často pomôže vyčistenie), občas zapaľovacie cievky",
-     "1.4 16V: môže sa upchať sitko nasávania oleja – pravidelné výmeny oleja sú dôležité",
-     "Golf V: občas ventilátor chladiča a alternátor, poruchy zámkov dverí"
-    ],
-    "diely": "Golf IV = Bora, Octavia I, Seat Leon I/Toledo II, Audi A3 8L. Golf V = Octavia II, Leon II, Audi A3 8P.",
-    "fora": "Na fórach najčastejšie: Golf IV 1.6 8V + LPG je „nezničiteľný“, pozor na elektriku (okná, zámky). Poľské testy hodnotia Golf V ako auto, ktoré „málokedy lezie na nervy“; pri 1.4 16V je hlavná vec rozvody a voľnobeh.",
-    "lpg": "8V motory ideálne; FSI radšej nie. Pri 1.4 16V (BCA/BUD) zdroje konkrétne odporúčanie k LPG neuvádzajú – neisté; pri kúpe chcieť doklady o montáži a servise plynu.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Volkswagen Golf V (2003–09)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-golf-v-2003-09-zadbany-nadal-ma-wiele-do-zaoferowania/h0r0cl9"
-     },
-     {
-      "nazov": "auto-swiat.pl – Golf V: samochód, który rzadko działa na nerwy",
-      "url": "https://www.auto-swiat.pl/uzywane/golf-v-generacji-samochod-ktory-rzadko-dziala-na-nerwy/qz6pse3"
-     },
-     {
-      "nazov": "otomoto.pl – Volkswagen Golf V: na co zwrócić uwagę",
-      "url": "https://www.otomoto.pl/news/volkswagen-golf-v-na-co-zwrocic-uwage"
-     },
-     {
-      "nazov": "avtotachki.com – motor VW BUD (rozvody, poruchy)",
-      "url": "https://en.avtotachki.com/dvigatel-volkswagen-bud/"
-     },
-     {
-      "nazov": "mymotorlist.com – motor VW BUD",
-      "url": "https://mymotorlist.com/engines/volkswagen/ea111/bud/"
-     }
-    ],
-    "aktualizovane": "2026-12-28"
-   },
-   "vseobecne": {
-    "id": "vw-golf-5",
-    "nazov": "Volkswagen Golf V (1K)",
-    "generacia": "5. generácia (1K), 2003–2008",
-    "karoseria": "hatchback 3/5 dverí",
-    "benzin": [
-     {
-      "motor": "1.4 16V",
-      "kw": 55,
-      "ps": 75,
-      "kod": "BCA",
-      "rozvody": "remeň",
-      "pozn": "2003–2006"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 59,
-      "ps": 80,
-      "kod": "BUD",
-      "rozvody": "remeň",
-      "pozn": "2006–2008",
-      "tento": true
-     },
-     {
-      "motor": "1.4 FSI",
-      "kw": 66,
-      "ps": 90,
-      "kod": "BKG / BLN",
-      "pozn": "priamy vstrek, 2003–2006"
-     },
-     {
-      "motor": "1.4 TSI",
-      "kw": 90,
-      "ps": 122,
-      "kod": "CAXA",
-      "pozn": "2007–2008"
-     },
-     {
-      "motor": "1.4 TSI",
-      "kw": 103,
-      "ps": 140,
-      "kod": "BMY",
-      "pozn": "2006–2008"
-     },
-     {
-      "motor": "1.4 TSI (GT)",
-      "kw": 125,
-      "ps": 170,
-      "kod": "BLG",
-      "pozn": "Golf GT"
-     },
-     {
-      "motor": "1.6 8V",
-      "kw": 75,
-      "ps": 102,
-      "kod": "BGU / BSE / BSF"
-     },
-     {
-      "motor": "1.6 FSI",
-      "kw": 85,
-      "ps": 115,
-      "kod": "BAG / BLF / BLP",
-      "pozn": "priamy vstrek, 2003–2007"
-     },
-     {
-      "motor": "2.0 FSI",
-      "kw": 110,
-      "ps": 150,
-      "kod": "AXW / BLR / BLX / BLY / BVX / BVY / BVZ",
-      "pozn": "priamy vstrek"
-     },
-     {
-      "motor": "2.0 TFSI (GTI)",
-      "kw": 147,
-      "ps": 200,
-      "kod": "AXX / BWA"
-     },
-     {
-      "motor": "2.0 TFSI (GTI Edition 30)",
-      "kw": 169,
-      "ps": 230,
-      "kod": "BYD"
-     },
-     {
-      "motor": "3.2 VR6 (R32)",
-      "kw": 184,
-      "ps": 250,
-      "kod": "BUB",
-      "pozn": "pohon 4x4"
-     }
-    ],
-    "nafta": "1.9 TDI, 2.0 SDI, 2.0 TDI",
-    "podobne": "Platforma PQ35 – veľa dielov zdieľa so Škodou Octavia II, Seatom Leon II / Toledo III, Audi A3 8P, VW Jetta V, Golf Plus a Touran. Motor 1.4 16V 59 kW (BUD) je aj vo Fabii I (od 2006), Pole 9N, Octavii II a Caddy III.",
-    "zdroje": [
-     {
-      "nazov": "Volkswagen Newsroom – Golf 5 Steckbrief (motory a roky výroby)",
-      "url": "https://www.volkswagen-newsroom.com/de/fahrzeugdaten-golf-5-steckbrief-19481"
-     },
-     {
-      "nazov": "mecatechnic.com – Golf 5: motory a kódy motorov",
-      "url": "https://www.mecatechnic.com/en-GB/b-volkswagen/m-golf-5/motorizations"
-     },
-     {
-      "nazov": "mymotorlist.com – motor VW BUD (1.4 16V, remeň)",
-      "url": "https://mymotorlist.com/engines/volkswagen/ea111/bud/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używany Volkswagen Golf V (2003–09)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-golf-v-2003-09-zadbany-nadal-ma-wiele-do-zaoferowania/h0r0cl9"
-     }
-    ],
-    "motor": "1.4 16V – 59 kW (≈ 80 k), kód BUD",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (Golf V, 1.4 benzín 59 kW, r. v. 2007)",
-    "poznamka": "Rok 2007 a 59 kW sedí na 1.4 16V s kódom BUD (80 k, v Golfe V 2006–2008, rozvody remeňom). Kód motora v inzeráte nie je a fotky auta v inzeráte nie sú – kód motora aj karosériu (3 alebo 5 dverí) over v TP. Pri 270 000 km sa pýtaj na poslednú výmenu rozvodov."
-   },
-   "vyhody_inzerat": [
-    "Platná STK (nová)",
-    "Klimatizácia"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-27T21:17:53+00:00",
-   "nove": false,
-   "foto_lokal": [],
-   "nahlad": null,
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-198857729",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198857729/fiat-punto-grande-lpgbenzin.php",
-   "nazov": "Fiat Punto Grande LPG+Benzín",
-   "cena": 800,
-   "miesto": "Tvrdošín",
-   "psc": "027 32",
-   "popis_kratky": "Predám Fiat Punto Grande 1.2, lpg +benzín, 51kW, r.2013.\r\n\r\nNajazdených km je približne 203 000. TK a EK je platná do 03/2027. \r\n\r\nAuto vykazuje známky veku a používania, preto je vhodné skor pre niekoho, kto si vie zabezpečit potrebné opravy. \r\n\r\nTechnický stav a nedostatky: \r\n- na karosérií sa nach ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1t/729/198857729.jpg?t=1798658829"
-   ],
-   "datum": "27.12.2026",
-   "top": false,
-   "kategoria": "fiat",
-   "popis": "Predám Fiat Punto Grande 1.2, LPG+benzín, 51kW, r.2013.\nNajazdených km je približne 203 000. TK a EK je platná do 03/2027.\nAuto vykazuje známky veku a používania, preto je vhodné skor pre niekoho, kto si vie zabezpečit potrebné opravy.\nTechnický stav a nedostatky:\n- na karosérií sa nachádzajú drobné miesta s hrdzou (nič prevratné)\n- bola menená olejová vana, ale je potrebné ju pretesnit (dochádza ku kvapkaniu oleja)\n-pri splynovači dochádza k úniku chladiacej kvapaliny - potrebné pretesnenie.\n- LPG nádrž dosiahla 10 rokov, preto je potrebné ju vymeniť.\nVšetky uvedené nedostatky sú zohľadnené v cene.\nVIN: ZFA19900000947690\nNajazdené km: 203000",
-   "predajca": "Július",
-   "lat": 49.258747,
-   "lon": 19.612799,
-   "videlo": 64,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-27T13:54:44+00:00",
-   "rok": 2013,
-   "km": null,
-   "motor": "1.2, 51 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "03/2027",
-   "ek": "03/2027",
-   "zavady": [
-    "hrdza / korózia"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "fiat punto",
-   "km_od_ba": 285,
-   "farba": "zlta",
-   "model": {
-    "model": "Fiat Punto / Grande Punto",
-    "vyhody": [
-     "Lacné diely",
-     "1.2 8V FIRE je veľmi odolný",
-     "Fiat mal aj LPG z výroby",
-     "Punto II: jednoduchá konštrukcia, opraví ho každý mechanik",
-     "Punto II: dobrá ochrana karosérie proti hrdzi – hrdza na karosérii zvyčajne znamená nehodu"
-    ],
-    "nevyhody": [
-     "Elektrika",
-     "Slabšia kvalita interiéru",
-     "Punto II 1.2 8V (44 kW): v meste v pohode, na diaľnici slabý",
-     "Slabšia predná náprava"
-    ],
-    "poruchy": [
-     "Punto II: riadiaca jednotka motora (najmä autá pred 2003) – často stačí opraviť zapaľovací modul vo vnútri, nie meniť celú jednotku",
-     "Posilňovač Dualdrive: prestane fungovať režim City (snímač uhla volantu / elektronika)",
-     "Alternátor: praská kryt a po prejazde kaluží ho zničí voda",
-     "Predná náprava: guľové čapy, silentbloky ramien, tyčky a gumy stabilizátora; zadné tlmiče nevydržia dlho",
-     "Spojka niekedy odíde skoro, vodné čerpadlo; hrdzavie výfuk (koncový tlmič) a ramená stieračov"
-    ],
-    "diely": "Grande Punto / Punto Evo = Opel Corsa D (platforma SCCS); motor 1.2/1.4 FIRE je aj v Paande, 500, Doble.",
-    "fora": "1.2 a 1.4 8V FIRE chvália; 1.4 16V je citlivejší. Auto Świat hodnotí Punto II ako lacné a trvanlivé, s chybami hlavne v elektronike; 1.2 8V aj 16V sú jednoduché a dlhoveké. Pri kúpe skúsiť tlačidlo City, spojku a prevodovku.",
-    "lpg": "Výborné, FIRE motory LPG znášajú dobre.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Fiat Punto II: elektryka może spłatać figla",
-      "url": "https://www.auto-swiat.pl/uzywane/fiat-punto-ii-elektryka-moze-splatac-figla/wdw1m62"
-     },
-     {
-      "nazov": "auto-swiat.pl – Fiat Punto II: niedrogo i kropka",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/fiat-punto-ii-niedrogo-i-kropka/n13ysbm"
-     }
-    ],
-    "aktualizovane": "2026-12-20"
-   },
-   "vseobecne": {
-    "id": "fiat-punto-199-2012",
-    "nazov": "Fiat Punto (199) 2012–2018",
-    "generacia": "Punto (199) po faceliftu 2012 – nástupca Grande Punto a Punto Evo, 2012–2018",
-    "karoseria": "hatchback 3/5 dverí",
-    "benzin": [
-     {
-      "motor": "1.2 8V",
-      "kw": 51,
-      "ps": 69,
-      "kod": "169A4000",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "1.4 8V",
-      "kw": 57,
-      "ps": 77,
-      "kod": "350A1000",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 8V EasyPower (LPG z výroby)",
-      "kw": 57,
-      "ps": 77,
-      "kod": "350A1000",
-      "rozvody": "remeň",
-      "pozn": "benzín + LPG z fabriky"
-     },
-     {
-      "motor": "1.4 8V Natural Power (CNG z výroby)",
-      "kw": 57,
-      "ps": 77,
-      "kod": "350A1000",
-      "rozvody": "remeň",
-      "pozn": "na CNG 51 kW (70 k)"
-     },
-     {
-      "motor": "0.9 TwinAir Turbo",
-      "kw": 62,
-      "ps": 85,
-      "kod": "312A2000",
-      "rozvody": "reťaz",
-      "pozn": "2-valec"
-     },
-     {
-      "motor": "1.4 MultiAir 16V",
-      "kw": 77,
-      "ps": 105,
-      "kod": "955A6000",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 MultiAir Turbo 16V",
-      "kw": 99,
-      "ps": 135,
-      "kod": "955A2000",
-      "rozvody": "remeň"
-     }
-    ],
-    "nafta": "1.3 Multijet",
-    "podobne": "Rovnaký základ ako Grande Punto / Punto Evo (platforma SCCS, aj Opel Corsa D). Motor 1.2 8V 69 k (169A4000) je aj vo Fiate 500, Pande, Lancii Ypsilon a Forde Ka II.",
-    "zdroje": [
-     {
-      "nazov": "Fiat (Stellantis media) – technické údaje Punto 2012",
-      "url": "https://www.media.stellantis.com/uploads/em/2012/FIAT/SCHEDE_TECNICHE/120207_F_Punto2012_ST_ALL_GBR.PDF"
-     },
-     {
-      "nazov": "automoli.com – Fiat Punto III (199) 2012–2018, kódy motorov",
-      "url": "https://www.automoli.com/au/vehicles/fiat/punto/punto-iii-199-3975/"
-     },
-     {
-      "nazov": "mymotorlist.com – motor Fiat 169A4000",
-      "url": "https://mymotorlist.com/engines/fiat/169a4000/"
-     },
-     {
-      "nazov": "auto-data.net – Fiat Punto III (199) 1.2 8V 69 k",
-      "url": "https://auto-data.net/en/fiat-punto-iii-199-1.2-8v-69hp-start-stop-18110"
-     }
-    ],
-    "motor": "1.2 8V – 51 kW (≈ 69 k), kód 169A4000",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (1.2, 51 kW, r. 2013, VIN ZFA199…) – fotky v inzeráte nie sú",
-    "poznamka": "Predajca píše „Grande Punto“, ale rok 2013 a 51 kW (69 k) sedí na Fiat Punto (199) 2012–2018, ktorý Grande Punto a Punto Evo nahradil; VIN ZFA199 majú všetky tri, takže neisté. Grande Punto mal 1.2 8V hlavne so 48 kW (65 k). Motor je asi 1.2 8V 169A4000 (remeň). LPG je dorobené – z výroby malo LPG len 1.4 8V EasyPower. Generáciu over v TP (dátum prvej registrácie, typ)."
-   },
-   "vyhody_inzerat": [],
-   "nevyhody_inzerat": [
-    "Hrdza / korózia"
-   ],
-   "prvy_krat": "2026-12-27T13:54:46+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198857729/01.jpg"
-   ],
-   "nahlad": "foto/bazos-198857729/nahlad.jpg",
-   "foto_auta_v_inzerate": false
   },
   {
    "id": "bazos-198855137",
@@ -4970,207 +4388,6 @@
    "foto_auta_v_inzerate": true
   },
   {
-   "id": "bazos-198846907",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/198846907/bmw-e46-320d-110kw.php",
-   "nazov": "BMW E46 320D 110kw",
-   "cena": 1650,
-   "miesto": "Brezno",
-   "psc": "977 01",
-   "popis_kratky": "Predám spoľahlivé BMW E46 320d s overeným dieselovým motorom 110 kW (M47N) a manuálnou prevodovkou. Auto je vhodné na každodenné dochádzanie aj dlhšie trasy.\r\n\r\n• Rok výroby: 2003\r\n• Nájazd: 430 xxx km\r\n• Prevodovka: manuál\r\n• STK/EK: 29.09.2027\r\n\r\nVýbava: klimatizácia, elektrické okná, centrálne za ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/907/198846907.jpg",
-    "https://www.bazos.sk/img/2/907/198846907.jpg",
-    "https://www.bazos.sk/img/3/907/198846907.jpg",
-    "https://www.bazos.sk/img/4/907/198846907.jpg"
-   ],
-   "datum": "26.12.2026",
-   "top": false,
-   "kategoria": "bmw",
-   "popis": "Predám spoľahlivé BMW E46 320d s overeným dieselovým motorom 110 kW (M47N) a manuálnou prevodovkou. Auto je vhodné na každodenné dochádzanie aj dlhšie trasy.\n• Rok výroby: 2003\n• Nájazd: 430 xxx km\n• Prevodovka: manuál\n• STK/EK: 29.09.2027\nVýbava: klimatizácia, elektrické okná, centrálne zamykanie, palubný počítač.\nStav: Pravidelne menený olej a filtre v aute je momentálne hybridná turbína. Vzhľadom na vek a kilometre má kozmetické nedostatky.\nViac info tel. č.",
-   "predajca": "Sebastián",
-   "lat": 48.806356,
-   "lon": 19.643888,
-   "videlo": 96,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-26T22:11:19+00:00",
-   "rok": 2003,
-   "km": 430000,
-   "motor": "110 kW",
-   "prevodovka": "manuál",
-   "pohon": "hybrid",
-   "stk": "09/2027",
-   "ek": "09/2027",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "bmw e46",
-   "km_od_ba": 255,
-   "farba": "zlta",
-   "model": {
-    "model": "BMW radu 3 E46",
-    "vyhody": [
-     "Výborné jazdné vlastnosti, pohon zadných kolies",
-     "Šesťvalce M54 (320i/325i/330i) sú kultivované a pružné",
-     "318i 2.0 (143 k) majitelia na fórach odporúčajú ako najrozumnejší štvorvalec – okolo 7,5 l benzínu",
-     "320d (110 kW) je úsporný, okolo 6 l nafty",
-     "Veľa dielov a servisov, Compact a predfaceliftové E46 majú väčšinu dielov rovnakú"
-    ],
-    "nevyhody": [
-     "Diely a práca sú drahšie ako pri Škode či VW, štvorvalec N42 je zle prístupný",
-     "Plastové diely chladenia (nádržka, príruby, vodná pumpa) vydržia zhruba 100 tis. km",
-     "Štvorvalce N42/N46 majú slabšie rozvody – reťaz môže potrebovať opravu aj okolo 100 tis. km",
-     "Hrdza na lemoch zadných blatníkov a na prahoch",
-     "Veľa kusov má veľmi vysoký nájazd a nejasnú históriu – overiť rok výroby podľa VIN"
-    ],
-    "poruchy": [
-     "Praskanie úchytov zadnej nápravnice v podlahe kufra – klepanie vzadu pri rozjazde a brzdení; pozrieť zospodu, či sa už zvárali alebo spevňovali",
-     "N42/N46 (316i/318i): reťaz, napínač a vodiace lišty (chrastenie pár sekúnd po studenom štarte), krokový motorček Valvetronicu, úniky oleja (veko ventilov, filter a chladič oleja) a vákua",
-     "M54 (320i/325i/330i): VANOS (slabší ťah, chrčanie za studena), upchaté odvetranie kľukovej skrine – spotreba alebo únik oleja, chrastiaca klapka DISA v sání",
-     "320d M47: vírivé klapky v sání – pri starších verziách sa môžu odlomiť a zničiť motor (dajú sa vymontovať); ďalej turbo a vstrekovače",
-     "Chladenie: nádržka, chladič, vodná pumpa, hadice, na starších kusoch viskospojka ventilátora",
-     "Predná náprava: guľové čapy a silentbloky ramien",
-     "Elektrika: kontrolka airbagu (snímač obsadenia sedadla spolujazdca), regulátor ventilátora kúrenia, centrálne zamykanie, plastové úchyty sťahovačiek okien"
-    ],
-    "diely": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW 5 E39 po facelifte. Väčšina podvozku a karosérie je spoločná s E46 pred faceliftom.",
-    "fora": "Na českom fóre tipcars majitelia 318i 2.0 píšu o spotrebe 7–8 l, spoľahlivom chode pri výmene oleja každých 10 tis. km a skôr drobných únikoch oleja a vody; radia občas motor vytočiť a sviečky meniť skôr (cca 60 tis. km). Šesťvalce chvália za kultivovanosť. Auto.cz radí meniť olej častejšie, ako ukazuje palubný počítač, kvôli reťazi. Cebia radí pozrieť auto na zdviháku a porovnať rok výroby z VIN s inzerátom.",
-    "lpg": "Na českom fóre majitelia píšu, že šesťvalec s LPG problém nemá, len na plyne míňa viac a najlepšie ide na benzín. Pri štvorvalcoch N42/N46 s Valvetronicom treba skúsenú dielňu – na poľskom fóre elektroda sa po prestavbe riešia chybové hlásenia zmesi, väčšinou kvôli zlej montáži alebo nastaveniu. Chcieť doklad o montáži a platnú revíziu nádrže.",
-    "zdroje": [
-     {
-      "nazov": "Cebia – průvodce BMW E46 (závady, na čo sa pozrieť)",
-      "url": "https://www.cebia.cz/pruvodce/bmw-e46"
-     },
-     {
-      "nazov": "auto.cz – Ojeté BMW E46 Compact (2000–2004)",
-      "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
-     },
-     {
-      "nazov": "autohled.cz – BMW řada 3 E46",
-      "url": "https://www.autohled.cz/wiki/bmw/3er-reihe/e46-1998/"
-     },
-     {
-      "nazov": "tipcars.com fórum – štvorvalec 318i do E46",
-      "url": "https://www.tipcars.com/forum/bmw-rada-3/doporucime-ctyrvalec-318i-do-rady-e46-84489.html"
-     },
-     {
-      "nazov": "tipcars.com fórum – výber motora E46",
-      "url": "https://www.tipcars.com/forum/bmw-rada-3/bmw-e46-vyber-motoru-100849.html"
-     },
-     {
-      "nazov": "elektroda.com – LPG na motore N46 Valvetronic (chyby po prestavbe)",
-      "url": "https://www.elektroda.com/rtvforum/topic3390070.html"
-     },
-     {
-      "nazov": "unixnerd.co.uk – BMW E46 problems and common faults",
-      "url": "https://www.unixnerd.co.uk/e46problems.html"
-     }
-    ],
-    "aktualizovane": "2026-12-23"
-   },
-   "vseobecne": {
-    "id": "bmw-3-e46-fl",
-    "nazov": "BMW radu 3 (E46) po facelifte",
-    "generacia": "facelift sedanu a Touringu 09/2001, výroba do 2005 (autá z 2001 môžu byť ešte pred faceliftom)",
-    "karoseria": "sedan, kombi (Touring); Compact, kupé a kabriolet majú vlastné verzie",
-    "benzin": [
-     {
-      "motor": "1.8 (316i) N42",
-      "kw": 85,
-      "ps": 116,
-      "kod": "N42B18",
-      "rozvody": "reťaz",
-      "pozn": "2001–2004, Valvetronic"
-     },
-     {
-      "motor": "1.8 (316i) N46",
-      "kw": 85,
-      "ps": 116,
-      "kod": "N46B18",
-      "rozvody": "reťaz",
-      "pozn": "2004–2005, nástupca N42B18"
-     },
-     {
-      "motor": "2.0 (318i)",
-      "kw": 105,
-      "ps": 143,
-      "kod": "N42B20",
-      "rozvody": "reťaz",
-      "pozn": "2001–2004, Valvetronic; v posledných rokoch výroby ho nahradil N46B20 – ten som pri E46 sedane/Touringu s istotou neoveril, over v TP"
-     },
-     {
-      "motor": "2.2 R6 (320i)",
-      "kw": 125,
-      "ps": 170,
-      "kod": "M54B22",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "2.5 R6 (325i)",
-      "kw": 141,
-      "ps": 192,
-      "kod": "M54B25",
-      "rozvody": "reťaz",
-      "pozn": "aj 325xi s pohonom 4x4"
-     },
-     {
-      "motor": "3.0 R6 (330i)",
-      "kw": 170,
-      "ps": 231,
-      "kod": "M54B30",
-      "rozvody": "reťaz",
-      "pozn": "aj 330xi s pohonom 4x4"
-     }
-    ],
-    "nafta": "318d (85 kW), 320d M47TU (110 kW / 150 k, 2001–2005), 330d (135 kW, od 2003 M57TU 150 kW)",
-    "podobne": "Compact (316ti/318ti/325ti) má rovnaké motory, palubnú dosku a väčšinu dielov; šesťvalce M54 sú aj v BMW radu 5 E39 po facelifte (520i/525i/530i). Väčšina dielov je spoločná aj s E46 pred faceliftom.",
-    "zdroje": [
-     {
-      "nazov": "Wikipedia (handwiki) – BMW 3 Series (E46): motory a roky výroby",
-      "url": "https://handwiki.org/wiki/Engineering:BMW_3_Series_(E46)"
-     },
-     {
-      "nazov": "auto-data.net – BMW 3 Touring (E46, facelift 2001) 320d 150 k",
-      "url": "https://www.auto-data.net/en/bmw-3-series-touring-e46-facelift-2001-320d-150hp-10010"
-     },
-     {
-      "nazov": "BMW Group Classic – 318i Touring (E46): N42, 105 kW",
-      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1017-1.bmw-318i-touring-e46.html"
-     },
-     {
-      "nazov": "Wikiwand – BMW N42 (N42B18 / N42B20 v E46)",
-      "url": "https://www.wikiwand.com/en/articles/BMW_N42"
-     },
-     {
-      "nazov": "Wikiwand – BMW N46 (N46B18 85 kW, 2004)",
-      "url": "https://wikiwand.com/en/articles/BMW_N46"
-     },
-     {
-      "nazov": "auto.cz – Ojeté BMW E46 Compact: motory N42/N46/M54/M47, všetky s reťazou",
-      "url": "https://www.auto.cz/ojete-bmw-e46-compact-2000-2004-zivot-ve-stinu-95471"
-     }
-    ],
-    "motor": null,
-    "motor_isty": false,
-    "urcenie": "z inzerátu (320d 110 kW, M47N, r. v. 2003) a fotiek – E46 Touring (kombi) po facelifte",
-    "poznamka": "Je to naftové auto (320d M47TU 110 kW), preto sa v zozname benzínových motorov nič neoznačí. Na fotkách je kombi (Touring) s nárazníkmi v štýle M, nie sedan. Predajca píše o „hybridnej turbíne“ – výkon môže byť upravený, over v TP."
-   },
-   "vyhody_inzerat": [
-    "Klimatizácia"
-   ],
-   "nevyhody_inzerat": [
-    "Veľa najazdené (430 000 km)"
-   ],
-   "prvy_krat": "2026-12-26T22:11:19+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-198846907/01.jpg",
-    "foto/bazos-198846907/02.jpg",
-    "foto/bazos-198846907/03.jpg",
-    "foto/bazos-198846907/04.jpg"
-   ],
-   "nahlad": "foto/bazos-198846907/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
    "id": "bazos-198835766",
    "zdroj": "Bazoš.sk",
    "url": "https://auto.bazos.sk/inzerat/198835766/e90.php",
@@ -5189,7 +4406,7 @@
     "https://www.bazos.sk/img/7/766/198835766.jpg?t=1798283458",
     "https://www.bazos.sk/img/8/766/198835766.jpg?t=1798283458"
    ],
-   "datum": "1.1.2027",
+   "datum": "2.1.2027",
    "top": true,
    "kategoria": "bmw",
    "popis": "Zdravím, predám e90 320i 110kw ročník 2006\nStk platí do 12/2027\nNájazd 430xxx\nV aute je aj lpg\nAuto funguje, no začalo mať problémy s motorom, ktoré rád zodpoviem v telefóne. Pravdepodobne ho bude treba vymeniť/repasovať\nKaroséria je veľmi zachovalá na svoj vek , jediné chyby sú odfotené na fotkách (prasklina na zadnom svetle, prasklina od kytu, kapota od kamienkov)\nMá nové brzdy,alternátor,sviečky,cievky,vstreky,chladič,termostat,tyčky stabilizátora, solenoidy , palivové čerpadlá atď.\nPri vážnom záujme sa vieme dohodnúť na cene",
@@ -7207,7 +6424,7 @@
     "https://www.bazos.sk/img/18/386/198354386.jpg?t=1796826060",
     "https://www.bazos.sk/img/19/386/198354386.jpg?t=1796826060"
    ],
-   "datum": "1.1.2027",
+   "datum": "2.1.2027",
    "top": true,
    "kategoria": "opel",
    "popis": "🚗 Opel Meriva 1.4 Benzín + LPG | 66 kW | Manuál\nPredám Opel Meriva 1.4 s kombinovaným pohonom benzín + LPG s novou nádržou . Praktické a priestranné 5-miestne auto vhodné na každodenné jazdenie. Vďaka LPG možnosť úspornejšej prevádzky.\n🔧 TECHNICKÉ ÚDAJE:\n📅 Rok výroby: 11/2005\n🛣️ Najazdené: 207 490 km\n⚙️ Motor: 1.4 benzín + LPG\n💪 Výkon: 66 kW\n🔩 Objem motora: 1364 cm³\n🕹️ Prevodovka: manuálna\n🚘 Pohon: predný\n🎨 Farba: sivá\n👨‍👩‍👧‍👦 Počet miest: 5\n⛽ Palivo: benzín + LPG\n✨ VÝBAVA:\n🛡️ Bezpečnosť:\nABS\nESP\nCentrálne zamykanie\n❄️ Komfort:\nManuálna klimatizácia\nZadné parkovacie senzory\nElektrické predné aj zadné okná\nPosilňovač riadenia\n🎵 Multimédiá:\nRádio + CD + MP3\nPalubný počítač\n🌟 Exteriér:\nHliníkové disky\nHmlovky\nRezervné koleso\nVonkajší teplomer\nVyhradzujeme si právo na chyby uvedené v inzeráte.\nVIN: W0L0XCE7554385816\nNajazdené km: 207490",
@@ -9131,524 +8348,24 @@
    ],
    "nahlad": "foto/bazos-197347969/nahlad.jpg",
    "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197654245",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197654245/volkswagen-polo-gti.php",
-   "nazov": "Volkswagen Polo GTI",
-   "cena": 2000,
-   "miesto": "Púchov",
-   "psc": "020 54",
-   "popis_kratky": "Predám Volkswagen Polo GTI v čiernej farbe, päťdverový hatchback \r\nMotor 1.8T 110kw +chip\r\nV aute je aj namontovany plyn a je aj v technicaku zapisany  \r\nSvieti tam kontrolka motora_chybny kod odvetravanie nadrze \r\nNa aute sa jazdi kazdy den\r\nCena 2000 Pri rychlom jednani zlava \r\nPodobne ako fabia r ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/2/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/3/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/4/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/5/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/6/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/7/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/8/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/9/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/10/245/197654245.jpg?t=1795348260",
-    "https://www.bazos.sk/img/11/245/197654245.jpg?t=1795348260"
-   ],
-   "datum": "18.11.2026",
-   "top": false,
-   "kategoria": "volkswagen",
-   "popis": "Predám Volkswagen Polo GTI v čiernej farbe, päťdverový hatchback\nMotor 1.8T 110kw +chip\nV aute je aj namontovany plyn a je aj v technicaku zapisany\nSvieti tam kontrolka motora_chybny kod odvetravanie nadrze\nNa aute sa jazdi kazdy den\nCena 2000 Pri rychlom jednani zlava\nPodobne ako fabia rs suzuki swift volkswagen golf",
-   "predajca": "Martin",
-   "lat": 49.197301,
-   "lon": 18.195017,
-   "videlo": 2293,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:43+00:00",
-   "rok": 2000,
-   "km": null,
-   "motor": "110 kW",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [
-    "svieti kontrolka"
-   ],
-   "pohlavie": "muž",
-   "model_kluc": "volkswagen polo",
-   "km_od_ba": 180,
-   "farba": "zlta",
-   "model": {
-    "model": "Volkswagen Polo (9N / 6R)",
-    "vyhody": [
-     "Kvalitné spracovanie",
-     "Diely zhodné s Fabiou a Ibizou – lacné",
-     "Veľa kusov na trhu a dobrá dostupnosť servisu",
-     "GTI 1.8 T (110 kW) je vzácna a žiadaná verzia"
-    ],
-    "nevyhody": [
-     "1.2 3-valec – reťaz",
-     "1.4 16V môže brať olej",
-     "Pred faceliftom (2005) mäkký podvozok",
-     "GTI 1.8 T reálne míňa okolo 10 l/100 km"
-    ],
-    "poruchy": [
-     "1.2 HTP: naťahovanie rozvodovej reťaze, hrkot po studenom štarte – pri preskočení hrozí stret ventilov s piestami",
-     "1.2 HTP 6V (40 kW): prepálené výfukové ventily (nestabilný voľnobeh) – rizikovejší ako 12V (47 kW)",
-     "1.2 HTP: občas cievky, zanesená škrtiaca klapka a EGR",
-     "Predné zavesenie – najčastejšia typická porucha podľa nemeckých kupných rád"
-    ],
-    "diely": "Polo 9N = Škoda Fabia I/II, Seat Ibiza 6L (PQ24). Polo 6R = Seat Ibiza 6J, Škoda Fabia II (čiastočne).",
-    "fora": "České weby o 1.2 HTP: šesťventil je najrizikovejší, lepší je 12V; motor beží horúco, preto servisy radia meniť olej častejšie a pýtať sa na výmenu reťaze. Poľské testy odporúčajú skôr 1.4 a za 3-valec dávajú mínus. Nemecké rady: po facelifte (2005) je tuhší podvozok, GTI je vzácne a drží cenu.",
-    "lpg": "1.4 16V s LPG bežne; kontrola ventilov.",
-    "zdroje": [
-     {
-      "nazov": "autotrip.cz – Motor 1.2 HTP: prečo má zlú povesť",
-      "url": "https://autotrip.cz/?p=54206"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używany Volkswagen Polo IV (2001–09)",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-volkswagen-polo-iv-2001-09-nasza-ocena/0cjv57p"
-     },
-     {
-      "nazov": "autoscout24.de – Gebrauchtwagen-Kaufberater VW Polo (2001–2009)",
-      "url": "https://www.autoscout24.de/informieren/testberichte/volkswagen/polo/gebrauchtwagen-kaufberater-vw-polo-2001-2009/"
-     }
-    ],
-    "aktualizovane": "2026-12-20"
-   },
-   "vseobecne": {
-    "id": "vw-polo-9n",
-    "nazov": "Volkswagen Polo (9N / 9N3)",
-    "generacia": "4. generácia (9N 2001–2005, facelift 9N3 2005–2009)",
-    "karoseria": "hatchback / sedan",
-    "benzin": [
-     {
-      "motor": "1.2 6V",
-      "kw": 40,
-      "ps": 54,
-      "kod": "AWY / BMD",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.2 12V",
-      "kw": 47,
-      "ps": 64,
-      "kod": "AZQ / BME",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 55,
-      "ps": 75,
-      "kod": "BBY / BKY",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 FSI",
-      "kw": 63,
-      "ps": 86,
-      "kod": "BKR"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 74,
-      "ps": 101,
-      "kod": "BBZ",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 77,
-      "ps": 105,
-      "kod": "BTS",
-      "rozvody": "reťaz"
-     },
-     {
-      "motor": "1.8 T GTI",
-      "kw": 110,
-      "ps": 150,
-      "kod": "BJX",
-      "rozvody": "remeň",
-      "pozn": "9N3 GTI 2006–2009",
-      "tento": true
-     }
-    ],
-    "nafta": "1.4 TDI, 1.9 SDI, 1.9 TDI",
-    "podobne": "Škoda Fabia I a Seat Ibiza 6L – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     },
-     {
-      "nazov": "skoda-parts.com – napínač rozvodovej reťaze 1.6 16V (BTS / CFNA)",
-      "url": "https://www.skoda-parts.com/spare-part/03c109507ae-chain-tensioner-1-6-skoda-23078.html"
-     }
-    ],
-    "motor": "1.8 T GTI – 110 kW (≈ 150 k), kód BJX",
-    "motor_isty": true,
-    "urcenie": "podľa fotiek – Polo 9N3 GTI (2006–2009)",
-    "poznamka": "V inzeráte je rok 2000, ale na fotkách je Polo GTI 9N3 vyrábané 2006–2009 – s ním sedí aj motor 1.8 T 110 kW. Polo z roku 2000 vyzerá inak, tak si rok over v TP."
-   },
-   "vyhody_inzerat": [
-    "LPG zapísané v technickom preukaze"
-   ],
-   "nevyhody_inzerat": [
-    "Svieti kontrolka"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197654245/01.jpg",
-    "foto/bazos-197654245/02.jpg",
-    "foto/bazos-197654245/03.jpg",
-    "foto/bazos-197654245/04.jpg",
-    "foto/bazos-197654245/05.jpg",
-    "foto/bazos-197654245/06.jpg",
-    "foto/bazos-197654245/07.jpg",
-    "foto/bazos-197654245/08.jpg",
-    "foto/bazos-197654245/09.jpg",
-    "foto/bazos-197654245/10.jpg",
-    "foto/bazos-197654245/11.jpg"
-   ],
-   "nahlad": "foto/bazos-197654245/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197500839",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197500839/astra-gtc-14-benzin-plyn.php",
-   "nazov": "Astra gtc 1.4 benzín plyn",
-   "cena": 400,
-   "miesto": "Topoľčany",
-   "psc": "955 01",
-   "popis_kratky": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "fotky": [
-    "https://www.bazos.sk/img/1/839/197500839.jpg"
-   ],
-   "datum": "14.11.2026",
-   "top": false,
-   "kategoria": "opel",
-   "popis": "Predám astru gtc,buď na diely alebo dokončenie,dočasne ohlásená,kompletna",
-   "predajca": "Jan",
-   "lat": 48.558444,
-   "lon": 18.171697,
-   "videlo": 461,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:49:47+00:00",
-   "rok": null,
-   "km": null,
-   "motor": "1.4",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": null,
-   "ek": null,
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "astra gtc",
-   "km_od_ba": 115,
-   "farba": "zelena",
-   "model": {
-    "model": "Opel Astra G / H",
-    "vyhody": [
-     "Lacné diely",
-     "1.4 a 1.8 s LPG bežné",
-     "Astra H: dobrý podvozok, tuhá karoséria a priestranný interiér"
-    ],
-    "nevyhody": [
-     "1.8 Z18XER: termostat, olejový chladič, presakovanie",
-     "Korózia pri Astra G",
-     "Astra H: Easytronic (robotizovaná prevodovka) – pomalé radenie a trhané rozbiehanie, neodporúča sa"
-    ],
-    "poruchy": [
-     "Astra H 1.4: reťazový rozvod – pri dlhých intervaloch oleja trpí napínač; olej meniť asi každých 15 tis. km",
-     "Astra H: zanesený ventil EGR, občas lambda sonda, termostat a zapaľovacia cievka (najmä pri zriedkavej výmene sviečok)",
-     "Astra H: podľa ADAC/TÜV hlavne úniky oleja z motora a zlomené pružiny",
-     "Astra H: hrdza na horných uloženiach predných tlmičov, pätkách zrkadiel, krytoch zadných bŕzd a predných pružinách; prehrdzavený zadný tlmič výfuku a praskajúci flexibilný spoj",
-     "Astra H: vôľa tyčí riadenia a tyčiek stabilizátora, potiace sa zadné tlmiče, rozpadnuté dorazy zadných tlmičov",
-     "Astra H: klapka kúrenia, zahmlené svetlomety, pri starších kusoch únik z kompresora klímy"
-    ],
-    "diely": "Astra H zdieľa veľa so Zafirou B; Astra G s Zafirou A.",
-    "fora": "České a poľské testy ojazdeniek opisujú Astru H ako lacnú, no prehliadanú voľbu: v štatistike porúch ADAC je v strede, diely a opravy podvozku sú lacné. Pri 1.4 Twinport je hlavné pravidelne meniť olej kvôli reťazi a vyhnúť sa Easytronicu.",
-    "lpg": "1.4/1.8 OK.",
-    "zdroje": [
-     {
-      "nazov": "autojournal.cz – Test ojetiny: Opel Astra H",
-      "url": "https://www.autojournal.cz/test-ojetiny-opel-astra-h-levna-ale-prehlizena-volba-2/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Opel Astra H: niezły pomysł na niedrogi kompakt",
-      "url": "https://www.auto-swiat.pl/uzywane/opel-astra-h-niezly-pomysl-na-niedrogi-kompakt/9wk6e28"
-     },
-     {
-      "nazov": "ADAC – Opel Astra (2004–2010) benzín, správa o ojazdenom aute",
-      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0009-opel-astra-2004-2010-benziner-bericht.pdf"
-     }
-    ],
-    "aktualizovane": "2026-12-19"
-   },
-   "vseobecne": {
-    "id": "opel-astra-h",
-    "nazov": "Opel Astra H",
-    "generacia": "3. generácia (H), 2004–2010 (aj GTC 3-dverová)",
-    "karoseria": "hatchback / sedan / GTC / combi",
-    "benzin": [
-     {
-      "motor": "1.4 16V Twinport",
-      "kw": 66,
-      "ps": 90,
-      "kod": "Z14XEP",
-      "rozvody": "reťaz",
-      "tento": true
-     },
-     {
-      "motor": "1.6 16V Twinport",
-      "kw": 77,
-      "ps": 105,
-      "kod": "Z16XEP"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 85,
-      "ps": 116,
-      "kod": "Z16XER"
-     },
-     {
-      "motor": "1.8 16V",
-      "kw": 92,
-      "ps": 125,
-      "kod": "Z18XE"
-     },
-     {
-      "motor": "1.8 16V",
-      "kw": 103,
-      "ps": 140,
-      "kod": "Z18XER"
-     },
-     {
-      "motor": "1.6 Turbo",
-      "kw": 132,
-      "ps": 180,
-      "kod": "Z16LET"
-     },
-     {
-      "motor": "2.0 Turbo",
-      "kw": 125,
-      "ps": 170,
-      "kod": "Z20LEL"
-     },
-     {
-      "motor": "2.0 Turbo",
-      "kw": 147,
-      "ps": 200,
-      "kod": "Z20LER"
-     },
-     {
-      "motor": "2.0 Turbo OPC",
-      "kw": 177,
-      "ps": 241,
-      "kod": "Z20LEH"
-     }
-    ],
-    "nafta": "1.3 CDTI, 1.7 CDTI, 1.9 CDTI",
-    "podobne": "Opel Zafira B – rovnaká platforma a motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.4 16V Twinport – 66 kW (≈ 90 k), kód Z14XEP",
-    "motor_isty": true,
-    "urcenie": "podľa fotiek – Astra H (GTC je 3-dverová verzia)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Blízko Bratislavy"
-   ],
-   "nevyhody_inzerat": [],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197500839/01.jpg"
-   ],
-   "nahlad": "foto/bazos-197500839/nahlad.jpg",
-   "foto_auta_v_inzerate": false
-  },
-  {
-   "id": "bazos-197248739",
-   "zdroj": "Bazoš.sk",
-   "url": "https://auto.bazos.sk/inzerat/197248739/citroen-c3-lpg.php",
-   "nazov": "Citroen C3 LPG",
-   "cena": 1333,
-   "miesto": "Prešov",
-   "psc": "082 16",
-   "popis_kratky": "Citroen C3 1.1i\r\nHybrid benzín+lpg 234tis km\r\n2007\r\nTK/EK 5/2028\r\nNová nádrž LPG\r\nNové prahy\r\nNové pružiny\r\nBez hrdze!\r\nDruhý agregát k nemu, na diely.\r\n\r\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\r\n\r\nCena 1234 rozumnej dohode na mieste sa  ...",
-   "fotky": [
-    "https://www.bazos.sk/img/1/739/197248739.jpg",
-    "https://www.bazos.sk/img/2/739/197248739.jpg",
-    "https://www.bazos.sk/img/3/739/197248739.jpg"
-   ],
-   "datum": "6.11.2026",
-   "top": false,
-   "kategoria": "citroen",
-   "popis": "Citroen C3 1.1i\nHybrid benzín+LPG\n234tis km\n2007\nTK/EK 5/2028\nNová nádrž LPG\nNové prahy\nNové pružiny\nBez hrdze!\nDruhý agregát k nemu, na diely.\nFunkčne,pojazdné vozidlo bez hrdze,s lacným vozenim sa na LPG a ľahko opravitelne s dostupnými dielmi\nCena 1333 rozumnej dohode na mieste sa nebránim.\nAk nemáš záujem, neotravuj!!",
-   "predajca": "Dominik",
-   "lat": 49.051918,
-   "lon": 21.286258,
-   "videlo": 702,
-   "telefon": "skrytý – zobrazí sa v inzeráte po kliknutí na „zobraz číslo“",
-   "stiahnute": "2026-12-19T06:50:00+00:00",
-   "rok": 2007,
-   "km": 234000,
-   "motor": "1.1",
-   "prevodovka": null,
-   "pohon": "benzín + LPG",
-   "stk": "05/2028",
-   "ek": "05/2028",
-   "zavady": [],
-   "pohlavie": "muž",
-   "model_kluc": "citroen c3",
-   "km_od_ba": 415,
-   "farba": "oranzova",
-   "model": {
-    "model": "Citroën C2 / C3 / Xsara / C4",
-    "vyhody": [
-     "Pohodlné",
-     "Lacné diely (PSA)",
-     "C3 I: priestranná na malé auto, kufor okolo 305 l",
-     "C3 I: karoséria bez väčších problémov s hrdzou",
-     "Grand C4 Picasso I: veľmi pohodlné, praktický interiér, 7 miest a veľa odkladacích priestorov"
-    ],
-    "nevyhody": [
-     "Elektrika",
-     "C4 1.6 je vysoká spotreba (vyradené)",
-     "C3 I 1.1 (44 kW): Auto Świat ho neodporúča – je príliš slabý; lepší je 1.4",
-     "C3 I: podpriemerné jazdné vlastnosti, vôle na prednej náprave",
-     "Grand C4 Picasso I: Auto Świat mu dáva slabé hodnotenie – veľa porúch a drahé opravy, plasty v interiéri zle starnú",
-     "Grand C4 Picasso I 1.8 16V: môže míňať olej (až okolo 1 l na 1 000 km), rýchlejšie odchádzajú sviečky, lambda sondy a katalyzátor"
-    ],
-    "poruchy": [
-     "C3 I: elektrika (multiplex) – blikajúce kontrolky, blázniace budíky, kontrolka airbagu, klimatizácia, centrálne zamykanie, štartér",
-     "C3 I: robotizovaná prevodovka SensoDrive je najslabšia časť auta – radšej manuál",
-     "C3 I: presakujúci olej spod veka ventilov a z tesnení hriadeľov",
-     "C3 I: opotrebovaná predná náprava (opravy sú lacné), tečúce zadné tlmiče, praskajúce obmedzovače dverí",
-     "Grand C4 Picasso I: hrdzavejúce prahy, korodujúce zadné brzdy (strmene)",
-     "Grand C4 Picasso I: elektronika – jednotky BSI a BSM (BSM často zatečie spod čelného skla), modul ABS/ESP",
-     "Grand C4 Picasso I: pneumatické zadné odpruženie (hlavne výbava Exclusive) – snímače výšky, mechy, kompresor",
-     "Grand C4 Picasso I: robotizovaná prevodovka EGS – trhanie od cca 100 000 km, treba kalibráciu, inak skôr odíde spojka; radšej manuál"
-    ],
-    "diely": "Motory TU a TU5 spoločné s Peugeot 206/207/307. Grand C4 Picasso 1.8 16V (EW7A) má motor spoločný s Peugeot 407 a Citroën C5 II.",
-    "fora": "C3 1.4 + LPG je lacné auto na každý deň. Auto Świat a Deník: benzínové motory sa kazia málo a opravy sú lacné; problémom je elektrika a SensoDrive. Autám po nehode sa radšej vyhnúť. Grand C4 Picasso I: Auto Świat chváli pohodlie a priestor, ale upozorňuje na elektroniku, prahy a robotizovanú prevodovku; mechanik opisuje 1.8 16V ako relatívne jednoduchý motor, ktorý ale môže brať olej.",
-    "lpg": "1.4 8V ideálne. C3 I: 1.4 8V a 16V podľa Auto Świat znášajú LPG dobre; o 1.1 sa v zdrojoch nepíše. Grand C4 Picasso I 1.8 16V: majitelia na autocentrum.pl hlásia bezproblémovú jazdu na LPG (Stag, Stella Polare, BRC); pri motore s remeňom a spotrebou oleja sleduj stav motora.",
-    "zdroje": [
-     {
-      "nazov": "auto-swiat.pl – Używany Citroën C3: ryzyko w granicach normy",
-      "url": "https://www.auto-swiat.pl/uzywane/uzywany-citroen-c3-ryzyko-w-granicach-normy/gt3crfk"
-     },
-     {
-      "nazov": "denik.cz – Kupujeme ojetinu: Citroën C3",
-      "url": "https://www.denik.cz/ekonomika/kupujemeojetinucitroen/"
-     },
-     {
-      "nazov": "auto-swiat.pl – Używany Citroën C4 Picasso I / Grand C4 Picasso I: za wygodę trzeba płacić",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/uzywany-citroen-c4-picasso-igrand-c4-picasso-i-za-wygode-trzeba-placic/m1qb43s"
-     },
-     {
-      "nazov": "auto-swiat.pl – Citroën C4 Picasso (2006–13): niektoré motory radšej vynechať",
-      "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/citroen-c4-picasso-2006-13-niektore-silniki-lepiej-sobie-darowac/mde4k6v"
-     },
-     {
-      "nazov": "autocentrum.pl – názory na LPG v C4 Picasso",
-      "url": "https://www.autocentrum.pl/opinie-lpg/citroen/c4-picasso/"
-     }
-    ],
-    "aktualizovane": "2026-12-21"
-   },
-   "vseobecne": {
-    "id": "citroen-c3-1",
-    "nazov": "Citroën C3 (1. generácia)",
-    "generacia": "1. generácia, 2002–2009",
-    "karoseria": "hatchback",
-    "benzin": [
-     {
-      "motor": "1.1i 8V",
-      "kw": 44,
-      "ps": 60,
-      "kod": "TU1JP (HFX)",
-      "rozvody": "remeň",
-      "tento": true
-     },
-     {
-      "motor": "1.4i 8V",
-      "kw": 54,
-      "ps": 73,
-      "kod": "TU3JP (KFV)",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.4 16V",
-      "kw": 65,
-      "ps": 88,
-      "kod": "ET3J4 (KFU)",
-      "rozvody": "remeň"
-     },
-     {
-      "motor": "1.6 16V",
-      "kw": 80,
-      "ps": 109,
-      "kod": "TU5JP4 (NFU)",
-      "rozvody": "remeň"
-     }
-    ],
-    "nafta": "1.4 HDi, 1.6 HDi",
-    "podobne": "Peugeot 206 a 207 majú rovnaké motory.",
-    "zdroje": [
-     {
-      "nazov": "auto-data.net – technické údaje",
-      "url": "https://www.auto-data.net/"
-     }
-    ],
-    "motor": "1.1i 8V – 44 kW (≈ 60 k), kód TU1JP (HFX)",
-    "motor_isty": true,
-    "urcenie": "z inzerátu (rok 2007, 1.1i)",
-    "poznamka": null
-   },
-   "vyhody_inzerat": [
-    "Platná STK (05/2028)",
-    "Nová LPG nádrž"
-   ],
-   "nevyhody_inzerat": [
-    "Ďaleko – cca 415 km cesta"
-   ],
-   "prvy_krat": "2026-12-19T06:51:03+00:00",
-   "nove": false,
-   "foto_lokal": [
-    "foto/bazos-197248739/02.jpg",
-    "foto/bazos-197248739/01.jpg",
-    "foto/bazos-197248739/03.jpg"
-   ],
-   "nahlad": "foto/bazos-197248739/nahlad.jpg",
-   "foto_auta_v_inzerate": false
   }
  ],
  "report": {
-  "rezim": "rýchla kontrola (prvé strany)",
-  "trvanie_s": 56,
-  "stiahnute_stranky": 21,
+  "rezim": "plný prehľad (všetky strany)",
+  "trvanie_s": 130,
+  "stiahnute_stranky": 66,
   "zdroje": [
    {
     "nazov": "Bazoš.sk",
     "ok": true,
     "inzeraty": 182,
-    "poznamka": "6 hľadaných výrazov, 14 strán",
-    "najdene": 53
+    "poznamka": "6 hľadaných výrazov, 62 strán",
+    "najdene": 46
    },
    {
     "nazov": "Autobazar.sk",
     "ok": true,
-    "inzeraty": 16,
+    "inzeraty": 9,
     "poznamka": "LPG + benzín, text: lpg, text: hybrid",
     "najdene": 2
    },
@@ -9674,19 +8391,17 @@
    "nie je auto (kategória pneumatiky)": 18,
    "nie je auto (kategória prislusenstvo)": 9,
    "bez ceny / dohodou": 7,
-   "nechcený model (renault)": 6,
    "nechcený model (octavia)": 6,
+   "nechcený model (renault)": 5,
    "nie je auto (kategória tuning)": 4,
-   "karoséria SUV": 4,
    "nechcený model (fabia combi)": 3,
    "cena je len záloha/splátka": 3,
-   "nechcený model (dacia)": 3,
    "nechcený model (c-max)": 3,
    "nechcený model (vaz)": 2,
    "nechcený model (passat)": 2,
+   "nechcený model (dacia)": 2,
    "nechcený model (clk)": 2,
    "nie je auto (kategória nahradnidily)": 2,
-   "karoséria Combi": 2,
    "nechcený model (v50)": 2,
    "nechcený model (felicia)": 1,
    "drahé (3500 €)": 1,
@@ -9698,7 +8413,8 @@
    "nechcený model (golf 1.6)": 1,
    "nechcený model (astra 1.6)": 1,
    "nechcený model (mercedes c)": 1,
-   "nechcený model (magentis 2.0)": 1
+   "nechcený model (magentis 2.0)": 1,
+   "karoséria Combi": 1
   },
   "vyradene_inzeraty": [
    {
@@ -10838,62 +9554,6 @@
     "dovod": "nechcený model (fabia combi)"
    },
    {
-    "nazov": "Renault Thalia 1.2 16V LPG, Klima",
-    "cena": 1600,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28500969/renault-thalia-1-2-16v-lpg-klima/",
-    "dovod": "nechcený model (renault)"
-   },
-   {
-    "nazov": "Dacia Sandero 1.4 MPI LPG, po STK",
-    "cena": 2000,
-    "miesto": null,
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28571646/dacia-sandero-1-4-mpi-lpg-po-stk/",
-    "dovod": "nechcený model (dacia)"
-   },
-   {
-    "nazov": "Peugeot 308 BreakSW Peugeot 308sw Automat",
-    "cena": 2000,
-    "miesto": "KE kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28189860/peugeot-308-breaksw-peugeot-308sw-automat/",
-    "dovod": "karoséria Combi"
-   },
-   {
-    "nazov": "CITROËN C3 AIRCROSS PLUS Hybrid (MHEV) 145 ë-DCT6...",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28422256/citroen-c3-aircross-plus-hybrid-mhev-145-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "CITROËN C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 309,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28132181/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Citroën C5 Aircross PLUS Hybrid 145k ë-DCT6",
-    "cena": 349,
-    "miesto": "PO kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/27828170/citroen-c5-aircross-plus-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
-    "nazov": "Nový CITROËN C5 Aircross MAX Hybrid 145k ë-DCT6",
-    "cena": 389,
-    "miesto": "BA kraj",
-    "zdroj": "Autobazar.sk",
-    "url": "https://www.autobazar.sk/28242062/novy-citroen-c5-aircross-max-hybrid-145k-e-dct6/",
-    "dovod": "karoséria SUV"
-   },
-   {
     "nazov": "Mercedes-Benz EQE 350+ BURMESTER",
     "cena": 309,
     "miesto": "BA kraj",
@@ -10968,9 +9628,11 @@
   ],
   "chyby": [
    "Facebook (Muse): 0 áut od Muse (posledné: None) – problémy: Muse od spustenia formulára (19. 12.) neposlal ani jedno auto – ani cez formulár, ani e-mailom AUTA-FB; v tabuľke je len testovací záznam.",
-   "2 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu)."
+   "1 áut zatiaľ bez stiahnutých fotiek (dotiahnu sa pri ďalšom behu).",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)",
+   "https://osobne-auta.autobazar.sk/ – web nás zablokoval (kód 403)"
   ],
-  "nove_teraz": 2,
+  "nove_teraz": 0,
   "modely_bez_info": [
    "3008 208 ii 1.2 hybrid 0 km turbína 985154498001 mgt1240v",
    "Ford benzín 1.6 - lpg",
